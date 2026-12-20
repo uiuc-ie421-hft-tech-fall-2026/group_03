@@ -1,0 +1,8 @@
+# Archived tool logs/reports are hash-bound evidence; preserve their original bytes.
+docs/results/**/*.log -text -whitespace
+docs/results/**/*.rpt -text -whitespace
+
+artifacts/u55c/*.xclbin binary
+artifacts/u55c/*.patch -text -whitespace
+artifacts/u55c-banked16/*.xclbin binary
+artifacts/u55c-banked16/*.patch -text -whitespace

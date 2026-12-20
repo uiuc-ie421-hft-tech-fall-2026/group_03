@@ -1,0 +1,31 @@
+{
+  "scope": "Component and integrated full-layer simulation passed; routed timing and physical acceptance pending",
+  "quantization_cases": 2319576,
+  "quantizer_vectors": 54,
+  "vector_commands": 396,
+  "attention_commands": 380,
+  "attention_output_values": 48640,
+  "sources": {
+    "rtl/bf16_quant_element.sv": "9379b859ecff4d206f58841dd95738aa93530ff78e8ab406784e28e34dd389cd",
+    "rtl/bf16_vector_core.sv": "7717922c19905bb238e3c37cf5a7a4a7ded69bdf871d8ab4b604fa1530f08401",
+    "rtl/attention_weighted_v.sv": "a1d925ca61f75cd27013727025f4b5deac2d2ff947ac9ef6ffd26329e2704f84"
+  },
+  "artifacts": {
+    "layer-results.json": "88d163c3ffb656dc0b5d3a3a75aafc8669a84e77385adb259900e7deda6e49ec",
+    "layer-fixtures.json": "b25b372bcd0aff59a292841b97d5eac077461a9d1aac5fc6405bf899a63f87a7",
+    "vector-pipeline-console.log": "98299a19c117cbc33bed6bda8aa63eda26208a2cb14f48c8dbb334633a3610b1",
+    "board-source-hashes.json": "89da7a8325b1da33614026bba3b5553b14064cd45a90d8261dddab1d1a880ab7",
+    "attention-results.json": "d450f234e3b84c59e6c34cbb479e74a9d28f21860a4715c8ae2ff3f20ec74805",
+    "quant-pipeline-element.log": "e885a35907487ecbeb481cc55b5a8708cc790193744ebf84ac2c285dd1f03bf4",
+    "attention.log": "a9d72f72e5d5db4b326d34c81ac349690dbc2b20ce62019a4efe51e12b7d7bd9",
+    "layer-two-pipelines.log": "0fb7107c7b98af65ccc413fba11c8d7a753bef9c37b81ca9765ff9ba77c32190",
+    "layer-two-pipelines-results.json": "e4a91db9c0db765c836f19de9ff55873a433e13c0923c4f6373e5535becce175",
+    "component-results.json": "0c3bb1869a09eda77a42c9606c040a09a0ebf76d3c64f6bba726b070872abb01",
+    "layer.log": "b449f3d54c1b0c9e42a639c0e1e0ff1297fa750a5882cfdf6ae928813123853e",
+    "quant-pipeline-vector.log": "0fd8fa951dd86d78c8f0dd34b8ff9a66bd790e12506a3e40a32098a30963577d"
+  },
+  "source_commit": "a23d8e7",
+  "layer_commands": 20,
+  "layer_stages": 126,
+  "layer_bf16_values": 434560
+}

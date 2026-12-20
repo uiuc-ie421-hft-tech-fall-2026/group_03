@@ -1,0 +1,326 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bitnet_board_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bitnet_model_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bitnet_layer_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/kv_cache_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module kv_cache_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/multihead_attention_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module multihead_attention_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/layer_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module layer_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bitnet_float_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bitnet_fp32_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/fp32_divide.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_divide
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/fp32_sqrt.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_sqrt
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/fp32_cascade_sum.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_cascade_sum
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_vector_core.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_vector_core
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bitnet_rope_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/rope_coefficients.sv" into library work
+INFO: [VRFC 10-311] analyzing module rope_coefficients
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_rope_pair.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_rope_pair
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/rope_head_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module rope_head_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/axi_read_stream.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_read_stream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/axi_write_stream.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_write_stream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/vector_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module vector_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/fp32_fma.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_fma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/fp32_exp_negative.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_exp_negative
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_attention_score.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_attention_score
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/attention_qk_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_qk_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/softmax_row_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module softmax_row_engine
+INFO: [VRFC 10-311] analyzing module softmax_exponential_buffer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/attention_probability_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_probability_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/attention_weighted_v.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_weighted_v
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/attention_head_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_head_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/attention_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_quant_params.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quant_params
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_quant_element.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quant_element
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_quantizer.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quantizer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_mul.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_mul
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_projection_scale.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_projection_scale
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/ternary_dot.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_dot
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/ternary_matvec.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_matvec
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/matvec_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/tests/axi_test_memory.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_test_memory
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/ddr_test_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module ddr_test_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/embedding_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module embedding_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/decoder_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module decoder_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/decoder_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module decoder_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/lm_head_round.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_round
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/lm_head_dot.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_dot
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/lm_head_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/lm_head_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/lm_head_partition_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_partition_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/lm_head_parallel_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_parallel_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/generation_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module generation_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bitnet_control.sv" into library work
+INFO: [VRFC 10-311] analyzing module bitnet_control
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/tests/layer_control_dma_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module layer_control_dma_tb
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab layer_control_dma_tb -s layer_sim --timescale 1ns/1ps 
+Multi-threading is on. Using 18 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.bitnet_board_pkg
+Compiling package work.bitnet_model_pkg
+Compiling package work.bitnet_layer_pkg
+Compiling package work.bitnet_float_pkg
+Compiling package work.bitnet_fp32_pkg
+Compiling package work.bitnet_rope_pkg
+Compiling module work.lm_head_partition_controller
+Compiling module work.lm_head_round
+Compiling module work.lm_head_dot
+Compiling module work.lm_head_engine
+Compiling module work.axi_read_stream_default
+Compiling module work.axi_write_stream_default
+Compiling module work.lm_head_dma
+Compiling module work.lm_head_parallel_dma_default
+Compiling module work.ddr_test_engine
+Compiling module work.bf16_mul
+Compiling module work.bf16_projection_scale
+Compiling module work.bf16_quant_params
+Compiling module work.bf16_quant_element
+Compiling module work.bf16_quantizer_default
+Compiling module work.ternary_dot(LANES=64,ACT_W=16)
+Compiling module work.ternary_matvec_default
+Compiling module work.matvec_dma
+Compiling module work.attention_qk_engine
+Compiling module work.fp32_fma
+Compiling module work.fp32_exp_negative
+Compiling module work.fp32_divide
+Compiling module work.softmax_exponential_buffer
+Compiling module work.softmax_row_engine
+Compiling module work.attention_probability_engine
+Compiling module work.attention_weighted_v
+Compiling module work.attention_head_engine
+Compiling module work.attention_dma
+Compiling module work.fp32_cascade_sum
+Compiling module work.fp32_sqrt
+Compiling module work.bf16_vector_core_default
+Compiling module work.rope_coefficients
+Compiling module work.bf16_rope_pair
+Compiling module work.rope_head_engine
+Compiling module work.vector_dma
+Compiling module work.generation_controller_default
+Compiling module work.decoder_controller_default
+Compiling module work.embedding_controller_default
+Compiling module work.kv_cache_controller_default
+Compiling module work.multihead_attention_controller_d...
+Compiling module work.layer_controller
+Compiling module work.decoder_engine
+Compiling module work.ternary_dot_default
+Compiling module work.bitnet_control
+Compiling module work.axi_test_memory(ADDRESS_BITS=22)
+Compiling module work.layer_control_dma_tb
+Built simulation snapshot layer_sim
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sat Sep 12 11:18:56 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/layer_sim/xsim_script.tcl
+# xsim {layer_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+LAYER: command=1 error=0 stages=0 cycles=8 reads=0 writes=0
+MATCH: token=0 stage=0 BF16 elements=2560 cycles=8842
+MATCH: token=0 stage=1 BF16 elements=2560 cycles=160847
+MATCH: token=0 stage=2 BF16 elements=640 cycles=200917
+MATCH: token=0 stage=3 BF16 elements=640 cycles=241291
+MATCH: token=0 stage=4 BF16 elements=2560 cycles=243991
+MATCH: token=0 stage=5 BF16 elements=640 cycles=244558
+MATCH: token=0 stage=6 BF16 elements=2560 cycles=259350
+MATCH: token=0 stage=7 BF16 elements=2560 cycles=268166
+MATCH: token=0 stage=8 BF16 elements=2560 cycles=419729
+MATCH: token=0 stage=9 BF16 elements=2560 cycles=423359
+MATCH: token=0 stage=10 BF16 elements=2560 cycles=432187
+MATCH: token=0 stage=11 BF16 elements=6912 cycles=836045
+MATCH: token=0 stage=12 BF16 elements=6912 cycles=1241085
+MATCH: token=0 stage=13 BF16 elements=6912 cycles=1250132
+MATCH: token=0 stage=14 BF16 elements=6912 cycles=1259905
+MATCH: token=0 stage=15 BF16 elements=6912 cycles=1283402
+MATCH: token=0 stage=16 BF16 elements=2560 cycles=1693592
+MATCH: token=0 stage=17 BF16 elements=2560 cycles=1697267
+LAYER: command=2 error=0 stages=18 cycles=1697268 reads=1097271 writes=7920
+MATCH: token=1 stage=0 BF16 elements=2560 cycles=8865
+MATCH: token=1 stage=1 BF16 elements=2560 cycles=160464
+MATCH: token=1 stage=2 BF16 elements=640 cycles=200815
+MATCH: token=1 stage=3 BF16 elements=640 cycles=240989
+MATCH: token=1 stage=4 BF16 elements=2560 cycles=247141
+MATCH: token=1 stage=5 BF16 elements=640 cycles=247753
+MATCH: token=1 stage=6 BF16 elements=2560 cycles=265704
+MATCH: token=1 stage=7 BF16 elements=2560 cycles=274610
+MATCH: token=1 stage=8 BF16 elements=2560 cycles=427003
+MATCH: token=1 stage=9 BF16 elements=2560 cycles=430641
+MATCH: token=1 stage=10 BF16 elements=2560 cycles=439453
+MATCH: token=1 stage=11 BF16 elements=6912 cycles=845081
+MATCH: token=1 stage=12 BF16 elements=6912 cycles=1250252
+MATCH: token=1 stage=13 BF16 elements=6912 cycles=1259236
+MATCH: token=1 stage=14 BF16 elements=6912 cycles=1269058
+MATCH: token=1 stage=15 BF16 elements=6912 cycles=1292471
+MATCH: token=1 stage=16 BF16 elements=2560 cycles=1703573
+MATCH: token=1 stage=17 BF16 elements=2560 cycles=1707198
+LAYER: command=3 error=0 stages=18 cycles=1707199 reads=1097911 writes=7920
+MATCH: token=2 stage=0 BF16 elements=2560 cycles=8863
+MATCH: token=2 stage=1 BF16 elements=2560 cycles=160582
+MATCH: token=2 stage=2 BF16 elements=640 cycles=200805
+MATCH: token=2 stage=3 BF16 elements=640 cycles=241045
+MATCH: token=2 stage=4 BF16 elements=2560 cycles=247151
+MATCH: token=2 stage=5 BF16 elements=640 cycles=247809
+MATCH: token=2 stage=6 BF16 elements=2560 cycles=273766
+MATCH: token=2 stage=7 BF16 elements=2560 cycles=282597
+MATCH: token=2 stage=8 BF16 elements=2560 cycles=433738
+MATCH: token=2 stage=9 BF16 elements=2560 cycles=437388
+MATCH: token=2 stage=10 BF16 elements=2560 cycles=446218
+MATCH: token=2 stage=11 BF16 elements=6912 cycles=851445
+MATCH: token=2 stage=12 BF16 elements=6912 cycles=1256974
+MATCH: token=2 stage=13 BF16 elements=6912 cycles=1265848
+MATCH: token=2 stage=14 BF16 elements=6912 cycles=1275645
+MATCH: token=2 stage=15 BF16 elements=6912 cycles=1299117
+MATCH: token=2 stage=16 BF16 elements=2560 cycles=1709655
+MATCH: token=2 stage=17 BF16 elements=2560 cycles=1713339
+LAYER: command=4 error=0 stages=18 cycles=1713340 reads=1098551 writes=7920
+MATCH: token=3 stage=0 BF16 elements=2560 cycles=8801
+MATCH: token=3 stage=1 BF16 elements=2560 cycles=161412
+MATCH: token=3 stage=2 BF16 elements=640 cycles=201674
+MATCH: token=3 stage=3 BF16 elements=640 cycles=241771
+MATCH: token=3 stage=4 BF16 elements=2560 cycles=247831
+MATCH: token=3 stage=5 BF16 elements=640 cycles=248457
+MATCH: token=3 stage=6 BF16 elements=2560 cycles=277658
+MATCH: token=3 stage=7 BF16 elements=2560 cycles=286498
+MATCH: token=3 stage=8 BF16 elements=2560 cycles=438676
+MATCH: token=3 stage=9 BF16 elements=2560 cycles=442286
+MATCH: token=3 stage=10 BF16 elements=2560 cycles=451102
+MATCH: token=3 stage=11 BF16 elements=6912 cycles=855824
+MATCH: token=3 stage=12 BF16 elements=6912 cycles=1260667
+MATCH: token=3 stage=13 BF16 elements=6912 cycles=1269600
+MATCH: token=3 stage=14 BF16 elements=6912 cycles=1279392
+MATCH: token=3 stage=15 BF16 elements=6912 cycles=1302832
+MATCH: token=3 stage=16 BF16 elements=2560 cycles=1712922
+MATCH: token=3 stage=17 BF16 elements=2560 cycles=1716558
+LAYER: command=5 error=0 stages=18 cycles=1716559 reads=1099191 writes=7920
+MATCH: token=4 stage=0 BF16 elements=2560 cycles=8857
+MATCH: token=4 stage=1 BF16 elements=2560 cycles=160967
+MATCH: token=4 stage=2 BF16 elements=640 cycles=201009
+MATCH: token=4 stage=3 BF16 elements=640 cycles=241411
+MATCH: token=4 stage=4 BF16 elements=2560 cycles=247399
+MATCH: token=4 stage=5 BF16 elements=640 cycles=248028
+MATCH: token=4 stage=6 BF16 elements=2560 cycles=285225
+MATCH: token=4 stage=7 BF16 elements=2560 cycles=294066
+MATCH: token=4 stage=8 BF16 elements=2560 cycles=445717
+MATCH: token=4 stage=9 BF16 elements=2560 cycles=449338
+MATCH: token=4 stage=10 BF16 elements=2560 cycles=458203
+MATCH: token=4 stage=11 BF16 elements=6912 cycles=862605
+MATCH: token=4 stage=12 BF16 elements=6912 cycles=1266739
+MATCH: token=4 stage=13 BF16 elements=6912 cycles=1275690
+MATCH: token=4 stage=14 BF16 elements=6912 cycles=1285515
+MATCH: token=4 stage=15 BF16 elements=6912 cycles=1308967
+MATCH: token=4 stage=16 BF16 elements=2560 cycles=1719970
+MATCH: token=4 stage=17 BF16 elements=2560 cycles=1723628
+LAYER: command=6 error=0 stages=18 cycles=1723629 reads=1099831 writes=7920
+LAYER: command=7 error=2 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=8 error=2 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=9 error=1 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=10 error=0 stages=0 cycles=8 reads=0 writes=0
+LAYER: command=11 error=4 stages=0 cycles=8821 reads=640 writes=320
+LAYER: command=12 error=32 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=13 error=0 stages=0 cycles=8 reads=0 writes=0
+MATCH: token=0 stage=0 BF16 elements=2560 cycles=8836
+LAYER: command=14 error=8 stages=1 cycles=8849 reads=641 writes=320
+LAYER: command=15 error=32 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=16 error=0 stages=0 cycles=8 reads=0 writes=0
+MATCH: token=0 stage=0 BF16 elements=2560 cycles=8847
+MATCH: token=0 stage=1 BF16 elements=2560 cycles=160765
+MATCH: token=0 stage=2 BF16 elements=640 cycles=200825
+MATCH: token=0 stage=3 BF16 elements=640 cycles=241198
+MATCH: token=0 stage=4 BF16 elements=2560 cycles=243946
+MATCH: token=0 stage=5 BF16 elements=640 cycles=244562
+MATCH: token=0 stage=6 BF16 elements=2560 cycles=259315
+MATCH: token=0 stage=7 BF16 elements=2560 cycles=268165
+MATCH: token=0 stage=8 BF16 elements=2560 cycles=420388
+MATCH: token=0 stage=9 BF16 elements=2560 cycles=424028
+MATCH: token=0 stage=10 BF16 elements=2560 cycles=432875
+MATCH: token=0 stage=11 BF16 elements=6912 cycles=836970
+MATCH: token=0 stage=12 BF16 elements=6912 cycles=1241951
+MATCH: token=0 stage=13 BF16 elements=6912 cycles=1250830
+MATCH: token=0 stage=14 BF16 elements=6912 cycles=1260559
+MATCH: token=0 stage=15 BF16 elements=6912 cycles=1284009
+MATCH: token=0 stage=16 BF16 elements=2560 cycles=1694728
+MATCH: token=0 stage=17 BF16 elements=2560 cycles=1698338
+LAYER: command=17 error=0 stages=18 cycles=1698339 reads=1097271 writes=7920
+MATCH: token=1 stage=0 BF16 elements=2560 cycles=8833
+MATCH: token=1 stage=1 BF16 elements=2560 cycles=160992
+MATCH: token=1 stage=2 BF16 elements=640 cycles=201123
+MATCH: token=1 stage=3 BF16 elements=640 cycles=241430
+MATCH: token=1 stage=4 BF16 elements=2560 cycles=247454
+MATCH: token=1 stage=5 BF16 elements=640 cycles=248036
+MATCH: token=1 stage=6 BF16 elements=2560 cycles=265966
+MATCH: token=1 stage=7 BF16 elements=2560 cycles=274828
+MATCH: token=1 stage=8 BF16 elements=2560 cycles=426504
+MATCH: token=1 stage=9 BF16 elements=2560 cycles=430122
+MATCH: token=1 stage=10 BF16 elements=2560 cycles=438972
+MATCH: token=1 stage=11 BF16 elements=6912 cycles=843865
+MATCH: token=1 stage=12 BF16 elements=6912 cycles=1249006
+MATCH: token=1 stage=13 BF16 elements=6912 cycles=1257986
+MATCH: token=1 stage=14 BF16 elements=6912 cycles=1267781
+MATCH: token=1 stage=15 BF16 elements=6912 cycles=1291268
+MATCH: token=1 stage=16 BF16 elements=2560 cycles=1701516
+LAYER: command=18 error=4 stages=17 cycles=1705148 reads=1097911 writes=7920
+LAYER: command=19 error=32 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=20 error=0 stages=0 cycles=8 reads=0 writes=0
+VERIFIED: 126 stages / 434560 BF16 intermediate elements
+PASS: 20 layer commands, real resident weights/scales, full intermediate comparisons, cache, aliases, AXI-Lite ownership/IRQs and AXI faults
+$finish called at time : 119926620 ns : File "/home/kyle/fpga_transformer/tests/layer_control_dma_tb.sv" Line 746
+run: Time (s): cpu = 00:00:00.08 ; elapsed = 00:04:18 . Memory (MB): peak = 1364.703 ; gain = 0.000 ; free physical = 5686 ; free virtual = 12165
+exit
+INFO: xsimkernel Simulation Memory Usage: 498400 KB (Peak: 498400 KB), Simulation CPU Usage: 259000 ms
+INFO: [Common 17-206] Exiting xsim at Sat Sep 12 11:23:17 2026...

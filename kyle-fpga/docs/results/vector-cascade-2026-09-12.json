@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "commands": 396,
+  "operand_beats": 39315,
+  "expected_beats": 49041,
+  "elements": 392328,
+  "reference_elements": {
+    "input_layernorm": 12800,
+    "self_attn.attn_sub_norm": 12800,
+    "post_attention_layernorm": 12800,
+    "mlp.ffn_sub_norm": 34560,
+    "mlp.act_fn": 34560,
+    "mlp.gate_times_up": 34560,
+    "residual.attention": 12800,
+    "residual.mlp": 12800
+  },
+  "rejected": 5,
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/fp32_divide.sv": "cf0f4d2e07f7a8dad1f96f7c3e68dccb7abce196beffe0f8f306a0a56b63b066",
+    "rtl/fp32_sqrt.sv": "468b972f0530d5433273f4a08ae235f5ecc43e052d5b4736969dd743861b4a6a",
+    "rtl/fp32_cascade_sum.sv": "b810279d97dc091367093108c206aa7e98b125586b879531e97f66a4cf1bfa52",
+    "rtl/bf16_vector_core.sv": "a99698637c0c27a97e5f995ed4b7213077e80203c1054cee3165101027a5bf0c",
+    "tests/bf16_vector_tb.sv": "6a44952c0f79153dc9d6fb6a916b93e0bb7a57bcd879a62ff5db090573ea05a7",
+    "tools/sim_vector.py": "8543cb0afd7af6c7dd7062b65467836d03eeb5bd7f817bd5985f2d12b4dfb12e",
+    "tools/numerical.py": "258403ce6881811f11ee61046bcca411b79fee042ee24ab963d99240b764579e"
+  },
+  "layer": 0,
+  "reference_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+  "scope": "Vector core arithmetic and stream protocol; synthetic cases and independent CPU layer vectors. No DMA or deployment."
+}

@@ -1,0 +1,854 @@
+{
+  "base_commit": "624bb53afbae9b23f845c8a66c41e0bbf3e296ed",
+  "baseline_rtl_sha256": "ce434fd512162e8f049aec614d008ff29c373dbc8b5b469c29ca2884a735c2e2",
+  "candidate_rtl_sha256": "750cb5d055358056a755fb44f6c145cc41a63da959361d9b5c8f0f480602164d",
+  "max_input_tokens": 32,
+  "suites": {
+    "engine": {
+      "commands": 26,
+      "fixture_sha256": null,
+      "profiles": [
+        {
+          "case": 0,
+          "tokens": 1,
+          "q_beats": 16,
+          "k_beats": 16,
+          "scores": 1,
+          "baseline_cycles": 840,
+          "candidate_cycles": 845
+        },
+        {
+          "case": 1,
+          "tokens": 5,
+          "q_beats": 16,
+          "k_beats": 80,
+          "scores": 5,
+          "baseline_cycles": 2497,
+          "candidate_cycles": 949
+        },
+        {
+          "case": 2,
+          "tokens": 17,
+          "q_beats": 16,
+          "k_beats": 272,
+          "scores": 17,
+          "baseline_cycles": 7551,
+          "candidate_cycles": 2875
+        },
+        {
+          "case": 3,
+          "tokens": 5,
+          "q_beats": 16,
+          "k_beats": 80,
+          "scores": 5,
+          "baseline_cycles": 2509,
+          "candidate_cycles": 959
+        },
+        {
+          "case": 4,
+          "tokens": 5,
+          "q_beats": 16,
+          "k_beats": 80,
+          "scores": 5,
+          "baseline_cycles": 2497,
+          "candidate_cycles": 958
+        },
+        {
+          "case": 5,
+          "tokens": 5,
+          "q_beats": 16,
+          "k_beats": 80,
+          "scores": 5,
+          "baseline_cycles": 2501,
+          "candidate_cycles": 950
+        },
+        {
+          "case": 6,
+          "tokens": 5,
+          "q_beats": 16,
+          "k_beats": 80,
+          "scores": 5,
+          "baseline_cycles": 2506,
+          "candidate_cycles": 979
+        },
+        {
+          "case": 7,
+          "tokens": 32,
+          "q_beats": 16,
+          "k_beats": 512,
+          "scores": 32,
+          "baseline_cycles": 13399,
+          "candidate_cycles": 5706
+        },
+        {
+          "case": 8,
+          "tokens": 2,
+          "q_beats": 16,
+          "k_beats": 32,
+          "scores": 2,
+          "baseline_cycles": 861,
+          "candidate_cycles": 855
+        },
+        {
+          "case": 9,
+          "tokens": 2,
+          "q_beats": 16,
+          "k_beats": 32,
+          "scores": 2,
+          "baseline_cycles": 867,
+          "candidate_cycles": 856
+        },
+        {
+          "case": 10,
+          "tokens": 5,
+          "q_beats": 16,
+          "k_beats": 80,
+          "scores": 5,
+          "baseline_cycles": 2506,
+          "candidate_cycles": 964
+        },
+        {
+          "case": 11,
+          "tokens": 5,
+          "q_beats": 16,
+          "k_beats": 80,
+          "scores": 5,
+          "baseline_cycles": 2493,
+          "candidate_cycles": 952
+        },
+        {
+          "case": 12,
+          "tokens": 5,
+          "q_beats": 16,
+          "k_beats": 80,
+          "scores": 5,
+          "baseline_cycles": 2511,
+          "candidate_cycles": 971
+        },
+        {
+          "case": 13,
+          "tokens": 5,
+          "q_beats": 16,
+          "k_beats": 80,
+          "scores": 5,
+          "baseline_cycles": 2499,
+          "candidate_cycles": 972
+        },
+        {
+          "case": 14,
+          "tokens": 5,
+          "q_beats": 16,
+          "k_beats": 80,
+          "scores": 5,
+          "baseline_cycles": 2506,
+          "candidate_cycles": 953
+        },
+        {
+          "case": 15,
+          "tokens": 5,
+          "q_beats": 16,
+          "k_beats": 80,
+          "scores": 5,
+          "baseline_cycles": 2499,
+          "candidate_cycles": 956
+        },
+        {
+          "case": 16,
+          "tokens": 2,
+          "q_beats": 16,
+          "k_beats": 32,
+          "scores": 2,
+          "baseline_cycles": 883,
+          "candidate_cycles": 863
+        },
+        {
+          "case": 17,
+          "tokens": 3,
+          "q_beats": 16,
+          "k_beats": 48,
+          "scores": 3,
+          "baseline_cycles": 1678,
+          "candidate_cycles": 895
+        },
+        {
+          "case": 18,
+          "tokens": 4,
+          "q_beats": 16,
+          "k_beats": 64,
+          "scores": 4,
+          "baseline_cycles": 1703,
+          "candidate_cycles": 911
+        },
+        {
+          "case": 19,
+          "tokens": 6,
+          "q_beats": 16,
+          "k_beats": 96,
+          "scores": 6,
+          "baseline_cycles": 2525,
+          "candidate_cycles": 976
+        },
+        {
+          "case": 20,
+          "tokens": 7,
+          "q_beats": 16,
+          "k_beats": 112,
+          "scores": 7,
+          "baseline_cycles": 3354,
+          "candidate_cycles": 1789
+        },
+        {
+          "case": 21,
+          "tokens": 8,
+          "q_beats": 16,
+          "k_beats": 128,
+          "scores": 8,
+          "baseline_cycles": 3382,
+          "candidate_cycles": 1837
+        },
+        {
+          "case": 22,
+          "tokens": 11,
+          "q_beats": 16,
+          "k_beats": 176,
+          "scores": 11,
+          "baseline_cycles": 4997,
+          "candidate_cycles": 1900
+        },
+        {
+          "case": 23,
+          "tokens": 12,
+          "q_beats": 16,
+          "k_beats": 192,
+          "scores": 12,
+          "baseline_cycles": 5034,
+          "candidate_cycles": 1956
+        },
+        {
+          "case": 24,
+          "tokens": 13,
+          "q_beats": 16,
+          "k_beats": 208,
+          "scores": 13,
+          "baseline_cycles": 5866,
+          "candidate_cycles": 2766
+        },
+        {
+          "case": 25,
+          "tokens": 31,
+          "q_beats": 16,
+          "k_beats": 496,
+          "scores": 31,
+          "baseline_cycles": 13377,
+          "candidate_cycles": 5606
+        }
+      ]
+    },
+    "group_2": {
+      "commands": 38,
+      "fixture_sha256": "075e89dfb5b0b5c3da48bc0cc755021cd215a64e22bd89ffbcd6833c5195b95d",
+      "profiles": [
+        {
+          "case": 0,
+          "tokens": 1,
+          "q_beats": 32,
+          "k_beats": 16,
+          "scores": 2,
+          "baseline_cycles": 865,
+          "candidate_cycles": 869
+        },
+        {
+          "case": 1,
+          "tokens": 2,
+          "q_beats": 32,
+          "k_beats": 32,
+          "scores": 4,
+          "baseline_cycles": 889,
+          "candidate_cycles": 893
+        },
+        {
+          "case": 2,
+          "tokens": 3,
+          "q_beats": 32,
+          "k_beats": 48,
+          "scores": 6,
+          "baseline_cycles": 1680,
+          "candidate_cycles": 904
+        },
+        {
+          "case": 3,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2536,
+          "candidate_cycles": 993
+        },
+        {
+          "case": 4,
+          "tokens": 6,
+          "q_beats": 32,
+          "k_beats": 96,
+          "scores": 12,
+          "baseline_cycles": 2553,
+          "candidate_cycles": 1022
+        },
+        {
+          "case": 5,
+          "tokens": 7,
+          "q_beats": 32,
+          "k_beats": 112,
+          "scores": 14,
+          "baseline_cycles": 3368,
+          "candidate_cycles": 1825
+        },
+        {
+          "case": 6,
+          "tokens": 8,
+          "q_beats": 32,
+          "k_beats": 128,
+          "scores": 16,
+          "baseline_cycles": 3400,
+          "candidate_cycles": 1845
+        },
+        {
+          "case": 7,
+          "tokens": 11,
+          "q_beats": 32,
+          "k_beats": 176,
+          "scores": 22,
+          "baseline_cycles": 5028,
+          "candidate_cycles": 1909
+        },
+        {
+          "case": 8,
+          "tokens": 12,
+          "q_beats": 32,
+          "k_beats": 192,
+          "scores": 24,
+          "baseline_cycles": 5050,
+          "candidate_cycles": 1981
+        },
+        {
+          "case": 9,
+          "tokens": 13,
+          "q_beats": 32,
+          "k_beats": 208,
+          "scores": 26,
+          "baseline_cycles": 5890,
+          "candidate_cycles": 2794
+        },
+        {
+          "case": 10,
+          "tokens": 17,
+          "q_beats": 32,
+          "k_beats": 272,
+          "scores": 34,
+          "baseline_cycles": 7544,
+          "candidate_cycles": 2876
+        },
+        {
+          "case": 11,
+          "tokens": 17,
+          "q_beats": 32,
+          "k_beats": 272,
+          "scores": 34,
+          "baseline_cycles": 7550,
+          "candidate_cycles": 2911
+        },
+        {
+          "case": 12,
+          "tokens": 31,
+          "q_beats": 32,
+          "k_beats": 496,
+          "scores": 62,
+          "baseline_cycles": 13403,
+          "candidate_cycles": 5649
+        },
+        {
+          "case": 13,
+          "tokens": 32,
+          "q_beats": 32,
+          "k_beats": 512,
+          "scores": 64,
+          "baseline_cycles": 13438,
+          "candidate_cycles": 5715
+        },
+        {
+          "case": 14,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2537,
+          "candidate_cycles": 981
+        },
+        {
+          "case": 15,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2537,
+          "candidate_cycles": 979
+        },
+        {
+          "case": 16,
+          "tokens": 2,
+          "q_beats": 32,
+          "k_beats": 32,
+          "scores": 4,
+          "baseline_cycles": 877,
+          "candidate_cycles": 886
+        },
+        {
+          "case": 17,
+          "tokens": 2,
+          "q_beats": 32,
+          "k_beats": 32,
+          "scores": 4,
+          "baseline_cycles": 887,
+          "candidate_cycles": 881
+        },
+        {
+          "case": 18,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2550,
+          "candidate_cycles": 973
+        },
+        {
+          "case": 19,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2531,
+          "candidate_cycles": 963
+        },
+        {
+          "case": 20,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2514,
+          "candidate_cycles": 970
+        },
+        {
+          "case": 21,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2519,
+          "candidate_cycles": 975
+        },
+        {
+          "case": 22,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2549,
+          "candidate_cycles": 982
+        },
+        {
+          "case": 23,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2547,
+          "candidate_cycles": 975
+        },
+        {
+          "case": 24,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2534,
+          "candidate_cycles": 973
+        },
+        {
+          "case": 25,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2519,
+          "candidate_cycles": 967
+        },
+        {
+          "case": 26,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2514,
+          "candidate_cycles": 972
+        },
+        {
+          "case": 27,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2526,
+          "candidate_cycles": 971
+        },
+        {
+          "case": 28,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2513,
+          "candidate_cycles": 960
+        },
+        {
+          "case": 29,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2524,
+          "candidate_cycles": 975
+        },
+        {
+          "case": 30,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2524,
+          "candidate_cycles": 976
+        },
+        {
+          "case": 31,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2524,
+          "candidate_cycles": 977
+        },
+        {
+          "case": 32,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2519,
+          "candidate_cycles": 994
+        },
+        {
+          "case": 33,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2531,
+          "candidate_cycles": 965
+        },
+        {
+          "case": 34,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2512,
+          "candidate_cycles": 973
+        },
+        {
+          "case": 35,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2530,
+          "candidate_cycles": 956
+        },
+        {
+          "case": 36,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2524,
+          "candidate_cycles": 977
+        },
+        {
+          "case": 37,
+          "tokens": 5,
+          "q_beats": 32,
+          "k_beats": 80,
+          "scores": 10,
+          "baseline_cycles": 2531,
+          "candidate_cycles": 971
+        }
+      ]
+    },
+    "group_4": {
+      "commands": 28,
+      "fixture_sha256": "57452e9675d4b465ac6263bb62805f2a1a1924a1e72784348eb89a76e8c9c1e0",
+      "profiles": [
+        {
+          "case": 0,
+          "tokens": 1,
+          "q_beats": 64,
+          "k_beats": 16,
+          "scores": 4,
+          "baseline_cycles": 912,
+          "candidate_cycles": 913
+        },
+        {
+          "case": 1,
+          "tokens": 2,
+          "q_beats": 64,
+          "k_beats": 32,
+          "scores": 8,
+          "baseline_cycles": 925,
+          "candidate_cycles": 928
+        },
+        {
+          "case": 2,
+          "tokens": 3,
+          "q_beats": 64,
+          "k_beats": 48,
+          "scores": 12,
+          "baseline_cycles": 1745,
+          "candidate_cycles": 971
+        },
+        {
+          "case": 3,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2587,
+          "candidate_cycles": 1021
+        },
+        {
+          "case": 4,
+          "tokens": 6,
+          "q_beats": 64,
+          "k_beats": 96,
+          "scores": 24,
+          "baseline_cycles": 2613,
+          "candidate_cycles": 1075
+        },
+        {
+          "case": 5,
+          "tokens": 7,
+          "q_beats": 64,
+          "k_beats": 112,
+          "scores": 28,
+          "baseline_cycles": 3427,
+          "candidate_cycles": 1866
+        },
+        {
+          "case": 6,
+          "tokens": 8,
+          "q_beats": 64,
+          "k_beats": 128,
+          "scores": 32,
+          "baseline_cycles": 3443,
+          "candidate_cycles": 1897
+        },
+        {
+          "case": 7,
+          "tokens": 11,
+          "q_beats": 64,
+          "k_beats": 176,
+          "scores": 44,
+          "baseline_cycles": 5133,
+          "candidate_cycles": 2005
+        },
+        {
+          "case": 8,
+          "tokens": 12,
+          "q_beats": 64,
+          "k_beats": 192,
+          "scores": 48,
+          "baseline_cycles": 5140,
+          "candidate_cycles": 2028
+        },
+        {
+          "case": 9,
+          "tokens": 13,
+          "q_beats": 64,
+          "k_beats": 208,
+          "scores": 52,
+          "baseline_cycles": 5964,
+          "candidate_cycles": 2836
+        },
+        {
+          "case": 10,
+          "tokens": 17,
+          "q_beats": 64,
+          "k_beats": 272,
+          "scores": 68,
+          "baseline_cycles": 7628,
+          "candidate_cycles": 2954
+        },
+        {
+          "case": 11,
+          "tokens": 17,
+          "q_beats": 64,
+          "k_beats": 272,
+          "scores": 68,
+          "baseline_cycles": 7622,
+          "candidate_cycles": 2955
+        },
+        {
+          "case": 12,
+          "tokens": 31,
+          "q_beats": 64,
+          "k_beats": 496,
+          "scores": 124,
+          "baseline_cycles": 13518,
+          "candidate_cycles": 5774
+        },
+        {
+          "case": 13,
+          "tokens": 32,
+          "q_beats": 64,
+          "k_beats": 512,
+          "scores": 128,
+          "baseline_cycles": 13559,
+          "candidate_cycles": 5738
+        },
+        {
+          "case": 14,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2576,
+          "candidate_cycles": 1028
+        },
+        {
+          "case": 15,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2577,
+          "candidate_cycles": 1026
+        },
+        {
+          "case": 16,
+          "tokens": 2,
+          "q_beats": 64,
+          "k_beats": 32,
+          "scores": 8,
+          "baseline_cycles": 917,
+          "candidate_cycles": 935
+        },
+        {
+          "case": 17,
+          "tokens": 2,
+          "q_beats": 64,
+          "k_beats": 32,
+          "scores": 8,
+          "baseline_cycles": 929,
+          "candidate_cycles": 918
+        },
+        {
+          "case": 18,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2573,
+          "candidate_cycles": 1009
+        },
+        {
+          "case": 19,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2593,
+          "candidate_cycles": 1023
+        },
+        {
+          "case": 20,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2570,
+          "candidate_cycles": 1009
+        },
+        {
+          "case": 21,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2588,
+          "candidate_cycles": 1018
+        },
+        {
+          "case": 22,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2589,
+          "candidate_cycles": 1023
+        },
+        {
+          "case": 23,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2574,
+          "candidate_cycles": 1039
+        },
+        {
+          "case": 24,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2570,
+          "candidate_cycles": 1018
+        },
+        {
+          "case": 25,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2588,
+          "candidate_cycles": 1008
+        },
+        {
+          "case": 26,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2609,
+          "candidate_cycles": 1011
+        },
+        {
+          "case": 27,
+          "tokens": 5,
+          "q_beats": 64,
+          "k_beats": 80,
+          "scores": 20,
+          "baseline_cycles": 2565,
+          "candidate_cycles": 1025
+        }
+      ]
+    }
+  }
+}

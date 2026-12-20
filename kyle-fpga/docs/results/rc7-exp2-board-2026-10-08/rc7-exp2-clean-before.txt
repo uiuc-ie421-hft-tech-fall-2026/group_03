@@ -1,0 +1,32 @@
+Thu Oct  8 07:27:48 UTC 2026
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+ 0  0      0 304108  46188 1106312    0    0    53    28   70  104  1  1 97  1  0
+ 0  0      0 304112  46188 1106628    0    0     0     0  197  271  0  1 99  0  0
+ 0  0      0 304112  46188 1106628    0    0     0     0  153  252  0  0 100  0  0
+    PID COMMAND         %CPU
+   2213 htop             2.5
+  91339 snapd            1.4
+  94640 bash             0.3
+    819 systemd-oomd     0.1
+      1 systemd          0.0
+      2 kthreadd         0.0
+      3 rcu_gp           0.0
+2026-10-07 14:26:37,525 INFO Initial whitelist (not strict): 
+2026-10-08 06:50:38,704 INFO Starting unattended upgrades script
+2026-10-08 06:50:38,707 INFO Allowed origins are: o=Ubuntu,a=jammy, o=Ubuntu,a=jammy-security, o=UbuntuESMApps,a=jammy-apps-security, o=UbuntuESM,a=jammy-infra-security
+2026-10-08 06:50:38,708 INFO Initial blacklist: 
+2026-10-08 06:50:38,709 INFO Initial whitelist (not strict): 
+2026-10-08 06:54:22,132 WARNING Package ubuntu-pro-client has conffile prompt and needs to be upgraded manually
+2026-10-08 06:55:27,521 INFO package ubuntu-advantage-tools not upgraded
+2026-10-08 06:56:11,439 INFO package ubuntu-pro-client-l10n not upgraded
+2026-10-08 06:56:54,361 INFO Packages that will be upgraded: fonts-opensymbol freeipmi freeipmi-bmc-watchdog freeipmi-common freeipmi-ipmidetect freeipmi-tools gir1.2-soup-2.4 gstreamer1.0-plugins-good gstreamer1.0-pulseaudio gvfs gvfs-backends gvfs-common gvfs-daemons gvfs-fuse gvfs-libs libauthen-sasl-perl libevent-2.1-7 libevent-core-2.1-7 libevent-dev libevent-extra-2.1-7 libevent-openssl-2.1-7 libevent-pthreads-2.1-7 libfreeipmi17 libfreetype6 libgstreamer-plugins-good1.0-0 libipmiconsole2 libipmidetect0 libpoppler-cpp0v5 libpoppler-glib8 libpoppler118 libsgutils2-2 libsoup-gnome2.4-1 libsoup2.4-1 libsoup2.4-common libssl3 libxpm4 linux-libc-dev openssl openvpn poppler-utils python3-jwt python3-requests sg3-utils sg3-utils-udev snapd u-boot-tools
+2026-10-08 06:56:54,362 INFO Writing dpkg log to /var/log/unattended-upgrades/unattended-upgrades-dpkg.log
+2026-10-08 07:26:31,645 WARNING SIGTERM received, will stop
+2026-10-08 07:27:18,088 WARNING SIGNAL received, stopping
+2026-10-08 07:27:23,604 INFO Package linux-headers-xilinx-zynqmp is kept back because a related package is kept back or due to local apt_preferences(5).
+2026-10-08 07:27:23,712 INFO Package linux-image-xilinx-zynqmp is kept back because a related package is kept back or due to local apt_preferences(5).
+2026-10-08 07:27:24,725 INFO Package linux-xilinx-zynqmp is kept back because a related package is kept back or due to local apt_preferences(5).
+2026-10-08 07:27:25,212 INFO Package u-boot-tools is kept back because a related package is kept back or due to local apt_preferences(5).
+2026-10-08 07:27:25,225 INFO Package ubuntu-advantage-tools is kept back because a related package is kept back or due to local apt_preferences(5).
+2026-10-08 07:27:25,240 INFO Package ubuntu-pro-client-l10n is kept back because a related package is kept back or due to local apt_preferences(5).

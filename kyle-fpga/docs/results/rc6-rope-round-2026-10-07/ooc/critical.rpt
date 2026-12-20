@@ -1,0 +1,408 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Wed Oct  7 14:54:36 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing -max_paths 5 -file /home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/build/rope_round_stage_probe/critical.rpt
+| Design            : rope_coefficients
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Synthesized
+| Temperature Grade : C
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (VIOLATED) :        -0.782ns  (required time - arrival time)
+  Source:                 frequency_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E2 clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            product_reg[significand][47]/D
+                            (rising edge-triggered cell FDRE clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             rope_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (rope_clock rise@4.000ns - rope_clock rise@0.000ns)
+  Data Path Delay:        4.714ns  (logic 3.637ns (77.153%)  route 1.077ns (22.847%))
+  Logic Levels:           11  (DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.077ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.106ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock rope_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1200, unset)         0.106     0.106    clk
+                         RAMB18E2                                     r  frequency_reg/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+                         RAMB18E2 (Prop_RAMB18E2_CLKBWRCLK_DOUTBDOUT[11])
+                                                      0.317     0.423 f  frequency_reg/DOUTBDOUT[11]
+                         net (fo=66, unplaced)        0.310     0.733    frequency_operand[30]
+                         LUT6 (Prop_LUT6_I1_O)        0.188     0.921 f  p_0_in_i_2/O
+                         net (fo=3, unplaced)         0.217     1.138    p_0_in_i_2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.196 f  p_0_in_i_1/O
+                         net (fo=2, unplaced)         0.205     1.401    p_0_in/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.659 r  p_0_in/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.659    p_0_in/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.773 r  p_0_in/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.773    p_0_in/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_U[42])
+                                                      0.700     2.473 f  p_0_in/DSP_MULTIPLIER_INST/U[42]
+                         net (fo=1, unplaced)         0.000     2.473    p_0_in/DSP_MULTIPLIER.U<42>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[42]_U_DATA[42])
+                                                      0.067     2.540 r  p_0_in/DSP_M_DATA_INST/U_DATA[42]
+                         net (fo=1, unplaced)         0.000     2.540    p_0_in/DSP_M_DATA.U_DATA<42>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[42]_ALU_OUT[47])
+                                                      0.727     3.267 f  p_0_in/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, unplaced)         0.000     3.267    p_0_in/DSP_ALU.ALU_OUT<47>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[47]_PCOUT[47])
+                                                      0.167     3.434 r  p_0_in/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, unplaced)         0.014     3.448    p_0_in__0/PCIN[47]
+                         DSP_ALU (Prop_DSP_ALU_PCIN[47]_ALU_OUT[30])
+                                                      0.739     4.187 f  p_0_in__0/DSP_ALU_INST/ALU_OUT[30]
+                         net (fo=1, unplaced)         0.000     4.187    p_0_in__0/DSP_ALU.ALU_OUT<30>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[30]_P[30])
+                                                      0.146     4.333 r  p_0_in__0/DSP_OUTPUT_INST/P[30]
+                         net (fo=1, unplaced)         0.264     4.597    p_0_in__0_n_75
+                         LUT4 (Prop_LUT4_I3_O)        0.156     4.753 r  product[significand][47]_i_2/O
+                         net (fo=1, unplaced)         0.067     4.820    fp32_mul_partial[significand]_return[47]
+                         FDRE                                         r  product_reg[significand][47]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock rope_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1200, unset)         0.029     4.029    clk
+                         FDRE                                         r  product_reg[significand][47]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    product_reg[significand][47]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -4.820    
+  -------------------------------------------------------------------
+                         slack                                 -0.782    
+
+Slack (VIOLATED) :        -0.780ns  (required time - arrival time)
+  Source:                 frequency_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E2 clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            product_reg[significand][39]/D
+                            (rising edge-triggered cell FDRE clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             rope_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (rope_clock rise@4.000ns - rope_clock rise@0.000ns)
+  Data Path Delay:        4.712ns  (logic 3.637ns (77.186%)  route 1.075ns (22.814%))
+  Logic Levels:           11  (DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.077ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.106ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock rope_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1200, unset)         0.106     0.106    clk
+                         RAMB18E2                                     r  frequency_reg/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+                         RAMB18E2 (Prop_RAMB18E2_CLKBWRCLK_DOUTBDOUT[11])
+                                                      0.317     0.423 f  frequency_reg/DOUTBDOUT[11]
+                         net (fo=66, unplaced)        0.310     0.733    frequency_operand[30]
+                         LUT6 (Prop_LUT6_I1_O)        0.188     0.921 f  p_0_in_i_2/O
+                         net (fo=3, unplaced)         0.217     1.138    p_0_in_i_2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.196 f  p_0_in_i_1/O
+                         net (fo=2, unplaced)         0.205     1.401    p_0_in/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.659 r  p_0_in/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.659    p_0_in/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.773 r  p_0_in/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.773    p_0_in/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_U[42])
+                                                      0.700     2.473 f  p_0_in/DSP_MULTIPLIER_INST/U[42]
+                         net (fo=1, unplaced)         0.000     2.473    p_0_in/DSP_MULTIPLIER.U<42>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[42]_U_DATA[42])
+                                                      0.067     2.540 r  p_0_in/DSP_M_DATA_INST/U_DATA[42]
+                         net (fo=1, unplaced)         0.000     2.540    p_0_in/DSP_M_DATA.U_DATA<42>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[42]_ALU_OUT[47])
+                                                      0.727     3.267 f  p_0_in/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, unplaced)         0.000     3.267    p_0_in/DSP_ALU.ALU_OUT<47>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[47]_PCOUT[47])
+                                                      0.167     3.434 r  p_0_in/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, unplaced)         0.014     3.448    p_0_in__0/PCIN[47]
+                         DSP_ALU (Prop_DSP_ALU_PCIN[47]_ALU_OUT[22])
+                                                      0.739     4.187 f  p_0_in__0/DSP_ALU_INST/ALU_OUT[22]
+                         net (fo=1, unplaced)         0.000     4.187    p_0_in__0/DSP_ALU.ALU_OUT<22>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[22]_P[22])
+                                                      0.146     4.333 r  p_0_in__0/DSP_OUTPUT_INST/P[22]
+                         net (fo=1, unplaced)         0.262     4.595    p_0_in__0_n_83
+                         LUT4 (Prop_LUT4_I3_O)        0.156     4.751 r  product[significand][39]_i_1/O
+                         net (fo=1, unplaced)         0.067     4.818    fp32_mul_partial[significand]_return[39]
+                         FDRE                                         r  product_reg[significand][39]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock rope_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1200, unset)         0.029     4.029    clk
+                         FDRE                                         r  product_reg[significand][39]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    product_reg[significand][39]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -4.818    
+  -------------------------------------------------------------------
+                         slack                                 -0.780    
+
+Slack (VIOLATED) :        -0.775ns  (required time - arrival time)
+  Source:                 frequency_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E2 clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            product_reg[significand][31]/D
+                            (rising edge-triggered cell FDRE clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             rope_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (rope_clock rise@4.000ns - rope_clock rise@0.000ns)
+  Data Path Delay:        4.707ns  (logic 3.637ns (77.268%)  route 1.070ns (22.732%))
+  Logic Levels:           11  (DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.077ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.106ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock rope_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1200, unset)         0.106     0.106    clk
+                         RAMB18E2                                     r  frequency_reg/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+                         RAMB18E2 (Prop_RAMB18E2_CLKBWRCLK_DOUTBDOUT[11])
+                                                      0.317     0.423 f  frequency_reg/DOUTBDOUT[11]
+                         net (fo=66, unplaced)        0.310     0.733    frequency_operand[30]
+                         LUT6 (Prop_LUT6_I1_O)        0.188     0.921 f  p_0_in_i_2/O
+                         net (fo=3, unplaced)         0.217     1.138    p_0_in_i_2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.196 f  p_0_in_i_1/O
+                         net (fo=2, unplaced)         0.205     1.401    p_0_in/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.659 r  p_0_in/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.659    p_0_in/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.773 r  p_0_in/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.773    p_0_in/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_U[42])
+                                                      0.700     2.473 f  p_0_in/DSP_MULTIPLIER_INST/U[42]
+                         net (fo=1, unplaced)         0.000     2.473    p_0_in/DSP_MULTIPLIER.U<42>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[42]_U_DATA[42])
+                                                      0.067     2.540 r  p_0_in/DSP_M_DATA_INST/U_DATA[42]
+                         net (fo=1, unplaced)         0.000     2.540    p_0_in/DSP_M_DATA.U_DATA<42>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[42]_ALU_OUT[47])
+                                                      0.727     3.267 f  p_0_in/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, unplaced)         0.000     3.267    p_0_in/DSP_ALU.ALU_OUT<47>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[47]_PCOUT[47])
+                                                      0.167     3.434 r  p_0_in/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, unplaced)         0.014     3.448    p_0_in__0/PCIN[47]
+                         DSP_ALU (Prop_DSP_ALU_PCIN[47]_ALU_OUT[14])
+                                                      0.739     4.187 f  p_0_in__0/DSP_ALU_INST/ALU_OUT[14]
+                         net (fo=1, unplaced)         0.000     4.187    p_0_in__0/DSP_ALU.ALU_OUT<14>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[14]_P[14])
+                                                      0.146     4.333 r  p_0_in__0/DSP_OUTPUT_INST/P[14]
+                         net (fo=1, unplaced)         0.257     4.590    p_0_in__0_n_91
+                         LUT4 (Prop_LUT4_I3_O)        0.156     4.746 r  product[significand][31]_i_1/O
+                         net (fo=1, unplaced)         0.067     4.813    fp32_mul_partial[significand]_return[31]
+                         FDRE                                         r  product_reg[significand][31]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock rope_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1200, unset)         0.029     4.029    clk
+                         FDRE                                         r  product_reg[significand][31]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    product_reg[significand][31]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -4.813    
+  -------------------------------------------------------------------
+                         slack                                 -0.775    
+
+Slack (VIOLATED) :        -0.774ns  (required time - arrival time)
+  Source:                 frequency_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E2 clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            product_reg[significand][23]/D
+                            (rising edge-triggered cell FDRE clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             rope_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (rope_clock rise@4.000ns - rope_clock rise@0.000ns)
+  Data Path Delay:        4.706ns  (logic 3.637ns (77.284%)  route 1.069ns (22.716%))
+  Logic Levels:           11  (DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.077ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.106ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock rope_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1200, unset)         0.106     0.106    clk
+                         RAMB18E2                                     r  frequency_reg/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+                         RAMB18E2 (Prop_RAMB18E2_CLKBWRCLK_DOUTBDOUT[11])
+                                                      0.317     0.423 f  frequency_reg/DOUTBDOUT[11]
+                         net (fo=66, unplaced)        0.310     0.733    frequency_operand[30]
+                         LUT6 (Prop_LUT6_I1_O)        0.188     0.921 f  p_0_in_i_2/O
+                         net (fo=3, unplaced)         0.217     1.138    p_0_in_i_2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.196 f  p_0_in_i_1/O
+                         net (fo=2, unplaced)         0.205     1.401    p_0_in/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.659 r  p_0_in/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.659    p_0_in/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.773 r  p_0_in/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.773    p_0_in/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_U[42])
+                                                      0.700     2.473 f  p_0_in/DSP_MULTIPLIER_INST/U[42]
+                         net (fo=1, unplaced)         0.000     2.473    p_0_in/DSP_MULTIPLIER.U<42>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[42]_U_DATA[42])
+                                                      0.067     2.540 r  p_0_in/DSP_M_DATA_INST/U_DATA[42]
+                         net (fo=1, unplaced)         0.000     2.540    p_0_in/DSP_M_DATA.U_DATA<42>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[42]_ALU_OUT[47])
+                                                      0.727     3.267 f  p_0_in/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, unplaced)         0.000     3.267    p_0_in/DSP_ALU.ALU_OUT<47>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[47]_PCOUT[47])
+                                                      0.167     3.434 r  p_0_in/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, unplaced)         0.014     3.448    p_0_in__0/PCIN[47]
+                         DSP_ALU (Prop_DSP_ALU_PCIN[47]_ALU_OUT[6])
+                                                      0.739     4.187 f  p_0_in__0/DSP_ALU_INST/ALU_OUT[6]
+                         net (fo=1, unplaced)         0.000     4.187    p_0_in__0/DSP_ALU.ALU_OUT<6>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[6]_P[6])
+                                                      0.146     4.333 r  p_0_in__0/DSP_OUTPUT_INST/P[6]
+                         net (fo=1, unplaced)         0.256     4.589    p_0_in__0_n_99
+                         LUT4 (Prop_LUT4_I3_O)        0.156     4.745 r  product[significand][23]_i_1/O
+                         net (fo=1, unplaced)         0.067     4.812    fp32_mul_partial[significand]_return[23]
+                         FDRE                                         r  product_reg[significand][23]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock rope_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1200, unset)         0.029     4.029    clk
+                         FDRE                                         r  product_reg[significand][23]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    product_reg[significand][23]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -4.812    
+  -------------------------------------------------------------------
+                         slack                                 -0.774    
+
+Slack (VIOLATED) :        -0.768ns  (required time - arrival time)
+  Source:                 frequency_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E2 clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            product_reg[significand][46]/D
+                            (rising edge-triggered cell FDRE clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             rope_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (rope_clock rise@4.000ns - rope_clock rise@0.000ns)
+  Data Path Delay:        4.700ns  (logic 3.619ns (77.000%)  route 1.081ns (23.000%))
+  Logic Levels:           11  (DSP_A_B_DATA=1 DSP_ALU=2 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=2 DSP_PREADD_DATA=1 LUT2=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.077ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.106ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock rope_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1200, unset)         0.106     0.106    clk
+                         RAMB18E2                                     r  frequency_reg/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+                         RAMB18E2 (Prop_RAMB18E2_CLKBWRCLK_DOUTBDOUT[11])
+                                                      0.317     0.423 f  frequency_reg/DOUTBDOUT[11]
+                         net (fo=66, unplaced)        0.310     0.733    frequency_operand[30]
+                         LUT6 (Prop_LUT6_I1_O)        0.188     0.921 f  p_0_in_i_2/O
+                         net (fo=3, unplaced)         0.217     1.138    p_0_in_i_2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.196 f  p_0_in_i_1/O
+                         net (fo=2, unplaced)         0.205     1.401    p_0_in/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.659 r  p_0_in/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.659    p_0_in/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.773 r  p_0_in/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.773    p_0_in/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_U[42])
+                                                      0.700     2.473 f  p_0_in/DSP_MULTIPLIER_INST/U[42]
+                         net (fo=1, unplaced)         0.000     2.473    p_0_in/DSP_MULTIPLIER.U<42>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[42]_U_DATA[42])
+                                                      0.067     2.540 r  p_0_in/DSP_M_DATA_INST/U_DATA[42]
+                         net (fo=1, unplaced)         0.000     2.540    p_0_in/DSP_M_DATA.U_DATA<42>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[42]_ALU_OUT[47])
+                                                      0.727     3.267 f  p_0_in/DSP_ALU_INST/ALU_OUT[47]
+                         net (fo=1, unplaced)         0.000     3.267    p_0_in/DSP_ALU.ALU_OUT<47>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[47]_PCOUT[47])
+                                                      0.167     3.434 r  p_0_in/DSP_OUTPUT_INST/PCOUT[47]
+                         net (fo=1, unplaced)         0.014     3.448    p_0_in__0/PCIN[47]
+                         DSP_ALU (Prop_DSP_ALU_PCIN[47]_ALU_OUT[29])
+                                                      0.739     4.187 f  p_0_in__0/DSP_ALU_INST/ALU_OUT[29]
+                         net (fo=1, unplaced)         0.000     4.187    p_0_in__0/DSP_ALU.ALU_OUT<29>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[29]_P[29])
+                                                      0.146     4.333 r  p_0_in__0/DSP_OUTPUT_INST/P[29]
+                         net (fo=1, unplaced)         0.268     4.601    p_0_in__0_n_76
+                         LUT4 (Prop_LUT4_I3_O)        0.138     4.739 r  product[significand][46]_i_1/O
+                         net (fo=1, unplaced)         0.067     4.806    fp32_mul_partial[significand]_return[46]
+                         FDRE                                         r  product_reg[significand][46]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock rope_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1200, unset)         0.029     4.029    clk
+                         FDRE                                         r  product_reg[significand][46]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    product_reg[significand][46]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -4.806    
+  -------------------------------------------------------------------
+                         slack                                 -0.768    
+
+
+
+

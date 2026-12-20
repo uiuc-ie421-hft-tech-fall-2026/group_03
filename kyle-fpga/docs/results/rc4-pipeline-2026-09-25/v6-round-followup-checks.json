@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "scope": "Bounded functional checks only; synthesis/routed timing/board acceptance pending",
+  "maximum_context_tokens": 32,
+  "sources": {
+    "rtl/attention_qk_engine.sv": "ce434fd512162e8f049aec614d008ff29c373dbc8b5b469c29ca2884a735c2e2",
+    "rtl/bf16_vector_core.sv": "a5d1140aefaf437542a43674fc359343edded8bb2fc6568da1ff5cd26d0a64bd",
+    "rtl/softmax_row_engine.sv": "25fc38e960bb1ea892df4b95093aa2cbb0c3c877bdac069d1e17229281a1c533",
+    "rtl/fp32_fma.sv": "b872af336bc0d790d2b9cc8f2dd1d05d23042a1d255e12bd247689b27b455604",
+    "rtl/bf16_rope_pair.sv": "c5f2d2626f70794c8204cabd3c2d0070be083c36d2c300b35fec362f17b52cf5",
+    "rtl/bitnet_fp32_pkg.sv": "af116f93cbdf6190ea604916f6fd233d8895b68c6b1917054714f9c50de65686"
+  },
+  "checks": {
+    "qk": "20 commands,125 scores, invalid descriptors/stalls/reset",
+    "vector_dma": "47 quick commands,27 fixtures,55992 elements; canaries/bounds/faults/reset",
+    "softmax": "14 rows,199 probabilities,max length31,nonfinite/marker/stalls/reset",
+    "fma": "256 native fmaf cases,specials/stalls/reset",
+    "rope": "104 pairs,selected five-token reference,stalls/last/reset",
+    "combined_attention": "Final assembled RTL: --softmax --max-tokens 32,20 commands,125 probabilities,invalid descriptors/stalls/reset",
+    "combined_vector": "Final assembled RTL: --quick,47 commands,canaries/bounds/faults/reset"
+  },
+  "fixtures": {
+    "/tmp/rc4_round_v5/softmax/commands.hex": "712aa44227cb2c507a44e3e9983541799133a9304d98dc7fb28f84a46fc531ca",
+    "/tmp/rc4_round_v5/softmax/outputs.hex": "492971c1ce773105aacf180d2230663d6ad6b16ee8b87722c4a71f91b0feacfd",
+    "/tmp/rc4_round_v5/softmax/inputs.hex": "16c4fb89d48aef3ead08d9521d781dd7789ca2d0573be9c3c77c98874dc014b0",
+    "/tmp/rc4_round_v5/rope/rope_vectors.hex": "e24cd28100b1c4d7ad83bdd64e2185709708418ea33bc41d5c1d307245622403",
+    "/tmp/rc4_round_v5/fma/vectors.hex": "0a6791656a5ea61a9a85ffa855e3e42a2c0a7c8773e2cf0c2d1774c2bd2baf7f"
+  },
+  "logs": {
+    "softmax": "d56f27676b77bc9340add2704a4f20ffed968b327040d252deda9600ca6960f1",
+    "fma": "8c9054700ee18c3316093fcc22f899d1e4d6f18dff026ae3945bb2de295a341b",
+    "rope": "b022e68d8a68761bcca7cc1548dee221048be8f3373ec62c182acd8243468432",
+    "combined_vector": "e56d92e3d05af7d3d224472d65c07459abb2048fde096883408a7c1d3e48f8ef"
+  }
+}

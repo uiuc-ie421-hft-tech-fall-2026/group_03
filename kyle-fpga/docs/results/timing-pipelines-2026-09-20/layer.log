@@ -1,0 +1,180 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Sep 20 02:40:54 2026
+# Process ID         : 291603
+# Current directory  : /home/kyle/fpga_transformer/build/layer_control_dma_sim
+# Command line       : xsim -mode tcl -source {xsim.dir/layer_sim/xsim_script.tcl}
+# Log file           : /home/kyle/fpga_transformer/build/layer_control_dma_sim/xsim.log
+# Journal file       : /home/kyle/fpga_transformer/build/layer_control_dma_sim/xsim.jou
+# Running On         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen AI 9 365 w/ Radeon 880M
+# CPU Frequency      : 1982.051 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 16349 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20644 MB
+# Available Virtual  : 16959 MB
+#-----------------------------------------------------------
+source xsim.dir/layer_sim/xsim_script.tcl
+# xsim {layer_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+LAYER: command=1 error=0 stages=0 cycles=8 reads=0 writes=0
+MATCH: token=0 stage=0 BF16 elements=2560 cycles=8834
+MATCH: token=0 stage=1 BF16 elements=2560 cycles=72059
+MATCH: token=0 stage=2 BF16 elements=640 cycles=90076
+MATCH: token=0 stage=3 BF16 elements=640 cycles=108150
+MATCH: token=0 stage=4 BF16 elements=2560 cycles=110857
+MATCH: token=0 stage=5 BF16 elements=640 cycles=111453
+MATCH: token=0 stage=6 BF16 elements=2560 cycles=126790
+MATCH: token=0 stage=7 BF16 elements=2560 cycles=135684
+MATCH: token=0 stage=8 BF16 elements=2560 cycles=198420
+MATCH: token=0 stage=9 BF16 elements=2560 cycles=202081
+MATCH: token=0 stage=10 BF16 elements=2560 cycles=210908
+MATCH: token=0 stage=11 BF16 elements=6912 cycles=374936
+MATCH: token=0 stage=12 BF16 elements=6912 cycles=538852
+MATCH: token=0 stage=13 BF16 elements=6912 cycles=547780
+MATCH: token=0 stage=14 BF16 elements=6912 cycles=557587
+MATCH: token=0 stage=15 BF16 elements=6912 cycles=581000
+MATCH: token=0 stage=16 BF16 elements=2560 cycles=751155
+MATCH: token=0 stage=17 BF16 elements=2560 cycles=754774
+LAYER: command=2 error=0 stages=18 cycles=754775 reads=884510 writes=7920
+MATCH: token=1 stage=0 BF16 elements=2560 cycles=8849
+MATCH: token=1 stage=1 BF16 elements=2560 cycles=71948
+MATCH: token=1 stage=2 BF16 elements=640 cycles=89816
+MATCH: token=1 stage=3 BF16 elements=640 cycles=107834
+MATCH: token=1 stage=4 BF16 elements=2560 cycles=113898
+MATCH: token=1 stage=5 BF16 elements=640 cycles=114531
+MATCH: token=1 stage=6 BF16 elements=2560 cycles=133056
+MATCH: token=1 stage=7 BF16 elements=2560 cycles=141892
+MATCH: token=1 stage=8 BF16 elements=2560 cycles=204590
+MATCH: token=1 stage=9 BF16 elements=2560 cycles=208184
+MATCH: token=1 stage=10 BF16 elements=2560 cycles=216997
+MATCH: token=1 stage=11 BF16 elements=6912 cycles=380794
+MATCH: token=1 stage=12 BF16 elements=6912 cycles=545331
+MATCH: token=1 stage=13 BF16 elements=6912 cycles=554334
+MATCH: token=1 stage=14 BF16 elements=6912 cycles=564085
+MATCH: token=1 stage=15 BF16 elements=6912 cycles=587508
+MATCH: token=1 stage=16 BF16 elements=2560 cycles=757974
+MATCH: token=1 stage=17 BF16 elements=2560 cycles=761640
+LAYER: command=3 error=0 stages=18 cycles=761641 reads=885150 writes=7920
+MATCH: token=2 stage=0 BF16 elements=2560 cycles=8856
+MATCH: token=2 stage=1 BF16 elements=2560 cycles=71621
+MATCH: token=2 stage=2 BF16 elements=640 cycles=89728
+MATCH: token=2 stage=3 BF16 elements=640 cycles=107707
+MATCH: token=2 stage=4 BF16 elements=2560 cycles=113731
+MATCH: token=2 stage=5 BF16 elements=640 cycles=114335
+MATCH: token=2 stage=6 BF16 elements=2560 cycles=140876
+MATCH: token=2 stage=7 BF16 elements=2560 cycles=149703
+MATCH: token=2 stage=8 BF16 elements=2560 cycles=212358
+MATCH: token=2 stage=9 BF16 elements=2560 cycles=215980
+MATCH: token=2 stage=10 BF16 elements=2560 cycles=224786
+MATCH: token=2 stage=11 BF16 elements=6912 cycles=388953
+MATCH: token=2 stage=12 BF16 elements=6912 cycles=552963
+MATCH: token=2 stage=13 BF16 elements=6912 cycles=561861
+MATCH: token=2 stage=14 BF16 elements=6912 cycles=571621
+MATCH: token=2 stage=15 BF16 elements=6912 cycles=595068
+MATCH: token=2 stage=16 BF16 elements=2560 cycles=765136
+MATCH: token=2 stage=17 BF16 elements=2560 cycles=768836
+LAYER: command=4 error=0 stages=18 cycles=768837 reads=885790 writes=7920
+MATCH: token=3 stage=0 BF16 elements=2560 cycles=8854
+MATCH: token=3 stage=1 BF16 elements=2560 cycles=71385
+MATCH: token=3 stage=2 BF16 elements=640 cycles=89611
+MATCH: token=3 stage=3 BF16 elements=640 cycles=107657
+MATCH: token=3 stage=4 BF16 elements=2560 cycles=113628
+MATCH: token=3 stage=5 BF16 elements=640 cycles=114273
+MATCH: token=3 stage=6 BF16 elements=2560 cycles=144111
+MATCH: token=3 stage=7 BF16 elements=2560 cycles=152928
+MATCH: token=3 stage=8 BF16 elements=2560 cycles=215529
+MATCH: token=3 stage=9 BF16 elements=2560 cycles=219244
+MATCH: token=3 stage=10 BF16 elements=2560 cycles=228077
+MATCH: token=3 stage=11 BF16 elements=6912 cycles=392646
+MATCH: token=3 stage=12 BF16 elements=6912 cycles=556450
+MATCH: token=3 stage=13 BF16 elements=6912 cycles=565405
+MATCH: token=3 stage=14 BF16 elements=6912 cycles=575190
+MATCH: token=3 stage=15 BF16 elements=6912 cycles=598632
+MATCH: token=3 stage=16 BF16 elements=2560 cycles=769061
+MATCH: token=3 stage=17 BF16 elements=2560 cycles=772698
+LAYER: command=5 error=0 stages=18 cycles=772699 reads=886430 writes=7920
+MATCH: token=4 stage=0 BF16 elements=2560 cycles=8825
+MATCH: token=4 stage=1 BF16 elements=2560 cycles=71519
+MATCH: token=4 stage=2 BF16 elements=640 cycles=89560
+MATCH: token=4 stage=3 BF16 elements=640 cycles=107583
+MATCH: token=4 stage=4 BF16 elements=2560 cycles=113608
+MATCH: token=4 stage=5 BF16 elements=640 cycles=114220
+MATCH: token=4 stage=6 BF16 elements=2560 cycles=152083
+MATCH: token=4 stage=7 BF16 elements=2560 cycles=160909
+MATCH: token=4 stage=8 BF16 elements=2560 cycles=223723
+MATCH: token=4 stage=9 BF16 elements=2560 cycles=227404
+MATCH: token=4 stage=10 BF16 elements=2560 cycles=236238
+MATCH: token=4 stage=11 BF16 elements=6912 cycles=400254
+MATCH: token=4 stage=12 BF16 elements=6912 cycles=564371
+MATCH: token=4 stage=13 BF16 elements=6912 cycles=573273
+MATCH: token=4 stage=14 BF16 elements=6912 cycles=583097
+MATCH: token=4 stage=15 BF16 elements=6912 cycles=606545
+MATCH: token=4 stage=16 BF16 elements=2560 cycles=777079
+MATCH: token=4 stage=17 BF16 elements=2560 cycles=780739
+LAYER: command=6 error=0 stages=18 cycles=780740 reads=887070 writes=7920
+LAYER: command=7 error=2 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=8 error=2 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=9 error=1 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=10 error=0 stages=0 cycles=8 reads=0 writes=0
+LAYER: command=11 error=4 stages=0 cycles=8894 reads=640 writes=320
+LAYER: command=12 error=32 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=13 error=0 stages=0 cycles=8 reads=0 writes=0
+MATCH: token=0 stage=0 BF16 elements=2560 cycles=8835
+LAYER: command=14 error=8 stages=1 cycles=8847 reads=642 writes=320
+LAYER: command=15 error=32 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=16 error=0 stages=0 cycles=8 reads=0 writes=0
+MATCH: token=0 stage=0 BF16 elements=2560 cycles=8887
+MATCH: token=0 stage=1 BF16 elements=2560 cycles=71646
+MATCH: token=0 stage=2 BF16 elements=640 cycles=89665
+MATCH: token=0 stage=3 BF16 elements=640 cycles=107671
+MATCH: token=0 stage=4 BF16 elements=2560 cycles=110394
+MATCH: token=0 stage=5 BF16 elements=640 cycles=110998
+MATCH: token=0 stage=6 BF16 elements=2560 cycles=126430
+MATCH: token=0 stage=7 BF16 elements=2560 cycles=135271
+MATCH: token=0 stage=8 BF16 elements=2560 cycles=198009
+MATCH: token=0 stage=9 BF16 elements=2560 cycles=201626
+MATCH: token=0 stage=10 BF16 elements=2560 cycles=210459
+MATCH: token=0 stage=11 BF16 elements=6912 cycles=373869
+MATCH: token=0 stage=12 BF16 elements=6912 cycles=538378
+MATCH: token=0 stage=13 BF16 elements=6912 cycles=547340
+MATCH: token=0 stage=14 BF16 elements=6912 cycles=557109
+MATCH: token=0 stage=15 BF16 elements=6912 cycles=580509
+MATCH: token=0 stage=16 BF16 elements=2560 cycles=751073
+MATCH: token=0 stage=17 BF16 elements=2560 cycles=754738
+LAYER: command=17 error=0 stages=18 cycles=754739 reads=884510 writes=7920
+MATCH: token=1 stage=0 BF16 elements=2560 cycles=8897
+MATCH: token=1 stage=1 BF16 elements=2560 cycles=71926
+MATCH: token=1 stage=2 BF16 elements=640 cycles=90039
+MATCH: token=1 stage=3 BF16 elements=640 cycles=107994
+MATCH: token=1 stage=4 BF16 elements=2560 cycles=114055
+MATCH: token=1 stage=5 BF16 elements=640 cycles=114659
+MATCH: token=1 stage=6 BF16 elements=2560 cycles=133534
+MATCH: token=1 stage=7 BF16 elements=2560 cycles=142426
+MATCH: token=1 stage=8 BF16 elements=2560 cycles=205300
+MATCH: token=1 stage=9 BF16 elements=2560 cycles=208926
+MATCH: token=1 stage=10 BF16 elements=2560 cycles=217743
+MATCH: token=1 stage=11 BF16 elements=6912 cycles=381045
+MATCH: token=1 stage=12 BF16 elements=6912 cycles=545201
+MATCH: token=1 stage=13 BF16 elements=6912 cycles=554130
+MATCH: token=1 stage=14 BF16 elements=6912 cycles=563968
+MATCH: token=1 stage=15 BF16 elements=6912 cycles=587415
+MATCH: token=1 stage=16 BF16 elements=2560 cycles=758276
+LAYER: command=18 error=4 stages=17 cycles=761957 reads=885150 writes=7920
+LAYER: command=19 error=32 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=20 error=0 stages=0 cycles=8 reads=0 writes=0
+VERIFIED: 126 stages / 434560 BF16 intermediate elements
+PASS: 20 layer commands, real resident weights/scales, full intermediate comparisons, cache, aliases, AXI-Lite ownership/IRQs and AXI faults
+$finish called at time : 53865670 ns : File "/home/kyle/fpga_transformer/tests/layer_control_dma_tb.sv" Line 639
+run: Time (s): cpu = 00:00:00.14 ; elapsed = 00:06:33 . Memory (MB): peak = 1364.703 ; gain = 0.000 ; free physical = 8223 ; free virtual = 10229
+exit
+INFO: xsimkernel Simulation Memory Usage: 487040 KB (Peak: 487040 KB), Simulation CPU Usage: 392120 ms
+INFO: [Common 17-206] Exiting xsim at Sun Sep 20 02:47:30 2026...

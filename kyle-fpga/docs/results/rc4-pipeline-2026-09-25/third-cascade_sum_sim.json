@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "cases": 14,
+  "sources": {
+    "rtl/bitnet_fp32_pkg.sv": "58ef52ec7e8f5e73dcc66b37695f3eece003af719df33864dde89a5a099826f5",
+    "rtl/fp32_cascade_sum.sv": "c6862cf0cf6b35c624f4d48ed21443a3363a899c330e49745394ff3f793663da",
+    "tests/fp32_cascade_sum_tb.sv": "6fceb9efd55a1f96e80c4f9b63bf40367d839b9666d00250d4adeaf6fb807797",
+    "tools/sim_cascade_sum.py": "fccc2a80936335405c3b3015a281e2798b51788b58526ebc122206318be5e4ae"
+  },
+  "trace_sha256": null,
+  "vectors_sha256": "d44ecaf0e5d7288b52cad6d8d3bcb9dc6a3f3404de92c34e64333b53d3f2c0fa",
+  "scope": "Standalone FP32 square reduction against pinned Torch sum; bounded shapes and at most 32 model contexts, zero/constant rows, input stalls, busy command rejection and active reset."
+}

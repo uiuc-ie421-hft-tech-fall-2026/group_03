@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "rows": 140,
+  "probabilities": 11740,
+  "fixture_sha256": "3d308a367b0f4ef656ffdbc2773055d99c3fc2895ec67461747f5e11320dfda2",
+  "captured_sources": {
+    "docs/results/qk-sleef-2026-09-12/attention_trace_qk_final/failures/layer9-position51.npz": "eeb935d97bb9edfd14c25f860e128119a9c31bfda8569ba898e3099ce795c5d5",
+    "docs/results/qk-sleef-2026-09-12/attention_trace_qk_final/failures/layer13-position88.npz": "be409d0309ad6c705b856c3f22a3f2195c0b91d08de667a428c0ad01524f9cd3",
+    "docs/results/qk-sleef-2026-09-12/attention_trace_qk_final/failures/layer14-position120.npz": "11bc38285b3046b237ff22b92eeddf7ef0489ab10e81463bec77d0f76fcbb154",
+    "docs/results/qk-sleef-2026-09-12/attention_trace_qk_final/failures/layer18-position48.npz": "ad476cbc0b051e5d3abde9b887b65475e434bf46428d5a011fc9261c0fe8b1bd",
+    "docs/results/qk-sleef-2026-09-12/attention_trace_qk_final/failures/layer29-position111.npz": "fbb1b3fafead8f0aae835f62050dc621e1b195c7ec1522940a21ef48482fc566"
+  },
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/fp32_fma.sv": "f34ea16d97d17e048d9ad91c7e6e976cd7d114a36039595f5da5a835ec3e456d",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "rtl/fp32_divide.sv": "cf0f4d2e07f7a8dad1f96f7c3e68dccb7abce196beffe0f8f306a0a56b63b066",
+    "rtl/softmax_row_engine.sv": "c2b2604958a1ced0448f08a2655aa5abbcc6757d9533f650150ba10c878c9f5b",
+    "tests/softmax_row_tb.sv": "72fb7226abb8ad1eca1f61ec70d1ee51b024aa7c25cc3029876b44fa04c816e5",
+    "tools/sim_softmax_repro.py": "b2edd520634dda79782997fb14f51cec62f09f7a9b898795e2aba843bf3fba1f"
+  },
+  "log_sha256": "9d378bc8e1ca02247c3fbee15c1893b8f52981feb287e1d412b4a9120693c322"
+}

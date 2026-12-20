@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "commands": 21,
+  "beats": 2880,
+  "elements": 23040,
+  "reference_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+  "deployed": false,
+  "reset_recovery_commands": 3,
+  "synthesis": {
+    "kind": "out-of-context synthesis only, not routed",
+    "clock_ns": 10,
+    "wns_ns": 3.149,
+    "luts": 7947,
+    "flip_flops": 4796,
+    "ramb18": 1,
+    "dsps": 10
+  },
+  "sources": {
+    "rtl/rope_head_engine.sv": "f1e1893210d0e29bc6633bdce7c636d9aa211a24fd01f1d989d49fd08bdf9e5c",
+    "rtl/rope_coefficients.sv": "9621c755b479ac1dc489aab4dee1ca8a76e8004dab1db7ed7b1cd926b09259a2",
+    "rtl/bf16_rope_pair.sv": "0a6962e749b99923900d38ac5561c15476dfb4c45cc23e93cf941174a309e432",
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/bitnet_rope_pkg.sv": "430c22efa698f1f9df04516e1eb991e930d6f66f39ec4005612b4b194b421159",
+    "rtl/rope_frequency.mem": "53f5fbcaf913d92d8c94c81458e4804eb1eab549099a4869aa133724e208597a",
+    "rtl/rope_atan.mem": "1408428f06daf2035fc09af32eabe289050e42ffe029e7e65a1f3bd179f8cb4a",
+    "tests/rope_head_tb.sv": "cae4a761bf98e258d68883bff964828bd74db109c7dd367fa4bfbb1ef50ab971",
+    "tools/sim_rope_head.py": "695694e08f66c3c0f1a7825763f9750b230ab47fe4169ef09cb5698a97cf6d18"
+  }
+}

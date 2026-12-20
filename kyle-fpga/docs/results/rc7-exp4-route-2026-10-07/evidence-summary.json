@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-07",
+  "candidate": "RC7 exp4 exact softmax, four engines",
+  "source_commit": "51ede08",
+  "device": "xck26-sfvc784-2LV-c",
+  "vivado": "2025.2 build 6299465",
+  "clock": {
+    "control_hz": 245000000,
+    "period_ns": 4.082
+  },
+  "route": {
+    "state": "fully routed",
+    "routable_nets": 205542,
+    "fully_routed_nets": 205542,
+    "routing_errors": 0
+  },
+  "bitgen": "passed; run-local bitstream generated",
+  "acceptance": "failed setup allowance; no export, package, or deployment",
+  "allowance_setup_slack_ns": -0.2,
+  "timing": {
+    "wns_ns": -0.370,
+    "tns_ns": -516.056,
+    "setup_failing_endpoints": 4534,
+    "hold_slack_ns": 0.010,
+    "pulse_width_slack_ns": 0.541,
+    "unconstrained_internal_endpoints": 0
+  },
+  "resources": {
+    "clb_luts": 102007,
+    "clb_registers": 88255,
+    "bram_tiles": 136,
+    "dsps": 618
+  },
+  "critical_paths": [
+    {
+      "from": "system_i/control/inst/u_core/head_dma/lane[2].dma/head/dot/accepted_rows_reg[12]/C",
+      "to": "system_i/vector_slice/inst/r.r_pipe/m_payload_i_reg[111]/CE",
+      "slack_ns": -0.370
+    },
+    {
+      "from": "system_i/control/inst/u_core/grouped_attention.attention/core/bank[0].scores_reg_bram_0/CLKBWRCLK",
+      "to": "system_i/control/inst/u_core/grouped_attention.attention/core/softmax/maximum_reg[11]/CE",
+      "slack_ns": -0.370
+    }
+  ],
+  "build_inputs": {
+    "path": "build-inputs.json",
+    "entries": 76,
+    "sha256": "3355ba0d46b7105fc9d84303fccd8d78de7a4a4489debac4e18e14704ac8cec9"
+  },
+  "checkpoint_sha256": {
+    "impl_1/system_wrapper_opt.dcp": "1f56fcf3113b952806f070a8296db402c9a785f31fb1e41b10e4a29b25fb78d6",
+    "impl_1/system_wrapper_routed.dcp": "c5f5cc9e53831678f902c3981ae0761291a925483cb33f60e3960392bf4dacef",
+    "impl_1/system_wrapper_postroute_physopt.dcp": "e2d88431f1804f24ae749dfbeafa39532bde6a9f631c6f80cca81b895d4a131d",
+    "synth_1/system_wrapper.dcp": "4cd6ee7bf3e514ac56a308528f170948a0e23f59e555d0404c046619bac62cd5"
+  },
+  "selected_followup": "two-engine exact-softmax exp2 candidate; timing and board validation pending"
+}

@@ -1,0 +1,246 @@
+{
+  "passed": true,
+  "scope": "Synthetic token prompts; PL inference; no CPU equivalence claim",
+  "timing": "Host command wall time; prefill subtracts one hardware head duration, retaining overhead",
+  "power_scope": "INA260 VCC_SOM: combined SOM PS/PL/DDR, not isolated PL or wall power",
+  "sample_interval_seconds": 0.1,
+  "sensor": "/sys/devices/platform/axi/axi:ina260-u14/hwmon/hwmon2",
+  "boot_id": "8585327c-e55d-47ba-b5ca-ae77b0dc720b",
+  "source_sha256": "360f297e20cd5a92ec74a8512bb29808961f837e0071310ceb1935745385d4d2",
+  "transport_sha256": "8d8e85fc105864488b5e2667b8b952dbea87a7d754c55a4518cd3c80448db92b",
+  "cases": [
+    {
+      "context": 8,
+      "repeat": 0,
+      "prompt_ids": [
+        1502,
+        25,
+        22691,
+        0,
+        128009,
+        72803,
+        25,
+        220
+      ],
+      "prefill": {
+        "output_ids": [
+          9906
+        ],
+        "completion": {
+          "event": "done",
+          "status": 258,
+          "reason": 2,
+          "tokens": 1,
+          "generated_count": 1,
+          "append_position": 9,
+          "processing_position": 8,
+          "kv_prefix": 8,
+          "cycles_mod_2_32": 121091139,
+          "clock_hz": 200000000,
+          "last_head_cycles": 15007704,
+          "seconds": 0.605655688,
+          "first_token_seconds": 0.605604137,
+          "stop_requested": false
+        }
+      },
+      "decode": {
+        "output_ids": [
+          0,
+          2650
+        ],
+        "completion": {
+          "event": "done",
+          "status": 258,
+          "reason": 2,
+          "tokens": 2,
+          "generated_count": 2,
+          "append_position": 11,
+          "processing_position": 10,
+          "kv_prefix": 10,
+          "cycles_mod_2_32": 58935163,
+          "clock_hz": 200000000,
+          "last_head_cycles": 15007770,
+          "seconds": 0.294767881,
+          "first_token_seconds": 0.147089359,
+          "stop_requested": false
+        }
+      },
+      "metrics": {
+        "time_to_first_token_seconds": 0.605604137,
+        "prefill_plus_overhead_seconds": 0.530617168,
+        "prefill_plus_overhead_tokens_per_second": 15.076783192209113,
+        "head_seconds": 0.07503852,
+        "decode_tokens_per_second": 6.784999753755396
+      },
+      "repeat_matches": true
+    }
+  ],
+  "power": {
+    "8/0/decode": {
+      "samples": 3,
+      "mean_watts": 5.21,
+      "min_watts": 5.08,
+      "max_watts": 5.29
+    },
+    "8/0/prefill": {
+      "samples": 6,
+      "mean_watts": 4.988333333333333,
+      "min_watts": 4.48,
+      "max_watts": 5.37
+    },
+    "idle": {
+      "samples": 20,
+      "mean_watts": 3.4605,
+      "min_watts": 3.41,
+      "max_watts": 3.72
+    }
+  },
+  "power_samples": [
+    {
+      "monotonic_seconds": 19340.569524748,
+      "phase": "idle",
+      "watts": 3.71
+    },
+    {
+      "monotonic_seconds": 19340.670387751,
+      "phase": "idle",
+      "watts": 3.42
+    },
+    {
+      "monotonic_seconds": 19340.771094211,
+      "phase": "idle",
+      "watts": 3.43
+    },
+    {
+      "monotonic_seconds": 19340.8717357,
+      "phase": "idle",
+      "watts": 3.42
+    },
+    {
+      "monotonic_seconds": 19340.972354778,
+      "phase": "idle",
+      "watts": 3.72
+    },
+    {
+      "monotonic_seconds": 19341.073348694,
+      "phase": "idle",
+      "watts": 3.43
+    },
+    {
+      "monotonic_seconds": 19341.1742879,
+      "phase": "idle",
+      "watts": 3.43
+    },
+    {
+      "monotonic_seconds": 19341.274949419,
+      "phase": "idle",
+      "watts": 3.43
+    },
+    {
+      "monotonic_seconds": 19341.375583138,
+      "phase": "idle",
+      "watts": 3.43
+    },
+    {
+      "monotonic_seconds": 19341.476273217,
+      "phase": "idle",
+      "watts": 3.43
+    },
+    {
+      "monotonic_seconds": 19341.576907155,
+      "phase": "idle",
+      "watts": 3.44
+    },
+    {
+      "monotonic_seconds": 19341.677504991,
+      "phase": "idle",
+      "watts": 3.43
+    },
+    {
+      "monotonic_seconds": 19341.778060526,
+      "phase": "idle",
+      "watts": 3.43
+    },
+    {
+      "monotonic_seconds": 19341.878641191,
+      "phase": "idle",
+      "watts": 3.42
+    },
+    {
+      "monotonic_seconds": 19341.979219966,
+      "phase": "idle",
+      "watts": 3.41
+    },
+    {
+      "monotonic_seconds": 19342.079764391,
+      "phase": "idle",
+      "watts": 3.43
+    },
+    {
+      "monotonic_seconds": 19342.180392428,
+      "phase": "idle",
+      "watts": 3.44
+    },
+    {
+      "monotonic_seconds": 19342.281002194,
+      "phase": "idle",
+      "watts": 3.43
+    },
+    {
+      "monotonic_seconds": 19342.38162326,
+      "phase": "idle",
+      "watts": 3.43
+    },
+    {
+      "monotonic_seconds": 19342.482259357,
+      "phase": "idle",
+      "watts": 3.5
+    },
+    {
+      "monotonic_seconds": 19342.583038145,
+      "phase": "8/0/prefill",
+      "watts": 4.48
+    },
+    {
+      "monotonic_seconds": 19342.684027407,
+      "phase": "8/0/prefill",
+      "watts": 5.14
+    },
+    {
+      "monotonic_seconds": 19342.784923668,
+      "phase": "8/0/prefill",
+      "watts": 4.79
+    },
+    {
+      "monotonic_seconds": 19342.885840668,
+      "phase": "8/0/prefill",
+      "watts": 5.37
+    },
+    {
+      "monotonic_seconds": 19342.986414912,
+      "phase": "8/0/prefill",
+      "watts": 5.13
+    },
+    {
+      "monotonic_seconds": 19343.086969755,
+      "phase": "8/0/prefill",
+      "watts": 5.02
+    },
+    {
+      "monotonic_seconds": 19343.187525458,
+      "phase": "8/0/decode",
+      "watts": 5.08
+    },
+    {
+      "monotonic_seconds": 19343.288167062,
+      "phase": "8/0/decode",
+      "watts": 5.26
+    },
+    {
+      "monotonic_seconds": 19343.38892626,
+      "phase": "8/0/decode",
+      "watts": 5.29
+    }
+  ],
+  "power_errors": []
+}

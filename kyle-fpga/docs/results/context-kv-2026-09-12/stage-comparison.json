@@ -1,0 +1,2235 @@
+{
+  "layer": 7,
+  "positions": 16,
+  "hooked_outputs_match_validated_trace": true,
+  "records": [
+    {
+      "position": 0,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 0,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 1,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 2,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 3,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 4,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 5,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 6,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 7,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 8,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 9,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 10,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 11,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 12,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 13,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 14,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 15,
+      "stage": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 15,
+      "stage": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 15,
+      "stage": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 15,
+      "stage": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "position": 15,
+      "stage": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 1,
+      "examples": [
+        {
+          "index": 1364,
+          "cpu_bits": 16289,
+          "pl_bits": 16290
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "stage": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 1,
+      "examples": [
+        {
+          "index": 1364,
+          "cpu_bits": 16136,
+          "pl_bits": 16137
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "stage": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 689,
+      "examples": [
+        {
+          "index": 3,
+          "cpu_bits": 49607,
+          "pl_bits": 49606
+        },
+        {
+          "index": 4,
+          "cpu_bits": 49646,
+          "pl_bits": 49648
+        },
+        {
+          "index": 9,
+          "cpu_bits": 49423,
+          "pl_bits": 49422
+        },
+        {
+          "index": 13,
+          "cpu_bits": 49382,
+          "pl_bits": 49379
+        },
+        {
+          "index": 19,
+          "cpu_bits": 49400,
+          "pl_bits": 49401
+        },
+        {
+          "index": 24,
+          "cpu_bits": 16761,
+          "pl_bits": 16760
+        },
+        {
+          "index": 26,
+          "cpu_bits": 16561,
+          "pl_bits": 16560
+        },
+        {
+          "index": 28,
+          "cpu_bits": 16873,
+          "pl_bits": 16872
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "stage": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 170,
+      "examples": [
+        {
+          "index": 4,
+          "cpu_bits": 16708,
+          "pl_bits": 16704
+        },
+        {
+          "index": 26,
+          "cpu_bits": 16356,
+          "pl_bits": 16352
+        },
+        {
+          "index": 40,
+          "cpu_bits": 49856,
+          "pl_bits": 49855
+        },
+        {
+          "index": 43,
+          "cpu_bits": 49702,
+          "pl_bits": 49700
+        },
+        {
+          "index": 44,
+          "cpu_bits": 16838,
+          "pl_bits": 16836
+        },
+        {
+          "index": 50,
+          "cpu_bits": 17137,
+          "pl_bits": 17138
+        },
+        {
+          "index": 60,
+          "cpu_bits": 49905,
+          "pl_bits": 49904
+        },
+        {
+          "index": 86,
+          "cpu_bits": 49823,
+          "pl_bits": 49822
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "stage": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 148,
+      "examples": [
+        {
+          "index": 4,
+          "cpu_bits": 15694,
+          "pl_bits": 15690
+        },
+        {
+          "index": 26,
+          "cpu_bits": 15358,
+          "pl_bits": 15354
+        },
+        {
+          "index": 40,
+          "cpu_bits": 48865,
+          "pl_bits": 48864
+        },
+        {
+          "index": 43,
+          "cpu_bits": 48697,
+          "pl_bits": 48694
+        },
+        {
+          "index": 44,
+          "cpu_bits": 15859,
+          "pl_bits": 15856
+        },
+        {
+          "index": 50,
+          "cpu_bits": 16145,
+          "pl_bits": 16146
+        },
+        {
+          "index": 86,
+          "cpu_bits": 48826,
+          "pl_bits": 48825
+        },
+        {
+          "index": 93,
+          "cpu_bits": 48878,
+          "pl_bits": 48879
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "stage": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 2622,
+      "examples": [
+        {
+          "index": 1,
+          "cpu_bits": 49688,
+          "pl_bits": 49687
+        },
+        {
+          "index": 9,
+          "cpu_bits": 49863,
+          "pl_bits": 49862
+        },
+        {
+          "index": 10,
+          "cpu_bits": 49723,
+          "pl_bits": 49724
+        },
+        {
+          "index": 12,
+          "cpu_bits": 49459,
+          "pl_bits": 49460
+        },
+        {
+          "index": 21,
+          "cpu_bits": 49517,
+          "pl_bits": 49516
+        },
+        {
+          "index": 22,
+          "cpu_bits": 16867,
+          "pl_bits": 16866
+        },
+        {
+          "index": 24,
+          "cpu_bits": 17027,
+          "pl_bits": 17026
+        },
+        {
+          "index": 26,
+          "cpu_bits": 49812,
+          "pl_bits": 49813
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "stage": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 2871,
+      "examples": [
+        {
+          "index": 1,
+          "cpu_bits": 49628,
+          "pl_bits": 49627
+        },
+        {
+          "index": 4,
+          "cpu_bits": 49800,
+          "pl_bits": 49801
+        },
+        {
+          "index": 5,
+          "cpu_bits": 17005,
+          "pl_bits": 17003
+        },
+        {
+          "index": 6,
+          "cpu_bits": 49672,
+          "pl_bits": 49671
+        },
+        {
+          "index": 8,
+          "cpu_bits": 16924,
+          "pl_bits": 16925
+        },
+        {
+          "index": 10,
+          "cpu_bits": 49353,
+          "pl_bits": 49346
+        },
+        {
+          "index": 11,
+          "cpu_bits": 16912,
+          "pl_bits": 16913
+        },
+        {
+          "index": 17,
+          "cpu_bits": 16781,
+          "pl_bits": 16783
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "stage": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 930,
+      "examples": [
+        {
+          "index": 22,
+          "cpu_bits": 17481,
+          "pl_bits": 17480
+        },
+        {
+          "index": 24,
+          "cpu_bits": 17798,
+          "pl_bits": 17796
+        },
+        {
+          "index": 28,
+          "cpu_bits": 17844,
+          "pl_bits": 17842
+        },
+        {
+          "index": 42,
+          "cpu_bits": 16908,
+          "pl_bits": 16900
+        },
+        {
+          "index": 46,
+          "cpu_bits": 15732,
+          "pl_bits": 15888
+        },
+        {
+          "index": 67,
+          "cpu_bits": 15484,
+          "pl_bits": 15238
+        },
+        {
+          "index": 73,
+          "cpu_bits": 16248,
+          "pl_bits": 16326
+        },
+        {
+          "index": 79,
+          "cpu_bits": 17342,
+          "pl_bits": 17340
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "stage": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 1337,
+      "examples": [
+        {
+          "index": 6,
+          "cpu_bits": 51223,
+          "pl_bits": 51222
+        },
+        {
+          "index": 22,
+          "cpu_bits": 18307,
+          "pl_bits": 18306
+        },
+        {
+          "index": 24,
+          "cpu_bits": 18198,
+          "pl_bits": 18196
+        },
+        {
+          "index": 28,
+          "cpu_bits": 51262,
+          "pl_bits": 51261
+        },
+        {
+          "index": 32,
+          "cpu_bits": 50680,
+          "pl_bits": 50681
+        },
+        {
+          "index": 36,
+          "cpu_bits": 19118,
+          "pl_bits": 19120
+        },
+        {
+          "index": 42,
+          "cpu_bits": 50439,
+          "pl_bits": 50430
+        },
+        {
+          "index": 46,
+          "cpu_bits": 48199,
+          "pl_bits": 48370
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "stage": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 1639,
+      "examples": [
+        {
+          "index": 6,
+          "cpu_bits": 48372,
+          "pl_bits": 48370
+        },
+        {
+          "index": 14,
+          "cpu_bits": 48867,
+          "pl_bits": 48866
+        },
+        {
+          "index": 18,
+          "cpu_bits": 16134,
+          "pl_bits": 16133
+        },
+        {
+          "index": 22,
+          "cpu_bits": 15432,
+          "pl_bits": 15429
+        },
+        {
+          "index": 24,
+          "cpu_bits": 15415,
+          "pl_bits": 15412
+        },
+        {
+          "index": 28,
+          "cpu_bits": 48556,
+          "pl_bits": 48554
+        },
+        {
+          "index": 32,
+          "cpu_bits": 47924,
+          "pl_bits": 47925
+        },
+        {
+          "index": 36,
+          "cpu_bits": 15835,
+          "pl_bits": 15837
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "stage": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 2158,
+      "examples": [
+        {
+          "index": 0,
+          "cpu_bits": 17310,
+          "pl_bits": 17311
+        },
+        {
+          "index": 2,
+          "cpu_bits": 17074,
+          "pl_bits": 17072
+        },
+        {
+          "index": 3,
+          "cpu_bits": 17173,
+          "pl_bits": 17175
+        },
+        {
+          "index": 4,
+          "cpu_bits": 17234,
+          "pl_bits": 17233
+        },
+        {
+          "index": 5,
+          "cpu_bits": 49863,
+          "pl_bits": 49861
+        },
+        {
+          "index": 6,
+          "cpu_bits": 17030,
+          "pl_bits": 17034
+        },
+        {
+          "index": 7,
+          "cpu_bits": 17164,
+          "pl_bits": 17167
+        },
+        {
+          "index": 8,
+          "cpu_bits": 49863,
+          "pl_bits": 49866
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "stage": "layer_output",
+      "elements": 2560,
+      "mismatches": 1786,
+      "examples": [
+        {
+          "index": 0,
+          "cpu_bits": 17299,
+          "pl_bits": 17300
+        },
+        {
+          "index": 2,
+          "cpu_bits": 17096,
+          "pl_bits": 17094
+        },
+        {
+          "index": 4,
+          "cpu_bits": 17246,
+          "pl_bits": 17245
+        },
+        {
+          "index": 5,
+          "cpu_bits": 16998,
+          "pl_bits": 17002
+        },
+        {
+          "index": 6,
+          "cpu_bits": 49890,
+          "pl_bits": 49886
+        },
+        {
+          "index": 7,
+          "cpu_bits": 17020,
+          "pl_bits": 17028
+        },
+        {
+          "index": 8,
+          "cpu_bits": 50030,
+          "pl_bits": 50031
+        },
+        {
+          "index": 9,
+          "cpu_bits": 17208,
+          "pl_bits": 17207
+        }
+      ]
+    }
+  ],
+  "reduction": {
+    "cpu_reconstruction_matches_hook": true,
+    "serial_logits_mismatches": 0,
+    "serial_probabilities_mismatches": 0,
+    "serial_vs_cpu_mismatches": 1,
+    "serial_vs_physical_mismatches": 0,
+    "reversed_pairs_vs_cpu_mismatches": 0,
+    "exact_vs_cpu_mismatches": 0,
+    "case_sha256": "e8feab027916518a7f091e7cc9accc6cbd025d93a9aac01fc4ddfca87d7f36e7"
+  },
+  "capture_sha256": "6fa46e04576b06ca5016ea387b85673ded50ebe972ac5f1938ba9d895331af38",
+  "trace_sha256": "182e7cc933b70c8001d6e7c2d35987e5e52f897a6cca17ab249d2a2f26e6c8f9",
+  "source_sha256": "e5cd21bd2893ba6d397fa0756612e72837b8fa306cedf43d9d9cb3f4ac305294",
+  "vectors_sha256": "b10ad7dccae7f69af38b7b5fd2f5da2ff749ffd364f60cc2d3df8d68f155e409"
+}

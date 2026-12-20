@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "verified_utc": "2026-09-25T15:12:45.056984+00:00",
+  "source_commit": "1cf48d75915de033afa8562a1b60b7181bfd0a91",
+  "archive_sha256": "6a8580179f141b99a45f6c75f61eaf629abdd575acdefcf843f96cbb123ad4a6",
+  "archive_bytes": 1171435520,
+  "installation": "/home/ubuntu/bitnet-v1-rc3",
+  "installed_files_verified": 1397,
+  "firmware_manifest_sha256": "2bff05d4363ffbd68be24e58e2b4bbb16dd109d1c1487dcbe3ae532854cda5c2",
+  "interactive_repeat_exact": true,
+  "interactive_statistics": [
+    {
+      "output_tokens": 8,
+      "first_token_seconds": 1.027058532,
+      "generation_seconds": 2.936742587,
+      "decode_tokens_per_second": 3.665527803760188,
+      "context_tokens": 16
+    },
+    {
+      "output_tokens": 8,
+      "first_token_seconds": 1.027057665,
+      "generation_seconds": 2.936699566,
+      "decode_tokens_per_second": 3.665608717704817,
+      "context_tokens": 16
+    }
+  ],
+  "full_model_readback": {
+    "operation": "load",
+    "ddr_base": 34359738368,
+    "model_bytes": 1076318208,
+    "verified_bytes": 1076318208,
+    "write_seconds": 46.077106674,
+    "verify_seconds": 38.163127762,
+    "passed": true,
+    "image_sha256": "757310a0169c55a4c42ab3ba96cb7a098cb6be8e4afc6df25d92c39057a6008e",
+    "manifest_sha256": "7bfceff7523f62e9e6b0a0e5a6d0c4ecb8de28575127ae3a42f52f01afa197c7",
+    "tensors_verified": 542,
+    "kv_initialized": false,
+    "boot_id": "12d06d1b-7659-4f1c-8344-b146a7b932d2",
+    "reused": false,
+    "startup_seconds": 225.30255284500163,
+    "scope": "Full model reload and independent DDR readback"
+  },
+  "scope": "Installed archive file hashes and final interactive records; reset and clean quit observed in SSH session 26742"
+}

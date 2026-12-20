@@ -1,0 +1,9 @@
+# RC7 exp4 full-route result
+
+The four-engine exact-softmax candidate completed place, route, post-route physical optimization, and bit generation on 2026-10-07. The final implementation is fully routed (205,542/205,542 routable nets; zero routing errors) and routed DRC reports warnings only. The final timing gate rejected it: at the 245 MHz control clock (4.082 ns), WNS is −0.370 ns versus the allowed −0.20 ns, with 4,534 failing setup endpoints and −516.056 ns TNS. Hold is +0.010 ns, pulse-width slack +0.541 ns, and there are zero unconstrained internal endpoints. The run-local bitstream was generated, but this candidate was not exported, packaged, or deployed.
+
+Final utilization is 102,007 CLB LUTs, 88,255 CLB registers, 136 BRAM tiles, and 618 DSPs. The top reported path is head `accepted_rows_reg[12]` to vector-slice `m_payload_i_reg[111]/CE` at −0.370 ns. Another path at the same slack starts at the attention scores BRAM output and ends at the softmax `maximum_reg[11]/CE`. These paths indicate timing pressure in both head/vector handoff and attention/softmax logic; they do not isolate a single whole-design cause.
+
+The archive contains the frozen 76-input manifest, clock and canonical timing/resource reports, full run console/log, implementation log, routed DRC, route status, post-route timing summaries, and placed resource report. Checkpoints are not copied; their SHA256 values are recorded in `evidence-summary.json`. The frozen input manifest SHA256 is `3355ba0d46b7105fc9d84303fccd8d78de7a4a4489debac4e18e14704ac8cec9`.
+
+One focused follow-up is selected: the separate exp2 candidate reduces the exponential engine count to two while preserving the arithmetic order and the remaining datapaths. It has no full-design timing or board result in this receipt. This exp4 run is not timing-closed and provides no deployment evidence.

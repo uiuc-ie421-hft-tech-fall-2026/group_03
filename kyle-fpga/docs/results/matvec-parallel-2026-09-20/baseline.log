@@ -1,0 +1,185 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/ternary_dot.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_dot
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/ternary_matvec.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_matvec
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bitnet_float_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_quant_params.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quant_params
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_quant_element.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quant_element
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_quantizer.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quantizer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_mul.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_mul
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_projection_scale.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_projection_scale
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bitnet_board_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bitnet_model_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/axi_read_stream.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_read_stream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/axi_write_stream.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_write_stream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/matvec_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/tests/axi_test_memory.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_test_memory
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/tests/matvec_dma_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_dma_tb
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab matvec_dma_tb -s matvec_sim 
+Multi-threading is on. Using 18 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.bitnet_board_pkg
+Compiling package work.bitnet_model_pkg
+Compiling package work.bitnet_float_pkg
+Compiling module work.bf16_mul
+Compiling module work.bf16_projection_scale
+Compiling module work.bf16_quant_params
+Compiling module work.bf16_quant_element
+Compiling module work.bf16_quantizer_default
+Compiling module work.ternary_dot(LANES=64,ACT_W=16)
+Compiling module work.ternary_matvec_default
+Compiling module work.axi_read_stream_default
+Compiling module work.axi_write_stream_default
+Compiling module work.matvec_dma_default
+Compiling module work.axi_test_memory_default
+Compiling module work.matvec_dma_tb
+Built simulation snapshot matvec_sim
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sun Sep 20 01:35:31 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/matvec_sim/xsim_script.tcl
+# xsim {matvec_sim} -testplusarg CASES=59 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PROFILE command=0 rows=1 cols=64 cycles=25 reads=5 writes=1 errors=0
+PROFILE command=1 rows=9 cols=64 cycles=46 reads=13 writes=3 errors=0
+PROFILE command=2 rows=5 cols=2560 cycles=613 reads=360 writes=2 errors=0
+PROFILE command=3 rows=7 cols=6912 cycles=1769 reads=1188 writes=2 errors=0
+PROFILE command=4 rows=3 cols=6912 cycles=1091 reads=756 writes=1 errors=0
+PROFILE command=5 rows=3 cols=6912 cycles=1045 reads=756 writes=1 errors=0
+PROFILE command=6 rows=3 cols=6912 cycles=1125 reads=756 writes=1 errors=0
+PROFILE command=7 rows=3 cols=6912 cycles=1132 reads=756 writes=1 errors=40
+PROFILE command=8 rows=3 cols=2560 cycles=410 reads=280 writes=1 errors=0
+PROFILE command=9 rows=3 cols=2560 cycles=387 reads=280 writes=1 errors=0
+PROFILE command=10 rows=1 cols=64 cycles=27 reads=9 writes=1 errors=0
+PROFILE command=11 rows=9 cols=64 cycles=54 reads=17 writes=3 errors=0
+PROFILE command=12 rows=5 cols=2560 cycles=761 reads=520 writes=2 errors=0
+PROFILE command=13 rows=7 cols=6912 cycles=2460 reads=1620 writes=2 errors=0
+PROFILE command=14 rows=3 cols=6912 cycles=1753 reads=1188 writes=1 errors=0
+PROFILE command=15 rows=3 cols=6912 cycles=1720 reads=1188 writes=1 errors=0
+PROFILE command=16 rows=3 cols=6912 cycles=1736 reads=1188 writes=1 errors=0
+PROFILE command=17 rows=3 cols=6912 cycles=1816 reads=1188 writes=1 errors=40
+PROFILE command=18 rows=3 cols=2560 cycles=619 reads=440 writes=1 errors=0
+PROFILE command=19 rows=3 cols=2560 cycles=642 reads=440 writes=1 errors=0
+PROFILE command=20 rows=1 cols=2560 cycles=576 reads=360 writes=1 errors=0
+PROFILE command=21 rows=1 cols=2560 cycles=579 reads=361 writes=1 errors=0
+PROFILE command=22 rows=4 cols=2560 cycles=726 reads=480 writes=1 errors=0
+PROFILE command=23 rows=4 cols=2560 cycles=744 reads=481 writes=1 errors=0
+PROFILE command=24 rows=5 cols=2560 cycles=794 reads=520 writes=1 errors=0
+PROFILE command=25 rows=5 cols=2560 cycles=774 reads=521 writes=1 errors=0
+PROFILE command=26 rows=8 cols=2560 cycles=937 reads=640 writes=1 errors=0
+PROFILE command=27 rows=8 cols=2560 cycles=935 reads=641 writes=1 errors=0
+PROFILE command=28 rows=9 cols=2560 cycles=1069 reads=680 writes=2 errors=0
+PROFILE command=29 rows=9 cols=2560 cycles=1023 reads=681 writes=2 errors=0
+PROFILE command=30 rows=17 cols=2560 cycles=1465 reads=1000 writes=3 errors=0
+PROFILE command=31 rows=17 cols=2560 cycles=1456 reads=1001 writes=3 errors=0
+PROFILE command=32 rows=5 cols=64 cycles=43 reads=13 writes=1 errors=80
+PROFILE command=33 rows=5 cols=64 cycles=38 reads=14 writes=1 errors=80
+PROFILE command=34 rows=9 cols=64 cycles=56 reads=17 writes=2 errors=80
+PROFILE command=35 rows=9 cols=64 cycles=51 reads=18 writes=2 errors=80
+PROFILE command=36 rows=5 cols=64 cycles=44 reads=13 writes=1 errors=c0
+PROFILE command=37 rows=5 cols=64 cycles=38 reads=14 writes=1 errors=c0
+PROFILE command=38 rows=5 cols=6912 cycles=1434 reads=972 writes=2 errors=0
+PROFILE command=39 rows=5 cols=6912 cycles=2067 reads=1404 writes=2 errors=0
+PROFILE command=40 rows=5 cols=6912 cycles=8995 reads=1404 writes=1 errors=0
+PROFILE command=41 rows=5 cols=6912 cycles=8898 reads=1405 writes=1 errors=0
+PROFILE command=42 rows=5 cols=2560 cycles=512 reads=360 writes=2 errors=0
+PROFILE command=43 rows=5 cols=2560 cycles=758 reads=520 writes=2 errors=0
+PROFILE command=44 rows=5 cols=2560 cycles=3324 reads=520 writes=1 errors=0
+PROFILE command=45 rows=5 cols=2560 cycles=3403 reads=521 writes=1 errors=0
+PROFILE command=46 rows=5 cols=2560 cycles=586 reads=360 writes=2 errors=0
+PROFILE command=47 rows=5 cols=2560 cycles=788 reads=520 writes=2 errors=0
+PROFILE command=48 rows=5 cols=2560 cycles=3345 reads=520 writes=1 errors=0
+PROFILE command=49 rows=5 cols=2560 cycles=3349 reads=521 writes=1 errors=0
+PROFILE command=50 rows=5 cols=2560 cycles=570 reads=360 writes=2 errors=0
+PROFILE command=51 rows=5 cols=2560 cycles=756 reads=520 writes=2 errors=0
+PROFILE command=52 rows=5 cols=2560 cycles=3322 reads=520 writes=1 errors=0
+PROFILE command=53 rows=5 cols=2560 cycles=3435 reads=521 writes=1 errors=0
+PROFILE command=54 rows=5 cols=2560 cycles=541 reads=360 writes=2 errors=0
+PROFILE command=55 rows=5 cols=2560 cycles=774 reads=520 writes=2 errors=0
+PROFILE command=56 rows=5 cols=2560 cycles=3369 reads=520 writes=1 errors=0
+PROFILE command=57 rows=5 cols=2560 cycles=3374 reads=521 writes=1 errors=0
+PROFILE command=58 rows=5 cols=2560 cycles=522 reads=360 writes=2 errors=0
+PROFILE command=59 rows=5 cols=2560 cycles=784 reads=520 writes=2 errors=0
+PROFILE command=60 rows=5 cols=2560 cycles=3327 reads=520 writes=1 errors=0
+PROFILE command=61 rows=5 cols=2560 cycles=3346 reads=521 writes=1 errors=0
+PROFILE command=62 rows=5 cols=2560 cycles=536 reads=360 writes=2 errors=0
+PROFILE command=63 rows=5 cols=2560 cycles=787 reads=520 writes=2 errors=0
+PROFILE command=64 rows=5 cols=2560 cycles=3336 reads=520 writes=1 errors=0
+PROFILE command=65 rows=5 cols=2560 cycles=3348 reads=521 writes=1 errors=0
+PROFILE command=66 rows=1 cols=64 cycles=123 reads=9 writes=1 errors=0
+PROFILE command=67 rows=1 cols=64 cycles=111 reads=10 writes=1 errors=0
+PROFILE command=68 rows=5 cols=2560 cycles=3404 reads=520 writes=1 errors=0
+PROFILE command=69 rows=5 cols=2560 cycles=3394 reads=521 writes=1 errors=0
+PROFILE command=70 rows=9 cols=6912 cycles=9651 reads=1836 writes=2 errors=0
+PROFILE command=71 rows=9 cols=6912 cycles=9515 reads=1837 writes=2 errors=0
+PROFILE command=72 rows=5 cols=64 cycles=121 reads=13 writes=1 errors=0
+PROFILE command=73 rows=5 cols=64 cycles=120 reads=14 writes=1 errors=0
+PROFILE command=74 rows=5 cols=64 cycles=126 reads=13 writes=1 errors=0
+PROFILE command=75 rows=5 cols=64 cycles=127 reads=14 writes=1 errors=0
+PROFILE command=76 rows=5 cols=64 cycles=113 reads=13 writes=1 errors=0
+PROFILE command=77 rows=5 cols=64 cycles=112 reads=14 writes=1 errors=0
+PROFILE command=78 rows=5 cols=64 cycles=121 reads=13 writes=1 errors=100
+PROFILE command=79 rows=5 cols=64 cycles=118 reads=14 writes=1 errors=100
+PROFILE command=80 rows=5 cols=2560 cycles=3300 reads=520 writes=2 errors=0
+PROFILE command=81 rows=5 cols=2560 cycles=3342 reads=520 writes=1 errors=0
+PROFILE command=82 rows=5 cols=2560 cycles=3360 reads=521 writes=1 errors=0
+PROFILE command=84 rows=5 cols=2560 cycles=3360 reads=521 writes=1 errors=0
+PROFILE command=86 rows=5 cols=2560 cycles=3341 reads=521 writes=1 errors=0
+PROFILE command=87 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=88 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=89 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=90 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=91 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=92 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=93 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=94 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=95 rows=5 cols=2560 cycles=3395 reads=521 writes=1 errors=0
+PROFILE command=96 rows=5 cols=2560 cycles=3349 reads=521 writes=1 errors=0
+PROFILE command=97 rows=5 cols=2560 cycles=3348 reads=521 writes=1 errors=0
+PROFILE command=98 rows=5 cols=2560 cycles=3390 reads=520 writes=1 errors=0
+PROFILE command=99 rows=5 cols=2560 cycles=3363 reads=520 writes=1 errors=2
+PROFILE command=100 rows=5 cols=2560 cycles=3378 reads=520 writes=1 errors=4
+PROFILE command=101 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=102 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=103 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=104 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=105 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=106 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=107 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=108 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=109 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=110 rows=5 cols=2560 cycles=0 reads=0 writes=0 errors=1
+PROFILE command=111 rows=5 cols=2560 cycles=3354 reads=520 writes=1 errors=0
+PROFILE command=112 rows=5 cols=2560 cycles=3359 reads=520 writes=1 errors=0
+PASS: 113 DMA commands, CPU-reference row sums, padding, canaries, bounds, errors and reset
+$finish called at time : 1722751 ns : File "/home/kyle/fpga_transformer/tests/matvec_dma_tb.sv" Line 237
+exit
+INFO: xsimkernel Simulation Memory Usage: 276740 KB (Peak: 337916 KB), Simulation CPU Usage: 1670 ms
+INFO: [Common 17-206] Exiting xsim at Sun Sep 20 01:35:35 2026...

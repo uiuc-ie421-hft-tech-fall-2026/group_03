@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "commands": 20,
+  "model_commands": 0,
+  "logit_rows": 60,
+  "sources": {
+    "rtl/bitnet_model_pkg.sv": "6253356929cbd74fa429f0501817bee022df0159580612c330c05e73a9146ed1",
+    "rtl/lm_head_round.sv": "5e93c4beb9366478cfcb331cdb9b596a0fdf4cbd896a01e935d49eb0747dad9b",
+    "rtl/lm_head_dot.sv": "cc304bf740e370a5ffdcb3f2e97a38c945559e77e28a7a5afe7f0269a4d1db3c",
+    "rtl/lm_head_stream_dot.sv": "43f22553e8eb4d12926df94521b2eb941ac6eb3a34cffda11a23dcc5d3fd8e8e",
+    "rtl/lm_head_engine.sv": "b7df406311431eab09b3c4515615b95b4d56f04d58d7053da3c391bddb4698b0",
+    "tests/lm_head_engine_tb.sv": "55d8beea7aeb19634535de83120918fd31bec9daa0de2c3c3fbe9106fe3fc09d",
+    "tools/sim_lm_head_engine.py": "82594d614561009f409cf04c017a8138b7e918652da4a5d1036e112393f279c6",
+    "tools/lm_head_audit.py": "fb4a2f153904543bac366776adb31e6a851a9bda721bec84aa5138e8fb7c7c68"
+  },
+  "provenance": {},
+  "vectors_sha256": "76e80d790daa5aa840fc3b44b58f723dfb72c58827bc1dfd8147b31b933113f5",
+  "scope": "Cached hidden vector, contiguous weight stream, exact logits and lowest-index argmax; sampled ranges, stalls, markers, faults, descriptor boundaries and reset. No AXI or full vocabulary execution."
+}

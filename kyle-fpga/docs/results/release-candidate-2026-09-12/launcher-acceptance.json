@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "source_commit": "501651b62fad437dd33cbf9c7d433f266a7687de",
+  "archive_sha256": "bde6dd771345d56404f3914496328bbe276b3e368a400bc72a22807c7334e0a7",
+  "board_directory": "/home/ubuntu/bitnet-v1-rc1",
+  "command": "./chat.sh --prompt \"Hello!\" --max-new-tokens 16 --results build/release-demo.json",
+  "session": 95928,
+  "exit_code": 0,
+  "fresh_offline_environment": true,
+  "fpga_activation_and_control_smoke_passed": true,
+  "model_load_sha256": "82c5a3406bd8e7614a99c64707dda2bc21f8d2a8958bdaf4e5d813ccffbb42e6",
+  "demo_sha256": "9674aa273c288c7f981e1e1311324ad676e9e62f50a815e20c0667c0338dcf9b",
+  "statistics": {
+    "output_tokens": 10,
+    "first_token_seconds": 3.318400887,
+    "generation_seconds": 8.953375854,
+    "decode_tokens_per_second": 1.597167698651109,
+    "context_tokens": 18
+  },
+  "scope": "Fresh extracted release, offline dependencies, firmware initialization, full model load/readback, physical text response and per-interaction statistics; broader GOAL.md gates remain open"
+}

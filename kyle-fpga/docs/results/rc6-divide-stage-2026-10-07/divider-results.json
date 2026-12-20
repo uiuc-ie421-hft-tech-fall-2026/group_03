@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "cases": 1605,
+  "baseline_ref": "f6e401c",
+  "baseline_source_sha256": "baf635855372cc4f12935bc34abe106bc72404eabba97d9f974fca685f294b47",
+  "baseline_finite_latency": 30,
+  "candidate_finite_latency": 32,
+  "special_latency": 0,
+  "sources": {
+    "rtl/bitnet_fp32_pkg.sv": "574ac55a27edd4f2bf46977da85203b7989ef94ba73a13eb246e358a81dabb90",
+    "rtl/fp32_divide.sv": "7dfa2142aee233413ff64787f6efa65f1d41cdef03a63b8041160e3822839a16",
+    "tests/fp32_divide_stage_tb.sv": "5aa09a8e5bf249c8742695df450d0b7b166e4ef1a13551503c040cb2c25ff591",
+    "tools/sim_fp32_divide_stage.py": "f4f8882c260407b52a51e38cf90dd16af1a505c312962a9b2c8c497b7b04e416",
+    "tools/sim_fp32.py": "874ef3e4d4b63e99c673dbee4fc89bd8b7189e3c4ecb704e5e2aa8e330ec35a4"
+  },
+  "vectors_sha256": "6e7c5adc18dcea8257b48e9e4517f6de98f35dc37c611a0a52226130d9e0f802",
+  "log_sha256": "3004a97415f76019e77e520c59e194b36fc07130cea4a01e4c15c575f80eb887",
+  "scope": "NumPy binary32 edge/random division; baseline equivalence, input capture, latency, reset and output-valid pulse. No full-system timing or board validation."
+}

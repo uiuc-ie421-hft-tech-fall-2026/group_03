@@ -1,0 +1,378 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Sun Sep 20 04:54:19 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing_summary -file /home/kyle/fpga_transformer/.cache/performance-grouped-qk-worktree/build/grouped-v-synth-4/timing.rpt
+| Design            : attention_group_v
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Synthesized
+| Temperature Grade : C
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (165)
+6. checking no_output_delay (140)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (165)
+--------------------------------
+ There are 165 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (140)
+---------------------------------
+ There are 140 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      1.983        0.000                      0                17233        0.041        0.000                      0                17233        4.238        0.000                       0                  5620  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock  Waveform(ns)       Period(ns)      Frequency(MHz)
+-----  ------------       ----------      --------------
+clk    {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk                 1.983        0.000                      0                17233        0.041        0.000                      0                17233        4.238        0.000                       0                  5620  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk
+  To Clock:  clk
+
+Setup :            0  Failing Endpoints,  Worst Slack        1.983ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.041ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.238ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             1.983ns  (required time - arrival time)
+  Source:                 head[0].values/bank[3].merge_accumulator_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            head[0].values/bank[3].sum_partial_reg[sign]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        8.014ns  (logic 3.066ns (38.258%)  route 4.948ns (61.742%))
+  Logic Levels:           29  (CARRY8=8 LUT2=1 LUT3=1 LUT4=4 LUT5=6 LUT6=9)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 10.029 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5795, unset)         0.041     0.041    head[0].values/clk
+                         FDRE                                         r  head[0].values/bank[3].merge_accumulator_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  head[0].values/bank[3].merge_accumulator_reg[1]/Q
+                         net (fo=8, unplaced)         0.135     0.290    head[0].values/bank[3].merge_accumulator_reg_n_0_[1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.484 r  head[0].values/bank[3].sum_partial[sign]_i_37/O
+                         net (fo=1, unplaced)         0.276     0.760    head[0].values/bank[3].sum_partial[sign]_i_37_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.964 r  head[0].values/bank[3].sum_partial_reg[sign]_i_7/CO[7]
+                         net (fo=1, unplaced)         0.006     0.970    head[0].values/bank[3].sum_partial_reg[sign]_i_7_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.043 r  head[0].values/bank[3].sum_partial_reg[sign]_i_3/CO[7]
+                         net (fo=121, unplaced)       0.177     1.220    head[0].values/bank[3].sum_partial_reg[sign]_i_3_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     1.278 f  head[0].values/bank[3].sum_partial[exponent][1]_i_6/O
+                         net (fo=1, unplaced)         0.117     1.395    head[0].values/bank[3].sum_partial[exponent][1]_i_6_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.620 f  head[0].values/bank[3].sum_partial[exponent][1]_i_3/O
+                         net (fo=8, unplaced)         0.239     1.859    head[0].values/bank[3].sum_partial[exponent][1]_i_3_n_0
+                         LUT6 (Prop_LUT6_I2_O)        0.058     1.917 f  head[0].values/bank[3].sum_partial[significand][27]_i_68/O
+                         net (fo=2, unplaced)         0.211     2.128    head[0].values/bank[3].sum_partial[significand][27]_i_68_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.058     2.186 r  head[0].values/bank[3].sum_partial[significand][23]_i_91/O
+                         net (fo=2, unplaced)         0.211     2.397    head[0].values/bank[3].sum_partial[significand][23]_i_91_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     2.455 r  head[0].values/bank[3].sum_partial[significand][23]_i_63/O
+                         net (fo=6, unplaced)         0.233     2.688    head[0].values/bank[3].sum_partial[significand][23]_i_63_n_0
+                         LUT5 (Prop_LUT5_I4_O)        0.095     2.783 f  head[0].values/bank[3].sum_partial[significand][27]_i_33/O
+                         net (fo=4, unplaced)         0.223     3.006    head[0].values/bank[3].sum_partial[significand][27]_i_33_n_0
+                         LUT3 (Prop_LUT3_I0_O)        0.058     3.064 r  head[0].values/bank[3].sum_partial[significand][27]_i_21/O
+                         net (fo=30, unplaced)        0.269     3.333    head[0].values/bank[3].sum_partial[significand][27]_i_21_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     3.428 f  head[0].values/bank[3].sum_partial[significand][27]_i_19/O
+                         net (fo=17, unplaced)        0.256     3.684    head[0].values/bank[3].sum_partial[significand][27]_i_19_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.095     3.779 r  head[0].values/bank[3].sum_partial[significand][7]_i_235/O
+                         net (fo=1, unplaced)         0.276     4.055    head[0].values/bank[3].sum_partial[significand][7]_i_235_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.243     4.298 r  head[0].values/bank[3].sum_partial_reg[significand][7]_i_144/CO[7]
+                         net (fo=1, unplaced)         0.006     4.304    head[0].values/bank[3].sum_partial_reg[significand][7]_i_144_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[7])
+                                                      0.171     4.475 r  head[0].values/bank[3].sum_partial_reg[significand][7]_i_147/O[7]
+                         net (fo=1, unplaced)         0.151     4.626    head[0].values/bank[3].sum_partial_reg[significand][7]_i_147_n_8
+                         LUT6 (Prop_LUT6_I5_O)        0.058     4.684 r  head[0].values/bank[3].sum_partial[significand][7]_i_223/O
+                         net (fo=1, unplaced)         0.153     4.837    head[0].values/bank[3].sum_partial[significand][7]_i_223_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.137     4.974 r  head[0].values/bank[3].sum_partial[significand][7]_i_143/O
+                         net (fo=1, unplaced)         0.211     5.185    head[0].values/bank[3].sum_partial[significand][7]_i_143_n_0
+                         LUT5 (Prop_LUT5_I4_O)        0.058     5.243 r  head[0].values/bank[3].sum_partial[significand][7]_i_108/O
+                         net (fo=1, unplaced)         0.211     5.454    head[0].values/bank[3].sum_partial[significand][7]_i_108_n_0
+                         LUT6 (Prop_LUT6_I2_O)        0.058     5.512 r  head[0].values/bank[3].sum_partial[significand][7]_i_78/O
+                         net (fo=1, unplaced)         0.211     5.723    head[0].values/bank[3].sum_partial[significand][7]_i_78_n_0
+                         LUT5 (Prop_LUT5_I4_O)        0.095     5.818 r  head[0].values/bank[3].sum_partial[significand][7]_i_49/O
+                         net (fo=1, unplaced)         0.211     6.029    head[0].values/bank[3].sum_partial[significand][7]_i_49_n_0
+                         LUT4 (Prop_LUT4_I2_O)        0.058     6.087 r  head[0].values/bank[3].sum_partial[significand][7]_i_16/O
+                         net (fo=1, unplaced)         0.025     6.112    head[0].values/bank[3].sum_partial[significand][7]_i_16_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     6.401 r  head[0].values/bank[3].sum_partial_reg[significand][7]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     6.407    head[0].values/bank[3].sum_partial_reg[significand][7]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     6.480 r  head[0].values/bank[3].sum_partial_reg[significand][15]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     6.486    head[0].values/bank[3].sum_partial_reg[significand][15]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     6.559 r  head[0].values/bank[3].sum_partial_reg[significand][23]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     6.565    head[0].values/bank[3].sum_partial_reg[significand][23]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[0])
+                                                      0.078     6.643 r  head[0].values/bank[3].sum_partial_reg[significand][27]_i_2/O[0]
+                         net (fo=2, unplaced)         0.211     6.854    head[0].values/bank[3].sum_partial_reg[significand][27]_i_2_n_15
+                         LUT4 (Prop_LUT4_I3_O)        0.058     6.912 r  head[0].values/bank[3].sum_partial[sign]_i_50/O
+                         net (fo=1, unplaced)         0.211     7.123    head[0].values/bank[3].sum_partial[sign]_i_50_n_0
+                         LUT5 (Prop_LUT5_I4_O)        0.058     7.181 r  head[0].values/bank[3].sum_partial[sign]_i_28/O
+                         net (fo=1, unplaced)         0.211     7.392    head[0].values/bank[3].sum_partial[sign]_i_28_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     7.450 f  head[0].values/bank[3].sum_partial[sign]_i_5/O
+                         net (fo=1, unplaced)         0.211     7.661    head[0].values/bank[3].sum_partial[sign]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.058     7.719 f  head[0].values/bank[3].sum_partial[sign]_i_2/O
+                         net (fo=1, unplaced)         0.211     7.930    head[0].values/bank[3].sum_partial[sign]_i_2_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.058     7.988 r  head[0].values/bank[3].sum_partial[sign]_i_1/O
+                         net (fo=1, unplaced)         0.067     8.055    head[0].values/bank[3].sum_partial[sign]_i_1_n_0
+                         FDRE                                         r  head[0].values/bank[3].sum_partial_reg[sign]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=5795, unset)         0.029    10.029    head[0].values/clk
+                         FDRE                                         r  head[0].values/bank[3].sum_partial_reg[sign]/C
+                         clock pessimism              0.000    10.029    
+                         clock uncertainty           -0.035     9.994    
+                         FDRE (Setup_FDRE_C_D)        0.044    10.038    head[0].values/bank[3].sum_partial_reg[sign]
+  -------------------------------------------------------------------
+                         required time                         10.038    
+                         arrival time                          -8.055    
+  -------------------------------------------------------------------
+                         slack                                  1.983    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.041ns  (arrival time - required time)
+  Source:                 head[0].values/beat_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            head[0].values/saved_words_reg_0_15_0_0/SP/ADR3
+                            (rising edge-triggered cell RAMS32 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.174ns  (logic 0.084ns (48.276%)  route 0.090ns (51.724%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.043ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.057ns
+    Source Clock Delay      (SCD):    0.014ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5795, unset)         0.014     0.014    head[0].values/clk
+                         FDRE                                         r  head[0].values/beat_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.084     0.098 r  head[0].values/beat_reg[3]/Q
+                         net (fo=134, unplaced)       0.090     0.188    head[0].values/saved_words_reg_0_15_0_0/A3
+                         RAMS32                                       r  head[0].values/saved_words_reg_0_15_0_0/SP/ADR3
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5795, unset)         0.057     0.057    head[0].values/saved_words_reg_0_15_0_0/WCLK
+                         RAMS32                                       r  head[0].values/saved_words_reg_0_15_0_0/SP/CLK
+                         clock pessimism              0.000     0.057    
+                         RAMS32 (Hold_RAMS32_CLK_ADR3)
+                                                      0.090     0.147    head[0].values/saved_words_reg_0_15_0_0/SP
+  -------------------------------------------------------------------
+                         required time                         -0.147    
+                         arrival time                           0.188    
+  -------------------------------------------------------------------
+                         slack                                  0.041    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { clk }
+
+Check Type        Corner  Lib Pin             Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location  Pin
+Min Period        n/a     RAMB18E2/CLKARDCLK  n/a            1.960         10.000      8.040                head[0].values/bank[0].accumulators_reg/CLKARDCLK
+Low Pulse Width   Slow    RAMS32/CLK          n/a            0.762         5.000       4.238                head[0].values/saved_words_reg_0_15_0_0/SP/CLK
+High Pulse Width  Slow    RAMS32/CLK          n/a            0.762         5.000       4.238                head[0].values/saved_words_reg_0_15_0_0/SP/CLK
+
+
+

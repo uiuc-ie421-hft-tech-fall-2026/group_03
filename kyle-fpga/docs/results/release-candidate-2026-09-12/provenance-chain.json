@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "audited_commit": "ffb76d078766955b46b38f82c54a45c40b883cbc",
+  "hardware_source_files": 62,
+  "build_artifacts": 4,
+  "archive_files": 939,
+  "release_source_commit": "501651b62fad437dd33cbf9c7d433f266a7687de",
+  "archive_sha256": "bde6dd771345d56404f3914496328bbe276b3e368a400bc72a22807c7334e0a7",
+  "firmware_manifest_sha256": "ac64c2b39897231ef876f29f8064b7491f8a026736096d65855f04c55fde7cbc",
+  "build_receipt_sha256": "85471c75c3191efbbb73cd98f3847adb082040a0a40916339adc171ac4fb5958",
+  "fresh_host_receipt_sha256": "58ea660967dceed98a85b376bc361a9d985ba06c1d3921151af2ade5ffa90230",
+  "launcher_acceptance_sha256": "8355555ce13120bc853cb4876231b188033274d522f1500d65bf496acd9089cb",
+  "checks": [
+    "Delivered, frozen-build and fresh-export hardware inputs identical",
+    "Completed build artifacts retain their recorded hashes",
+    "Firmware sources and build artifacts match completed receipt",
+    "Firmware payload sizes and hashes match archive",
+    "Fresh model image and manifest match tested archive",
+    "Both fresh generated RTL model packages match synthesized inputs",
+    "Archive identity matches board extraction and physical launcher receipts",
+    "Raw launcher response and model readback match acceptance receipt"
+  ],
+  "scope": "Evidence chain across actual completed runs, not a new Vivado build or board deployment. Establishes source/artifact agreement; does not prove bitstream determinism across independent rebuilds or full GOAL completion."
+}

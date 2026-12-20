@@ -1,0 +1,276 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Thu Oct  8 00:18:03 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing -from [get_ports -filter {DIRECTION == IN && NAME != clk}] -to [all_outputs] -delay_type max -max_paths 50 -nworst 1 -file /home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/build/head-300-probe-recovered/input-to-output-postconstraint.rpt
+| Design            : lm_head_parallel_dma
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Routed
+| Temperature Grade : C
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             1.647ns  (required time - arrival time)
+  Source:                 m_axi_wready[0]
+                            (input port clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            m_axi_rready[0]
+                            (output port clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        1.650ns  (logic 0.665ns (40.293%)  route 0.985ns (59.707%))
+  Logic Levels:           5  (LUT4=1 LUT6=4)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                         input delay                  0.000     0.000    
+                                                      0.000     0.000 r  m_axi_wready[0] (IN)
+                         net (fo=3, unset)            0.000     0.000    lane[0].dma/writer/m_axi_wready[0]
+    SLICE_X34Y57         LUT4 (Prop_F6LUT_SLICEM_I1_O)
+                                                      0.135     0.135 r  lane[0].dma/writer/logit_data[15]_i_2/O
+                         net (fo=5, routed)           0.358     0.493    lane[0].dma/head/dot/ltake
+    SLICE_X35Y43         LUT6 (Prop_H6LUT_SLICEM_I3_O)
+                                                      0.060     0.553 r  lane[0].dma/head/dot/m_axi_rready[0]_INST_0_i_8/O
+                         net (fo=2, routed)           0.145     0.698    lane[0].dma/head/dot/m_axi_rready[0]_INST_0_i_8_n_0
+    SLICE_X37Y44         LUT6 (Prop_G6LUT_SLICEM_I5_O)
+                                                      0.226     0.924 r  lane[0].dma/head/dot/m_axi_rready[0]_INST_0_i_3/O
+                         net (fo=5, routed)           0.379     1.303    lane[0].dma/head/dot/m_axi_rready[0]_INST_0_i_3_n_0
+    SLICE_X33Y58         LUT6 (Prop_B6LUT_SLICEL_I3_O)
+                                                      0.188     1.491 f  lane[0].dma/head/dot/m_axi_rready[0]_INST_0_i_1/O
+                         net (fo=1, routed)           0.103     1.594    lane[0].dma/reader/m_axi_rready[0]_0
+    SLICE_X33Y60         LUT6 (Prop_F6LUT_SLICEL_I5_O)
+                                                      0.056     1.650 r  lane[0].dma/reader/m_axi_rready[0]_INST_0/O
+                         net (fo=0)                   0.000     1.650    m_axi_rready[0]
+                                                                      r  m_axi_rready[0] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                         clock pessimism              0.000     3.333    
+                         clock uncertainty           -0.035     3.298    
+                         output delay                -0.000     3.298    
+  -------------------------------------------------------------------
+                         required time                          3.298    
+                         arrival time                          -1.650    
+  -------------------------------------------------------------------
+                         slack                                  1.647    
+
+Slack (MET) :             1.693ns  (required time - arrival time)
+  Source:                 m_axi_wready[2]
+                            (input port clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            m_axi_rready[2]
+                            (output port clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        1.605ns  (logic 0.835ns (52.032%)  route 0.770ns (47.968%))
+  Logic Levels:           5  (LUT4=1 LUT6=4)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                         input delay                  0.000     0.000    
+                                                      0.000     0.000 r  m_axi_wready[2] (IN)
+                         net (fo=1, unset)            0.000     0.000    lane[2].dma/writer/m_axi_wready[2]
+    SLICE_X32Y97         LUT4 (Prop_F6LUT_SLICEM_I1_O)
+                                                      0.135     0.135 r  lane[2].dma/writer/completed_rows[0]_i_3__0/O
+                         net (fo=7, routed)           0.130     0.265    lane[2].dma/head/dot/ltake
+    SLICE_X32Y99         LUT6 (Prop_G6LUT_SLICEM_I2_O)
+                                                      0.152     0.417 r  lane[2].dma/head/dot/m_axi_rready[2]_INST_0_i_6/O
+                         net (fo=3, routed)           0.128     0.544    lane[2].dma/head/dot/m_axi_rready[2]_INST_0_i_6_n_0
+    SLICE_X32Y99         LUT6 (Prop_B6LUT_SLICEM_I3_O)
+                                                      0.225     0.769 r  lane[2].dma/head/dot/m_axi_rready[2]_INST_0_i_4/O
+                         net (fo=4, routed)           0.308     1.077    lane[2].dma/head/dot/m_axi_rready[2]_INST_0_i_4_n_0
+    SLICE_X30Y95         LUT6 (Prop_H6LUT_SLICEL_I3_O)
+                                                      0.137     1.214 f  lane[2].dma/head/dot/m_axi_rready[2]_INST_0_i_1/O
+                         net (fo=1, routed)           0.205     1.419    lane[2].dma/reader/m_axi_rready[2]_0
+    SLICE_X27Y93         LUT6 (Prop_G6LUT_SLICEL_I5_O)
+                                                      0.186     1.605 r  lane[2].dma/reader/m_axi_rready[2]_INST_0/O
+                         net (fo=0)                   0.000     1.605    m_axi_rready[2]
+                                                                      r  m_axi_rready[2] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                         clock pessimism              0.000     3.333    
+                         clock uncertainty           -0.035     3.298    
+                         output delay                -0.000     3.298    
+  -------------------------------------------------------------------
+                         required time                          3.298    
+                         arrival time                          -1.605    
+  -------------------------------------------------------------------
+                         slack                                  1.693    
+
+Slack (MET) :             1.775ns  (required time - arrival time)
+  Source:                 m_axi_wready[3]
+                            (input port clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            m_axi_rready[3]
+                            (output port clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        1.523ns  (logic 0.485ns (31.842%)  route 1.038ns (68.158%))
+  Logic Levels:           5  (LUT4=1 LUT6=4)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                         input delay                  0.000     0.000    
+                                                      0.000     0.000 r  m_axi_wready[3] (IN)
+                         net (fo=1, unset)            0.000     0.000    lane[3].dma/writer/m_axi_wready[3]
+    SLICE_X44Y98         LUT4 (Prop_E6LUT_SLICEL_I1_O)
+                                                      0.138     0.138 r  lane[3].dma/writer/completed_rows[0]_i_3__2/O
+                         net (fo=7, routed)           0.383     0.521    lane[3].dma/head/dot/ltake
+    SLICE_X45Y109        LUT6 (Prop_E6LUT_SLICEM_I3_O)
+                                                      0.057     0.578 r  lane[3].dma/head/dot/m_axi_rready[3]_INST_0_i_8/O
+                         net (fo=3, routed)           0.164     0.742    lane[3].dma/head/dot/m_axi_rready[3]_INST_0_i_8_n_0
+    SLICE_X45Y109        LUT6 (Prop_C6LUT_SLICEM_I5_O)
+                                                      0.056     0.798 r  lane[3].dma/head/dot/m_axi_rready[3]_INST_0_i_4/O
+                         net (fo=4, routed)           0.432     1.230    lane[3].dma/head/dot/m_axi_rready[3]_INST_0_i_4_n_0
+    SLICE_X43Y105        LUT6 (Prop_G6LUT_SLICEM_I3_O)
+                                                      0.082     1.312 f  lane[3].dma/head/dot/m_axi_rready[3]_INST_0_i_1/O
+                         net (fo=1, routed)           0.059     1.371    lane[3].dma/reader/m_axi_rready[3]_0
+    SLICE_X43Y105        LUT6 (Prop_E6LUT_SLICEM_I5_O)
+                                                      0.152     1.523 r  lane[3].dma/reader/m_axi_rready[3]_INST_0/O
+                         net (fo=0)                   0.000     1.523    m_axi_rready[3]
+                                                                      r  m_axi_rready[3] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                         clock pessimism              0.000     3.333    
+                         clock uncertainty           -0.035     3.298    
+                         output delay                -0.000     3.298    
+  -------------------------------------------------------------------
+                         required time                          3.298    
+                         arrival time                          -1.523    
+  -------------------------------------------------------------------
+                         slack                                  1.775    
+
+Slack (MET) :             2.034ns  (required time - arrival time)
+  Source:                 m_axi_wready[1]
+                            (input port clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            m_axi_rready[1]
+                            (output port clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        1.264ns  (logic 0.385ns (30.464%)  route 0.879ns (69.536%))
+  Logic Levels:           5  (LUT4=1 LUT6=4)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                         input delay                  0.000     0.000    
+                                                      0.000     0.000 r  m_axi_wready[1] (IN)
+                         net (fo=1, unset)            0.000     0.000    lane[1].dma/writer/m_axi_wready[1]
+    SLICE_X44Y62         LUT4 (Prop_C5LUT_SLICEL_I1_O)
+                                                      0.135     0.135 r  lane[1].dma/writer/completed_rows[0]_i_3__1/O
+                         net (fo=7, routed)           0.256     0.391    lane[1].dma/head/dot/ltake
+    SLICE_X45Y61         LUT6 (Prop_D6LUT_SLICEM_I2_O)
+                                                      0.080     0.471 r  lane[1].dma/head/dot/m_axi_rready[1]_INST_0_i_6/O
+                         net (fo=3, routed)           0.063     0.534    lane[1].dma/head/dot/m_axi_rready[1]_INST_0_i_6_n_0
+    SLICE_X45Y61         LUT6 (Prop_F6LUT_SLICEM_I3_O)
+                                                      0.056     0.590 r  lane[1].dma/head/dot/m_axi_rready[1]_INST_0_i_4/O
+                         net (fo=4, routed)           0.381     0.971    lane[1].dma/head/dot/m_axi_rready[1]_INST_0_i_4_n_0
+    SLICE_X42Y60         LUT6 (Prop_F6LUT_SLICEL_I3_O)
+                                                      0.056     1.027 f  lane[1].dma/head/dot/m_axi_rready[1]_INST_0_i_1/O
+                         net (fo=1, routed)           0.179     1.206    lane[1].dma/reader/m_axi_rready[1]_0
+    SLICE_X41Y60         LUT6 (Prop_A6LUT_SLICEM_I5_O)
+                                                      0.058     1.264 r  lane[1].dma/reader/m_axi_rready[1]_INST_0/O
+                         net (fo=0)                   0.000     1.264    m_axi_rready[1]
+                                                                      r  m_axi_rready[1] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                         clock pessimism              0.000     3.333    
+                         clock uncertainty           -0.035     3.298    
+                         output delay                -0.000     3.298    
+  -------------------------------------------------------------------
+                         required time                          3.298    
+                         arrival time                          -1.264    
+  -------------------------------------------------------------------
+                         slack                                  2.034    
+
+Slack (MET) :             3.164ns  (required time - arrival time)
+  Source:                 resetn
+                            (input port clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            cmd_ready
+                            (output port clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        0.134ns  (logic 0.134ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           1  (LUT2=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                         input delay                  0.000     0.000    
+                                                      0.000     0.000 r  resetn (IN)
+                         net (fo=13910, unset)        0.000     0.000    controller/resetn
+    SLICE_X35Y83         LUT2 (Prop_D6LUT_SLICEM_I0_O)
+                                                      0.134     0.134 r  controller/cmd_ready_INST_0/O
+                         net (fo=0)                   0.000     0.134    cmd_ready
+                                                                      r  cmd_ready (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                         clock pessimism              0.000     3.333    
+                         clock uncertainty           -0.035     3.298    
+                         output delay                -0.000     3.298    
+  -------------------------------------------------------------------
+                         required time                          3.298    
+                         arrival time                          -0.134    
+  -------------------------------------------------------------------
+                         slack                                  3.164    
+
+
+
+

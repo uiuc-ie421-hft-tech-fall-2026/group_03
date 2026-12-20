@@ -1,0 +1,1535 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Thu Oct  8 00:18:00 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing -from [get_cells -hier -filter {NAME =~ *head/dot/shifted_bin_reg*}] -to [get_cells -hier -filter {NAME =~ *head/dot/operands*odd_mem_reg* && REF_NAME =~ RAM*}] -delay_type max -max_paths 20 -nworst 1 -file /home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/build/head-300-probe-recovered/shifted-bin-to-odd-mem-setup.rpt
+| Design            : lm_head_parallel_dma
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Routed
+| Temperature Grade : C
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (VIOLATED) :        -0.307ns  (required time - arrival time)
+  Source:                 lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_31_31/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.484ns  (logic 1.325ns (38.036%)  route 2.159ns (61.964%))
+  Logic Levels:           8  (CARRY8=4 LUT6=4)
+  Clock Path Skew:        0.017ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.042ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.042     0.042    lane[1].dma/head/dot/clk
+    SLICE_X48Y52         FDRE                                         r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y52         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.114     0.156 r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/Q
+                         net (fo=144, routed)         0.530     0.686    lane[1].dma/head/dot/odd_index[0]_21[0]
+    SLICE_X51Y52         LUT6 (Prop_A6LUT_SLICEL_I4_O)
+                                                      0.152     0.838 f  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1/O
+                         net (fo=1, routed)           0.211     1.049    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_A6LUT_SLICEL_I5_O)
+                                                      0.188     1.237 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1/O
+                         net (fo=1, routed)           0.107     1.344    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_G6LUT_SLICEL_I5_O)
+                                                      0.151     1.495 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1/O
+                         net (fo=51, routed)          0.382     1.877    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1_n_0
+    SLICE_X49Y45         LUT6 (Prop_F6LUT_SLICEL_I4_O)
+                                                      0.187     2.064 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1/O
+                         net (fo=1, routed)           0.015     2.079    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1_n_0
+    SLICE_X49Y45         CARRY8 (Prop_CARRY8_SLICEL_S[5]_CO[7])
+                                                      0.232     2.311 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.341    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1_n_0
+    SLICE_X49Y46         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.406 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.436    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1_n_0
+    SLICE_X49Y47         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.501 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.531    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1_n_0
+    SLICE_X49Y48         CARRY8 (Prop_CARRY8_SLICEL_CI_O[7])
+                                                      0.171     2.702 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_24_24_i_1__1/O[7]
+                         net (fo=2, routed)           0.824     3.526    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_31_31/D
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_31_31/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_31_31/WCLK
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_31_31/SP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X45Y49         RAMD32 (Setup_F5LUT_SLICEM_CLK_I)
+                                                     -0.138     3.219    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_31_31/SP
+  -------------------------------------------------------------------
+                         required time                          3.219    
+                         arrival time                          -3.526    
+  -------------------------------------------------------------------
+                         slack                                 -0.307    
+
+Slack (VIOLATED) :        -0.267ns  (required time - arrival time)
+  Source:                 lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.446ns  (logic 1.297ns (37.636%)  route 2.149ns (62.364%))
+  Logic Levels:           9  (CARRY8=5 LUT6=4)
+  Clock Path Skew:        0.017ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.042ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.042     0.042    lane[1].dma/head/dot/clk
+    SLICE_X48Y52         FDRE                                         r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y52         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.114     0.156 r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/Q
+                         net (fo=144, routed)         0.530     0.686    lane[1].dma/head/dot/odd_index[0]_21[0]
+    SLICE_X51Y52         LUT6 (Prop_A6LUT_SLICEL_I4_O)
+                                                      0.152     0.838 f  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1/O
+                         net (fo=1, routed)           0.211     1.049    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_A6LUT_SLICEL_I5_O)
+                                                      0.188     1.237 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1/O
+                         net (fo=1, routed)           0.107     1.344    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_G6LUT_SLICEL_I5_O)
+                                                      0.151     1.495 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1/O
+                         net (fo=51, routed)          0.382     1.877    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1_n_0
+    SLICE_X49Y45         LUT6 (Prop_F6LUT_SLICEL_I4_O)
+                                                      0.187     2.064 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1/O
+                         net (fo=1, routed)           0.015     2.079    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1_n_0
+    SLICE_X49Y45         CARRY8 (Prop_CARRY8_SLICEL_S[5]_CO[7])
+                                                      0.232     2.311 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.341    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1_n_0
+    SLICE_X49Y46         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.406 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.436    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1_n_0
+    SLICE_X49Y47         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.501 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.531    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1_n_0
+    SLICE_X49Y48         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.596 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_24_24_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.626    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_24_24_i_1__1_n_0
+    SLICE_X49Y49         CARRY8 (Prop_CARRY8_SLICEL_CI_O[0])
+                                                      0.078     2.704 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32_i_1__1/O[0]
+                         net (fo=2, routed)           0.784     3.488    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32/D
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32/WCLK
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32/SP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X45Y49         RAMD32 (Setup_D6LUT_SLICEM_CLK_I)
+                                                     -0.135     3.222    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32/SP
+  -------------------------------------------------------------------
+                         required time                          3.222    
+                         arrival time                          -3.488    
+  -------------------------------------------------------------------
+                         slack                                 -0.267    
+
+Slack (VIOLATED) :        -0.264ns  (required time - arrival time)
+  Source:                 lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.443ns  (logic 1.297ns (37.669%)  route 2.146ns (62.331%))
+  Logic Levels:           9  (CARRY8=5 LUT6=4)
+  Clock Path Skew:        0.017ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.042ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.042     0.042    lane[1].dma/head/dot/clk
+    SLICE_X48Y52         FDRE                                         r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y52         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.114     0.156 r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/Q
+                         net (fo=144, routed)         0.530     0.686    lane[1].dma/head/dot/odd_index[0]_21[0]
+    SLICE_X51Y52         LUT6 (Prop_A6LUT_SLICEL_I4_O)
+                                                      0.152     0.838 f  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1/O
+                         net (fo=1, routed)           0.211     1.049    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_A6LUT_SLICEL_I5_O)
+                                                      0.188     1.237 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1/O
+                         net (fo=1, routed)           0.107     1.344    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_G6LUT_SLICEL_I5_O)
+                                                      0.151     1.495 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1/O
+                         net (fo=51, routed)          0.382     1.877    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1_n_0
+    SLICE_X49Y45         LUT6 (Prop_F6LUT_SLICEL_I4_O)
+                                                      0.187     2.064 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1/O
+                         net (fo=1, routed)           0.015     2.079    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1_n_0
+    SLICE_X49Y45         CARRY8 (Prop_CARRY8_SLICEL_S[5]_CO[7])
+                                                      0.232     2.311 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.341    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1_n_0
+    SLICE_X49Y46         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.406 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.436    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1_n_0
+    SLICE_X49Y47         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.501 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.531    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1_n_0
+    SLICE_X49Y48         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.596 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_24_24_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.626    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_24_24_i_1__1_n_0
+    SLICE_X49Y49         CARRY8 (Prop_CARRY8_SLICEL_CI_O[0])
+                                                      0.078     2.704 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32_i_1__1/O[0]
+                         net (fo=2, routed)           0.781     3.485    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32/D
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32/WCLK
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32/DP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X45Y49         RAMD32 (Setup_C6LUT_SLICEM_CLK_I)
+                                                     -0.135     3.222    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32/DP
+  -------------------------------------------------------------------
+                         required time                          3.222    
+                         arrival time                          -3.485    
+  -------------------------------------------------------------------
+                         slack                                 -0.264    
+
+Slack (VIOLATED) :        -0.243ns  (required time - arrival time)
+  Source:                 lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_31_31/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.420ns  (logic 1.325ns (38.748%)  route 2.095ns (61.252%))
+  Logic Levels:           8  (CARRY8=4 LUT6=4)
+  Clock Path Skew:        0.017ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.042ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.042     0.042    lane[1].dma/head/dot/clk
+    SLICE_X48Y52         FDRE                                         r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y52         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.114     0.156 r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/Q
+                         net (fo=144, routed)         0.530     0.686    lane[1].dma/head/dot/odd_index[0]_21[0]
+    SLICE_X51Y52         LUT6 (Prop_A6LUT_SLICEL_I4_O)
+                                                      0.152     0.838 f  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1/O
+                         net (fo=1, routed)           0.211     1.049    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_A6LUT_SLICEL_I5_O)
+                                                      0.188     1.237 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1/O
+                         net (fo=1, routed)           0.107     1.344    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_G6LUT_SLICEL_I5_O)
+                                                      0.151     1.495 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1/O
+                         net (fo=51, routed)          0.382     1.877    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1_n_0
+    SLICE_X49Y45         LUT6 (Prop_F6LUT_SLICEL_I4_O)
+                                                      0.187     2.064 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1/O
+                         net (fo=1, routed)           0.015     2.079    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1_n_0
+    SLICE_X49Y45         CARRY8 (Prop_CARRY8_SLICEL_S[5]_CO[7])
+                                                      0.232     2.311 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.341    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1_n_0
+    SLICE_X49Y46         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.406 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.436    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1_n_0
+    SLICE_X49Y47         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.501 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.531    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1_n_0
+    SLICE_X49Y48         CARRY8 (Prop_CARRY8_SLICEL_CI_O[7])
+                                                      0.171     2.702 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_24_24_i_1__1/O[7]
+                         net (fo=2, routed)           0.760     3.462    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_31_31/D
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_31_31/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_31_31/WCLK
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_31_31/DP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X45Y49         RAMD32 (Setup_E5LUT_SLICEM_CLK_I)
+                                                     -0.138     3.219    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_31_31/DP
+  -------------------------------------------------------------------
+                         required time                          3.219    
+                         arrival time                          -3.462    
+  -------------------------------------------------------------------
+                         slack                                 -0.243    
+
+Slack (VIOLATED) :        -0.234ns  (required time - arrival time)
+  Source:                 lane[2].dma/head/dot/shifted_bin_reg[1][2]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.411ns  (logic 1.268ns (37.179%)  route 2.143ns (62.821%))
+  Logic Levels:           10  (CARRY8=6 LUT2=1 LUT6=3)
+  Clock Path Skew:        0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.043ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.043     0.043    lane[2].dma/head/dot/clk
+    SLICE_X38Y125        FDRE                                         r  lane[2].dma/head/dot/shifted_bin_reg[1][2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X38Y125        FDRE (Prop_EFF2_SLICEM_C_Q)
+                                                      0.118     0.161 r  lane[2].dma/head/dot/shifted_bin_reg[1][2]/Q
+                         net (fo=146, routed)         0.340     0.501    lane[2].dma/head/dot/odd_index[1]_23[1]
+    SLICE_X39Y130        LUT6 (Prop_G6LUT_SLICEL_I2_O)
+                                                      0.151     0.652 f  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_28__0/O
+                         net (fo=1, routed)           0.106     0.758    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_28__0_n_0
+    SLICE_X39Y130        LUT6 (Prop_H6LUT_SLICEL_I1_O)
+                                                      0.188     0.946 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_20__0/O
+                         net (fo=56, routed)          0.491     1.436    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_20__0_n_0
+    SLICE_X32Y129        LUT2 (Prop_D6LUT_SLICEM_I1_O)
+                                                      0.080     1.516 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_21__0/O
+                         net (fo=26, routed)          0.246     1.763    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_21__0_n_0
+    SLICE_X32Y125        LUT6 (Prop_H6LUT_SLICEM_I0_O)
+                                                      0.084     1.847 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_18__0/O
+                         net (fo=1, routed)           0.430     2.277    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_18__0_n_0
+    SLICE_X34Y126        CARRY8 (Prop_CARRY8_SLICEM_S[0]_CO[7])
+                                                      0.281     2.558 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.588    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_1__0_n_0
+    SLICE_X34Y127        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.653 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_8_8_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.683    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_8_8_i_1__0_n_0
+    SLICE_X34Y128        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.748 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_16_16_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.778    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_16_16_i_1__0_n_0
+    SLICE_X34Y129        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.843 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_24_24_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.873    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_24_24_i_1__0_n_0
+    SLICE_X34Y130        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.938 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_32_32_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.968    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_32_32_i_1__0_n_0
+    SLICE_X34Y131        CARRY8 (Prop_CARRY8_SLICEM_CI_O[1])
+                                                      0.106     3.074 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40_i_1__0/O[1]
+                         net (fo=2, routed)           0.380     3.454    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_41_41/D
+    SLICE_X35Y130        RAMD32                                       r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_41_41/WCLK
+    SLICE_X35Y130        RAMD32                                       r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_41_41/DP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X35Y130        RAMD32 (Setup_A5LUT_SLICEM_CLK_I)
+                                                     -0.137     3.220    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          3.220    
+                         arrival time                          -3.454    
+  -------------------------------------------------------------------
+                         slack                                 -0.234    
+
+Slack (VIOLATED) :        -0.217ns  (required time - arrival time)
+  Source:                 lane[2].dma/head/dot/shifted_bin_reg[1][2]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.396ns  (logic 1.240ns (36.515%)  route 2.156ns (63.485%))
+  Logic Levels:           10  (CARRY8=6 LUT2=1 LUT6=3)
+  Clock Path Skew:        0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.043ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.043     0.043    lane[2].dma/head/dot/clk
+    SLICE_X38Y125        FDRE                                         r  lane[2].dma/head/dot/shifted_bin_reg[1][2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X38Y125        FDRE (Prop_EFF2_SLICEM_C_Q)
+                                                      0.118     0.161 r  lane[2].dma/head/dot/shifted_bin_reg[1][2]/Q
+                         net (fo=146, routed)         0.340     0.501    lane[2].dma/head/dot/odd_index[1]_23[1]
+    SLICE_X39Y130        LUT6 (Prop_G6LUT_SLICEL_I2_O)
+                                                      0.151     0.652 f  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_28__0/O
+                         net (fo=1, routed)           0.106     0.758    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_28__0_n_0
+    SLICE_X39Y130        LUT6 (Prop_H6LUT_SLICEL_I1_O)
+                                                      0.188     0.946 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_20__0/O
+                         net (fo=56, routed)          0.491     1.436    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_20__0_n_0
+    SLICE_X32Y129        LUT2 (Prop_D6LUT_SLICEM_I1_O)
+                                                      0.080     1.516 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_21__0/O
+                         net (fo=26, routed)          0.246     1.763    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_21__0_n_0
+    SLICE_X32Y125        LUT6 (Prop_H6LUT_SLICEM_I0_O)
+                                                      0.084     1.847 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_18__0/O
+                         net (fo=1, routed)           0.430     2.277    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_18__0_n_0
+    SLICE_X34Y126        CARRY8 (Prop_CARRY8_SLICEM_S[0]_CO[7])
+                                                      0.281     2.558 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.588    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_1__0_n_0
+    SLICE_X34Y127        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.653 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_8_8_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.683    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_8_8_i_1__0_n_0
+    SLICE_X34Y128        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.748 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_16_16_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.778    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_16_16_i_1__0_n_0
+    SLICE_X34Y129        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.843 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_24_24_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.873    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_24_24_i_1__0_n_0
+    SLICE_X34Y130        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.938 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_32_32_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.968    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_32_32_i_1__0_n_0
+    SLICE_X34Y131        CARRY8 (Prop_CARRY8_SLICEM_CI_O[0])
+                                                      0.078     3.046 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40_i_1__0/O[0]
+                         net (fo=2, routed)           0.393     3.439    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40/D
+    SLICE_X35Y130        RAMD32                                       r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40/WCLK
+    SLICE_X35Y130        RAMD32                                       r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40/SP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X35Y130        RAMD32 (Setup_B6LUT_SLICEM_CLK_I)
+                                                     -0.135     3.222    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40/SP
+  -------------------------------------------------------------------
+                         required time                          3.222    
+                         arrival time                          -3.439    
+  -------------------------------------------------------------------
+                         slack                                 -0.217    
+
+Slack (VIOLATED) :        -0.217ns  (required time - arrival time)
+  Source:                 lane[3].dma/head/dot/shifted_bin_reg[4][2]_replica_1/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_41_41/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.396ns  (logic 1.393ns (41.017%)  route 2.003ns (58.983%))
+  Logic Levels:           10  (CARRY8=6 LUT2=1 LUT6=3)
+  Clock Path Skew:        0.017ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.042ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.042     0.042    lane[3].dma/head/dot/clk
+    SLICE_X47Y118        FDRE                                         r  lane[3].dma/head/dot/shifted_bin_reg[4][2]_replica_1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y118        FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.114     0.156 r  lane[3].dma/head/dot/shifted_bin_reg[4][2]_replica_1/Q
+                         net (fo=19, routed)          0.490     0.646    lane[3].dma/head/dot/odd_index[4]_29[1]_repN_1
+    SLICE_X55Y122        LUT6 (Prop_F6LUT_SLICEL_I2_O)
+                                                      0.224     0.870 f  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_28__2/O
+                         net (fo=1, routed)           0.092     0.962    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_28__2_n_0
+    SLICE_X55Y123        LUT6 (Prop_F6LUT_SLICEL_I1_O)
+                                                      0.136     1.098 f  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_20__2/O
+                         net (fo=56, routed)          0.115     1.214    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_20__2_n_0
+    SLICE_X54Y123        LUT2 (Prop_E6LUT_SLICEM_I1_O)
+                                                      0.138     1.352 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_21__2/O
+                         net (fo=26, routed)          0.367     1.719    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_21__2_n_0
+    SLICE_X51Y119        LUT6 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.137     1.856 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_18__2/O
+                         net (fo=1, routed)           0.345     2.201    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_18__2_n_0
+    SLICE_X52Y119        CARRY8 (Prop_CARRY8_SLICEL_S[0]_CO[7])
+                                                      0.278     2.479 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_1__2/CO[7]
+                         net (fo=1, routed)           0.030     2.509    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_1__2_n_0
+    SLICE_X52Y120        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.574 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_8_8_i_1__2/CO[7]
+                         net (fo=1, routed)           0.030     2.604    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_8_8_i_1__2_n_0
+    SLICE_X52Y121        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.669 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_16_16_i_1__2/CO[7]
+                         net (fo=1, routed)           0.030     2.699    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_16_16_i_1__2_n_0
+    SLICE_X52Y122        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.764 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_24_24_i_1__2/CO[7]
+                         net (fo=1, routed)           0.030     2.794    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_24_24_i_1__2_n_0
+    SLICE_X52Y123        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.859 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_32_32_i_1__2/CO[7]
+                         net (fo=1, routed)           0.030     2.889    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_32_32_i_1__2_n_0
+    SLICE_X52Y124        CARRY8 (Prop_CARRY8_SLICEL_CI_O[1])
+                                                      0.106     2.995 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_40_40_i_1__2/O[1]
+                         net (fo=2, routed)           0.443     3.438    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_41_41/D
+    SLICE_X53Y120        RAMD32                                       r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_41_41/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_41_41/WCLK
+    SLICE_X53Y120        RAMD32                                       r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_41_41/SP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X53Y120        RAMD32 (Setup_D6LUT_SLICEM_CLK_I)
+                                                     -0.135     3.222    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_41_41/SP
+  -------------------------------------------------------------------
+                         required time                          3.222    
+                         arrival time                          -3.438    
+  -------------------------------------------------------------------
+                         slack                                 -0.217    
+
+Slack (VIOLATED) :        -0.214ns  (required time - arrival time)
+  Source:                 lane[3].dma/head/dot/shifted_bin_reg[4][2]_replica_1/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.393ns  (logic 1.393ns (41.053%)  route 2.000ns (58.947%))
+  Logic Levels:           10  (CARRY8=6 LUT2=1 LUT6=3)
+  Clock Path Skew:        0.017ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.042ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.042     0.042    lane[3].dma/head/dot/clk
+    SLICE_X47Y118        FDRE                                         r  lane[3].dma/head/dot/shifted_bin_reg[4][2]_replica_1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y118        FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.114     0.156 r  lane[3].dma/head/dot/shifted_bin_reg[4][2]_replica_1/Q
+                         net (fo=19, routed)          0.490     0.646    lane[3].dma/head/dot/odd_index[4]_29[1]_repN_1
+    SLICE_X55Y122        LUT6 (Prop_F6LUT_SLICEL_I2_O)
+                                                      0.224     0.870 f  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_28__2/O
+                         net (fo=1, routed)           0.092     0.962    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_28__2_n_0
+    SLICE_X55Y123        LUT6 (Prop_F6LUT_SLICEL_I1_O)
+                                                      0.136     1.098 f  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_20__2/O
+                         net (fo=56, routed)          0.115     1.214    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_20__2_n_0
+    SLICE_X54Y123        LUT2 (Prop_E6LUT_SLICEM_I1_O)
+                                                      0.138     1.352 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_21__2/O
+                         net (fo=26, routed)          0.367     1.719    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_21__2_n_0
+    SLICE_X51Y119        LUT6 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.137     1.856 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_18__2/O
+                         net (fo=1, routed)           0.345     2.201    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_18__2_n_0
+    SLICE_X52Y119        CARRY8 (Prop_CARRY8_SLICEL_S[0]_CO[7])
+                                                      0.278     2.479 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_1__2/CO[7]
+                         net (fo=1, routed)           0.030     2.509    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_0_0_i_1__2_n_0
+    SLICE_X52Y120        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.574 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_8_8_i_1__2/CO[7]
+                         net (fo=1, routed)           0.030     2.604    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_8_8_i_1__2_n_0
+    SLICE_X52Y121        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.669 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_16_16_i_1__2/CO[7]
+                         net (fo=1, routed)           0.030     2.699    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_16_16_i_1__2_n_0
+    SLICE_X52Y122        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.764 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_24_24_i_1__2/CO[7]
+                         net (fo=1, routed)           0.030     2.794    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_24_24_i_1__2_n_0
+    SLICE_X52Y123        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.859 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_32_32_i_1__2/CO[7]
+                         net (fo=1, routed)           0.030     2.889    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_32_32_i_1__2_n_0
+    SLICE_X52Y124        CARRY8 (Prop_CARRY8_SLICEL_CI_O[1])
+                                                      0.106     2.995 r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_40_40_i_1__2/O[1]
+                         net (fo=2, routed)           0.440     3.435    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_41_41/D
+    SLICE_X53Y120        RAMD32                                       r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_41_41/WCLK
+    SLICE_X53Y120        RAMD32                                       r  lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_41_41/DP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X53Y120        RAMD32 (Setup_C6LUT_SLICEM_CLK_I)
+                                                     -0.135     3.222    lane[3].dma/head/dot/operands[4].odd_mem_reg_0_15_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          3.222    
+                         arrival time                          -3.435    
+  -------------------------------------------------------------------
+                         slack                                 -0.214    
+
+Slack (VIOLATED) :        -0.207ns  (required time - arrival time)
+  Source:                 lane[2].dma/head/dot/shifted_bin_reg[1][2]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.387ns  (logic 1.240ns (36.612%)  route 2.147ns (63.388%))
+  Logic Levels:           10  (CARRY8=6 LUT2=1 LUT6=3)
+  Clock Path Skew:        0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.043ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.043     0.043    lane[2].dma/head/dot/clk
+    SLICE_X38Y125        FDRE                                         r  lane[2].dma/head/dot/shifted_bin_reg[1][2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X38Y125        FDRE (Prop_EFF2_SLICEM_C_Q)
+                                                      0.118     0.161 r  lane[2].dma/head/dot/shifted_bin_reg[1][2]/Q
+                         net (fo=146, routed)         0.340     0.501    lane[2].dma/head/dot/odd_index[1]_23[1]
+    SLICE_X39Y130        LUT6 (Prop_G6LUT_SLICEL_I2_O)
+                                                      0.151     0.652 f  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_28__0/O
+                         net (fo=1, routed)           0.106     0.758    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_28__0_n_0
+    SLICE_X39Y130        LUT6 (Prop_H6LUT_SLICEL_I1_O)
+                                                      0.188     0.946 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_20__0/O
+                         net (fo=56, routed)          0.491     1.436    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_20__0_n_0
+    SLICE_X32Y129        LUT2 (Prop_D6LUT_SLICEM_I1_O)
+                                                      0.080     1.516 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_21__0/O
+                         net (fo=26, routed)          0.246     1.763    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_21__0_n_0
+    SLICE_X32Y125        LUT6 (Prop_H6LUT_SLICEM_I0_O)
+                                                      0.084     1.847 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_18__0/O
+                         net (fo=1, routed)           0.430     2.277    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_18__0_n_0
+    SLICE_X34Y126        CARRY8 (Prop_CARRY8_SLICEM_S[0]_CO[7])
+                                                      0.281     2.558 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.588    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_1__0_n_0
+    SLICE_X34Y127        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.653 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_8_8_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.683    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_8_8_i_1__0_n_0
+    SLICE_X34Y128        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.748 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_16_16_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.778    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_16_16_i_1__0_n_0
+    SLICE_X34Y129        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.843 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_24_24_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.873    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_24_24_i_1__0_n_0
+    SLICE_X34Y130        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.938 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_32_32_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.968    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_32_32_i_1__0_n_0
+    SLICE_X34Y131        CARRY8 (Prop_CARRY8_SLICEM_CI_O[0])
+                                                      0.078     3.046 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40_i_1__0/O[0]
+                         net (fo=2, routed)           0.384     3.430    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40/D
+    SLICE_X35Y130        RAMD32                                       r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40/WCLK
+    SLICE_X35Y130        RAMD32                                       r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40/DP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X35Y130        RAMD32 (Setup_A6LUT_SLICEM_CLK_I)
+                                                     -0.134     3.223    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_40_40/DP
+  -------------------------------------------------------------------
+                         required time                          3.223    
+                         arrival time                          -3.430    
+  -------------------------------------------------------------------
+                         slack                                 -0.207    
+
+Slack (VIOLATED) :        -0.194ns  (required time - arrival time)
+  Source:                 lane[2].dma/head/dot/shifted_bin_reg[1][2]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_36_36/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.370ns  (logic 1.216ns (36.081%)  route 2.154ns (63.919%))
+  Logic Levels:           9  (CARRY8=5 LUT2=1 LUT6=3)
+  Clock Path Skew:        0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.043ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.043     0.043    lane[2].dma/head/dot/clk
+    SLICE_X38Y125        FDRE                                         r  lane[2].dma/head/dot/shifted_bin_reg[1][2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X38Y125        FDRE (Prop_EFF2_SLICEM_C_Q)
+                                                      0.118     0.161 r  lane[2].dma/head/dot/shifted_bin_reg[1][2]/Q
+                         net (fo=146, routed)         0.340     0.501    lane[2].dma/head/dot/odd_index[1]_23[1]
+    SLICE_X39Y130        LUT6 (Prop_G6LUT_SLICEL_I2_O)
+                                                      0.151     0.652 f  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_28__0/O
+                         net (fo=1, routed)           0.106     0.758    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_28__0_n_0
+    SLICE_X39Y130        LUT6 (Prop_H6LUT_SLICEL_I1_O)
+                                                      0.188     0.946 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_20__0/O
+                         net (fo=56, routed)          0.491     1.436    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_20__0_n_0
+    SLICE_X32Y129        LUT2 (Prop_D6LUT_SLICEM_I1_O)
+                                                      0.080     1.516 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_21__0/O
+                         net (fo=26, routed)          0.246     1.763    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_21__0_n_0
+    SLICE_X32Y125        LUT6 (Prop_H6LUT_SLICEM_I0_O)
+                                                      0.084     1.847 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_18__0/O
+                         net (fo=1, routed)           0.430     2.277    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_18__0_n_0
+    SLICE_X34Y126        CARRY8 (Prop_CARRY8_SLICEM_S[0]_CO[7])
+                                                      0.281     2.558 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.588    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_1__0_n_0
+    SLICE_X34Y127        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.653 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_8_8_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.683    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_8_8_i_1__0_n_0
+    SLICE_X34Y128        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.748 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_16_16_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.778    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_16_16_i_1__0_n_0
+    SLICE_X34Y129        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.843 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_24_24_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.873    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_24_24_i_1__0_n_0
+    SLICE_X34Y130        CARRY8 (Prop_CARRY8_SLICEM_CI_O[4])
+                                                      0.119     2.992 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_32_32_i_1__0/O[4]
+                         net (fo=2, routed)           0.422     3.413    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_36_36/D
+    SLICE_X35Y130        RAMD32                                       r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_36_36/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_36_36/WCLK
+    SLICE_X35Y130        RAMD32                                       r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_36_36/SP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X35Y130        RAMD32 (Setup_F6LUT_SLICEM_CLK_I)
+                                                     -0.137     3.220    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_36_36/SP
+  -------------------------------------------------------------------
+                         required time                          3.220    
+                         arrival time                          -3.413    
+  -------------------------------------------------------------------
+                         slack                                 -0.194    
+
+Slack (VIOLATED) :        -0.191ns  (required time - arrival time)
+  Source:                 lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_34_34/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.370ns  (logic 1.312ns (38.929%)  route 2.058ns (61.071%))
+  Logic Levels:           9  (CARRY8=5 LUT6=4)
+  Clock Path Skew:        0.017ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.042ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.042     0.042    lane[1].dma/head/dot/clk
+    SLICE_X48Y52         FDRE                                         r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y52         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.114     0.156 r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/Q
+                         net (fo=144, routed)         0.530     0.686    lane[1].dma/head/dot/odd_index[0]_21[0]
+    SLICE_X51Y52         LUT6 (Prop_A6LUT_SLICEL_I4_O)
+                                                      0.152     0.838 f  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1/O
+                         net (fo=1, routed)           0.211     1.049    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_A6LUT_SLICEL_I5_O)
+                                                      0.188     1.237 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1/O
+                         net (fo=1, routed)           0.107     1.344    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_G6LUT_SLICEL_I5_O)
+                                                      0.151     1.495 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1/O
+                         net (fo=51, routed)          0.382     1.877    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1_n_0
+    SLICE_X49Y45         LUT6 (Prop_F6LUT_SLICEL_I4_O)
+                                                      0.187     2.064 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1/O
+                         net (fo=1, routed)           0.015     2.079    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1_n_0
+    SLICE_X49Y45         CARRY8 (Prop_CARRY8_SLICEL_S[5]_CO[7])
+                                                      0.232     2.311 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.341    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1_n_0
+    SLICE_X49Y46         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.406 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.436    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1_n_0
+    SLICE_X49Y47         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.501 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.531    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1_n_0
+    SLICE_X49Y48         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.596 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_24_24_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.626    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_24_24_i_1__1_n_0
+    SLICE_X49Y49         CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     2.719 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32_i_1__1/O[2]
+                         net (fo=2, routed)           0.694     3.412    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_34_34/D
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_34_34/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_34_34/WCLK
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_34_34/SP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X45Y49         RAMD32 (Setup_B6LUT_SLICEM_CLK_I)
+                                                     -0.135     3.222    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_34_34/SP
+  -------------------------------------------------------------------
+                         required time                          3.222    
+                         arrival time                          -3.412    
+  -------------------------------------------------------------------
+                         slack                                 -0.191    
+
+Slack (VIOLATED) :        -0.191ns  (required time - arrival time)
+  Source:                 lane[2].dma/head/dot/shifted_bin_reg[1][2]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_36_36/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.370ns  (logic 1.216ns (36.081%)  route 2.154ns (63.919%))
+  Logic Levels:           9  (CARRY8=5 LUT2=1 LUT6=3)
+  Clock Path Skew:        0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.043ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.043     0.043    lane[2].dma/head/dot/clk
+    SLICE_X38Y125        FDRE                                         r  lane[2].dma/head/dot/shifted_bin_reg[1][2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X38Y125        FDRE (Prop_EFF2_SLICEM_C_Q)
+                                                      0.118     0.161 r  lane[2].dma/head/dot/shifted_bin_reg[1][2]/Q
+                         net (fo=146, routed)         0.340     0.501    lane[2].dma/head/dot/odd_index[1]_23[1]
+    SLICE_X39Y130        LUT6 (Prop_G6LUT_SLICEL_I2_O)
+                                                      0.151     0.652 f  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_28__0/O
+                         net (fo=1, routed)           0.106     0.758    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_28__0_n_0
+    SLICE_X39Y130        LUT6 (Prop_H6LUT_SLICEL_I1_O)
+                                                      0.188     0.946 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_20__0/O
+                         net (fo=56, routed)          0.491     1.436    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_20__0_n_0
+    SLICE_X32Y129        LUT2 (Prop_D6LUT_SLICEM_I1_O)
+                                                      0.080     1.516 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_21__0/O
+                         net (fo=26, routed)          0.246     1.763    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_21__0_n_0
+    SLICE_X32Y125        LUT6 (Prop_H6LUT_SLICEM_I0_O)
+                                                      0.084     1.847 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_18__0/O
+                         net (fo=1, routed)           0.430     2.277    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_18__0_n_0
+    SLICE_X34Y126        CARRY8 (Prop_CARRY8_SLICEM_S[0]_CO[7])
+                                                      0.281     2.558 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.588    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_1__0_n_0
+    SLICE_X34Y127        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.653 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_8_8_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.683    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_8_8_i_1__0_n_0
+    SLICE_X34Y128        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.748 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_16_16_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.778    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_16_16_i_1__0_n_0
+    SLICE_X34Y129        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.843 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_24_24_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.873    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_24_24_i_1__0_n_0
+    SLICE_X34Y130        CARRY8 (Prop_CARRY8_SLICEM_CI_O[4])
+                                                      0.119     2.992 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_32_32_i_1__0/O[4]
+                         net (fo=2, routed)           0.422     3.413    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_36_36/D
+    SLICE_X35Y130        RAMD32                                       r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_36_36/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_36_36/WCLK
+    SLICE_X35Y130        RAMD32                                       r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_36_36/DP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X35Y130        RAMD32 (Setup_E6LUT_SLICEM_CLK_I)
+                                                     -0.134     3.223    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_36_36/DP
+  -------------------------------------------------------------------
+                         required time                          3.223    
+                         arrival time                          -3.413    
+  -------------------------------------------------------------------
+                         slack                                 -0.191    
+
+Slack (VIOLATED) :        -0.187ns  (required time - arrival time)
+  Source:                 lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_34_34/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.367ns  (logic 1.312ns (38.963%)  route 2.055ns (61.037%))
+  Logic Levels:           9  (CARRY8=5 LUT6=4)
+  Clock Path Skew:        0.017ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.042ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.042     0.042    lane[1].dma/head/dot/clk
+    SLICE_X48Y52         FDRE                                         r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y52         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.114     0.156 r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/Q
+                         net (fo=144, routed)         0.530     0.686    lane[1].dma/head/dot/odd_index[0]_21[0]
+    SLICE_X51Y52         LUT6 (Prop_A6LUT_SLICEL_I4_O)
+                                                      0.152     0.838 f  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1/O
+                         net (fo=1, routed)           0.211     1.049    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_A6LUT_SLICEL_I5_O)
+                                                      0.188     1.237 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1/O
+                         net (fo=1, routed)           0.107     1.344    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_G6LUT_SLICEL_I5_O)
+                                                      0.151     1.495 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1/O
+                         net (fo=51, routed)          0.382     1.877    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1_n_0
+    SLICE_X49Y45         LUT6 (Prop_F6LUT_SLICEL_I4_O)
+                                                      0.187     2.064 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1/O
+                         net (fo=1, routed)           0.015     2.079    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1_n_0
+    SLICE_X49Y45         CARRY8 (Prop_CARRY8_SLICEL_S[5]_CO[7])
+                                                      0.232     2.311 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.341    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1_n_0
+    SLICE_X49Y46         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.406 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.436    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1_n_0
+    SLICE_X49Y47         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.501 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.531    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1_n_0
+    SLICE_X49Y48         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.596 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_24_24_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.626    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_24_24_i_1__1_n_0
+    SLICE_X49Y49         CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     2.719 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_32_32_i_1__1/O[2]
+                         net (fo=2, routed)           0.691     3.409    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_34_34/D
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_34_34/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_34_34/WCLK
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_34_34/DP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X45Y49         RAMD32 (Setup_A6LUT_SLICEM_CLK_I)
+                                                     -0.134     3.223    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_34_34/DP
+  -------------------------------------------------------------------
+                         required time                          3.223    
+                         arrival time                          -3.409    
+  -------------------------------------------------------------------
+                         slack                                 -0.187    
+
+Slack (VIOLATED) :        -0.183ns  (required time - arrival time)
+  Source:                 lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_22_22/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.363ns  (logic 1.246ns (37.049%)  route 2.117ns (62.951%))
+  Logic Levels:           7  (CARRY8=3 LUT6=4)
+  Clock Path Skew:        0.017ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.042ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.042     0.042    lane[1].dma/head/dot/clk
+    SLICE_X48Y52         FDRE                                         r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y52         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.114     0.156 r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/Q
+                         net (fo=144, routed)         0.530     0.686    lane[1].dma/head/dot/odd_index[0]_21[0]
+    SLICE_X51Y52         LUT6 (Prop_A6LUT_SLICEL_I4_O)
+                                                      0.152     0.838 f  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1/O
+                         net (fo=1, routed)           0.211     1.049    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_A6LUT_SLICEL_I5_O)
+                                                      0.188     1.237 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1/O
+                         net (fo=1, routed)           0.107     1.344    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_G6LUT_SLICEL_I5_O)
+                                                      0.151     1.495 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1/O
+                         net (fo=51, routed)          0.382     1.877    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1_n_0
+    SLICE_X49Y45         LUT6 (Prop_F6LUT_SLICEL_I4_O)
+                                                      0.187     2.064 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1/O
+                         net (fo=1, routed)           0.015     2.079    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1_n_0
+    SLICE_X49Y45         CARRY8 (Prop_CARRY8_SLICEL_S[5]_CO[7])
+                                                      0.232     2.311 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.341    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1_n_0
+    SLICE_X49Y46         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.406 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.436    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1_n_0
+    SLICE_X49Y47         CARRY8 (Prop_CARRY8_SLICEL_CI_O[6])
+                                                      0.157     2.593 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1/O[6]
+                         net (fo=2, routed)           0.812     3.405    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_22_22/D
+    SLICE_X45Y47         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_22_22/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_22_22/WCLK
+    SLICE_X45Y47         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_22_22/SP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X45Y47         RAMD32 (Setup_B6LUT_SLICEM_CLK_I)
+                                                     -0.135     3.222    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_22_22/SP
+  -------------------------------------------------------------------
+                         required time                          3.222    
+                         arrival time                          -3.405    
+  -------------------------------------------------------------------
+                         slack                                 -0.183    
+
+Slack (VIOLATED) :        -0.180ns  (required time - arrival time)
+  Source:                 lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_22_22/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.361ns  (logic 1.246ns (37.071%)  route 2.115ns (62.929%))
+  Logic Levels:           7  (CARRY8=3 LUT6=4)
+  Clock Path Skew:        0.017ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.042ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.042     0.042    lane[1].dma/head/dot/clk
+    SLICE_X48Y52         FDRE                                         r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y52         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.114     0.156 r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/Q
+                         net (fo=144, routed)         0.530     0.686    lane[1].dma/head/dot/odd_index[0]_21[0]
+    SLICE_X51Y52         LUT6 (Prop_A6LUT_SLICEL_I4_O)
+                                                      0.152     0.838 f  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1/O
+                         net (fo=1, routed)           0.211     1.049    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_A6LUT_SLICEL_I5_O)
+                                                      0.188     1.237 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1/O
+                         net (fo=1, routed)           0.107     1.344    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_G6LUT_SLICEL_I5_O)
+                                                      0.151     1.495 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1/O
+                         net (fo=51, routed)          0.382     1.877    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1_n_0
+    SLICE_X49Y45         LUT6 (Prop_F6LUT_SLICEL_I4_O)
+                                                      0.187     2.064 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1/O
+                         net (fo=1, routed)           0.015     2.079    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1_n_0
+    SLICE_X49Y45         CARRY8 (Prop_CARRY8_SLICEL_S[5]_CO[7])
+                                                      0.232     2.311 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.341    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1_n_0
+    SLICE_X49Y46         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.406 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.436    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1_n_0
+    SLICE_X49Y47         CARRY8 (Prop_CARRY8_SLICEL_CI_O[6])
+                                                      0.157     2.593 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1/O[6]
+                         net (fo=2, routed)           0.810     3.403    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_22_22/D
+    SLICE_X45Y47         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_22_22/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_22_22/WCLK
+    SLICE_X45Y47         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_22_22/DP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X45Y47         RAMD32 (Setup_A6LUT_SLICEM_CLK_I)
+                                                     -0.134     3.223    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_22_22/DP
+  -------------------------------------------------------------------
+                         required time                          3.223    
+                         arrival time                          -3.403    
+  -------------------------------------------------------------------
+                         slack                                 -0.180    
+
+Slack (VIOLATED) :        -0.171ns  (required time - arrival time)
+  Source:                 lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_29_29/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.349ns  (logic 1.315ns (39.269%)  route 2.034ns (60.731%))
+  Logic Levels:           8  (CARRY8=4 LUT6=4)
+  Clock Path Skew:        0.017ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.042ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.042     0.042    lane[1].dma/head/dot/clk
+    SLICE_X48Y52         FDRE                                         r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y52         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.114     0.156 r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/Q
+                         net (fo=144, routed)         0.530     0.686    lane[1].dma/head/dot/odd_index[0]_21[0]
+    SLICE_X51Y52         LUT6 (Prop_A6LUT_SLICEL_I4_O)
+                                                      0.152     0.838 f  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1/O
+                         net (fo=1, routed)           0.211     1.049    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_A6LUT_SLICEL_I5_O)
+                                                      0.188     1.237 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1/O
+                         net (fo=1, routed)           0.107     1.344    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_G6LUT_SLICEL_I5_O)
+                                                      0.151     1.495 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1/O
+                         net (fo=51, routed)          0.382     1.877    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1_n_0
+    SLICE_X49Y45         LUT6 (Prop_F6LUT_SLICEL_I4_O)
+                                                      0.187     2.064 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1/O
+                         net (fo=1, routed)           0.015     2.079    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1_n_0
+    SLICE_X49Y45         CARRY8 (Prop_CARRY8_SLICEL_S[5]_CO[7])
+                                                      0.232     2.311 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.341    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1_n_0
+    SLICE_X49Y46         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.406 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.436    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1_n_0
+    SLICE_X49Y47         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.501 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.531    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1_n_0
+    SLICE_X49Y48         CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.161     2.692 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_24_24_i_1__1/O[5]
+                         net (fo=2, routed)           0.699     3.391    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_29_29/D
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_29_29/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_29_29/WCLK
+    SLICE_X45Y49         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_29_29/DP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X45Y49         RAMD32 (Setup_G5LUT_SLICEM_CLK_I)
+                                                     -0.137     3.220    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_29_29/DP
+  -------------------------------------------------------------------
+                         required time                          3.220    
+                         arrival time                          -3.391    
+  -------------------------------------------------------------------
+                         slack                                 -0.171    
+
+Slack (VIOLATED) :        -0.166ns  (required time - arrival time)
+  Source:                 lane[0].dma/head/dot/shifted_bin_reg[5][1]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_41_41/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.341ns  (logic 1.374ns (41.122%)  route 1.967ns (58.878%))
+  Logic Levels:           10  (CARRY8=6 LUT2=1 LUT6=3)
+  Clock Path Skew:        0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.043ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.043     0.043    lane[0].dma/head/dot/clk
+    SLICE_X35Y42         FDRE                                         r  lane[0].dma/head/dot/shifted_bin_reg[5][1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y42         FDRE (Prop_HFF_SLICEM_C_Q)
+                                                      0.114     0.157 r  lane[0].dma/head/dot/shifted_bin_reg[5][1]/Q
+                         net (fo=143, routed)         0.385     0.542    lane[0].dma/head/dot/odd_index[5]_31[0]
+    SLICE_X29Y45         LUT6 (Prop_G6LUT_SLICEM_I4_O)
+                                                      0.186     0.728 f  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_29/O
+                         net (fo=1, routed)           0.115     0.843    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_29_n_0
+    SLICE_X29Y43         LUT6 (Prop_H6LUT_SLICEM_I5_O)
+                                                      0.189     1.032 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_20/O
+                         net (fo=56, routed)          0.226     1.258    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_20_n_0
+    SLICE_X32Y42         LUT2 (Prop_D6LUT_SLICEM_I1_O)
+                                                      0.185     1.443 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_21/O
+                         net (fo=26, routed)          0.352     1.795    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_21_n_0
+    SLICE_X30Y39         LUT6 (Prop_F6LUT_SLICEL_I0_O)
+                                                      0.056     1.851 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_18/O
+                         net (fo=1, routed)           0.361     2.212    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_18_n_0
+    SLICE_X30Y40         CARRY8 (Prop_CARRY8_SLICEL_S[0]_CO[7])
+                                                      0.278     2.490 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_1/CO[7]
+                         net (fo=1, routed)           0.030     2.520    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_1_n_0
+    SLICE_X30Y41         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.585 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_8_8_i_1/CO[7]
+                         net (fo=1, routed)           0.030     2.615    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_8_8_i_1_n_0
+    SLICE_X30Y42         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.680 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_16_16_i_1/CO[7]
+                         net (fo=1, routed)           0.030     2.710    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_16_16_i_1_n_0
+    SLICE_X30Y43         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.775 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_24_24_i_1/CO[7]
+                         net (fo=1, routed)           0.030     2.805    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_24_24_i_1_n_0
+    SLICE_X30Y44         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.870 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_32_32_i_1/CO[7]
+                         net (fo=1, routed)           0.030     2.900    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_32_32_i_1_n_0
+    SLICE_X30Y45         CARRY8 (Prop_CARRY8_SLICEL_CI_O[1])
+                                                      0.106     3.006 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_40_40_i_1/O[1]
+                         net (fo=2, routed)           0.378     3.384    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_41_41/D
+    SLICE_X31Y39         RAMD32                                       r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_41_41/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_41_41/WCLK
+    SLICE_X31Y39         RAMD32                                       r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_41_41/SP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X31Y39         RAMD32 (Setup_F5LUT_SLICEM_CLK_I)
+                                                     -0.138     3.219    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_41_41/SP
+  -------------------------------------------------------------------
+                         required time                          3.219    
+                         arrival time                          -3.384    
+  -------------------------------------------------------------------
+                         slack                                 -0.166    
+
+Slack (VIOLATED) :        -0.165ns  (required time - arrival time)
+  Source:                 lane[2].dma/head/dot/shifted_bin_reg[1][2]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_33_33/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.341ns  (logic 1.203ns (36.002%)  route 2.138ns (63.998%))
+  Logic Levels:           9  (CARRY8=5 LUT2=1 LUT6=3)
+  Clock Path Skew:        0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.043ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.043     0.043    lane[2].dma/head/dot/clk
+    SLICE_X38Y125        FDRE                                         r  lane[2].dma/head/dot/shifted_bin_reg[1][2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X38Y125        FDRE (Prop_EFF2_SLICEM_C_Q)
+                                                      0.118     0.161 r  lane[2].dma/head/dot/shifted_bin_reg[1][2]/Q
+                         net (fo=146, routed)         0.340     0.501    lane[2].dma/head/dot/odd_index[1]_23[1]
+    SLICE_X39Y130        LUT6 (Prop_G6LUT_SLICEL_I2_O)
+                                                      0.151     0.652 f  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_28__0/O
+                         net (fo=1, routed)           0.106     0.758    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_28__0_n_0
+    SLICE_X39Y130        LUT6 (Prop_H6LUT_SLICEL_I1_O)
+                                                      0.188     0.946 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_20__0/O
+                         net (fo=56, routed)          0.491     1.436    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_20__0_n_0
+    SLICE_X32Y129        LUT2 (Prop_D6LUT_SLICEM_I1_O)
+                                                      0.080     1.516 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_21__0/O
+                         net (fo=26, routed)          0.246     1.763    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_21__0_n_0
+    SLICE_X32Y125        LUT6 (Prop_H6LUT_SLICEM_I0_O)
+                                                      0.084     1.847 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_18__0/O
+                         net (fo=1, routed)           0.430     2.277    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_18__0_n_0
+    SLICE_X34Y126        CARRY8 (Prop_CARRY8_SLICEM_S[0]_CO[7])
+                                                      0.281     2.558 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.588    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_0_0_i_1__0_n_0
+    SLICE_X34Y127        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.653 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_8_8_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.683    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_8_8_i_1__0_n_0
+    SLICE_X34Y128        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.748 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_16_16_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.778    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_16_16_i_1__0_n_0
+    SLICE_X34Y129        CARRY8 (Prop_CARRY8_SLICEM_CI_CO[7])
+                                                      0.065     2.843 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_24_24_i_1__0/CO[7]
+                         net (fo=1, routed)           0.030     2.873    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_24_24_i_1__0_n_0
+    SLICE_X34Y130        CARRY8 (Prop_CARRY8_SLICEM_CI_O[1])
+                                                      0.106     2.979 r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_32_32_i_1__0/O[1]
+                         net (fo=2, routed)           0.406     3.384    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_33_33/D
+    SLICE_X35Y129        RAMD32                                       r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_33_33/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_33_33/WCLK
+    SLICE_X35Y129        RAMD32                                       r  lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_33_33/DP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X35Y129        RAMD32 (Setup_A5LUT_SLICEM_CLK_I)
+                                                     -0.137     3.220    lane[2].dma/head/dot/operands[1].odd_mem_reg_0_15_33_33/DP
+  -------------------------------------------------------------------
+                         required time                          3.220    
+                         arrival time                          -3.384    
+  -------------------------------------------------------------------
+                         slack                                 -0.165    
+
+Slack (VIOLATED) :        -0.165ns  (required time - arrival time)
+  Source:                 lane[0].dma/head/dot/shifted_bin_reg[5][1]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.340ns  (logic 1.374ns (41.134%)  route 1.966ns (58.866%))
+  Logic Levels:           10  (CARRY8=6 LUT2=1 LUT6=3)
+  Clock Path Skew:        0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.043ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.043     0.043    lane[0].dma/head/dot/clk
+    SLICE_X35Y42         FDRE                                         r  lane[0].dma/head/dot/shifted_bin_reg[5][1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y42         FDRE (Prop_HFF_SLICEM_C_Q)
+                                                      0.114     0.157 r  lane[0].dma/head/dot/shifted_bin_reg[5][1]/Q
+                         net (fo=143, routed)         0.385     0.542    lane[0].dma/head/dot/odd_index[5]_31[0]
+    SLICE_X29Y45         LUT6 (Prop_G6LUT_SLICEM_I4_O)
+                                                      0.186     0.728 f  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_29/O
+                         net (fo=1, routed)           0.115     0.843    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_29_n_0
+    SLICE_X29Y43         LUT6 (Prop_H6LUT_SLICEM_I5_O)
+                                                      0.189     1.032 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_20/O
+                         net (fo=56, routed)          0.226     1.258    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_20_n_0
+    SLICE_X32Y42         LUT2 (Prop_D6LUT_SLICEM_I1_O)
+                                                      0.185     1.443 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_21/O
+                         net (fo=26, routed)          0.352     1.795    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_21_n_0
+    SLICE_X30Y39         LUT6 (Prop_F6LUT_SLICEL_I0_O)
+                                                      0.056     1.851 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_18/O
+                         net (fo=1, routed)           0.361     2.212    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_18_n_0
+    SLICE_X30Y40         CARRY8 (Prop_CARRY8_SLICEL_S[0]_CO[7])
+                                                      0.278     2.490 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_1/CO[7]
+                         net (fo=1, routed)           0.030     2.520    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_0_0_i_1_n_0
+    SLICE_X30Y41         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.585 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_8_8_i_1/CO[7]
+                         net (fo=1, routed)           0.030     2.615    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_8_8_i_1_n_0
+    SLICE_X30Y42         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.680 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_16_16_i_1/CO[7]
+                         net (fo=1, routed)           0.030     2.710    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_16_16_i_1_n_0
+    SLICE_X30Y43         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.775 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_24_24_i_1/CO[7]
+                         net (fo=1, routed)           0.030     2.805    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_24_24_i_1_n_0
+    SLICE_X30Y44         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.870 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_32_32_i_1/CO[7]
+                         net (fo=1, routed)           0.030     2.900    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_32_32_i_1_n_0
+    SLICE_X30Y45         CARRY8 (Prop_CARRY8_SLICEL_CI_O[1])
+                                                      0.106     3.006 r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_40_40_i_1/O[1]
+                         net (fo=2, routed)           0.377     3.383    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_41_41/D
+    SLICE_X31Y39         RAMD32                                       r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_41_41/WCLK
+    SLICE_X31Y39         RAMD32                                       r  lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_41_41/DP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X31Y39         RAMD32 (Setup_E5LUT_SLICEM_CLK_I)
+                                                     -0.138     3.219    lane[0].dma/head/dot/operands[5].odd_mem_reg_0_15_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          3.219    
+                         arrival time                          -3.383    
+  -------------------------------------------------------------------
+                         slack                                 -0.165    
+
+Slack (VIOLATED) :        -0.164ns  (required time - arrival time)
+  Source:                 lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+                            (rising edge-triggered cell FDRE clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Destination:            lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_26_26/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by head_clk  {rise@0.000ns fall@1.666ns period=3.333ns})
+  Path Group:             head_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            3.333ns  (head_clk rise@3.333ns - head_clk rise@0.000ns)
+  Data Path Delay:        3.341ns  (logic 1.247ns (37.320%)  route 2.094ns (62.680%))
+  Logic Levels:           8  (CARRY8=4 LUT6=4)
+  Clock Path Skew:        0.017ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 3.392 - 3.333 ) 
+    Source Clock Delay      (SCD):    0.042ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock head_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=23957, unset)        0.042     0.042    lane[1].dma/head/dot/clk
+    SLICE_X48Y52         FDRE                                         r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y52         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.114     0.156 r  lane[1].dma/head/dot/shifted_bin_reg[0][1]/Q
+                         net (fo=144, routed)         0.530     0.686    lane[1].dma/head/dot/odd_index[0]_21[0]
+    SLICE_X51Y52         LUT6 (Prop_A6LUT_SLICEL_I4_O)
+                                                      0.152     0.838 f  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1/O
+                         net (fo=1, routed)           0.211     1.049    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_36__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_A6LUT_SLICEL_I5_O)
+                                                      0.188     1.237 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1/O
+                         net (fo=1, routed)           0.107     1.344    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_29__1_n_0
+    SLICE_X52Y51         LUT6 (Prop_G6LUT_SLICEL_I5_O)
+                                                      0.151     1.495 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1/O
+                         net (fo=51, routed)          0.382     1.877    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_21__1_n_0
+    SLICE_X49Y45         LUT6 (Prop_F6LUT_SLICEL_I4_O)
+                                                      0.187     2.064 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1/O
+                         net (fo=1, routed)           0.015     2.079    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_13__1_n_0
+    SLICE_X49Y45         CARRY8 (Prop_CARRY8_SLICEL_S[5]_CO[7])
+                                                      0.232     2.311 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.341    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_0_0_i_1__1_n_0
+    SLICE_X49Y46         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.406 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.436    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_8_8_i_1__1_n_0
+    SLICE_X49Y47         CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     2.501 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1/CO[7]
+                         net (fo=1, routed)           0.030     2.531    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_16_16_i_1__1_n_0
+    SLICE_X49Y48         CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     2.624 r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_24_24_i_1__1/O[2]
+                         net (fo=2, routed)           0.760     3.383    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_26_26/D
+    SLICE_X45Y45         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_26_26/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock head_clk rise edge)
+                                                      3.333     3.333 r  
+                                                      0.000     3.333 r  clk (IN)
+                         net (fo=23957, unset)        0.059     3.392    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_26_26/WCLK
+    SLICE_X45Y45         RAMD32                                       r  lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_26_26/SP/CLK
+                         clock pessimism              0.000     3.392    
+                         clock uncertainty           -0.035     3.357    
+    SLICE_X45Y45         RAMD32 (Setup_F6LUT_SLICEM_CLK_I)
+                                                     -0.137     3.220    lane[1].dma/head/dot/operands[0].odd_mem_reg_0_15_26_26/SP
+  -------------------------------------------------------------------
+                         required time                          3.220    
+                         arrival time                          -3.383    
+  -------------------------------------------------------------------
+                         slack                                 -0.164    
+
+
+
+

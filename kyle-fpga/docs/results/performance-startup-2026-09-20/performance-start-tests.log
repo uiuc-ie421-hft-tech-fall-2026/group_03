@@ -1,0 +1,78 @@
+test_causal_group_mapping (test_attention.AttentionTests.test_causal_group_mapping) ... ok
+test_decode_probabilities_long_and_partial_rows (test_attention.AttentionTests.test_decode_probabilities_long_and_partial_rows) ... ok
+test_lane_reduction_schedule (test_attention.AttentionTests.test_lane_reduction_schedule) ... ok
+test_pinned_upstream_prefill_and_decode (test_attention.AttentionTests.test_pinned_upstream_prefill_and_decode) ... ok
+test_comparison_rejects_different_or_unbound_workloads (test_attention_profile.AttentionProfileTest.test_comparison_rejects_different_or_unbound_workloads) ... ok
+test_comparison_rejects_duplicates_and_changed_error_outcomes (test_attention_profile.AttentionProfileTest.test_comparison_rejects_duplicates_and_changed_error_outcomes) ... ok
+test_comparison_uses_seconds_when_clock_changes (test_attention_profile.AttentionProfileTest.test_comparison_uses_seconds_when_clock_changes) ... ok
+test_expected_error_cases_excluded (test_attention_profile.AttentionProfileTest.test_expected_error_cases_excluded) ... ok
+test_incomplete_or_inconsistent_results_rejected (test_attention_profile.AttentionProfileTest.test_incomplete_or_inconsistent_results_rejected) ... ok
+test_units (test_attention_profile.AttentionProfileTest.test_units) ... ok
+test_corrupt_or_nonlocal_fixture_never_launches_hardware (test_attention_transport.AttentionTransportTests.test_corrupt_or_nonlocal_fixture_never_launches_hardware) ... ok
+test_verified_completion_records_manifest_and_boot (test_attention_transport.AttentionTransportTests.test_verified_completion_records_manifest_and_boot) ... ok
+test_capability_must_match_traffic (test_board_head.HeadResultTests.test_capability_must_match_traffic) ... ok
+test_decoder_prefix_and_cycles (test_board_head.HeadResultTests.test_decoder_prefix_and_cycles) ... ok
+test_fault_selection_and_capture_are_still_checked (test_board_head.HeadResultTests.test_fault_selection_and_capture_are_still_checked) ... ok
+test_single_and_parallel_traffic (test_board_head.HeadResultTests.test_single_and_parallel_traffic) ... ok
+test_reserved_ddr_guard (test_board_memory.MemoryGuardTest.test_reserved_ddr_guard) ... ok
+test_frontend_with_actual_c_transport (test_chat.ChatTest.test_frontend_with_actual_c_transport) ... ok
+test_modified_asset_rejected (test_chat.ChatTest.test_modified_asset_rejected) ... ok
+test_pinned_template_and_ids (test_chat.ChatTest.test_pinned_template_and_ids) ... ok
+test_decode_excludes_prefill_and_first_token (test_chat_statistics.InteractionStatisticsTests.test_decode_excludes_prefill_and_first_token) ... ok
+test_single_token_has_no_decode_measurement (test_chat_statistics.InteractionStatisticsTests.test_single_token_has_no_decode_measurement) ... ok
+test_comparison_exit_status_and_evidence (test_context_layer_probe.ContextLayerProbeTest.test_comparison_exit_status_and_evidence) ... ok
+test_preserves_prompt_and_retained_token_boundary (test_context_reference_audit.ContextReferenceAuditTest.test_preserves_prompt_and_retained_token_boundary) ... ok
+test_rejects_tampered_repeats_and_cursors (test_context_reference_audit.ContextReferenceAuditTest.test_rejects_tampered_repeats_and_cursors) ... ok
+test_artifact_replacement_and_new_rtl (test_control_build.ControlBuildTests.test_artifact_replacement_and_new_rtl) ... ok
+test_changed_sources_during_and_after_build (test_control_build.ControlBuildTests.test_changed_sources_during_and_after_build) ... ok
+test_missing_receipt_and_interrupted_rebuild (test_control_build.ControlBuildTests.test_missing_receipt_and_interrupted_rebuild) ... ok
+test_eos_and_invalid_prefill (test_generation_profile.GenerationProfileTest.test_eos_and_invalid_prefill) ... ok
+test_prompt_lengths_and_boundaries (test_generation_profile.GenerationProfileTest.test_prompt_lengths_and_boundaries) ... ok
+test_wall_time_avoids_counter_wrap (test_generation_profile.GenerationProfileTest.test_wall_time_avoids_counter_wrap) ... ok
+test_cancellation_and_zero (test_lm_head_exact.ExactRowsTest.test_cancellation_and_zero) ... ok
+test_reject_unsafe_range (test_lm_head_exact.ExactRowsTest.test_reject_unsafe_range) ... ok
+test_signed_rows_and_limb_boundaries (test_lm_head_exact.ExactRowsTest.test_signed_rows_and_limb_boundaries) ... ok
+test_actual_checkpoint_inventory (test_model.ModelContractTest.test_actual_checkpoint_inventory) ... ok
+test_all_ternary_byte_encodings_and_row_order (test_model.ModelContractTest.test_all_ternary_byte_encodings_and_row_order) ... ok
+test_bad_ternary_code (test_model.ModelContractTest.test_bad_ternary_code) ... ok
+test_layer_addresses_match_every_manifest_tensor (test_model.ModelContractTest.test_layer_addresses_match_every_manifest_tensor) ... ok
+test_layer_layout_rejects_offset_shape_or_format_drift (test_model.ModelContractTest.test_layer_layout_rejects_offset_shape_or_format_drift) ... ok
+test_memory_capacity_and_kv (test_model.ModelContractTest.test_memory_capacity_and_kv) ... ok
+test_changed_identity_forces_load (test_model_cache.ModelCacheTests.test_changed_identity_forces_load) ... Model ready: full validation, 0.000 s
+ok
+test_failed_reload_invalidates_cache (test_model_cache.ModelCacheTests.test_failed_reload_invalidates_cache) ... ok
+test_full_mode_bypasses_probe (test_model_cache.ModelCacheTests.test_full_mode_bypasses_probe) ... Model ready: full validation, 0.000 s
+ok
+test_marker_binds_boot_packing_and_nonce (test_model_cache.ModelCacheTests.test_marker_binds_boot_packing_and_nonce) ... ok
+test_marker_or_header_failure_forces_load (test_model_cache.ModelCacheTests.test_marker_or_header_failure_forces_load) ... Model ready: full validation, 0.000 s
+ok
+test_reuse_does_not_claim_body_validation (test_model_cache.ModelCacheTests.test_reuse_does_not_claim_body_validation) ... Model ready: resident reuse, 0.000 s
+ok
+test_image_header_payload_and_tensor_integrity (test_model_image.ModelImageTests.test_image_header_payload_and_tensor_integrity) ... ok
+test_manifest_contract_rejections (test_model_image.ModelImageTests.test_manifest_contract_rejections) ... ok
+test_bf16_boundaries (test_numerical.NumericalTests.test_bf16_boundaries) ... ok
+test_pinned_activation_oracle (test_numerical.NumericalTests.test_pinned_activation_oracle) ... ok
+test_pinned_normalization_and_activation_oracle (test_numerical.NumericalTests.test_pinned_normalization_and_activation_oracle) ... ok
+test_quantization_ties_and_floor (test_numerical.NumericalTests.test_quantization_ties_and_floor) ... ok
+test_relu2_boundaries (test_numerical.NumericalTests.test_relu2_boundaries) ... ok
+test_rms_norm_rejects_mismatched_weight (test_numerical.NumericalTests.test_rms_norm_rejects_mismatched_weight) ... ok
+test_rsqrt_is_square_root_then_reciprocal (test_numerical.NumericalTests.test_rsqrt_is_square_root_then_reciprocal) ... ok
+test_shared_exponent_across_bf16_scales (test_numerical.NumericalTests.test_shared_exponent_across_bf16_scales) ... ok
+test_captured_cpu_logits (test_qk_contract.QKContractTest.test_captured_cpu_logits) ... ok
+test_accepts_valid_archive (test_release_bundle.ReleaseArchiveTests.test_accepts_valid_archive) ... ok
+test_rejects_changed_payload (test_release_bundle.ReleaseArchiveTests.test_rejects_changed_payload) ... ok
+test_rejects_unsafe_and_duplicate_members (test_release_bundle.ReleaseArchiveTests.test_rejects_unsafe_and_duplicate_members) ... ok
+test_fused_rounding (test_sleef_exp_contract.SleefExpContractTest.test_fused_rounding) ... ok
+test_input_contract (test_sleef_exp_contract.SleefExpContractTest.test_input_contract) ... ok
+test_captured_cpu_rows (test_softmax_contract.SoftmaxContractTest.test_captured_cpu_rows) ... ok
+test_cpu_lane_and_context_boundaries (test_softmax_contract.SoftmaxContractTest.test_cpu_lane_and_context_boundaries) ... ok
+test_full_context_stops_and_requires_clear (test_token_transport.TokenTransportTest.test_full_context_stops_and_requires_clear) ... ok
+test_protocol_and_rejected_inputs (test_token_transport.TokenTransportTest.test_protocol_and_rejected_inputs) ... ok
+test_captured_cpu_failure (test_weighted_v_contract.WeightedVContractTest.test_captured_cpu_failure) ... ok
+test_cpu_pair_and_block_boundaries (test_weighted_v_contract.WeightedVContractTest.test_cpu_pair_and_block_boundaries) ... ok
+test_nonfinite_is_reported (test_weighted_v_contract.WeightedVContractTest.test_nonfinite_is_reported) ... ok
+
+----------------------------------------------------------------------
+Ran 69 tests in 10.687s
+
+OK

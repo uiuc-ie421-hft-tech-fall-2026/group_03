@@ -1,0 +1,29 @@
+{
+  "script_commit": "e640eb3",
+  "checks": {
+    "scale": {
+      "metadata": {
+        "cases": 6043,
+        "reference_outputs": 0,
+        "multiply_only": false,
+        "quick": true
+      },
+      "pass_lines": [
+        "PASS: 6043 BF16 arithmetic cases, multiply=0, backpressure and reset"
+      ],
+      "log_sha256": "945cbcd862c09edf18b62552e5377e066fedb62d684f06726a21d11f2f445b49"
+    },
+    "multiply": {
+      "metadata": {
+        "cases": 4625,
+        "reference_outputs": 0,
+        "multiply_only": true,
+        "quick": true
+      },
+      "pass_lines": [
+        "PASS: 4625 BF16 arithmetic cases, multiply=1, backpressure and reset"
+      ],
+      "log_sha256": "fce1a3ad2155e1bbe80057e08fcde35ec733f4e77fe7b2a480a6b1b71647b9a6"
+    }
+  }
+}

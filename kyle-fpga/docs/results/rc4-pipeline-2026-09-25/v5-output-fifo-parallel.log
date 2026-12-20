@@ -1,0 +1,85 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Fri Sep 25 14:43:38 2026
+# Process ID         : 557516
+# Current directory  : /tmp/rc4_fifo_parallel4
+# Command line       : xsim -mode tcl -source {xsim.dir/fifo_parallel4/xsim_script.tcl}
+# Log file           : /tmp/rc4_fifo_parallel4/xsim.log
+# Journal file       : /tmp/rc4_fifo_parallel4/xsim.jou
+# Running On         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen AI 9 365 w/ Radeon 880M
+# CPU Frequency      : 623.377 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 16349 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 33529 MB
+# Available Virtual  : 20066 MB
+#-----------------------------------------------------------
+source xsim.dir/fifo_parallel4/xsim_script.tcl
+# xsim {fifo_parallel4} -testplusarg CASES=7 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PROFILE command=0 rows=1 cols=64 cycles=49 reads=5 writes=1 errors=0
+PROFILE command=1 rows=9 cols=64 cycles=55 reads=21 writes=3 errors=0
+PROFILE command=2 rows=9 cols=64 cycles=57 reads=33 writes=3 errors=0
+PROFILE command=3 rows=5 cols=64 cycles=85 reads=13 writes=1 errors=80
+PROFILE command=4 rows=5 cols=64 cycles=80 reads=14 writes=1 errors=80
+PROFILE command=5 rows=5 cols=64 cycles=73 reads=13 writes=1 errors=c0
+PROFILE command=6 rows=5 cols=64 cycles=76 reads=14 writes=1 errors=c0
+PROFILE command=7 rows=5 cols=64 cycles=154 reads=13 writes=1 errors=0
+PROFILE command=8 rows=5 cols=64 cycles=167 reads=14 writes=1 errors=0
+PROFILE command=9 rows=25 cols=64 cycles=143 reads=33 writes=4 errors=0
+PROFILE command=10 rows=25 cols=64 cycles=170 reads=37 writes=4 errors=0
+PROFILE command=12 rows=25 cols=64 cycles=160 reads=37 writes=4 errors=0
+PROFILE command=14 rows=25 cols=64 cycles=153 reads=37 writes=4 errors=0
+PROFILE command=16 rows=25 cols=64 cycles=169 reads=37 writes=4 errors=0
+PROFILE command=18 rows=25 cols=64 cycles=162 reads=37 writes=4 errors=0
+PROFILE command=20 rows=25 cols=64 cycles=148 reads=37 writes=4 errors=0
+PROFILE command=22 rows=25 cols=64 cycles=153 reads=37 writes=4 errors=0
+PROFILE command=23 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=24 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=25 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=26 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=27 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=28 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=29 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=30 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=31 rows=25 cols=64 cycles=153 reads=37 writes=4 errors=0
+PROFILE command=32 rows=25 cols=64 cycles=176 reads=37 writes=4 errors=0
+PROFILE command=33 rows=25 cols=64 cycles=156 reads=37 writes=4 errors=0
+PROFILE command=34 rows=25 cols=64 cycles=149 reads=33 writes=4 errors=0
+PROFILE command=35 rows=25 cols=64 cycles=141 reads=33 writes=4 errors=2
+PROFILE command=36 rows=25 cols=64 cycles=153 reads=33 writes=4 errors=4
+PROFILE command=37 rows=25 cols=64 cycles=153 reads=33 writes=4 errors=2
+PROFILE command=38 rows=25 cols=64 cycles=143 reads=33 writes=4 errors=4
+PROFILE command=39 rows=25 cols=64 cycles=151 reads=33 writes=4 errors=2
+PROFILE command=40 rows=25 cols=64 cycles=149 reads=33 writes=4 errors=4
+PROFILE command=41 rows=25 cols=64 cycles=157 reads=33 writes=4 errors=2
+PROFILE command=42 rows=25 cols=64 cycles=158 reads=33 writes=4 errors=4
+PROFILE command=43 rows=25 cols=64 cycles=149 reads=33 writes=4 errors=2
+PROFILE command=44 rows=25 cols=64 cycles=141 reads=33 writes=4 errors=4
+PROFILE command=45 rows=25 cols=64 cycles=156 reads=33 writes=4 errors=6
+PROFILE command=46 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=47 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=48 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=49 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=50 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=51 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=52 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=53 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=54 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=55 rows=25 cols=64 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=56 rows=25 cols=64 cycles=149 reads=33 writes=4 errors=0
+PROFILE command=57 rows=25 cols=64 cycles=164 reads=33 writes=4 errors=0
+Concurrent read cycles: 5
+PASS: 58 multiport DMA commands, CPU-reference row sums, padding, canaries, bounds, errors and reset
+$finish called at time : 60521 ns : File "/tmp/rc4_fifo_parallel4/matvec_parallel_dma_tb.sv" Line 390
+exit
+INFO: xsimkernel Simulation Memory Usage: 282852 KB (Peak: 344028 KB), Simulation CPU Usage: 960 ms
+INFO: [Common 17-206] Exiting xsim at Fri Sep 25 14:43:41 2026...

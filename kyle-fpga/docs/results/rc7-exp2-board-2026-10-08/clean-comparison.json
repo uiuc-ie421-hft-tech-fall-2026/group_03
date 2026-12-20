@@ -1,0 +1,428 @@
+{
+  "comparison_scope": "matched synthetic-token PL generation profiles at 245 MHz; clean RC7 exp2 vs RC6 firmware recheck",
+  "profile_parameters": {
+    "contexts": [
+      8,
+      32
+    ],
+    "repeats_per_context": 2,
+    "decode_tokens_per_case": 8,
+    "sample_interval_seconds": 0.1,
+    "clock_hz": 245000000,
+    "same_boot_id": true,
+    "boot_id": "8585327c-e55d-47ba-b5ca-ae77b0dc720b",
+    "same_prompt_ids_and_decode_outputs": true,
+    "repeat_matches_all_cases": true,
+    "output_ids": [
+      0,
+      2650,
+      649,
+      358,
+      7945,
+      499,
+      3432,
+      30
+    ],
+    "one_token_prefill_output_id": [
+      9906
+    ]
+  },
+  "mean_decode_tokens_per_second": {
+    "8": {
+      "exp2_mean_tokens_per_second": 9.478510915737129,
+      "rc6_mean_tokens_per_second": 9.286931603749636,
+      "gain_percent": 2.062891385031218,
+      "exp2_repeats_tokens_per_second": [
+        9.419061176081781,
+        9.537960655392478
+      ],
+      "rc6_repeats_tokens_per_second": [
+        9.301629678889338,
+        9.272233528609933
+      ]
+    },
+    "32": {
+      "exp2_mean_tokens_per_second": 8.47245249012476,
+      "rc6_mean_tokens_per_second": 8.022594409653012,
+      "gain_percent": 5.607389050236256,
+      "exp2_repeats_tokens_per_second": [
+        8.497598127865265,
+        8.447306852384257
+      ],
+      "rc6_repeats_tokens_per_second": [
+        8.032565829198884,
+        8.01262299010714
+      ]
+    }
+  },
+  "useful_weight_bandwidth": {
+    "scope": "Each sample is one completed decode command. The HP counters measure accepted 16-byte beats and stall-cycle fractions over the full hardware generation window, which includes all stages; the counters do not measure physical DDR-controller bus occupation or DDR service bandwidth. Useful weight bytes count one projection-weight pass plus one LM-head pass per generated output; KV and other auxiliary traffic are excluded from useful weight throughput. Read/write traffic rates are reported separately from useful weight rates. Host decode time includes the whole decode command and its host-side overhead.",
+    "reference_goal_GB_per_second": 14.25,
+    "weight_bytes_per_generated_output": {
+      "projection": 417546240,
+      "lm_head": 656670720,
+      "total": 1074216960
+    },
+    "rc7_exp2_vs_rc6": {
+      "8": {
+        "exp2_useful_weight_GB_per_hardware_second": 10.183040761948583,
+        "rc6_useful_weight_GB_per_hardware_second": 9.977049338536867,
+        "useful_weight_bytes_per_output": 1074216960,
+        "decode_tokens": 8
+      },
+      "32": {
+        "exp2_useful_weight_GB_per_hardware_second": 9.1020088110307,
+        "rc6_useful_weight_GB_per_hardware_second": 8.61884645949348,
+        "useful_weight_bytes_per_output": 1074216960,
+        "decode_tokens": 8
+      }
+    },
+    "note": "This numerator counts one projection and one LM-head weight pass; HP counters are accepted 16-byte beats over full hardware decode windows, not DDR controller occupancy/service bandwidth."
+  },
+  "stage_sampling": {
+    "scope": "Approximate layer/head occupancy from sampled active-stage MMIO; not exact stage timers",
+    "sample_interval_seconds": 0.001,
+    "phases_per_profile": 9,
+    "read_errors_rc7": 0,
+    "read_errors_rc6": 0,
+    "read_offsets": {
+      "head_busy": "0x704 bit 0",
+      "layer_busy": "0x504 bit 0",
+      "active_stage": "0x52c low 5 bits"
+    },
+    "mean_decode_estimates_by_category_seconds": {
+      "8": {
+        "stage_sampled_decode_mean_seconds_by_category": {
+          "exp2": {
+            "head": 0.4045323602404096,
+            "attention": 0.06697307580179768,
+            "projection": 0.3010897022031713,
+            "other": 0.0595273562357761,
+            "idle": 0.000577196005906444,
+            "unknown": 0.013236709266493563
+          },
+          "rc6": {
+            "head": 0.4056401387474034,
+            "attention": 0.08365076946938643,
+            "projection": 0.29790324778150534,
+            "other": 0.06580673204734921,
+            "idle": 0.0,
+            "unknown": 0.01150886771210935
+          }
+        }
+      },
+      "32": {
+        "stage_sampled_decode_mean_seconds_by_category": {
+          "exp2": {
+            "head": 0.4036766547797015,
+            "attention": 0.16984161444270285,
+            "projection": 0.29435176871629665,
+            "other": 0.06941017854842357,
+            "idle": 0.0,
+            "unknown": 0.010372041258960962
+          },
+          "rc6": {
+            "head": 0.3998503939778311,
+            "attention": 0.22511146058241138,
+            "projection": 0.30087942921818467,
+            "other": 0.06407350723748095,
+            "idle": 0.0,
+            "unknown": 0.010351610988436732
+          }
+        }
+      }
+    },
+    "power_sensor_sample_interval_seconds": 0.1
+  },
+  "head_hp_sampler": {
+    "source_sha256": "f4b4d19ba073d25fad220ab5a41392c572a4ae6e553dc069219139152afedfcb",
+    "ports": 4,
+    "clock_hz": 245000000,
+    "expected_repeats": 3,
+    "observed_repeats": 3,
+    "all_passed": true,
+    "repeat_data": [
+      {
+        "repeat": 0,
+        "output_token": 578,
+        "completed_rows": 128256,
+        "head_errors": 0,
+        "head_cycles": 12383504,
+        "head_read_beats": 41043200,
+        "interior_sample_count": 46,
+        "interior_sampled_cycles": 12078544,
+        "interior_fraction_of_head_cycles": 0.9753736906775335,
+        "interior_fraction_of_head_read_beats": 0.9773671643536567,
+        "interior_read_GB_per_second": 13.01878454224284,
+        "flags_first": 0,
+        "flags_last": 0,
+        "ports": [
+          {
+            "port": 0,
+            "read_beats": 10038940,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 223935,
+            "ar_stall": 0
+          },
+          {
+            "port": 1,
+            "read_beats": 10027126,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 2041673,
+            "ar_stall": 0
+          },
+          {
+            "port": 2,
+            "read_beats": 10029397,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 2039742,
+            "ar_stall": 0
+          },
+          {
+            "port": 3,
+            "read_beats": 10018813,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 224882,
+            "ar_stall": 0
+          }
+        ]
+      },
+      {
+        "repeat": 1,
+        "output_token": 578,
+        "completed_rows": 128256,
+        "head_errors": 0,
+        "head_cycles": 12269548,
+        "head_read_beats": 41043200,
+        "interior_sample_count": 46,
+        "interior_sampled_cycles": 12077282,
+        "interior_fraction_of_head_cycles": 0.9843298220928758,
+        "interior_fraction_of_head_read_beats": 0.9898544704116639,
+        "interior_read_GB_per_second": 13.186496465015889,
+        "flags_first": 0,
+        "flags_last": 0,
+        "ports": [
+          {
+            "port": 0,
+            "read_beats": 10239895,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 259270,
+            "ar_stall": 0
+          },
+          {
+            "port": 1,
+            "read_beats": 10080685,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 1994587,
+            "ar_stall": 0
+          },
+          {
+            "port": 2,
+            "read_beats": 10083282,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 1992415,
+            "ar_stall": 0
+          },
+          {
+            "port": 3,
+            "read_beats": 10222933,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 261424,
+            "ar_stall": 0
+          }
+        ]
+      },
+      {
+        "repeat": 2,
+        "output_token": 578,
+        "completed_rows": 128256,
+        "head_errors": 0,
+        "head_cycles": 12422829,
+        "head_read_beats": 41043200,
+        "interior_sample_count": 46,
+        "interior_sampled_cycles": 12099398,
+        "interior_fraction_of_head_cycles": 0.9739647869257477,
+        "interior_fraction_of_head_read_beats": 0.9779291332059878,
+        "interior_read_GB_per_second": 13.003818596594641,
+        "flags_first": 0,
+        "flags_last": 0,
+        "ports": [
+          {
+            "port": 0,
+            "read_beats": 10041044,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 332580,
+            "ar_stall": 0
+          },
+          {
+            "port": 1,
+            "read_beats": 10036582,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 2046167,
+            "ar_stall": 0
+          },
+          {
+            "port": 2,
+            "read_beats": 10040083,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 2044093,
+            "ar_stall": 0
+          },
+          {
+            "port": 3,
+            "read_beats": 10019632,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 328955,
+            "ar_stall": 0
+          }
+        ]
+      }
+    ],
+    "limitations": "Snapshots are sequential read-only MMIO at 1 ms cadence, not an atomic counter latch. They add PS read traffic and bound neither the omitted edge counts nor DDR-controller service time.",
+    "all_ports_zero_read_backpressure_and_ar_stall": true,
+    "expected_counts_verified": {
+      "three_one-token_repeats": true,
+      "prompt_token_13_each": true,
+      "same_output_token_578": true,
+      "128256_completed_rows_each": true,
+      "41043200_head_read_beats_each": true,
+      "46_interior_samples_each": true,
+      "head_errors_zero": true,
+      "flags_clear_at_both_ends": true
+    }
+  },
+  "host_conditions": {
+    "clean_before_file": "rc7-exp2-clean-before.txt",
+    "clean_after_file": "rc7-exp2-clean-after.txt",
+    "vmstat_observed_idle_percent_before": [
+      97,
+      99,
+      100
+    ],
+    "vmstat_observed_idle_percent_after": [
+      97,
+      99,
+      100
+    ],
+    "unattended_upgrades": "A graceful SIGTERM was sent only after confirming the installed handler requests stop; process exited between transactions. No dpkg process was killed, no persistent update configuration was changed, and dpkg --audit was empty. The captured before/after system snapshots show idle CPU.",
+    "contended_profile_retained_separately": "rc7-exp2-profile-contended.json and rc7-exp2-bandwidth-contended.json remain labeled invalid for performance comparison."
+  },
+  "model_integrity_after_clean_profile": {
+    "passed": true,
+    "verified_bytes": 1076318208,
+    "tensors_verified": 542,
+    "image_sha256": "757310a0169c55a4c42ab3ba96cb7a098cb6be8e4afc6df25d92c39057a6008e",
+    "boot_id": "8585327c-e55d-47ba-b5ca-ae77b0dc720b",
+    "matches_clean_profiles_boot": true
+  },
+  "firmware_package_comparison": {
+    "rc7_exp2_manifest_sha256": "1b5bc98fb0f0505560b7d0b6f5d358539d8e5687d0a09dbded8f63f0260a0a9e",
+    "rc6_manifest_sha256": "77fffb81c6e8595782cd401338bac36044f295a0d4966838701e731f3e5ae142",
+    "board_clock_hz": [
+      245000000,
+      245000000
+    ],
+    "source_manifest_differences": [
+      "rtl/softmax_row_engine.sv"
+    ],
+    "artifact_file_hashes": {
+      "rc7_exp2": {
+        "bitnet-control.bit.bin": "c8e43ced217aa308013473cc42379bb1fd08553a4d9823869b6db25c58b4d6ac",
+        "bitnet-control.dtbo": "4de39ea5c76cf864ade2f682b942abd9d643d7197bcc9a6bbfaedaaa1bec6ad8",
+        "shell.json": "802dbc8b3f118313a5a74df46f56dc550a61b687dfd484fc6a8fd5ac7895c344"
+      },
+      "rc6": {
+        "bitnet-control.bit.bin": "c25e6f5a9ae19e10f56a90144745586176c91c487f645a3c56387f63c0e79ef1",
+        "bitnet-control.dtbo": "4de39ea5c76cf864ade2f682b942abd9d643d7197bcc9a6bbfaedaaa1bec6ad8",
+        "shell.json": "802dbc8b3f118313a5a74df46f56dc550a61b687dfd484fc6a8fd5ac7895c344"
+      }
+    },
+    "non_bitstream_files_identical": true,
+    "manifest_timing": {
+      "rc7_exp2": {
+        "wns": -0.161,
+        "whs": 0.001,
+        "wpws": 0.541,
+        "unconstrained_internal_endpoints": 0,
+        "allowed_negative_setup_ns": 0.2,
+        "status": "setup_exception",
+        "board_validation_required": true
+      },
+      "rc6": {
+        "wns": -0.125,
+        "whs": 0.006,
+        "wpws": 0.541,
+        "unconstrained_internal_endpoints": 0,
+        "allowed_negative_setup_ns": 0.2,
+        "status": "setup_exception",
+        "board_validation_required": true
+      }
+    },
+    "rc7_exp2_manifest_source_count": 76,
+    "rc7_exp2_source_hashes_match_manifest": true,
+    "rc7_exp2_artifact_hashes_match_manifest": true,
+    "rc7_exp2_source_hash_mismatches": [],
+    "rc7_exp2_artifact_hash_mismatches": [],
+    "rc6_manifest_source_count": 76,
+    "rc6_source_hashes_match_manifest": true,
+    "rc6_artifact_hashes_match_manifest": true,
+    "rc6_source_hash_mismatches": [],
+    "rc6_artifact_hash_mismatches": []
+  },
+  "source_hash_checks": {
+    "generation_profile.py": {
+      "path": "tools/generation_profile.py",
+      "recorded": "360f297e20cd5a92ec74a8512bb29808961f837e0071310ceb1935745385d4d2",
+      "recorded_rc6": "360f297e20cd5a92ec74a8512bb29808961f837e0071310ceb1935745385d4d2",
+      "actual_sha256": "360f297e20cd5a92ec74a8512bb29808961f837e0071310ceb1935745385d4d2",
+      "matches_records": true
+    },
+    "stage_sampling.py": {
+      "path": "tools/stage_sampling.py",
+      "recorded": "f10efb124aa3253c8bf84ec780a5e63cd561086e70d951f56bd4e6c0d87a7f4a",
+      "recorded_rc6": "f10efb124aa3253c8bf84ec780a5e63cd561086e70d951f56bd4e6c0d87a7f4a",
+      "actual_sha256": "f10efb124aa3253c8bf84ec780a5e63cd561086e70d951f56bd4e6c0d87a7f4a",
+      "matches_records": true
+    },
+    "head_bandwidth_sample.py": {
+      "path": "tools/head_bandwidth_sample.py",
+      "recorded": "f4b4d19ba073d25fad220ab5a41392c572a4ae6e553dc069219139152afedfcb",
+      "actual_sha256": "f4b4d19ba073d25fad220ab5a41392c572a4ae6e553dc069219139152afedfcb",
+      "matches_records": true
+    },
+    "generation_bandwidth_report.py": {
+      "path": "tools/generation_bandwidth_report.py",
+      "recorded_rc7": "2f5f8de72138d602b0f69014c8a25ed293b519c2ed4a664350b6ee6b5cd97969",
+      "recorded_rc6": "2f5f8de72138d602b0f69014c8a25ed293b519c2ed4a664350b6ee6b5cd97969",
+      "actual_sha256": "2f5f8de72138d602b0f69014c8a25ed293b519c2ed4a664350b6ee6b5cd97969",
+      "matches_records": true
+    },
+    "model/layout.json": {
+      "path": "model/layout.json",
+      "recorded_rc7": "e16e81b0512ad2070866de7729f2b12d449271184b16e97e39addadb2d5977fa",
+      "recorded_rc6": "e16e81b0512ad2070866de7729f2b12d449271184b16e97e39addadb2d5977fa",
+      "actual_sha256": "e16e81b0512ad2070866de7729f2b12d449271184b16e97e39addadb2d5977fa",
+      "matches_records": true
+    }
+  },
+  "transport_hash_recorded_by_all_runs": "8d8e85fc105864488b5e2667b8b952dbea87a7d754c55a4518cd3c80448db92b",
+  "claim_limit": "Modest clean profile gain, not a product acceptance or target achievement; profile timing is host command wall time with overhead retained, and stage/HP scope is approximate/interface-level.",
+  "transport_binary_provenance": {
+    "recorded_sha256_equal_across_rc7_clean_rc6_recheck_and_head_sample": true,
+    "sha256": "8d8e85fc105864488b5e2667b8b952dbea87a7d754c55a4518cd3c80448db92b",
+    "binary_recomputed_from_local_file": false,
+    "reason": "The profile records the transport executable digest, but that executable is not present in this checkout; the recorded digest matches across both profiles and the head sample."
+  }
+}

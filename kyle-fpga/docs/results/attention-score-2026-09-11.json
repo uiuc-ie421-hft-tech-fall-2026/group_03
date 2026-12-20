@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "heads": 1540,
+  "pairs": 197120,
+  "finite_result_heads": 1022,
+  "checkpoint_heads": 500,
+  "reference_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+  "torch": "2.8.0+cpu",
+  "cpu_capability": "AVX512",
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/bf16_attention_score.sv": "4e18226fe6e49f297b934e1434c427cf1198a064a82b436b1be9fa45f69f6306",
+    "tests/bf16_attention_score_tb.sv": "31edb9d4eaa634d51c900eeec695ca566a80299d54ad071b7344168a454133ec",
+    "tools/sim_attention_score.py": "7568bbd60a6ebba3ca5545e58b983c171732bf7ea29cd2fc331a611c31498a1e"
+  },
+  "date": "2026-09-11",
+  "scope": "Standalone attention QK dot and score simulation and synthesis; no DDR or board claim",
+  "synthesis": {
+    "part": "xck26-sfvc784-2LV-c",
+    "clock_hz": 100000000,
+    "estimated_wns_ns": 1.872,
+    "luts": 2052,
+    "flip_flops": 249,
+    "dsps": 4,
+    "timing_report_sha256": "c50c09d13cdeb3e894bb45e146ab6312cdf4849993713ec42daf4ce1c85d5b1f",
+    "log_sha256": "984baef9c0ff258972d6d26c4e7a6a792b7d49dfcec3e06eed9ffe2180a60477"
+  },
+  "simulation_log_sha256": "d0df5a90c9f695cfe6d318b420306e370cf73f7c6c79b5c8c2e4e9954db217ab"
+}

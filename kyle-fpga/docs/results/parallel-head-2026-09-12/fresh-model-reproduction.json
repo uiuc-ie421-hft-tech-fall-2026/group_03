@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "source_commit": "58a056db53887a9d3bad8976c2dccf826f3e073a",
+  "checkpoint_sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b",
+  "artifacts": {
+    "model.bin": "3fd994987d8f655792a2092b3dcddd760e6050b075690ec20c74bbb422bb1a67",
+    "manifest.json": "4293f7744c1e120626c9b61ab9e57deaa20e7d8e3c0a38492b51beedc05baa2c",
+    "bitnet_model_pkg.sv": "1b494d8d8572d37e4b6645af4c5ebe57b03e280f573b9e98b7c3adcad9dac5a9",
+    "bitnet_layer_pkg.sv": "1573291cee8d26dd20bffe9ce08c57916776c0fb362f8c8652fc748d6e751562"
+  },
+  "model_bytes": 1179783168,
+  "tensors_compared": 542,
+  "verification_log_sha256": "b8a160c7b96044efa3b6ee8fae275b5ed1904e3d913155788225bc95ec95c795",
+  "commands": [
+    ".venv/bin/python -m tools.pack_model --source /home/kyle/fpga_transformer/.cache/model/model.safetensors",
+    ".venv/bin/python -m tools.verify_model --source /home/kyle/fpga_transformer/.cache/model/model.safetensors"
+  ],
+  "scope": "Fresh output directory, exported committed source and fresh Python environment. Cached checkpoint reused after SHA-256 verification; no generated model assets reused. Image/manifest equal deployed baseline; layer constants equal committed RTL. Not an independent new model download or completed FPGA build/deploy audit."
+}

@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Fri Sep 25 14:55:23 2026
+# Process ID         : 563290
+# Current directory  : /tmp/rc4_round_v5/fma
+# Command line       : xsim -mode tcl -source {xsim.dir/fma_v5/xsim_script.tcl}
+# Log file           : /tmp/rc4_round_v5/fma/xsim.log
+# Journal file       : /tmp/rc4_round_v5/fma/xsim.jou
+# Running On         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen AI 9 365 w/ Radeon 880M
+# CPU Frequency      : 3480.257 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 16349 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 33529 MB
+# Available Virtual  : 31125 MB
+#-----------------------------------------------------------
+source xsim.dir/fma_v5/xsim_script.tcl
+# xsim {fma_v5} -testplusarg CASES=256 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS: 256 fused operations, output stalls and reset in all stages
+$finish called at time : 35250 ns : File "/home/kyle/fpga_transformer/.cache/rc4-next-worktree/tests/fp32_fma_tb.sv" Line 55
+exit
+INFO: xsimkernel Simulation Memory Usage: 274192 KB (Peak: 339468 KB), Simulation CPU Usage: 810 ms
+INFO: [Common 17-206] Exiting xsim at Fri Sep 25 14:55:25 2026...

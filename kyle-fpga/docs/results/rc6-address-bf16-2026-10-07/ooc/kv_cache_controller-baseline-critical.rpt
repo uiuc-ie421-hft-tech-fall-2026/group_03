@@ -1,0 +1,1469 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Wed Oct  7 13:06:02 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing -max_paths 20 -file /home/kyle/fpga_transformer/.cache/rc6-address-bf16-worktree/build/address_bf16_probe/kv_cache_controller/baseline/critical.rpt
+| Design            : kv_cache_controller
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Synthesized
+| Temperature Grade : C
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.178ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[32]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.783ns  (logic 3.149ns (83.241%)  route 0.634ns (16.759%))
+  Logic Levels:           10  (CARRY8=4 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[5])
+                                                      0.333     2.826 r  copy_dst_addr_reg[26]_i_4/O[5]
+                         net (fo=1, unplaced)         0.159     2.985    C__0__0[24]
+                         CARRY8 (Prop_CARRY8_S[5]_CO[7])
+                                                      0.246     3.231 r  copy_dst_addr_reg[26]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     3.237    copy_dst_addr_reg[26]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     3.343 r  copy_dst_addr_reg[33]_i_2/O[1]
+                         net (fo=1, unplaced)         0.151     3.494    PCOUT[28]
+                         CARRY8 (Prop_CARRY8_S[1]_O[5])
+                                                      0.333     3.827 r  copy_dst_addr_reg[33]_i_1/O[5]
+                         net (fo=1, unplaced)         0.033     3.860    copy_dst_addr0__0[32]
+                         FDRE                                         r  copy_dst_addr_reg[32]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[32]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    copy_dst_addr_reg[32]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.860    
+  -------------------------------------------------------------------
+                         slack                                  0.178    
+
+Slack (MET) :             0.227ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[31]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.735ns  (logic 3.102ns (83.052%)  route 0.633ns (16.948%))
+  Logic Levels:           10  (CARRY8=4 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[5])
+                                                      0.333     2.826 r  copy_dst_addr_reg[26]_i_4/O[5]
+                         net (fo=1, unplaced)         0.159     2.985    C__0__0[24]
+                         CARRY8 (Prop_CARRY8_S[5]_CO[7])
+                                                      0.246     3.231 r  copy_dst_addr_reg[26]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     3.237    copy_dst_addr_reg[26]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     3.343 r  copy_dst_addr_reg[33]_i_2/O[1]
+                         net (fo=1, unplaced)         0.151     3.494    PCOUT[28]
+                         CARRY8 (Prop_CARRY8_S[1]_O[4])
+                                                      0.286     3.780 r  copy_dst_addr_reg[33]_i_1/O[4]
+                         net (fo=1, unplaced)         0.032     3.812    copy_dst_addr0__0[31]
+                         FDRE                                         r  copy_dst_addr_reg[31]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[31]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.039    copy_dst_addr_reg[31]
+  -------------------------------------------------------------------
+                         required time                          4.039    
+                         arrival time                          -3.812    
+  -------------------------------------------------------------------
+                         slack                                  0.227    
+
+Slack (MET) :             0.233ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[33]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.730ns  (logic 3.095ns (82.976%)  route 0.635ns (17.024%))
+  Logic Levels:           10  (CARRY8=4 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[5])
+                                                      0.333     2.826 r  copy_dst_addr_reg[26]_i_4/O[5]
+                         net (fo=1, unplaced)         0.159     2.985    C__0__0[24]
+                         CARRY8 (Prop_CARRY8_S[5]_CO[7])
+                                                      0.246     3.231 r  copy_dst_addr_reg[26]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     3.237    copy_dst_addr_reg[26]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     3.343 r  copy_dst_addr_reg[33]_i_2/O[1]
+                         net (fo=1, unplaced)         0.151     3.494    PCOUT[28]
+                         CARRY8 (Prop_CARRY8_S[1]_CO[5])
+                                                      0.279     3.773 r  copy_dst_addr_reg[33]_i_1/CO[5]
+                         net (fo=1, unplaced)         0.034     3.807    copy_dst_addr0__0[33]
+                         FDRE                                         r  copy_dst_addr_reg[33]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[33]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.045     4.040    copy_dst_addr_reg[33]
+  -------------------------------------------------------------------
+                         required time                          4.040    
+                         arrival time                          -3.807    
+  -------------------------------------------------------------------
+                         slack                                  0.233    
+
+Slack (MET) :             0.275ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[30]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.686ns  (logic 2.963ns (80.385%)  route 0.723ns (19.615%))
+  Logic Levels:           11  (CARRY8=4 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     2.575 r  copy_dst_addr_reg[26]_i_4/O[1]
+                         net (fo=1, unplaced)         0.209     2.784    C__0__0[20]
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.841 r  copy_dst_addr[26]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.871    copy_dst_addr[26]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[5])
+                                                      0.333     3.204 r  copy_dst_addr_reg[26]_i_2/O[5]
+                         net (fo=1, unplaced)         0.159     3.363    PCOUT[24]
+                         CARRY8 (Prop_CARRY8_S[5]_CO[7])
+                                                      0.246     3.609 r  copy_dst_addr_reg[26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     3.615    copy_dst_addr_reg[26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[3])
+                                                      0.114     3.729 r  copy_dst_addr_reg[33]_i_1/O[3]
+                         net (fo=1, unplaced)         0.034     3.763    copy_dst_addr0__0[30]
+                         FDRE                                         r  copy_dst_addr_reg[30]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[30]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    copy_dst_addr_reg[30]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.763    
+  -------------------------------------------------------------------
+                         slack                                  0.275    
+
+Slack (MET) :             0.284ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[28]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.677ns  (logic 2.955ns (80.364%)  route 0.722ns (19.636%))
+  Logic Levels:           11  (CARRY8=4 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     2.575 r  copy_dst_addr_reg[26]_i_4/O[1]
+                         net (fo=1, unplaced)         0.209     2.784    C__0__0[20]
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.841 r  copy_dst_addr[26]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.871    copy_dst_addr[26]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[5])
+                                                      0.333     3.204 r  copy_dst_addr_reg[26]_i_2/O[5]
+                         net (fo=1, unplaced)         0.159     3.363    PCOUT[24]
+                         CARRY8 (Prop_CARRY8_S[5]_CO[7])
+                                                      0.246     3.609 r  copy_dst_addr_reg[26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     3.615    copy_dst_addr_reg[26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     3.721 r  copy_dst_addr_reg[33]_i_1/O[1]
+                         net (fo=1, unplaced)         0.033     3.754    copy_dst_addr0__0[28]
+                         FDRE                                         r  copy_dst_addr_reg[28]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[28]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    copy_dst_addr_reg[28]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.754    
+  -------------------------------------------------------------------
+                         slack                                  0.284    
+
+Slack (MET) :             0.296ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[29]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.665ns  (logic 2.942ns (80.273%)  route 0.723ns (19.727%))
+  Logic Levels:           11  (CARRY8=4 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     2.575 r  copy_dst_addr_reg[26]_i_4/O[1]
+                         net (fo=1, unplaced)         0.209     2.784    C__0__0[20]
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.841 r  copy_dst_addr[26]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.871    copy_dst_addr[26]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[5])
+                                                      0.333     3.204 r  copy_dst_addr_reg[26]_i_2/O[5]
+                         net (fo=1, unplaced)         0.159     3.363    PCOUT[24]
+                         CARRY8 (Prop_CARRY8_S[5]_CO[7])
+                                                      0.246     3.609 r  copy_dst_addr_reg[26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     3.615    copy_dst_addr_reg[26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     3.708 r  copy_dst_addr_reg[33]_i_1/O[2]
+                         net (fo=1, unplaced)         0.034     3.742    copy_dst_addr0__0[29]
+                         FDRE                                         r  copy_dst_addr_reg[29]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[29]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    copy_dst_addr_reg[29]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.742    
+  -------------------------------------------------------------------
+                         slack                                  0.296    
+
+Slack (MET) :             0.314ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[27]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.648ns  (logic 2.927ns (80.236%)  route 0.721ns (19.764%))
+  Logic Levels:           11  (CARRY8=4 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     2.575 r  copy_dst_addr_reg[26]_i_4/O[1]
+                         net (fo=1, unplaced)         0.209     2.784    C__0__0[20]
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.841 r  copy_dst_addr[26]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.871    copy_dst_addr[26]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[5])
+                                                      0.333     3.204 r  copy_dst_addr_reg[26]_i_2/O[5]
+                         net (fo=1, unplaced)         0.159     3.363    PCOUT[24]
+                         CARRY8 (Prop_CARRY8_S[5]_CO[7])
+                                                      0.246     3.609 r  copy_dst_addr_reg[26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     3.615    copy_dst_addr_reg[26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[0])
+                                                      0.078     3.693 r  copy_dst_addr_reg[33]_i_1/O[0]
+                         net (fo=1, unplaced)         0.032     3.725    copy_dst_addr0__0[27]
+                         FDRE                                         r  copy_dst_addr_reg[27]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[27]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.039    copy_dst_addr_reg[27]
+  -------------------------------------------------------------------
+                         required time                          4.039    
+                         arrival time                          -3.725    
+  -------------------------------------------------------------------
+                         slack                                  0.314    
+
+Slack (MET) :             0.361ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[26]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.601ns  (logic 2.795ns (77.617%)  route 0.806ns (22.383%))
+  Logic Levels:           11  (CARRY8=3 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     2.575 r  copy_dst_addr_reg[26]_i_4/O[1]
+                         net (fo=1, unplaced)         0.209     2.784    C__0__0[20]
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.841 r  copy_dst_addr[26]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.871    copy_dst_addr[26]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[2])
+                                                      0.179     3.050 f  copy_dst_addr_reg[26]_i_2/O[2]
+                         net (fo=2, unplaced)         0.211     3.261    PCOUT[21]
+                         LUT1 (Prop_LUT1_I0_O)        0.056     3.317 r  copy_dst_addr[26]_i_3/O
+                         net (fo=1, unplaced)         0.037     3.354    copy_dst_addr[26]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_S[2]_O[7])
+                                                      0.290     3.644 r  copy_dst_addr_reg[26]_i_1/O[7]
+                         net (fo=1, unplaced)         0.034     3.678    copy_dst_addr0__0[26]
+                         FDRE                                         r  copy_dst_addr_reg[26]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[26]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.039    copy_dst_addr_reg[26]
+  -------------------------------------------------------------------
+                         required time                          4.039    
+                         arrival time                          -3.678    
+  -------------------------------------------------------------------
+                         slack                                  0.361    
+
+Slack (MET) :             0.365ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[24]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.596ns  (logic 2.791ns (77.614%)  route 0.805ns (22.386%))
+  Logic Levels:           11  (CARRY8=3 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     2.575 r  copy_dst_addr_reg[26]_i_4/O[1]
+                         net (fo=1, unplaced)         0.209     2.784    C__0__0[20]
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.841 r  copy_dst_addr[26]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.871    copy_dst_addr[26]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[2])
+                                                      0.179     3.050 f  copy_dst_addr_reg[26]_i_2/O[2]
+                         net (fo=2, unplaced)         0.211     3.261    PCOUT[21]
+                         LUT1 (Prop_LUT1_I0_O)        0.056     3.317 r  copy_dst_addr[26]_i_3/O
+                         net (fo=1, unplaced)         0.037     3.354    copy_dst_addr[26]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_S[2]_O[5])
+                                                      0.286     3.640 r  copy_dst_addr_reg[26]_i_1/O[5]
+                         net (fo=1, unplaced)         0.033     3.673    copy_dst_addr0__0[24]
+                         FDRE                                         r  copy_dst_addr_reg[24]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[24]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    copy_dst_addr_reg[24]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.673    
+  -------------------------------------------------------------------
+                         slack                                  0.365    
+
+Slack (MET) :             0.382ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[25]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.579ns  (logic 2.773ns (77.480%)  route 0.806ns (22.520%))
+  Logic Levels:           11  (CARRY8=3 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     2.575 r  copy_dst_addr_reg[26]_i_4/O[1]
+                         net (fo=1, unplaced)         0.209     2.784    C__0__0[20]
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.841 r  copy_dst_addr[26]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.871    copy_dst_addr[26]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[2])
+                                                      0.179     3.050 f  copy_dst_addr_reg[26]_i_2/O[2]
+                         net (fo=2, unplaced)         0.211     3.261    PCOUT[21]
+                         LUT1 (Prop_LUT1_I0_O)        0.056     3.317 r  copy_dst_addr[26]_i_3/O
+                         net (fo=1, unplaced)         0.037     3.354    copy_dst_addr[26]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_S[2]_O[6])
+                                                      0.268     3.622 r  copy_dst_addr_reg[26]_i_1/O[6]
+                         net (fo=1, unplaced)         0.034     3.656    copy_dst_addr0__0[25]
+                         FDRE                                         r  copy_dst_addr_reg[25]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[25]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    copy_dst_addr_reg[25]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.656    
+  -------------------------------------------------------------------
+                         slack                                  0.382    
+
+Slack (MET) :             0.415ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[23]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.547ns  (logic 2.743ns (77.333%)  route 0.804ns (22.667%))
+  Logic Levels:           11  (CARRY8=3 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     2.575 r  copy_dst_addr_reg[26]_i_4/O[1]
+                         net (fo=1, unplaced)         0.209     2.784    C__0__0[20]
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.841 r  copy_dst_addr[26]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.871    copy_dst_addr[26]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[2])
+                                                      0.179     3.050 f  copy_dst_addr_reg[26]_i_2/O[2]
+                         net (fo=2, unplaced)         0.211     3.261    PCOUT[21]
+                         LUT1 (Prop_LUT1_I0_O)        0.056     3.317 r  copy_dst_addr[26]_i_3/O
+                         net (fo=1, unplaced)         0.037     3.354    copy_dst_addr[26]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_S[2]_O[4])
+                                                      0.238     3.592 r  copy_dst_addr_reg[26]_i_1/O[4]
+                         net (fo=1, unplaced)         0.032     3.624    copy_dst_addr0__0[23]
+                         FDRE                                         r  copy_dst_addr_reg[23]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[23]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.039    copy_dst_addr_reg[23]
+  -------------------------------------------------------------------
+                         required time                          4.039    
+                         arrival time                          -3.624    
+  -------------------------------------------------------------------
+                         slack                                  0.415    
+
+Slack (MET) :             0.524ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[22]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.437ns  (logic 2.631ns (76.549%)  route 0.806ns (23.451%))
+  Logic Levels:           11  (CARRY8=3 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     2.575 r  copy_dst_addr_reg[26]_i_4/O[1]
+                         net (fo=1, unplaced)         0.209     2.784    C__0__0[20]
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.841 r  copy_dst_addr[26]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.871    copy_dst_addr[26]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[2])
+                                                      0.179     3.050 f  copy_dst_addr_reg[26]_i_2/O[2]
+                         net (fo=2, unplaced)         0.211     3.261    PCOUT[21]
+                         LUT1 (Prop_LUT1_I0_O)        0.056     3.317 r  copy_dst_addr[26]_i_3/O
+                         net (fo=1, unplaced)         0.037     3.354    copy_dst_addr[26]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_S[2]_O[3])
+                                                      0.126     3.480 r  copy_dst_addr_reg[26]_i_1/O[3]
+                         net (fo=1, unplaced)         0.034     3.514    copy_dst_addr0__0[22]
+                         FDRE                                         r  copy_dst_addr_reg[22]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[22]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    copy_dst_addr_reg[22]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.514    
+  -------------------------------------------------------------------
+                         slack                                  0.524    
+
+Slack (MET) :             0.566ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[21]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.395ns  (logic 2.589ns (76.259%)  route 0.806ns (23.741%))
+  Logic Levels:           11  (CARRY8=3 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     2.575 r  copy_dst_addr_reg[26]_i_4/O[1]
+                         net (fo=1, unplaced)         0.209     2.784    C__0__0[20]
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.841 r  copy_dst_addr[26]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.871    copy_dst_addr[26]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[2])
+                                                      0.179     3.050 f  copy_dst_addr_reg[26]_i_2/O[2]
+                         net (fo=2, unplaced)         0.211     3.261    PCOUT[21]
+                         LUT1 (Prop_LUT1_I0_O)        0.056     3.317 r  copy_dst_addr[26]_i_3/O
+                         net (fo=1, unplaced)         0.037     3.354    copy_dst_addr[26]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_S[2]_O[2])
+                                                      0.084     3.438 r  copy_dst_addr_reg[26]_i_1/O[2]
+                         net (fo=1, unplaced)         0.034     3.472    copy_dst_addr0__0[21]
+                         FDRE                                         r  copy_dst_addr_reg[21]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[21]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    copy_dst_addr_reg[21]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.472    
+  -------------------------------------------------------------------
+                         slack                                  0.566    
+
+Slack (MET) :             0.819ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[20]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.142ns  (logic 2.434ns (77.467%)  route 0.708ns (22.533%))
+  Logic Levels:           10  (CARRY8=3 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=2)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[20])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<20>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[20]_U_DATA[20])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[20]_P[20])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, unplaced)         0.255     2.406    copy_dst_addr0_n_85
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.463 r  copy_dst_addr[26]_i_9/O
+                         net (fo=1, unplaced)         0.030     2.493    copy_dst_addr[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     2.575 r  copy_dst_addr_reg[26]_i_4/O[1]
+                         net (fo=1, unplaced)         0.209     2.784    C__0__0[20]
+                         LUT2 (Prop_LUT2_I1_O)        0.057     2.841 r  copy_dst_addr[26]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.871    copy_dst_addr[26]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     2.953 r  copy_dst_addr_reg[26]_i_2/O[1]
+                         net (fo=1, unplaced)         0.151     3.104    PCOUT[20]
+                         CARRY8 (Prop_CARRY8_S[1]_O[1])
+                                                      0.082     3.186 r  copy_dst_addr_reg[26]_i_1/O[1]
+                         net (fo=1, unplaced)         0.033     3.219    copy_dst_addr0__0[20]
+                         FDRE                                         r  copy_dst_addr_reg[20]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[20]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    copy_dst_addr_reg[20]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.219    
+  -------------------------------------------------------------------
+                         slack                                  0.819    
+
+Slack (MET) :             1.106ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[19]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        2.856ns  (logic 2.311ns (80.917%)  route 0.545ns (19.083%))
+  Logic Levels:           8  (CARRY8=3 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[17])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[17]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<17>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[17]_B2B1[17])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[17]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<17>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[17]_U[19])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[19]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<19>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[19]_U_DATA[19])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[19]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<19>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[19]_ALU_OUT[19])
+                                                      0.727     2.005 f  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[19]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<19>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[19]_P[19])
+                                                      0.146     2.151 r  copy_dst_addr0/DSP_OUTPUT_INST/P[19]
+                         net (fo=1, unplaced)         0.205     2.356    copy_dst_addr0_n_86
+                         CARRY8 (Prop_CARRY8_S[0]_O[0])
+                                                      0.079     2.435 r  copy_dst_addr_reg[26]_i_4/O[0]
+                         net (fo=1, unplaced)         0.154     2.589    C__0__0[19]
+                         CARRY8 (Prop_CARRY8_S[0]_O[0])
+                                                      0.079     2.668 r  copy_dst_addr_reg[26]_i_2/O[0]
+                         net (fo=1, unplaced)         0.154     2.822    PCOUT[19]
+                         CARRY8 (Prop_CARRY8_S[0]_O[0])
+                                                      0.079     2.901 r  copy_dst_addr_reg[26]_i_1/O[0]
+                         net (fo=1, unplaced)         0.032     2.933    copy_dst_addr0__0[19]
+                         FDRE                                         r  copy_dst_addr_reg[19]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[19]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.039    copy_dst_addr_reg[19]
+  -------------------------------------------------------------------
+                         required time                          4.039    
+                         arrival time                          -2.933    
+  -------------------------------------------------------------------
+                         slack                                  1.106    
+
+Slack (MET) :             1.176ns  (required time - arrival time)
+  Source:                 valid_tokens_reg[19][9]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr0/DSP_C_DATA_INST/CEC
+                            (rising edge-triggered cell DSP_C_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        2.505ns  (logic 0.711ns (28.383%)  route 1.794ns (71.617%))
+  Logic Levels:           7  (LUT2=1 LUT5=1 LUT6=5)
+  Clock Path Skew:        0.014ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.055ns = ( 4.055 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.041     0.041    clk
+                         FDRE                                         r  valid_tokens_reg[19][9]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  valid_tokens_reg[19][9]/Q
+                         net (fo=1, unplaced)         0.174     0.329    valid_tokens_reg[19][9]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     0.554 f  lookup_k_addr[35]_i_112/O
+                         net (fo=1, unplaced)         0.211     0.765    lookup_k_addr[35]_i_112_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     0.823 r  lookup_k_addr[35]_i_48/O
+                         net (fo=1, unplaced)         0.211     1.034    lookup_k_addr[35]_i_48_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     1.092 r  lookup_k_addr[35]_i_21/O
+                         net (fo=2, unplaced)         0.211     1.303    lookup_k_addr[35]_i_21_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.361 f  lookup_k_addr[35]_i_31/O
+                         net (fo=2, unplaced)         0.211     1.572    lookup_k_addr[35]_i_31_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     1.630 f  layer[5]_i_6/O
+                         net (fo=1, unplaced)         0.211     1.841    layer[5]_i_6_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.899 r  layer[5]_i_2/O
+                         net (fo=3, unplaced)         0.154     2.053    layer[5]_i_2_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.082     2.135 r  layer[5]_i_1/O
+                         net (fo=103, unplaced)       0.411     2.546    copy_dst_addr0/CEC
+                         DSP_C_DATA                                   r  copy_dst_addr0/DSP_C_DATA_INST/CEC
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.055     4.055    copy_dst_addr0/CLK
+                         DSP_C_DATA                                   r  copy_dst_addr0/DSP_C_DATA_INST/CLK
+                         clock pessimism              0.000     4.055    
+                         clock uncertainty           -0.035     4.020    
+                         DSP_C_DATA (Setup_DSP_C_DATA_CLK_CEC)
+                                                     -0.298     3.722    copy_dst_addr0/DSP_C_DATA_INST
+  -------------------------------------------------------------------
+                         required time                          3.722    
+                         arrival time                          -2.546    
+  -------------------------------------------------------------------
+                         slack                                  1.176    
+
+Slack (MET) :             1.177ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[18]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        2.785ns  (logic 2.465ns (88.510%)  route 0.320ns (11.490%))
+  Logic Levels:           7  (CARRY8=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[11])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[11]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<11>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[11]_B2B1[11])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[11]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<11>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[11]_U[12])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[12]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<12>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[12]_U_DATA[12])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[12]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<12>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[12]_ALU_OUT[12])
+                                                      0.727     2.005 r  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[12]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<12>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[12]_P[12])
+                                                      0.146     2.151 f  copy_dst_addr0/DSP_OUTPUT_INST/P[12]
+                         net (fo=2, unplaced)         0.256     2.407    copy_dst_addr0_n_93
+                         LUT1 (Prop_LUT1_I0_O)        0.057     2.464 r  copy_dst_addr[18]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.494    copy_dst_addr[18]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[7])
+                                                      0.334     2.828 r  copy_dst_addr_reg[18]_i_1/O[7]
+                         net (fo=1, unplaced)         0.034     2.862    copy_dst_addr0__0[18]
+                         FDRE                                         r  copy_dst_addr_reg[18]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[18]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.039    copy_dst_addr_reg[18]
+  -------------------------------------------------------------------
+                         required time                          4.039    
+                         arrival time                          -2.862    
+  -------------------------------------------------------------------
+                         slack                                  1.177    
+
+Slack (MET) :             1.178ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[16]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        2.783ns  (logic 2.464ns (88.538%)  route 0.319ns (11.462%))
+  Logic Levels:           7  (CARRY8=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[11])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[11]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<11>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[11]_B2B1[11])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[11]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<11>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[11]_U[12])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[12]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<12>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[12]_U_DATA[12])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[12]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<12>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[12]_ALU_OUT[12])
+                                                      0.727     2.005 r  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[12]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<12>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[12]_P[12])
+                                                      0.146     2.151 f  copy_dst_addr0/DSP_OUTPUT_INST/P[12]
+                         net (fo=2, unplaced)         0.256     2.407    copy_dst_addr0_n_93
+                         LUT1 (Prop_LUT1_I0_O)        0.057     2.464 r  copy_dst_addr[18]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.494    copy_dst_addr[18]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[5])
+                                                      0.333     2.827 r  copy_dst_addr_reg[18]_i_1/O[5]
+                         net (fo=1, unplaced)         0.033     2.860    copy_dst_addr0__0[16]
+                         FDRE                                         r  copy_dst_addr_reg[16]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[16]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    copy_dst_addr_reg[16]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -2.860    
+  -------------------------------------------------------------------
+                         slack                                  1.178    
+
+Slack (MET) :             1.197ns  (required time - arrival time)
+  Source:                 copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr_reg[17]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        2.764ns  (logic 2.444ns (88.423%)  route 0.320ns (11.577%))
+  Logic Levels:           7  (CARRY8=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1)
+  Clock Path Skew:        -0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.077ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.077     0.077    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+  -------------------------------------------------------------------    -------------------
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_CLK_B2_DATA[11])
+                                                      0.264     0.341 r  copy_dst_addr0/DSP_A_B_DATA_INST/B2_DATA[11]
+                         net (fo=1, unplaced)         0.000     0.341    copy_dst_addr0/DSP_A_B_DATA.B2_DATA<11>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[11]_B2B1[11])
+                                                      0.097     0.438 r  copy_dst_addr0/DSP_PREADD_DATA_INST/B2B1[11]
+                         net (fo=1, unplaced)         0.000     0.438    copy_dst_addr0/DSP_PREADD_DATA.B2B1<11>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[11]_U[12])
+                                                      0.773     1.211 f  copy_dst_addr0/DSP_MULTIPLIER_INST/U[12]
+                         net (fo=1, unplaced)         0.000     1.211    copy_dst_addr0/DSP_MULTIPLIER.U<12>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[12]_U_DATA[12])
+                                                      0.067     1.278 r  copy_dst_addr0/DSP_M_DATA_INST/U_DATA[12]
+                         net (fo=1, unplaced)         0.000     1.278    copy_dst_addr0/DSP_M_DATA.U_DATA<12>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[12]_ALU_OUT[12])
+                                                      0.727     2.005 r  copy_dst_addr0/DSP_ALU_INST/ALU_OUT[12]
+                         net (fo=1, unplaced)         0.000     2.005    copy_dst_addr0/DSP_ALU.ALU_OUT<12>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[12]_P[12])
+                                                      0.146     2.151 f  copy_dst_addr0/DSP_OUTPUT_INST/P[12]
+                         net (fo=2, unplaced)         0.256     2.407    copy_dst_addr0_n_93
+                         LUT1 (Prop_LUT1_I0_O)        0.057     2.464 r  copy_dst_addr[18]_i_6/O
+                         net (fo=1, unplaced)         0.030     2.494    copy_dst_addr[18]_i_6_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_O[6])
+                                                      0.313     2.807 r  copy_dst_addr_reg[18]_i_1/O[6]
+                         net (fo=1, unplaced)         0.034     2.841    copy_dst_addr0__0[17]
+                         FDRE                                         r  copy_dst_addr_reg[17]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.030     4.030    clk
+                         FDRE                                         r  copy_dst_addr_reg[17]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    copy_dst_addr_reg[17]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -2.841    
+  -------------------------------------------------------------------
+                         slack                                  1.197    
+
+Slack (MET) :             1.208ns  (required time - arrival time)
+  Source:                 valid_tokens_reg[19][9]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            copy_dst_addr0/DSP_A_B_DATA_INST/CEB2
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        2.503ns  (logic 0.711ns (28.406%)  route 1.792ns (71.594%))
+  Logic Levels:           7  (LUT2=1 LUT5=1 LUT6=5)
+  Clock Path Skew:        0.014ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.055ns = ( 4.055 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=691, unset)          0.041     0.041    clk
+                         FDRE                                         r  valid_tokens_reg[19][9]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  valid_tokens_reg[19][9]/Q
+                         net (fo=1, unplaced)         0.174     0.329    valid_tokens_reg[19][9]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     0.554 f  lookup_k_addr[35]_i_112/O
+                         net (fo=1, unplaced)         0.211     0.765    lookup_k_addr[35]_i_112_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     0.823 r  lookup_k_addr[35]_i_48/O
+                         net (fo=1, unplaced)         0.211     1.034    lookup_k_addr[35]_i_48_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     1.092 r  lookup_k_addr[35]_i_21/O
+                         net (fo=2, unplaced)         0.211     1.303    lookup_k_addr[35]_i_21_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.361 f  lookup_k_addr[35]_i_31/O
+                         net (fo=2, unplaced)         0.211     1.572    lookup_k_addr[35]_i_31_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     1.630 f  layer[5]_i_6/O
+                         net (fo=1, unplaced)         0.211     1.841    layer[5]_i_6_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.899 r  layer[5]_i_2/O
+                         net (fo=3, unplaced)         0.154     2.053    layer[5]_i_2_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.082     2.135 r  layer[5]_i_1/O
+                         net (fo=103, unplaced)       0.409     2.544    copy_dst_addr0/CEB2
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CEB2
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=691, unset)          0.055     4.055    copy_dst_addr0/CLK
+                         DSP_A_B_DATA                                 r  copy_dst_addr0/DSP_A_B_DATA_INST/CLK
+                         clock pessimism              0.000     4.055    
+                         clock uncertainty           -0.035     4.020    
+                         DSP_A_B_DATA (Setup_DSP_A_B_DATA_CLK_CEB2)
+                                                     -0.268     3.752    copy_dst_addr0/DSP_A_B_DATA_INST
+  -------------------------------------------------------------------
+                         required time                          3.752    
+                         arrival time                          -2.544    
+  -------------------------------------------------------------------
+                         slack                                  1.208    
+
+
+
+

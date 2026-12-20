@@ -1,0 +1,61 @@
+.E.E..................................EE..............
+======================================================================
+ERROR: test_decode_probabilities_long_and_partial_rows (test_attention.AttentionTests.test_decode_probabilities_long_and_partial_rows)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kyle/fpga_transformer/build/source-repro-uoh0axwr/tests/test_attention.py", line 66, in test_decode_probabilities_long_and_partial_rows
+    ns=definitions();rng=np.random.default_rng(409620)
+       ^^^^^^^^^^^^^
+  File "/home/kyle/fpga_transformer/build/source-repro-uoh0axwr/tools/reference_oracle.py", line 17, in definitions
+    directory=fetch(check=True)
+              ^^^^^^^^^^^^^^^^^
+  File "/home/kyle/fpga_transformer/build/source-repro-uoh0axwr/tools/fetch_reference.py", line 23, in fetch
+    raise ValueError(f'Missing/stale reference source: {path}')
+ValueError: Missing/stale reference source: /home/kyle/fpga_transformer/build/source-repro-uoh0axwr/.cache/upstream/bitnet.py
+
+======================================================================
+ERROR: test_pinned_upstream_prefill_and_decode (test_attention.AttentionTests.test_pinned_upstream_prefill_and_decode)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kyle/fpga_transformer/build/source-repro-uoh0axwr/tests/test_attention.py", line 34, in test_pinned_upstream_prefill_and_decode
+    ns=definitions()
+       ^^^^^^^^^^^^^
+  File "/home/kyle/fpga_transformer/build/source-repro-uoh0axwr/tools/reference_oracle.py", line 17, in definitions
+    directory=fetch(check=True)
+              ^^^^^^^^^^^^^^^^^
+  File "/home/kyle/fpga_transformer/build/source-repro-uoh0axwr/tools/fetch_reference.py", line 23, in fetch
+    raise ValueError(f'Missing/stale reference source: {path}')
+ValueError: Missing/stale reference source: /home/kyle/fpga_transformer/build/source-repro-uoh0axwr/.cache/upstream/bitnet.py
+
+======================================================================
+ERROR: test_pinned_activation_oracle (test_numerical.NumericalTests.test_pinned_activation_oracle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kyle/fpga_transformer/build/source-repro-uoh0axwr/tests/test_numerical.py", line 41, in test_pinned_activation_oracle
+    ns=definitions()
+       ^^^^^^^^^^^^^
+  File "/home/kyle/fpga_transformer/build/source-repro-uoh0axwr/tools/reference_oracle.py", line 17, in definitions
+    directory=fetch(check=True)
+              ^^^^^^^^^^^^^^^^^
+  File "/home/kyle/fpga_transformer/build/source-repro-uoh0axwr/tools/fetch_reference.py", line 23, in fetch
+    raise ValueError(f'Missing/stale reference source: {path}')
+ValueError: Missing/stale reference source: /home/kyle/fpga_transformer/build/source-repro-uoh0axwr/.cache/upstream/bitnet.py
+
+======================================================================
+ERROR: test_pinned_normalization_and_activation_oracle (test_numerical.NumericalTests.test_pinned_normalization_and_activation_oracle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kyle/fpga_transformer/build/source-repro-uoh0axwr/tests/test_numerical.py", line 78, in test_pinned_normalization_and_activation_oracle
+    ns=definitions()
+       ^^^^^^^^^^^^^
+  File "/home/kyle/fpga_transformer/build/source-repro-uoh0axwr/tools/reference_oracle.py", line 17, in definitions
+    directory=fetch(check=True)
+              ^^^^^^^^^^^^^^^^^
+  File "/home/kyle/fpga_transformer/build/source-repro-uoh0axwr/tools/fetch_reference.py", line 23, in fetch
+    raise ValueError(f'Missing/stale reference source: {path}')
+ValueError: Missing/stale reference source: /home/kyle/fpga_transformer/build/source-repro-uoh0axwr/.cache/upstream/bitnet.py
+
+----------------------------------------------------------------------
+Ran 54 tests in 7.387s
+
+FAILED (errors=4)

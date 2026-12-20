@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "context": 8,
+      "baseline_decode_tokens_per_second": 1.5512447217162202,
+      "candidate_decode_tokens_per_second": 1.5993320433134413,
+      "decode_speedup_percent": 3.0999184670243096,
+      "baseline_ttft_seconds": 3.386974714,
+      "candidate_ttft_seconds": 3.318313296
+    },
+    {
+      "context": 32,
+      "baseline_decode_tokens_per_second": 1.3967648844127627,
+      "candidate_decode_tokens_per_second": 1.505893391425654,
+      "decode_speedup_percent": 7.812947492503142,
+      "baseline_ttft_seconds": 14.0107874935,
+      "candidate_ttft_seconds": 13.217000819999999
+    },
+    {
+      "context": 128,
+      "baseline_decode_tokens_per_second": 0.9990222785519618,
+      "candidate_decode_tokens_per_second": 1.2206644426255517,
+      "decode_speedup_percent": 22.185908045499293,
+      "baseline_ttft_seconds": 73.601122628,
+      "candidate_ttft_seconds": 62.112540398
+    }
+  ],
+  "baseline_profile_sha256": "079a1eb8cef3ff6a96c22618c79d832c78b2e7b13381ffc1d4185847a1eb2010",
+  "candidate_profile_sha256": "8d8d6e9926107096d6ab9b480d4407e2a1b8e927e58aed028b062edb9cf66834",
+  "candidate_audit_receipt_sha256": "58ac6a11bdccd93d5b1cee34aea4585c0347388b9a3531dcf3ecd3526cb22849",
+  "scope": "Identical prompts and output histories; means of two physical repeats per context; independent candidate CPU audit passes 27 choices"
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "turns": 2,
+  "compared_output_ids": 21,
+  "sources": {
+    "docs/results/parallel-head-2026-09-12/chat-results.json": "5448915e62e658a92f537532abb27d2936b7bfe450f03d457d5a720f05dea2d4",
+    "docs/results/autonomous-2026-09-12/chat-multiturn-results.json": "3ae81e5e9abe009669482ae5cded1e54cc04db587b9d89e6d56ea138620b697b",
+    "docs/results/chat-reference-audit-2026-09-12.json": "a0fe3f1c5f2e588afc6efb47705c11dce5bd2e8127f8b319adb4c8ce12f8dc98"
+  },
+  "cpu_vectors_sha256": "e24e2f1afe59b24d63df8ccb40d7d0041dd810fb24ae8ed2cbabda19b0ff8cb1",
+  "scope": "New physical dual-head chat has identical prompt/output IDs to the independently CPU-audited two-turn trace. All 21 choices checked directly against that prior CPU/exact-head receipt, whose source and vector hashes still verify. CPU computation was not rerun; no new full-chat hidden/logit equality claim."
+}

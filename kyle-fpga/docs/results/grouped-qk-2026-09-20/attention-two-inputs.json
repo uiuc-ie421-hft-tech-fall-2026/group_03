@@ -1,0 +1,24 @@
+{
+  "source_commit": "14da417",
+  "heads": 2,
+  "luts": 31032,
+  "registers": 17262,
+  "bram_tiles": 22,
+  "dsps": 28,
+  "estimated_setup_slack_ns": 1.404,
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/fp32_fma.sv": "3308f155991f81be5727f800129e190a12197f82b682644fd9d6d457e70fe750",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "rtl/fp32_divide.sv": "cf0f4d2e07f7a8dad1f96f7c3e68dccb7abce196beffe0f8f306a0a56b63b066",
+    "rtl/softmax_row_engine.sv": "156284d8e528fc24bee7d5228b255768dac7ea60503eafc7b1472879e57489f9",
+    "rtl/attention_qk_engine.sv": "26dddea0af8f3586d159fd9b4934117886107f00096b67ab6eb918634f97dbc2",
+    "rtl/attention_group_qk.sv": "04ac44699fcc2ce176927d17aeb16fb70b1651b2a0ba90465f8432f07409e310",
+    "rtl/attention_weighted_v.sv": "a1d925ca61f75cd27013727025f4b5deac2d2ff947ac9ef6ffd26329e2704f84",
+    "rtl/attention_group_v.sv": "3878b38b13972da1fcc523f719ef3430575082b813bd0f5ccb4be8cf4846d6ff",
+    "rtl/attention_group_head.sv": "0fdde30f2d51ce25274ef3345a8f0f3fb1cbd0c9ed23670f82ebad740a336206",
+    "scripts/synth_grouped_attention.tcl": "8599ea72b6704b2626e1a650a403a6466848c267accd4339097c5b9e8134139b"
+  },
+  "scope": "Complete stage standalone synthesis only; no routed or physical acceptance"
+}

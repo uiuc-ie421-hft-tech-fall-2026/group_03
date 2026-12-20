@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "bounded": true,
+  "commands": 140,
+  "sources": {
+    "rtl/bitnet_board_pkg.sv": "a2bfcd378b7dbfb66e34e39e96ea34c73e088e0203f2f8a0d77f4a5e8357f0ab",
+    "rtl/bitnet_model_pkg.sv": "6253356929cbd74fa429f0501817bee022df0159580612c330c05e73a9146ed1",
+    "rtl/bitnet_layer_pkg.sv": "b246a0f901f33bf4839d3a5ad263c997d111a4ba6a15a3d0971d7e3564e3e0d1",
+    "rtl/decoder_controller.sv": "f4dc32cfbd2f950716cb877add89ae573dba31670be8ea9625ba24da655e31ca",
+    "rtl/embedding_controller.sv": "f8ef14261de78fbcebcaf47def8aa91fca0d92724f39748712ef74e9122b20a5",
+    "rtl/kv_cache_controller.sv": "21b68805e2856daed9b63200cb7fcd1cca1179537f58dbc1da11666ceb6ee8e9",
+    "rtl/multihead_attention_controller.sv": "87f9d3c9f50ab85fc0f21216185aeeb8135fd5b9e7de652a2a27dcc4dba77657",
+    "rtl/layer_controller.sv": "1b1e980f2ce262679769216e624d4b2c8c064a3220c5912ad5403f0e05325388",
+    "rtl/decoder_engine.sv": "20f44439ee689946369c6101e672e254992931656608c32056241fc470632041",
+    "tests/decoder_engine_tb.sv": "8a9de26206421f56655bbe0663ba4b27e5eec3d36c5802406e7f795d7d8b8f8f",
+    "tests/layer_descriptor_oracle.svh": "010ec28f44c1a0a8d7283e048cd1d0bf72dffd58896d97b11efcc49d6aa2cc9d",
+    "tools/sim_decoder.py": "be8f9ae7c177c0e64ae4b8bfe4f44da65dd66cb47f11d39a88e16d0f528688ec"
+  },
+  "scope": "Actual embedding/layer/cache controllers with shared engine arbitration and behavioral arithmetic peers; not arithmetic/DMA integration, full-model numerical verification or deployment"
+}

@@ -1,0 +1,161 @@
+{
+  "passed": true,
+  "rows": 23,
+  "probabilities": 297,
+  "max_input_tokens": 32,
+  "records": [
+    {
+      "length": 1,
+      "kind": "equal",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 2,
+      "kind": "equal",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 7,
+      "kind": "equal",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 8,
+      "kind": "equal",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 15,
+      "kind": "equal",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 16,
+      "kind": "equal",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 17,
+      "kind": "equal",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 31,
+      "kind": "equal",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 32,
+      "kind": "equal",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 3,
+      "kind": "random",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 16,
+      "kind": "random",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 17,
+      "kind": "random",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 32,
+      "kind": "random",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 3,
+      "kind": "extreme",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 17,
+      "kind": "equal_minimum",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 17,
+      "kind": "negative_zero",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 17,
+      "kind": "subnormal",
+      "marker_fault": 0,
+      "expected_errors": 0
+    },
+    {
+      "length": 17,
+      "kind": "early_marker",
+      "marker_fault": 1,
+      "expected_errors": 2
+    },
+    {
+      "length": 17,
+      "kind": "missing_marker",
+      "marker_fault": 2,
+      "expected_errors": 2
+    },
+    {
+      "length": 3,
+      "kind": "nonfinite",
+      "marker_fault": 0,
+      "expected_errors": 4
+    },
+    {
+      "length": 3,
+      "kind": "nonfinite",
+      "marker_fault": 0,
+      "expected_errors": 4
+    },
+    {
+      "length": 3,
+      "kind": "nonfinite",
+      "marker_fault": 0,
+      "expected_errors": 4
+    },
+    {
+      "length": 3,
+      "kind": "nonfinite",
+      "marker_fault": 0,
+      "expected_errors": 4
+    }
+  ],
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "25a27e26ac590b627cca44f56858094b1dc8c3961b755098480279373fd21f8f",
+    "rtl/fp32_fma.sv": "6b8ca64be58bb16a1f1f3f2360cefae083d6980d354e056dbf1a740998b82f82",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "rtl/fp32_divide.sv": "7dfa2142aee233413ff64787f6efa65f1d41cdef03a63b8041160e3822839a16",
+    "rtl/softmax_row_engine.sv": "5d3f89862e18bc8f9c7e771fb0352d5171ab200f15390a445371455afb132b65",
+    "tests/softmax_row_tb.sv": "72fb7226abb8ad1eca1f61ec70d1ee51b024aa7c25cc3029876b44fa04c816e5",
+    "tools/sim_softmax_short.py": "2d15c60748708bfba21a2e599338ba2e1376c3a4f6a703efd2b0adaa51df9a14",
+    "tools/softmax_contract.py": "4ac102aeb370ebff07f23876ef21cdb66f86a2cc755f1c46f524433a2d746d0e",
+    "tools/exp_approximation.py": "abf3aef488255578cc92e4848b7b0da9517cbce44693d2ab363d70df5245eac0",
+    "tools/numerical.py": "258403ce6881811f11ee61046bcca411b79fee042ee24ab963d99240b764579e"
+  },
+  "log_sha256": "8bb52ed012f5a02ada8cddae749b11392a5e97aecc6d93f9b320c49818d45543",
+  "scope": "Short synthetic softmax rows against exact host SLEEF/normalization contract; marker errors, stalls, reset and invalid descriptors. No checkpoint or long-context simulation."
+}

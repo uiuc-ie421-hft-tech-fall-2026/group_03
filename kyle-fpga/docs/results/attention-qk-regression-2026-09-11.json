@@ -1,0 +1,148 @@
+{
+  "passed": true,
+  "commands": 18,
+  "scores": 8397,
+  "records": [
+    {
+      "tokens": 1,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 17,
+      "position": 8,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 128,
+      "position": 127,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 4096,
+      "position": 4095,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 4096,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 1,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 2,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 4,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 8,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 2,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 4,
+      "checkpoint": false
+    },
+    {
+      "tokens": 2,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 4,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    }
+  ],
+  "output_kind": "scores",
+  "reference_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/bf16_attention_score.sv": "4e18226fe6e49f297b934e1434c427cf1198a064a82b436b1be9fa45f69f6306",
+    "rtl/attention_qk_engine.sv": "fb616e6b35daf0ab5c2af42af3021b0a430054cfd328af4ad635f686e59bddb9",
+    "tests/attention_qk_tb.sv": "0f1b7977f6c7b7c507753e125b59dd8a486bd9f09ec9687e8e656d748ba10890",
+    "tools/sim_attention_qk.py": "4423ac606e5dc648f59c4276cc147f66975f61ab978965a7a379742fa6bc4a66",
+    "tools/sim_exp_negative.py": "42aac048f7e273d7d7d5d9d391466e874b17feccdccd34c85884c9daa1357550",
+    "tools/exp_constants.py": "29de235134403bc0b94717f2957dafb3cd2695ce229ff0bd43ead704a2474e3a",
+    "tools/numerical.py": "3edcd45f9ae5ce4afe995f9854ce38185ce406bc26de0dc02de83dfb53e3434a"
+  },
+  "date": "2026-09-11",
+  "scope": "Expanded QK-only regression after shared probability testbench integration"
+}

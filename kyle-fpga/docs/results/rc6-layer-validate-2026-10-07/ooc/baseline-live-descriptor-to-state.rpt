@@ -1,0 +1,240 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Wed Oct  7 14:01:55 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing -from [get_ports {{cmd_layer[*]} {cmd_position[*]} {cmd_x_addr[*]} {cmd_y_addr[*]} {cmd_workspace_addr[*]}}] -to [get_cells -hier -filter {NAME =~ FSM_sequential_state_reg* || NAME =~ state_reg*}] -max_paths 5 -file /home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/build/layer_validate_probe/baseline/live-descriptor-to-state.rpt
+| Design            : layer_controller
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Synthesized
+| Temperature Grade : C
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.829ns  (required time - arrival time)
+  Source:                 cmd_y_addr[10]
+                            (input port clocked by layer_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            FSM_sequential_state_reg[0]/CE
+                            (rising edge-triggered cell FDRE clocked by layer_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             layer_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (layer_clock rise@4.000ns - layer_clock rise@0.000ns)
+  Data Path Delay:        3.086ns  (logic 1.301ns (42.158%)  route 1.785ns (57.842%))
+  Logic Levels:           12  (CARRY8=5 LUT1=1 LUT4=1 LUT6=5)
+  Input Delay:            0.000ns
+  Clock Path Skew:        0.029ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock layer_clock rise edge)
+                                                      0.000     0.000 r  
+                         input delay                  0.000     0.000    
+                                                      0.000     0.000 f  cmd_y_addr[10] (IN)
+                         net (fo=7, unset)            0.000     0.000    attention/cmd_y_addr[10]
+                         LUT1 (Prop_LUT1_I0_O)        0.057     0.057 r  attention/done_i_192/O
+                         net (fo=1, unplaced)         0.030     0.087    attention/done_i_192_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_CO[7])
+                                                      0.275     0.362 r  attention/done_reg_i_97/CO[7]
+                         net (fo=1, unplaced)         0.006     0.368    attention/done_reg_i_97_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.441 r  attention/done_reg_i_50/CO[7]
+                         net (fo=1, unplaced)         0.006     0.447    attention/done_reg_i_50_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.520 r  attention/done_reg_i_23/CO[7]
+                         net (fo=1, unplaced)         0.006     0.526    attention/done_reg_i_23_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[0])
+                                                      0.078     0.604 f  attention/done_reg_i_26/O[0]
+                         net (fo=5, unplaced)         0.229     0.833    attention/y_end[33]
+                         LUT4 (Prop_LUT4_I1_O)        0.095     0.928 r  attention/done_i_111/O
+                         net (fo=1, unplaced)         0.276     1.204    attention/done_i_111_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[4])
+                                                      0.266     1.470 r  attention/done_reg_i_59/CO[4]
+                         net (fo=1, unplaced)         0.213     1.683    attention/valid_buffers22_in
+                         LUT6 (Prop_LUT6_I0_O)        0.152     1.835 f  attention/done_i_34/O
+                         net (fo=1, unplaced)         0.211     2.046    attention/done_i_34_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.058     2.104 f  attention/done_i_13/O
+                         net (fo=1, unplaced)         0.211     2.315    attention/done_i_13_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     2.373 f  attention/done_i_5/O
+                         net (fo=2, unplaced)         0.211     2.584    attention/cmd_y_addr_39_sn_1
+                         LUT6 (Prop_LUT6_I1_O)        0.058     2.642 f  attention/done_i_3__0/O
+                         net (fo=2, unplaced)         0.211     2.853    attention/cmd_clear_0
+                         LUT6 (Prop_LUT6_I2_O)        0.058     2.911 r  attention/FSM_sequential_state[2]_i_1__0/O
+                         net (fo=3, unplaced)         0.175     3.086    attention_n_4
+                         FDRE                                         r  FSM_sequential_state_reg[0]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock layer_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1513, unset)         0.029     4.029    clk
+                         FDRE                                         r  FSM_sequential_state_reg[0]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_CE)      -0.079     3.915    FSM_sequential_state_reg[0]
+  -------------------------------------------------------------------
+                         required time                          3.915    
+                         arrival time                          -3.086    
+  -------------------------------------------------------------------
+                         slack                                  0.829    
+
+Slack (MET) :             0.829ns  (required time - arrival time)
+  Source:                 cmd_y_addr[10]
+                            (input port clocked by layer_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            FSM_sequential_state_reg[1]/CE
+                            (rising edge-triggered cell FDRE clocked by layer_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             layer_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (layer_clock rise@4.000ns - layer_clock rise@0.000ns)
+  Data Path Delay:        3.086ns  (logic 1.301ns (42.158%)  route 1.785ns (57.842%))
+  Logic Levels:           12  (CARRY8=5 LUT1=1 LUT4=1 LUT6=5)
+  Input Delay:            0.000ns
+  Clock Path Skew:        0.029ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock layer_clock rise edge)
+                                                      0.000     0.000 r  
+                         input delay                  0.000     0.000    
+                                                      0.000     0.000 f  cmd_y_addr[10] (IN)
+                         net (fo=7, unset)            0.000     0.000    attention/cmd_y_addr[10]
+                         LUT1 (Prop_LUT1_I0_O)        0.057     0.057 r  attention/done_i_192/O
+                         net (fo=1, unplaced)         0.030     0.087    attention/done_i_192_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_CO[7])
+                                                      0.275     0.362 r  attention/done_reg_i_97/CO[7]
+                         net (fo=1, unplaced)         0.006     0.368    attention/done_reg_i_97_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.441 r  attention/done_reg_i_50/CO[7]
+                         net (fo=1, unplaced)         0.006     0.447    attention/done_reg_i_50_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.520 r  attention/done_reg_i_23/CO[7]
+                         net (fo=1, unplaced)         0.006     0.526    attention/done_reg_i_23_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[0])
+                                                      0.078     0.604 f  attention/done_reg_i_26/O[0]
+                         net (fo=5, unplaced)         0.229     0.833    attention/y_end[33]
+                         LUT4 (Prop_LUT4_I1_O)        0.095     0.928 r  attention/done_i_111/O
+                         net (fo=1, unplaced)         0.276     1.204    attention/done_i_111_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[4])
+                                                      0.266     1.470 r  attention/done_reg_i_59/CO[4]
+                         net (fo=1, unplaced)         0.213     1.683    attention/valid_buffers22_in
+                         LUT6 (Prop_LUT6_I0_O)        0.152     1.835 f  attention/done_i_34/O
+                         net (fo=1, unplaced)         0.211     2.046    attention/done_i_34_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.058     2.104 f  attention/done_i_13/O
+                         net (fo=1, unplaced)         0.211     2.315    attention/done_i_13_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     2.373 f  attention/done_i_5/O
+                         net (fo=2, unplaced)         0.211     2.584    attention/cmd_y_addr_39_sn_1
+                         LUT6 (Prop_LUT6_I1_O)        0.058     2.642 f  attention/done_i_3__0/O
+                         net (fo=2, unplaced)         0.211     2.853    attention/cmd_clear_0
+                         LUT6 (Prop_LUT6_I2_O)        0.058     2.911 r  attention/FSM_sequential_state[2]_i_1__0/O
+                         net (fo=3, unplaced)         0.175     3.086    attention_n_4
+                         FDRE                                         r  FSM_sequential_state_reg[1]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock layer_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1513, unset)         0.029     4.029    clk
+                         FDRE                                         r  FSM_sequential_state_reg[1]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_CE)      -0.079     3.915    FSM_sequential_state_reg[1]
+  -------------------------------------------------------------------
+                         required time                          3.915    
+                         arrival time                          -3.086    
+  -------------------------------------------------------------------
+                         slack                                  0.829    
+
+Slack (MET) :             0.829ns  (required time - arrival time)
+  Source:                 cmd_y_addr[10]
+                            (input port clocked by layer_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            FSM_sequential_state_reg[2]/CE
+                            (rising edge-triggered cell FDRE clocked by layer_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             layer_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (layer_clock rise@4.000ns - layer_clock rise@0.000ns)
+  Data Path Delay:        3.086ns  (logic 1.301ns (42.158%)  route 1.785ns (57.842%))
+  Logic Levels:           12  (CARRY8=5 LUT1=1 LUT4=1 LUT6=5)
+  Input Delay:            0.000ns
+  Clock Path Skew:        0.029ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock layer_clock rise edge)
+                                                      0.000     0.000 r  
+                         input delay                  0.000     0.000    
+                                                      0.000     0.000 f  cmd_y_addr[10] (IN)
+                         net (fo=7, unset)            0.000     0.000    attention/cmd_y_addr[10]
+                         LUT1 (Prop_LUT1_I0_O)        0.057     0.057 r  attention/done_i_192/O
+                         net (fo=1, unplaced)         0.030     0.087    attention/done_i_192_n_0
+                         CARRY8 (Prop_CARRY8_S[1]_CO[7])
+                                                      0.275     0.362 r  attention/done_reg_i_97/CO[7]
+                         net (fo=1, unplaced)         0.006     0.368    attention/done_reg_i_97_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.441 r  attention/done_reg_i_50/CO[7]
+                         net (fo=1, unplaced)         0.006     0.447    attention/done_reg_i_50_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.520 r  attention/done_reg_i_23/CO[7]
+                         net (fo=1, unplaced)         0.006     0.526    attention/done_reg_i_23_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[0])
+                                                      0.078     0.604 f  attention/done_reg_i_26/O[0]
+                         net (fo=5, unplaced)         0.229     0.833    attention/y_end[33]
+                         LUT4 (Prop_LUT4_I1_O)        0.095     0.928 r  attention/done_i_111/O
+                         net (fo=1, unplaced)         0.276     1.204    attention/done_i_111_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[4])
+                                                      0.266     1.470 r  attention/done_reg_i_59/CO[4]
+                         net (fo=1, unplaced)         0.213     1.683    attention/valid_buffers22_in
+                         LUT6 (Prop_LUT6_I0_O)        0.152     1.835 f  attention/done_i_34/O
+                         net (fo=1, unplaced)         0.211     2.046    attention/done_i_34_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.058     2.104 f  attention/done_i_13/O
+                         net (fo=1, unplaced)         0.211     2.315    attention/done_i_13_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     2.373 f  attention/done_i_5/O
+                         net (fo=2, unplaced)         0.211     2.584    attention/cmd_y_addr_39_sn_1
+                         LUT6 (Prop_LUT6_I1_O)        0.058     2.642 f  attention/done_i_3__0/O
+                         net (fo=2, unplaced)         0.211     2.853    attention/cmd_clear_0
+                         LUT6 (Prop_LUT6_I2_O)        0.058     2.911 r  attention/FSM_sequential_state[2]_i_1__0/O
+                         net (fo=3, unplaced)         0.175     3.086    attention_n_4
+                         FDRE                                         r  FSM_sequential_state_reg[2]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock layer_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1513, unset)         0.029     4.029    clk
+                         FDRE                                         r  FSM_sequential_state_reg[2]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_CE)      -0.079     3.915    FSM_sequential_state_reg[2]
+  -------------------------------------------------------------------
+                         required time                          3.915    
+                         arrival time                          -3.086    
+  -------------------------------------------------------------------
+                         slack                                  0.829    
+
+
+
+

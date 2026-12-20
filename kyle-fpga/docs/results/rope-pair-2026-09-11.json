@@ -1,0 +1,24 @@
+{
+  "pairs": 28000,
+  "synthetic_pairs": 20000,
+  "reference_pairs": 8000,
+  "reference_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+  "passed": true,
+  "source_sha256": {
+    "rtl/bf16_rope_pair.sv": "0a6962e749b99923900d38ac5561c15476dfb4c45cc23e93cf941174a309e432",
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "tests/bf16_rope_tb.sv": "ff500ce8eddd2f42aa37fdeff6e493fd46a9b00d391df7d7d87f729b5e236ab3",
+    "tools/sim_rope.py": "0dd9a7413334a0c06f0654f9f78f35596b66ed2379950be16ff0ed6f15b926ed"
+  },
+  "synthesis": {
+    "kind": "Out-of-context synthesis only; not placed/routed",
+    "wns_ns": 3.149,
+    "clock_ns": 10,
+    "luts": 4076,
+    "flip_flops": 342,
+    "dsps": 8,
+    "bram": 0
+  },
+  "deployed": false
+}

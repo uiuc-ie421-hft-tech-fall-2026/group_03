@@ -1,0 +1,215 @@
+{
+  "date": "2026-09-09",
+  "scope": "CPU layer-reference projection equivalence and standalone RTL converter; no new hardware deployment",
+  "python": "3.12.3",
+  "numpy": "2.4.3",
+  "machine": "x86_64",
+  "runs": [
+    {
+      "torch": "2.8.0+cpu",
+      "layer": 0,
+      "tokens": [
+        128000,
+        9906,
+        11,
+        1917,
+        0
+      ],
+      "compiled_quantization": false,
+      "reference_revision": "096f25ae1f501a084d8ff2dcaf25fbc2bd60eba4",
+      "checkpoint_sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b",
+      "shared_exponent_mismatches": 0,
+      "naive_int8_mismatches": 35869,
+      "quantization_mismatches": 0,
+      "errors": [],
+      "passed": true,
+      "projection_output_values": 113920,
+      "projection_vectors": 35,
+      "artifacts": [
+        {
+          "path": "build/reference/layer0/results.json",
+          "bytes": 21915,
+          "sha256": "026363cba0e32305bd2a53bf9c4b451caaf6998f10a4be0430bfaaae91582da5"
+        },
+        {
+          "path": "build/reference/layer0/layer_vectors.npz",
+          "bytes": 1567774,
+          "sha256": "0b492ef1f36b75c6c9d6af44472a03d29ce1e139b4a0dc33734f9fec2db2c102"
+        }
+      ]
+    },
+    {
+      "torch": "2.8.0+cpu",
+      "layer": 0,
+      "tokens": [
+        128000,
+        9906,
+        11,
+        1917,
+        0
+      ],
+      "compiled_quantization": true,
+      "reference_revision": "096f25ae1f501a084d8ff2dcaf25fbc2bd60eba4",
+      "checkpoint_sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b",
+      "shared_exponent_mismatches": 0,
+      "naive_int8_mismatches": 35869,
+      "quantization_mismatches": 0,
+      "errors": [],
+      "passed": true,
+      "projection_output_values": 113920,
+      "projection_vectors": 35,
+      "artifacts": [
+        {
+          "path": "build/reference/layer0_compiled/results.json",
+          "bytes": 21914,
+          "sha256": "46aecc8f4c578867374a57c3e3ed1b25f1cdcc672f6ea827cb55edf63648bbdd"
+        },
+        {
+          "path": "build/reference/layer0_compiled/layer_vectors.npz",
+          "bytes": 1567774,
+          "sha256": "0b492ef1f36b75c6c9d6af44472a03d29ce1e139b4a0dc33734f9fec2db2c102"
+        }
+      ]
+    },
+    {
+      "torch": "2.8.0+cpu",
+      "layer": 0,
+      "tokens": [
+        128000
+      ],
+      "compiled_quantization": false,
+      "reference_revision": "096f25ae1f501a084d8ff2dcaf25fbc2bd60eba4",
+      "checkpoint_sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b",
+      "shared_exponent_mismatches": 0,
+      "naive_int8_mismatches": 7541,
+      "quantization_mismatches": 0,
+      "errors": [],
+      "passed": true,
+      "projection_output_values": 22784,
+      "projection_vectors": 7,
+      "artifacts": [
+        {
+          "path": "build/reference/layer0_single/results.json",
+          "bytes": 4717,
+          "sha256": "1a6d2038b0efe89b11e17ce27b16792a5c6c0a30954c8115cc4de73c63bedc55"
+        },
+        {
+          "path": "build/reference/layer0_single/layer_vectors.npz",
+          "bytes": 318630,
+          "sha256": "8b3ec7bc5b43629b721be0935a73a8b77aaba906395406bea826f5b38c574f71"
+        }
+      ]
+    }
+  ],
+  "eager_compiled_captured_arrays": {
+    "arrays": 199,
+    "different_arrays": []
+  },
+  "python_tests": {
+    "passed": 9,
+    "finite_shared_reconstruction_values": 4751358
+  },
+  "rtl_simulation": {
+    "passed": true,
+    "cases": 655360,
+    "tool": "XSim 2025.2",
+    "artifact": {
+      "path": "build/shared_sim/xsim.log",
+      "bytes": 1600,
+      "sha256": "b21edffc3a1e9ec30558f2e7f0229421d9f565198c831225dd692f9046ebe23f"
+    }
+  },
+  "routed_converter_fixture": {
+    "tool": "Vivado 2025.2",
+    "part": "xck26-sfvc784-2LV-c",
+    "clock_mhz": 200,
+    "wns_ns": 2.654,
+    "whs_ns": 0.046,
+    "unconstrained_internal_endpoints": 0,
+    "luts": 42,
+    "ffs": 64,
+    "boundary_fixture_ffs": 46,
+    "dsp": 0,
+    "bram": 0,
+    "external_fixture_ports_false_pathed": true,
+    "reports": [
+      {
+        "path": "build/synth_shared/timing.rpt",
+        "bytes": 17214,
+        "sha256": "7364daa0c90f01835c9742452f92c1cdca9738d1bdbd6d1b0b15e02b1c642fd8"
+      },
+      {
+        "path": "build/synth_shared/utilization.rpt",
+        "bytes": 11323,
+        "sha256": "ec9a8531a7cdf0d43b8e0176e5170a741e495e3361d5e594e6dfe90962448710"
+      },
+      {
+        "path": "build/synth_shared/utilization_hierarchical.rpt",
+        "bytes": 1891,
+        "sha256": "a138027527f766c57d42e14b8f1812363fcad1f7197dac2d99a4e9217de9c338"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "path": "model/source.lock.json",
+      "bytes": 2146,
+      "sha256": "47c63a75b527d57e0439a8746039f09292de450410d065d08e6898f6d2e6e3b5"
+    },
+    {
+      "path": "requirements-reference.txt",
+      "bytes": 81,
+      "sha256": "2f7eaf9bd733e795f9182193ad395ac581f95cc3aeb6498d524adc22a1adb35c"
+    },
+    {
+      "path": "tools/numerical.py",
+      "bytes": 3035,
+      "sha256": "008c1b3d7cd1e072aa0e8a839bcaecd0c49d29f4d4d0d2989e7d3e1f740c244d"
+    },
+    {
+      "path": "tools/reference_oracle.py",
+      "bytes": 2690,
+      "sha256": "0307e32c6e5415ecc34d8a490e9e66778b6de26d6de710bca9dac7487702f30b"
+    },
+    {
+      "path": "tools/fetch_reference.py",
+      "bytes": 1476,
+      "sha256": "de7ae92bd78154b62f3bb95ca843df2836dcb638d91fcb6457ffa6ac768042a8"
+    },
+    {
+      "path": "tools/layer_reference.py",
+      "bytes": 8544,
+      "sha256": "42ada55652dddfec611b57112d905480a54dc5d0c4af24686ca456acc1a578ff"
+    },
+    {
+      "path": "tests/test_numerical.py",
+      "bytes": 2524,
+      "sha256": "77dc63cc60a3b8202e6426d142efaff68ce828a31f06585f53d0d2a7c61cda2e"
+    },
+    {
+      "path": "rtl/bf16_to_shared.sv",
+      "bytes": 1695,
+      "sha256": "43350e5348e3ec1440b9fb6af1a4d5786ca8c0c1f4d9566cffdad63b8d71cdac"
+    },
+    {
+      "path": "tools/sim_shared.py",
+      "bytes": 2396,
+      "sha256": "4dbae01c3baa580601a6916dbc3fbeb8fef8c7cde25dab783bbfafcbe472aa50"
+    },
+    {
+      "path": "tests/bf16_to_shared_tb.sv",
+      "bytes": 2911,
+      "sha256": "d8b93931dc680650faa9372f7e9839efc0a40ef63acd0ee42666a1df511bdbdc"
+    },
+    {
+      "path": "tests/bf16_shared_timing.sv",
+      "bytes": 1122,
+      "sha256": "3ee62b0eb232c75eec11ff8f5efc3dc803f1ffe8592cb35e039822475741553d"
+    },
+    {
+      "path": "scripts/synth_shared.tcl",
+      "bytes": 1473,
+      "sha256": "e41c9d90a2fdde11285deeca17e3ef51b64c0131c338978b6f14495fbf4c0ab2"
+    }
+  ]
+}

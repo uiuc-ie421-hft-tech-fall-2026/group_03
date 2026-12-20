@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "scope": "Short arithmetic and integration only; no synthesis, route, or board acceptance",
+  "sources": {
+    "rtl/attention_qk_engine.sv": "3ce51fe3ccf079c619dad2ad4ba5e19008a846e305615186cf13249577139053",
+    "rtl/bf16_vector_core.sv": "2a9e22f9135c821eda12a561bc1f3fd764bca3e8dd388118f237d8bb3042c16b",
+    "rtl/bitnet_fp32_pkg.sv": "af116f93cbdf6190ea604916f6fd233d8895b68c6b1917054714f9c50de65686"
+  },
+  "checks": {
+    "qk": "--max-tokens 32 --reference /home/kyle/fpga_transformer/build/reference/layer0_norm: 20 commands, 125 scores, invalid descriptors/stalls/reset",
+    "vector_dma": "--quick: 47 commands, 27 fixtures,55992 elements, canaries/bounds/faults/reset",
+    "fp32": "--scale 4:3920 generated cases,3921 testbench checks"
+  },
+  "qk_cadence": "Two independent rows; four bubbles per pair preserve six-cycle accumulator feedback; no arithmetic reassociation"
+}

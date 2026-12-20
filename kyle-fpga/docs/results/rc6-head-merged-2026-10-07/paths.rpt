@@ -1,0 +1,1278 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Wed Oct  7 07:17:47 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing -max_paths 20 -file build/merged_dot_probe/paths.rpt
+| Design            : lm_head_stream_dot
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Synthesized
+| Temperature Grade : C
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[10]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[10]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[10]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[10]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[10]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[10]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[10]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[10]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[10]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[10]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[11]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[11]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[11]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[11]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[11]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[11]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[11]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[11]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[11]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[11]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[12]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[12]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[12]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[12]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[12]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[12]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[12]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[12]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[12]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[12]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[13]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[13]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[13]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[13]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[13]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[13]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[13]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[13]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[13]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[13]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[14]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[14]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[14]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[14]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[14]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[14]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[14]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[14]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[14]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[14]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[15]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[15]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[15]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[15]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[15]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[15]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[15]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[15]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[15]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[15]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[1]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[1]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[1]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[1]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[1]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[1]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[1]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[1]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[1]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[2]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[2]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[2]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[2]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[2]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[2]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[2]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[2]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[2]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[3]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[3]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[3]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[3]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[3]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[3]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[3]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[3]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[3]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[4]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[4]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[4]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[4]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[4]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[4]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[4]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[4]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[5]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[5]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[5]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[5]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[5]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[5]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[5]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[5]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[5]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[5]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[6]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[6]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[6]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[6]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[6]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[6]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[6]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[6]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[6]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[6]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[7]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[7]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[7]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[7]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[7]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[7]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[7]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[7]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[7]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[8]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[8]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[8]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[8]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[8]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[8]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[8]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[8]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[8]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[8]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.873ns  (required time - arrival time)
+  Source:                 rounder/magnitude_reg[277]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/selected_group1_reg[9]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.124ns  (logic 1.498ns (47.951%)  route 1.626ns (52.049%))
+  Logic Levels:           9  (LUT4=1 LUT5=1 LUT6=7)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/magnitude_reg[277]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  rounder/magnitude_reg[277]/Q
+                         net (fo=4, unplaced)         0.119     0.274    rounder/data17[5]
+                         LUT4 (Prop_LUT4_I0_O)        0.152     0.426 f  rounder/group_index1[4]_i_7/O
+                         net (fo=1, unplaced)         0.154     0.580    rounder/group_index1[4]_i_7_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     0.732 f  rounder/group_index1[4]_i_2/O
+                         net (fo=18, unplaced)        0.164     0.896    rounder/p_0_in1_in[1]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.121 r  rounder/group_index1[1]_i_5/O
+                         net (fo=1, unplaced)         0.117     1.238    rounder/group_index1[1]_i_5_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.463 r  rounder/group_index1[1]_i_2/O
+                         net (fo=1, unplaced)         0.117     1.580    rounder/group8[2]
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.805 r  rounder/group_index1[1]_i_1/O
+                         net (fo=77, unplaced)        0.233     2.038    rounder/group_index[1]
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.175 r  rounder/group_index1[0]_i_1/O
+                         net (fo=76, unplaced)        0.290     2.465    rounder/group_index[0]
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.523 r  rounder/selected_group1[9]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.677    rounder/selected_group1[9]_i_4_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.829 r  rounder/selected_group1[9]_i_2/O
+                         net (fo=1, unplaced)         0.211     3.040    rounder/selected_group1[9]_i_2_n_0
+                         LUT5 (Prop_LUT5_I3_O)        0.058     3.098 r  rounder/selected_group1[9]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.165    rounder/selected_group1[9]_i_1_n_0
+                         FDRE                                         r  rounder/selected_group1_reg[9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/selected_group1_reg[9]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/selected_group1_reg[9]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.165    
+  -------------------------------------------------------------------
+                         slack                                  1.873    
+
+Slack (MET) :             1.916ns  (required time - arrival time)
+  Source:                 rounder/shift2_reg[8]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/discarded_groups3_reg[5]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.081ns  (logic 1.065ns (34.567%)  route 2.016ns (65.433%))
+  Logic Levels:           9  (LUT2=1 LUT3=3 LUT5=1 LUT6=4)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/shift2_reg[8]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  rounder/shift2_reg[8]/Q
+                         net (fo=141, unplaced)       0.247     0.402    rounder/shift2_reg_n_0_[8]
+                         LUT3 (Prop_LUT3_I2_O)        0.095     0.497 f  rounder/guard3_i_22/O
+                         net (fo=1, unplaced)         0.211     0.708    rounder/guard3_i_22_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     0.766 f  rounder/guard3_i_19/O
+                         net (fo=298, unplaced)       0.321     1.087    rounder/guard31[8]
+                         LUT2 (Prop_LUT2_I0_O)        0.058     1.145 f  rounder/discarded_groups3[2]_i_56/O
+                         net (fo=206, unplaced)       0.313     1.458    rounder/discarded_groups3[2]_i_56_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     1.516 r  rounder/discarded_groups3[6]_i_69/O
+                         net (fo=3, unplaced)         0.217     1.733    rounder/discarded_groups3[6]_i_69_n_0
+                         LUT3 (Prop_LUT3_I2_O)        0.095     1.828 r  rounder/discarded_groups3[5]_i_53/O
+                         net (fo=4, unplaced)         0.166     1.994    rounder/discarded_groups3[5]_i_53_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.146 r  rounder/discarded_groups3[5]_i_33/O
+                         net (fo=2, unplaced)         0.211     2.357    rounder/discarded_groups3[5]_i_33_n_0
+                         LUT3 (Prop_LUT3_I2_O)        0.095     2.452 r  rounder/discarded_groups3[5]_i_8/O
+                         net (fo=2, unplaced)         0.154     2.606    rounder/discarded_groups3[5]_i_8_n_0
+                         LUT6 (Prop_LUT6_I1_O)        0.152     2.758 r  rounder/discarded_groups30_inferred__4/discarded_groups3[5]_i_2/O
+                         net (fo=1, unplaced)         0.109     2.867    rounder/discarded_groups30_inferred__4/discarded_groups3[5]_i_2_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.188     3.055 r  rounder/discarded_groups30_inferred__4/discarded_groups3[5]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.122    rounder/discarded_groups30_inferred__4/discarded_groups3[5]_i_1_n_0
+                         FDRE                                         r  rounder/discarded_groups3_reg[5]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/discarded_groups3_reg[5]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/discarded_groups3_reg[5]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.122    
+  -------------------------------------------------------------------
+                         slack                                  1.916    
+
+Slack (MET) :             1.922ns  (required time - arrival time)
+  Source:                 rounder/shift2_reg[8]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/discarded_groups3_reg[8]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.075ns  (logic 1.122ns (36.488%)  route 1.953ns (63.512%))
+  Logic Levels:           9  (LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=4)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/shift2_reg[8]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  rounder/shift2_reg[8]/Q
+                         net (fo=141, unplaced)       0.247     0.402    rounder/shift2_reg_n_0_[8]
+                         LUT3 (Prop_LUT3_I2_O)        0.095     0.497 f  rounder/guard3_i_22/O
+                         net (fo=1, unplaced)         0.211     0.708    rounder/guard3_i_22_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     0.766 f  rounder/guard3_i_19/O
+                         net (fo=298, unplaced)       0.321     1.087    rounder/guard31[8]
+                         LUT2 (Prop_LUT2_I0_O)        0.058     1.145 f  rounder/discarded_groups3[2]_i_56/O
+                         net (fo=206, unplaced)       0.313     1.458    rounder/discarded_groups3[2]_i_56_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.516 r  rounder/discarded_groups3[8]_i_77/O
+                         net (fo=2, unplaced)         0.154     1.670    rounder/discarded_groups3[8]_i_77_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     1.822 r  rounder/discarded_groups3[8]_i_49/O
+                         net (fo=4, unplaced)         0.166     1.988    rounder/discarded_groups3[8]_i_49_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.140 r  rounder/discarded_groups3[8]_i_28/O
+                         net (fo=2, unplaced)         0.211     2.351    rounder/discarded_groups3[8]_i_28_n_0
+                         LUT3 (Prop_LUT3_I2_O)        0.095     2.446 r  rounder/discarded_groups3[8]_i_8/O
+                         net (fo=2, unplaced)         0.154     2.600    rounder/discarded_groups3[8]_i_8_n_0
+                         LUT6 (Prop_LUT6_I1_O)        0.152     2.752 r  rounder/discarded_groups30_inferred__7/discarded_groups3[8]_i_2/O
+                         net (fo=1, unplaced)         0.109     2.861    rounder/discarded_groups30_inferred__7/discarded_groups3[8]_i_2_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.188     3.049 r  rounder/discarded_groups30_inferred__7/discarded_groups3[8]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.116    rounder/discarded_groups30_inferred__7/discarded_groups3[8]_i_1_n_0
+                         FDRE                                         r  rounder/discarded_groups3_reg[8]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/discarded_groups3_reg[8]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/discarded_groups3_reg[8]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.116    
+  -------------------------------------------------------------------
+                         slack                                  1.922    
+
+Slack (MET) :             1.923ns  (required time - arrival time)
+  Source:                 rounder/shift2_reg[8]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/discarded_groups3_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.074ns  (logic 1.014ns (32.986%)  route 2.060ns (67.014%))
+  Logic Levels:           9  (LUT2=1 LUT3=3 LUT5=1 LUT6=4)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/shift2_reg[8]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  rounder/shift2_reg[8]/Q
+                         net (fo=141, unplaced)       0.247     0.402    rounder/shift2_reg_n_0_[8]
+                         LUT3 (Prop_LUT3_I2_O)        0.095     0.497 f  rounder/guard3_i_22/O
+                         net (fo=1, unplaced)         0.211     0.708    rounder/guard3_i_22_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     0.766 f  rounder/guard3_i_19/O
+                         net (fo=298, unplaced)       0.321     1.087    rounder/guard31[8]
+                         LUT2 (Prop_LUT2_I0_O)        0.058     1.145 f  rounder/discarded_groups3[2]_i_56/O
+                         net (fo=206, unplaced)       0.313     1.458    rounder/discarded_groups3[2]_i_56_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     1.516 r  rounder/discarded_groups3[6]_i_69/O
+                         net (fo=3, unplaced)         0.217     1.733    rounder/discarded_groups3[6]_i_69_n_0
+                         LUT3 (Prop_LUT3_I2_O)        0.095     1.828 r  rounder/discarded_groups3[5]_i_53/O
+                         net (fo=4, unplaced)         0.166     1.994    rounder/discarded_groups3[5]_i_53_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.146 r  rounder/discarded_groups3[5]_i_33/O
+                         net (fo=2, unplaced)         0.211     2.357    rounder/discarded_groups3[5]_i_33_n_0
+                         LUT3 (Prop_LUT3_I2_O)        0.095     2.452 r  rounder/discarded_groups3[5]_i_8/O
+                         net (fo=2, unplaced)         0.153     2.605    rounder/discarded_groups3[5]_i_8_n_0
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.742 r  rounder/discarded_groups30_inferred__3/discarded_groups3[4]_i_3/O
+                         net (fo=1, unplaced)         0.154     2.896    rounder/discarded_groups30_inferred__3/discarded_groups3[4]_i_3_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.152     3.048 r  rounder/discarded_groups30_inferred__3/discarded_groups3[4]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.115    rounder/discarded_groups30_inferred__3/discarded_groups3[4]_i_1_n_0
+                         FDRE                                         r  rounder/discarded_groups3_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/discarded_groups3_reg[4]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/discarded_groups3_reg[4]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.115    
+  -------------------------------------------------------------------
+                         slack                                  1.923    
+
+Slack (MET) :             1.929ns  (required time - arrival time)
+  Source:                 rounder/shift2_reg[8]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/discarded_groups3_reg[7]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.068ns  (logic 1.071ns (34.909%)  route 1.997ns (65.091%))
+  Logic Levels:           9  (LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=4)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/shift2_reg[8]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  rounder/shift2_reg[8]/Q
+                         net (fo=141, unplaced)       0.247     0.402    rounder/shift2_reg_n_0_[8]
+                         LUT3 (Prop_LUT3_I2_O)        0.095     0.497 f  rounder/guard3_i_22/O
+                         net (fo=1, unplaced)         0.211     0.708    rounder/guard3_i_22_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     0.766 f  rounder/guard3_i_19/O
+                         net (fo=298, unplaced)       0.321     1.087    rounder/guard31[8]
+                         LUT2 (Prop_LUT2_I0_O)        0.058     1.145 f  rounder/discarded_groups3[2]_i_56/O
+                         net (fo=206, unplaced)       0.313     1.458    rounder/discarded_groups3[2]_i_56_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.516 r  rounder/discarded_groups3[8]_i_77/O
+                         net (fo=2, unplaced)         0.154     1.670    rounder/discarded_groups3[8]_i_77_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     1.822 r  rounder/discarded_groups3[8]_i_49/O
+                         net (fo=4, unplaced)         0.166     1.988    rounder/discarded_groups3[8]_i_49_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.140 r  rounder/discarded_groups3[8]_i_28/O
+                         net (fo=2, unplaced)         0.211     2.351    rounder/discarded_groups3[8]_i_28_n_0
+                         LUT3 (Prop_LUT3_I2_O)        0.095     2.446 r  rounder/discarded_groups3[8]_i_8/O
+                         net (fo=2, unplaced)         0.153     2.599    rounder/discarded_groups3[8]_i_8_n_0
+                         LUT6 (Prop_LUT6_I2_O)        0.137     2.736 r  rounder/discarded_groups30_inferred__6/discarded_groups3[7]_i_3/O
+                         net (fo=1, unplaced)         0.154     2.890    rounder/discarded_groups30_inferred__6/discarded_groups3[7]_i_3_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.152     3.042 r  rounder/discarded_groups30_inferred__6/discarded_groups3[7]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.109    rounder/discarded_groups30_inferred__6/discarded_groups3[7]_i_1_n_0
+                         FDRE                                         r  rounder/discarded_groups3_reg[7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/discarded_groups3_reg[7]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/discarded_groups3_reg[7]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.109    
+  -------------------------------------------------------------------
+                         slack                                  1.929    
+
+Slack (MET) :             1.934ns  (required time - arrival time)
+  Source:                 rounder/shift2_reg[8]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            rounder/discarded_groups3_reg[2]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.063ns  (logic 0.992ns (32.387%)  route 2.071ns (67.613%))
+  Logic Levels:           9  (LUT2=1 LUT3=2 LUT5=1 LUT6=5)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 5.029 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=4481, unset)         0.041     0.041    rounder/clk
+                         FDRE                                         r  rounder/shift2_reg[8]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  rounder/shift2_reg[8]/Q
+                         net (fo=141, unplaced)       0.247     0.402    rounder/shift2_reg_n_0_[8]
+                         LUT3 (Prop_LUT3_I2_O)        0.095     0.497 f  rounder/guard3_i_22/O
+                         net (fo=1, unplaced)         0.211     0.708    rounder/guard3_i_22_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     0.766 f  rounder/guard3_i_19/O
+                         net (fo=298, unplaced)       0.321     1.087    rounder/guard31[8]
+                         LUT2 (Prop_LUT2_I0_O)        0.058     1.145 f  rounder/discarded_groups3[2]_i_56/O
+                         net (fo=206, unplaced)       0.313     1.458    rounder/discarded_groups3[2]_i_56_n_0
+                         LUT5 (Prop_LUT5_I2_O)        0.058     1.516 r  rounder/discarded_groups3[4]_i_63/O
+                         net (fo=3, unplaced)         0.217     1.733    rounder/discarded_groups3[4]_i_63_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     1.791 r  rounder/discarded_groups3[3]_i_56/O
+                         net (fo=2, unplaced)         0.211     2.002    rounder/discarded_groups3[3]_i_56_n_0
+                         LUT3 (Prop_LUT3_I2_O)        0.095     2.097 r  rounder/discarded_groups3[2]_i_43/O
+                         net (fo=6, unplaced)         0.176     2.273    rounder/discarded_groups3[2]_i_43_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.152     2.425 r  rounder/discarded_groups3[2]_i_15/O
+                         net (fo=1, unplaced)         0.154     2.579    rounder/discarded_groups3[2]_i_15_n_0
+                         LUT6 (Prop_LUT6_I1_O)        0.152     2.731 r  rounder/discarded_groups30_inferred__1/discarded_groups3[2]_i_4/O
+                         net (fo=1, unplaced)         0.154     2.885    rounder/discarded_groups30_inferred__1/discarded_groups3[2]_i_4_n_0
+                         LUT6 (Prop_LUT6_I2_O)        0.152     3.037 r  rounder/discarded_groups30_inferred__1/discarded_groups3[2]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.104    rounder/discarded_groups30_inferred__1/discarded_groups3[2]_i_1_n_0
+                         FDRE                                         r  rounder/discarded_groups3_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=4481, unset)         0.029     5.029    rounder/clk
+                         FDRE                                         r  rounder/discarded_groups3_reg[2]/C
+                         clock pessimism              0.000     5.029    
+                         clock uncertainty           -0.035     4.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     5.038    rounder/discarded_groups3_reg[2]
+  -------------------------------------------------------------------
+                         required time                          5.038    
+                         arrival time                          -3.104    
+  -------------------------------------------------------------------
+                         slack                                  1.934    
+
+
+
+

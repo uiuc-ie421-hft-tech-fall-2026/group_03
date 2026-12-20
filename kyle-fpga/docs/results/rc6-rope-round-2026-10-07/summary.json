@@ -1,0 +1,142 @@
+{
+  "base_commit": "20b7f11",
+  "rtl_files_changed": [
+    "rtl/rope_coefficients.sv"
+  ],
+  "changes": [
+    "Register fp32_classify_round(product) before fp32_finish_prepare_round(product_leading).",
+    "Register parallel fp32_classify_round(cos_partial/sin_partial) before fp32_finish_prepare_round(cos_leading/sin_leading)."
+  ],
+  "exactness_proof": "The existing fp32_prepare_round(p) is exactly fp32_finish_prepare_round(fp32_classify_round(p)); only clock boundaries were inserted. Existing product, fixed partial, shifts, packs, BF16 conversion, ROM contents, CORDIC recurrence and HOLD handshake remain unchanged.",
+  "state_width": "20 named states fit unchanged 5-bit enum.",
+  "measured_latency_after_handshake": {
+    "zero_angle": {
+      "baseline": 6,
+      "candidate": 7
+    },
+    "nonzero": {
+      "baseline": 103,
+      "candidate": 105
+    }
+  },
+  "head_latency_impact": {
+    "position_zero_cache_miss_added_cycles": 64,
+    "nonzero_cache_miss_added_cycles": 128,
+    "cache_hit_added_cycles": 0
+  },
+  "tests": {
+    "coefficient_cases": 2049,
+    "zero_cases": 65,
+    "nonzero_cases": 1984,
+    "positions": 32,
+    "dimensions": 64,
+    "oracle": "Exact baseline bit equality and hash-pinned upstream PyTorch2.8.0+cpu BF16 sin/cos equality.",
+    "head_commands": 21,
+    "head_beats": 2880,
+    "head_elements": 23040,
+    "max_captured_tokens": 5,
+    "scope": "32 sampled coefficient positions total (including head/reset positions), full64 coefficient dimensions/full128-element heads retained; no long contexts."
+  },
+  "commands": [
+    ".venv/bin/python -m tools.sim_rope_round_stage",
+    ".venv/bin/python -m tools.sim_rope_head --reference /home/kyle/fpga_transformer/build/reference/layer0_norm"
+  ],
+  "ooc": {
+    "status": "Completed; single candidate-only standalone synthesis run",
+    "clock_period_ns": 4,
+    "threads": 2,
+    "part": "xck26-sfvc784-2LV-c",
+    "state": "Synthesized, unplaced",
+    "baseline_synthesis_runs": 0,
+    "metrics": {
+      "cos-classify-target": {
+        "slack_ns": 2.329,
+        "source": "cos_partial_reg[significand][5]/C",
+        "destination": "cos_leading_reg[leading][0]/D",
+        "delay_ns": 1.666,
+        "logic_levels": 5
+      },
+      "cos-prepare-target": {
+        "slack_ns": 2.294,
+        "source": "cos_leading_reg[leading][5]/C",
+        "destination": "cos_prepared_reg[shift][1]/D",
+        "delay_ns": 1.703,
+        "logic_levels": 5
+      },
+      "critical": {
+        "slack_ns": -0.782,
+        "source": "frequency_reg/CLKBWRCLK",
+        "destination": "product_reg[significand][47]/D",
+        "delay_ns": 4.714,
+        "logic_levels": 11
+      },
+      "product-classify-target": {
+        "slack_ns": 2.286,
+        "source": "product_reg[significand][4]/C",
+        "destination": "product_leading_reg[leading][1]/D",
+        "delay_ns": 1.711,
+        "logic_levels": 5
+      },
+      "product-prepare-target": {
+        "slack_ns": 2.145,
+        "source": "product_leading_reg[partial][exponent][5]/C",
+        "destination": "product_prepared_reg[subnormal]/D",
+        "delay_ns": 1.852,
+        "logic_levels": 6
+      },
+      "sin-classify-target": {
+        "slack_ns": 2.329,
+        "source": "sin_partial_reg[significand][5]/C",
+        "destination": "sin_leading_reg[leading][0]/D",
+        "delay_ns": 1.666,
+        "logic_levels": 5
+      },
+      "sin-prepare-target": {
+        "slack_ns": 2.269,
+        "source": "sin_leading_reg[partial][exponent][6]/C",
+        "destination": "sin_prepared_reg[shift][1]/D",
+        "delay_ns": 1.728,
+        "logic_levels": 5
+      },
+      "wns_ns": -0.782,
+      "tns_ns": -22.814,
+      "setup_failing_endpoints": 31,
+      "whs_ns": -0.08,
+      "resources": {
+        "lut": 2470,
+        "ff": 1193,
+        "dsp": 2,
+        "bram_tiles": 0.5,
+        "ramb18": 1
+      }
+    },
+    "old_round_path": "The direct product/cos_partial/sin_partial -> prepared helper chain is separated by product/cos/sin_leading registers; synthesized classify and prepare reports show distinct clock paths terminating and starting at those registers.",
+    "current_worst": "Unchanged frequency ROM -> FP32 24x24 product multiplier, 4.714 ns, 11 levels, 77.153% logic share. Overall setup remains negative; this focused rounding cut does not establish module or full-system closure.",
+    "scope": "One candidate-only run after full-build Vivado processes exited. Setup estimates only; unplaced hold is negative under zero I/O delays and missing HD.CLK_SRC. No routed comparison, full build or board run."
+  },
+  "excluded": [
+    "Other RTL changes",
+    "Approximate arithmetic",
+    "Full build",
+    "Long-context simulation",
+    "Board operations",
+    "docs/performance-rc6.md edits"
+  ],
+  "artifact_sha256": {
+    "coefficients-results.json": "1d3bb4b6dd1bf9b7a39ffa2148d50d79755f3b5a5c730ad4399c0f2610459fdf",
+    "coefficients-simulation.log": "0252b6356de4005734e05c97cf9ff28836fc865937f327ca0f9715eb1f414ab9",
+    "coefficients-vectors.hex": "aa7ad31b0c01dc42ce65f2f6fffe37521355a7ccab7f7669162af332ebf5dc57",
+    "head-results.json": "51c92f385986b3c5a564cbdb7098b22976ce8f14d1171a76837439f5d5e3629c",
+    "head-simulation.log": "476ad20802cdaaf21e86875c4adf6137b6a2886e7e56a4f9c0f35ea18a271164",
+    "ooc/cos-classify-target.rpt": "5e40f3a8dae55662578a5669cd6f865936ef90fc6ed65ad402f98bd60f8a2d06",
+    "ooc/cos-prepare-target.rpt": "91814f5ef631ddf63a5ddced0bc2cbbd5c2f2fbb0d7dc20e1145488da703fb81",
+    "ooc/critical.rpt": "5826ac204ee3d4f1270c914527439e4cc9d32b081aa0a6e486b13c6fab8ba939",
+    "ooc/product-classify-target.rpt": "f9e82d4c65bfc79df10b557588998057a8c6a872281a3f342a6fe66a11cf47af",
+    "ooc/product-prepare-target.rpt": "ab43e3594f9c6c8adba7650b84a7d3a3cc01c983abc2b3c861098d09ddb906c7",
+    "ooc/sin-classify-target.rpt": "3ec474e8c837ffda1bdccaac06fa6de75dfce52974ea7a78c17b52ca39e44d29",
+    "ooc/sin-prepare-target.rpt": "7e55e2fd823efee140ba1d968dd9b330e9ef8aefbcca7acad0acad88a4e793a1",
+    "ooc/synthesis.log": "07430d42074adbbab881cb5eb679e54f6dd589bcbdd57820466169ad0a58a773",
+    "ooc/timing.rpt": "9e85d31235fa9e0233377a0fe56f738f496bbaada16c9e630b8b7b385457dfcd",
+    "ooc/utilization.rpt": "87c64c0b05e01d36ec72dd890ba71cdc13619279518433641dc412a7cc94aa65"
+  }
+}

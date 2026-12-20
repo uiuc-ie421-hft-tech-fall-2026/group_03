@@ -1,0 +1,11 @@
+Final source: timing-summary-postroute-physopt.rpt (Design State: Physopt postRoute)
+Clock: clk_out1_system_clkgen_0, period 4.000 ns (250 MHz)
+Source: system_i/control/inst/u_core/vec/core/first_shifted_reg[retained][1]/C
+Destination: system_i/control/inst/u_core/vec/core/first_fp32_reg[12]/R
+Setup slack: -0.747 ns; data path delay: 4.467 ns
+Logic: 1.062 ns (23.774%); route: 3.405 ns (76.226%)
+Logic levels: 8 (CARRY8=5, LUT5=1, LUT6=2)
+Final: WNS -0.747 ns, TNS -3729.628 ns, setup-failing endpoints 18,541
+Hold: WHS +0.005 ns, THS 0.000 ns, no failing endpoints
+Pulse width: WPWS +0.500 ns, TPWS 0.000 ns, no failing endpoints
+Unconstrained internal endpoints: 0

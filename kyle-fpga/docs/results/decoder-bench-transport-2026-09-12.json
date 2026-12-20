@@ -1,0 +1,185 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "success",
+      "expected_exit": 0,
+      "result": {
+        "clock_hz": 100000000,
+        "capabilities": 4095,
+        "records": [
+          {
+            "token": 128000,
+            "position": 0,
+            "status": 2,
+            "detail": 0,
+            "cycles": 40000000,
+            "host_seconds": 0.00032,
+            "compared_elements": 120320,
+            "errors": 0,
+            "missed_captures": 0,
+            "passed": true
+          },
+          {
+            "token": 9906,
+            "position": 1,
+            "status": 2,
+            "detail": 0,
+            "cycles": 40000000,
+            "host_seconds": 0.00032,
+            "compared_elements": 158720,
+            "errors": 0,
+            "missed_captures": 0,
+            "passed": true
+          },
+          {
+            "token": 11,
+            "position": 2,
+            "status": 2,
+            "detail": 0,
+            "cycles": 40000000,
+            "host_seconds": 0.00032,
+            "compared_elements": 197120,
+            "errors": 0,
+            "missed_captures": 0,
+            "passed": true
+          },
+          {
+            "token": 1917,
+            "position": 3,
+            "status": 2,
+            "detail": 0,
+            "cycles": 40000000,
+            "host_seconds": 0.00032,
+            "compared_elements": 235520,
+            "errors": 0,
+            "missed_captures": 0,
+            "passed": true
+          },
+          {
+            "token": 0,
+            "position": 4,
+            "status": 2,
+            "detail": 0,
+            "cycles": 40000000,
+            "host_seconds": 0.00032,
+            "compared_elements": 273920,
+            "errors": 0,
+            "missed_captures": 0,
+            "passed": true
+          }
+        ],
+        "rejected_descriptors": 5,
+        "compared_elements": 985600,
+        "errors": 0,
+        "missed_captures": 0,
+        "model_verified_bytes": 1179783168,
+        "model_before_seconds": 1.0,
+        "model_after_seconds": 1.0,
+        "passed": true
+      }
+    },
+    {
+      "case": "corrupt_output",
+      "expected_exit": 1,
+      "result": {
+        "clock_hz": 100000000,
+        "capabilities": 4095,
+        "records": [
+          {
+            "token": 128000,
+            "position": 0,
+            "status": 2,
+            "detail": 0,
+            "cycles": 40000000,
+            "host_seconds": 0.00032,
+            "compared_elements": 120320,
+            "errors": 1,
+            "missed_captures": 0,
+            "passed": false
+          }
+        ],
+        "rejected_descriptors": 5,
+        "compared_elements": 120320,
+        "errors": 1,
+        "missed_captures": 0,
+        "model_verified_bytes": 1179783168,
+        "model_before_seconds": 1.0,
+        "model_after_seconds": 1.0,
+        "passed": false
+      }
+    },
+    {
+      "case": "missed_capture",
+      "expected_exit": 1,
+      "result": {
+        "clock_hz": 100000000,
+        "capabilities": 4095,
+        "records": [
+          {
+            "token": 128000,
+            "position": 0,
+            "status": 2,
+            "detail": 0,
+            "cycles": 40000000,
+            "host_seconds": 0.00031,
+            "compared_elements": 115200,
+            "errors": 2,
+            "missed_captures": 2,
+            "passed": false
+          }
+        ],
+        "rejected_descriptors": 5,
+        "compared_elements": 115200,
+        "errors": 2,
+        "missed_captures": 2,
+        "model_verified_bytes": 1179783168,
+        "model_before_seconds": 1.0,
+        "model_after_seconds": 1.0,
+        "passed": false
+      }
+    },
+    {
+      "case": "corrupt_guard",
+      "expected_exit": 1,
+      "result": {
+        "clock_hz": 100000000,
+        "capabilities": 4095,
+        "records": [
+          {
+            "token": 128000,
+            "position": 0,
+            "status": 2,
+            "detail": 0,
+            "cycles": 40000000,
+            "host_seconds": 0.00032,
+            "compared_elements": 120320,
+            "errors": 1,
+            "missed_captures": 0,
+            "passed": false
+          }
+        ],
+        "rejected_descriptors": 5,
+        "compared_elements": 120320,
+        "errors": 1,
+        "missed_captures": 0,
+        "model_verified_bytes": 1179783168,
+        "model_before_seconds": 1.0,
+        "model_after_seconds": 1.0,
+        "passed": false
+      }
+    }
+  ],
+  "sources": {
+    "ps/decoder_bench.c": "321397239096ea249cab63c9e478406ba41936cf307d4e416d6655b3909321c7",
+    "tests/decoder_bench_peer.c": "6ebfdd18721247cee225d5d07eeecca88e5e907bed6aa33b1d0eb4c8c7104859",
+    "tools/sim_decoder_bench.py": "6619dc73ede290efd738552b530a6d7096e79e6a77238792f0a11b956f1b52b6",
+    "ps/board_config.h": "9fb6eda66f1bf5f53b7503402d417b863691d748eb644fd5df97e90fb12189aa",
+    "ps/model_config.h": "327452d2b3192cf8b88b2b12dae87168eafdec281b4c0e2f7c8572e9c2756d5b",
+    "ps/uio_control.h": "dbe89d8dc1c2f47de28a536cc548bddf3feb5c08bced600f0c117f54e0d53c57",
+    "ps/model_memory.h": "30b773aecdf177e449b87d0816deba2dcd6b3b51c82acac0a07a95a12d1d3ba5",
+    "ps/reserved_memory.h": "fdff8a515010f516b10cf675b4c7234158285d66f69e9da33cc8411bff7375af"
+  },
+  "fixture_manifest_sha256": "ed3ed016dee30f11bd966db5bece4e9ceb093fbc60327db6997c60c2b78308d6",
+  "scope": "PS benchmark transport with synthetic MMIO replay; not FPGA arithmetic or physical verification"
+}

@@ -1,0 +1,102 @@
+{
+  "passed": false,
+  "seed": 409620,
+  "torch": "2.8.0+cpu",
+  "cpu_capability": "AVX512",
+  "geometry": {
+    "query_heads": 20,
+    "kv_heads": 5,
+    "head_dim": 128
+  },
+  "records": [
+    {
+      "context": 128,
+      "qk_dot": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "scaled_logits": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "probabilities": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "weighted_v_with_reference_probabilities": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "output": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      }
+    },
+    {
+      "context": 512,
+      "qk_dot": {
+        "elements": 10240,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "scaled_logits": {
+        "elements": 10240,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "probabilities": {
+        "elements": 10240,
+        "bit_mismatches": 2,
+        "max_abs": 1.52587890625e-05
+      },
+      "weighted_v_with_reference_probabilities": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "output": {
+        "elements": 2560,
+        "bit_mismatches": 16,
+        "max_abs": 0.00048828125
+      }
+    },
+    {
+      "context": 4096,
+      "qk_dot": {
+        "elements": 81920,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "scaled_logits": {
+        "elements": 81920,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "probabilities": {
+        "elements": 81920,
+        "bit_mismatches": 14,
+        "max_abs": 3.814697265625e-06
+      },
+      "weighted_v_with_reference_probabilities": {
+        "elements": 2560,
+        "bit_mismatches": 5,
+        "max_abs": 1.9073486328125e-06
+      },
+      "output": {
+        "elements": 2560,
+        "bit_mismatches": 31,
+        "max_abs": 0.000244140625
+      }
+    }
+  ],
+  "source_sha256": {
+    "tools/attention_reference.py": "220e5586d362e7dc3d15473d3f44263a96d87f69d0c04085e239ed48a70b7dce",
+    "tools/audit_attention_decode.py": "9bc0545e0927d0a32d3198e517fca1aea53412c762e8f8abc79987b8f5b4cbf4"
+  },
+  "scope": "Synthetic cached decode, last query position; no RoPE or end-to-end inference claim"
+}

@@ -1,0 +1,1544 @@
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Oct  7 04:29:00 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source build/stream_dot_probe/run.tcl
+# set_param general.maxThreads 2
+# read_verilog -sv rtl/lm_head_round.sv
+# read_verilog -sv rtl/lm_head_stream_dot.sv
+# synth_design -top lm_head_stream_dot -part xck26-sfvc784-2LV-c -mode out_of_context
+Command: synth_design -top lm_head_stream_dot -part xck26-sfvc784-2LV-c -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 131224
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2045.117 ; gain = 465.652 ; free physical = 8681 ; free virtual = 26673
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'lm_head_stream_dot' [/home/kyle/fpga_transformer/.cache/rc6-stream-head-worktree/rtl/lm_head_stream_dot.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'lm_head_round' [/home/kyle/fpga_transformer/.cache/rc6-stream-head-worktree/rtl/lm_head_round.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'lm_head_round' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-stream-head-worktree/rtl/lm_head_round.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'lm_head_stream_dot' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-stream-head-worktree/rtl/lm_head_stream_dot.sv:5]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2175.086 ; gain = 595.621 ; free physical = 8197 ; free virtual = 26191
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2186.961 ; gain = 607.496 ; free physical = 8131 ; free virtual = 26125
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2192.898 ; gain = 613.434 ; free physical = 8122 ; free virtual = 26116
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'fin_state_reg' in module 'lm_head_stream_dot'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                FIN_IDLE |                              000 |                              000
+            FIN_SNAPSHOT |                              001 |                              001
+               FIN_TREE1 |                              010 |                              010
+               FIN_TREE2 |                              011 |                              011
+                FIN_FOLD |                              100 |                              100
+               FIN_ROUND |                              101 |                              101
+                FIN_WAIT |                              110 |                              110
+              FIN_OUTPUT |                              111 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'fin_state_reg' using encoding 'sequential' in module 'lm_head_stream_dot'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:08 . Memory (MB): peak = 2809.680 ; gain = 1230.215 ; free physical = 6850 ; free virtual = 24846
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input  315 Bit       Adders := 1     
+	   2 Input   45 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 1     
+	   2 Input   10 Bit       Adders := 2     
+	   2 Input    9 Bit       Adders := 4     
+	   3 Input    9 Bit       Adders := 8     
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 8     
++---Registers : 
+	              320 Bit    Registers := 1     
+	              315 Bit    Registers := 11    
+	              128 Bit    Registers := 2     
+	               32 Bit    Registers := 1     
+	               20 Bit    Registers := 1     
+	               16 Bit    Registers := 11    
+	               13 Bit    Registers := 1     
+	               10 Bit    Registers := 3     
+	                9 Bit    Registers := 18    
+	                8 Bit    Registers := 5     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 5     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 25    
++---Muxes : 
+	   8 Input  320 Bit        Muxes := 1     
+	   2 Input  320 Bit        Muxes := 2     
+	   2 Input  315 Bit        Muxes := 1     
+	   2 Input   42 Bit        Muxes := 160   
+	   2 Input   32 Bit        Muxes := 10    
+	   2 Input   16 Bit        Muxes := 8     
+	   5 Input   15 Bit        Muxes := 1     
+	   2 Input   15 Bit        Muxes := 1     
+	   8 Input   13 Bit        Muxes := 1     
+	   5 Input    9 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 8     
+	   2 Input    7 Bit        Muxes := 1     
+	   4 Input    6 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 2     
+	   8 Input    4 Bit        Muxes := 1     
+	   8 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 25    
+	   8 Input    1 Bit        Muxes := 12    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP product1_reg[0], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[0] is absorbed into DSP product1_reg[0].
+DSP Report: register product_reg[0] is absorbed into DSP product1_reg[0].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[0].
+DSP Report: Generating DSP accum_reg[0][0], operation Mode is: (C+((A:0x0):(B:0x0) or P)+CarryIn)'.
+DSP Report: register accum_reg[0][0] is absorbed into DSP accum_reg[0][0].
+DSP Report: operator accum_reg[0][0]0 is absorbed into DSP accum_reg[0][0].
+DSP Report: Generating DSP product1_reg[1], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[1] is absorbed into DSP product1_reg[1].
+DSP Report: register product_reg[1] is absorbed into DSP product1_reg[1].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[1].
+DSP Report: Generating DSP accum_reg[1][0], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register magnitude_reg[1] is absorbed into DSP accum_reg[1][0].
+DSP Report: register accum_reg[1][0] is absorbed into DSP accum_reg[1][0].
+DSP Report: register accum_reg[1][0] is absorbed into DSP accum_reg[1][0].
+DSP Report: operator accum_reg[1][0]0 is absorbed into DSP accum_reg[1][0].
+DSP Report: operator accum_reg[1][0]0 is absorbed into DSP accum_reg[1][0].
+DSP Report: Generating DSP pairs_reg[0][0], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[0][0] is absorbed into DSP pairs_reg[0][0].
+DSP Report: operator p_117_out is absorbed into DSP pairs_reg[0][0].
+DSP Report: Generating DSP product1_reg[2], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[2] is absorbed into DSP product1_reg[2].
+DSP Report: register product_reg[2] is absorbed into DSP product1_reg[2].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[2].
+DSP Report: Generating DSP accum_reg[2][0], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register magnitude_reg[2] is absorbed into DSP accum_reg[2][0].
+DSP Report: register accum_reg[2][0] is absorbed into DSP accum_reg[2][0].
+DSP Report: register accum_reg[2][0] is absorbed into DSP accum_reg[2][0].
+DSP Report: operator accum_reg[2][0]0 is absorbed into DSP accum_reg[2][0].
+DSP Report: operator accum_reg[2][0]0 is absorbed into DSP accum_reg[2][0].
+DSP Report: Generating DSP product1_reg[3], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[3] is absorbed into DSP product1_reg[3].
+DSP Report: register product_reg[3] is absorbed into DSP product1_reg[3].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[3].
+DSP Report: Generating DSP accum_reg[3][0], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register magnitude_reg[3] is absorbed into DSP accum_reg[3][0].
+DSP Report: register accum_reg[3][0] is absorbed into DSP accum_reg[3][0].
+DSP Report: register accum_reg[3][0] is absorbed into DSP accum_reg[3][0].
+DSP Report: operator accum_reg[3][0]0 is absorbed into DSP accum_reg[3][0].
+DSP Report: operator accum_reg[3][0]0 is absorbed into DSP accum_reg[3][0].
+DSP Report: Generating DSP pairs_reg[1][0], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[1][0] is absorbed into DSP pairs_reg[1][0].
+DSP Report: operator p_87_out is absorbed into DSP pairs_reg[1][0].
+DSP Report: Generating DSP halves_reg[0][0], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[0][0] is absorbed into DSP halves_reg[0][0].
+DSP Report: operator p_57_out is absorbed into DSP halves_reg[0][0].
+DSP Report: Generating DSP product1_reg[4], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[4] is absorbed into DSP product1_reg[4].
+DSP Report: register product_reg[4] is absorbed into DSP product1_reg[4].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[4].
+DSP Report: Generating DSP accum_reg[4][0], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register magnitude_reg[4] is absorbed into DSP accum_reg[4][0].
+DSP Report: register accum_reg[4][0] is absorbed into DSP accum_reg[4][0].
+DSP Report: register accum_reg[4][0] is absorbed into DSP accum_reg[4][0].
+DSP Report: operator accum_reg[4][0]0 is absorbed into DSP accum_reg[4][0].
+DSP Report: operator accum_reg[4][0]0 is absorbed into DSP accum_reg[4][0].
+DSP Report: Generating DSP product1_reg[5], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[5] is absorbed into DSP product1_reg[5].
+DSP Report: register product_reg[5] is absorbed into DSP product1_reg[5].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[5].
+DSP Report: Generating DSP accum_reg[5][0], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register magnitude_reg[5] is absorbed into DSP accum_reg[5][0].
+DSP Report: register accum_reg[5][0] is absorbed into DSP accum_reg[5][0].
+DSP Report: register accum_reg[5][0] is absorbed into DSP accum_reg[5][0].
+DSP Report: operator accum_reg[5][0]0 is absorbed into DSP accum_reg[5][0].
+DSP Report: operator accum_reg[5][0]0 is absorbed into DSP accum_reg[5][0].
+DSP Report: Generating DSP pairs_reg[2][0], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[2][0] is absorbed into DSP pairs_reg[2][0].
+DSP Report: operator p_57_out is absorbed into DSP pairs_reg[2][0].
+DSP Report: Generating DSP product1_reg[6], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[6] is absorbed into DSP product1_reg[6].
+DSP Report: register product_reg[6] is absorbed into DSP product1_reg[6].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[6].
+DSP Report: Generating DSP accum_reg[6][0], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register magnitude_reg[6] is absorbed into DSP accum_reg[6][0].
+DSP Report: register accum_reg[6][0] is absorbed into DSP accum_reg[6][0].
+DSP Report: register accum_reg[6][0] is absorbed into DSP accum_reg[6][0].
+DSP Report: operator accum_reg[6][0]0 is absorbed into DSP accum_reg[6][0].
+DSP Report: operator accum_reg[6][0]0 is absorbed into DSP accum_reg[6][0].
+DSP Report: Generating DSP product1_reg[7], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[7] is absorbed into DSP product1_reg[7].
+DSP Report: register product_reg[7] is absorbed into DSP product1_reg[7].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[7].
+DSP Report: Generating DSP accum_reg[7][0], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register magnitude_reg[7] is absorbed into DSP accum_reg[7][0].
+DSP Report: register accum_reg[7][0] is absorbed into DSP accum_reg[7][0].
+DSP Report: register accum_reg[7][0] is absorbed into DSP accum_reg[7][0].
+DSP Report: operator accum_reg[7][0]0 is absorbed into DSP accum_reg[7][0].
+DSP Report: operator accum_reg[7][0]0 is absorbed into DSP accum_reg[7][0].
+DSP Report: Generating DSP pairs_reg[3][0], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[3][0] is absorbed into DSP pairs_reg[3][0].
+DSP Report: operator p_27_out is absorbed into DSP pairs_reg[3][0].
+DSP Report: Generating DSP halves_reg[1][0], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[1][0] is absorbed into DSP halves_reg[1][0].
+DSP Report: operator p_27_out is absorbed into DSP halves_reg[1][0].
+DSP Report: Generating DSP columns_reg[0], operation Mode is: (C+A:B)'.
+DSP Report: register columns_reg[0] is absorbed into DSP columns_reg[0].
+DSP Report: operator p_27_out is absorbed into DSP columns_reg[0].
+DSP Report: Generating DSP accum_reg[0][1], operation Mode is: (C+((A:0x0):(B:0x0) or P)+CarryIn)'.
+DSP Report: register accum_reg[0][1] is absorbed into DSP accum_reg[0][1].
+DSP Report: operator accum_reg[0][1]0 is absorbed into DSP accum_reg[0][1].
+DSP Report: Generating DSP accum_reg[1][1], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[1][1] is absorbed into DSP accum_reg[1][1].
+DSP Report: register accum_reg[1][1] is absorbed into DSP accum_reg[1][1].
+DSP Report: register accum_reg[1][1] is absorbed into DSP accum_reg[1][1].
+DSP Report: operator accum_reg[1][1]0 is absorbed into DSP accum_reg[1][1].
+DSP Report: operator accum_reg[1][1]0 is absorbed into DSP accum_reg[1][1].
+DSP Report: Generating DSP pairs_reg[0][1], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[0][1] is absorbed into DSP pairs_reg[0][1].
+DSP Report: operator p_114_out is absorbed into DSP pairs_reg[0][1].
+DSP Report: Generating DSP accum_reg[2][1], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[2][1] is absorbed into DSP accum_reg[2][1].
+DSP Report: register accum_reg[2][1] is absorbed into DSP accum_reg[2][1].
+DSP Report: register accum_reg[2][1] is absorbed into DSP accum_reg[2][1].
+DSP Report: operator accum_reg[2][1]0 is absorbed into DSP accum_reg[2][1].
+DSP Report: operator accum_reg[2][1]0 is absorbed into DSP accum_reg[2][1].
+DSP Report: Generating DSP accum_reg[3][1], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[3][1] is absorbed into DSP accum_reg[3][1].
+DSP Report: register accum_reg[3][1] is absorbed into DSP accum_reg[3][1].
+DSP Report: register accum_reg[3][1] is absorbed into DSP accum_reg[3][1].
+DSP Report: operator accum_reg[3][1]0 is absorbed into DSP accum_reg[3][1].
+DSP Report: operator accum_reg[3][1]0 is absorbed into DSP accum_reg[3][1].
+DSP Report: Generating DSP pairs_reg[1][1], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[1][1] is absorbed into DSP pairs_reg[1][1].
+DSP Report: operator p_84_out is absorbed into DSP pairs_reg[1][1].
+DSP Report: Generating DSP halves_reg[0][1], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[0][1] is absorbed into DSP halves_reg[0][1].
+DSP Report: operator p_54_out is absorbed into DSP halves_reg[0][1].
+DSP Report: Generating DSP accum_reg[4][1], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[4][1] is absorbed into DSP accum_reg[4][1].
+DSP Report: register accum_reg[4][1] is absorbed into DSP accum_reg[4][1].
+DSP Report: register accum_reg[4][1] is absorbed into DSP accum_reg[4][1].
+DSP Report: operator accum_reg[4][1]0 is absorbed into DSP accum_reg[4][1].
+DSP Report: operator accum_reg[4][1]0 is absorbed into DSP accum_reg[4][1].
+DSP Report: Generating DSP accum_reg[5][1], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[5][1] is absorbed into DSP accum_reg[5][1].
+DSP Report: register accum_reg[5][1] is absorbed into DSP accum_reg[5][1].
+DSP Report: register accum_reg[5][1] is absorbed into DSP accum_reg[5][1].
+DSP Report: operator accum_reg[5][1]0 is absorbed into DSP accum_reg[5][1].
+DSP Report: operator accum_reg[5][1]0 is absorbed into DSP accum_reg[5][1].
+DSP Report: Generating DSP pairs_reg[2][1], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[2][1] is absorbed into DSP pairs_reg[2][1].
+DSP Report: operator p_54_out is absorbed into DSP pairs_reg[2][1].
+DSP Report: Generating DSP accum_reg[6][1], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[6][1] is absorbed into DSP accum_reg[6][1].
+DSP Report: register accum_reg[6][1] is absorbed into DSP accum_reg[6][1].
+DSP Report: register accum_reg[6][1] is absorbed into DSP accum_reg[6][1].
+DSP Report: operator accum_reg[6][1]0 is absorbed into DSP accum_reg[6][1].
+DSP Report: operator accum_reg[6][1]0 is absorbed into DSP accum_reg[6][1].
+DSP Report: Generating DSP accum_reg[7][1], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[7][1] is absorbed into DSP accum_reg[7][1].
+DSP Report: register accum_reg[7][1] is absorbed into DSP accum_reg[7][1].
+DSP Report: register accum_reg[7][1] is absorbed into DSP accum_reg[7][1].
+DSP Report: operator accum_reg[7][1]0 is absorbed into DSP accum_reg[7][1].
+DSP Report: operator accum_reg[7][1]0 is absorbed into DSP accum_reg[7][1].
+DSP Report: Generating DSP pairs_reg[3][1], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[3][1] is absorbed into DSP pairs_reg[3][1].
+DSP Report: operator p_24_out is absorbed into DSP pairs_reg[3][1].
+DSP Report: Generating DSP halves_reg[1][1], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[1][1] is absorbed into DSP halves_reg[1][1].
+DSP Report: operator p_24_out is absorbed into DSP halves_reg[1][1].
+DSP Report: Generating DSP columns_reg[1], operation Mode is: (C+A:B)'.
+DSP Report: register columns_reg[1] is absorbed into DSP columns_reg[1].
+DSP Report: operator p_24_out is absorbed into DSP columns_reg[1].
+DSP Report: Generating DSP accum_reg[0][2], operation Mode is: (C+((A:0x0):(B:0x0) or P)+CarryIn)'.
+DSP Report: register accum_reg[0][2] is absorbed into DSP accum_reg[0][2].
+DSP Report: operator accum_reg[0][2]0 is absorbed into DSP accum_reg[0][2].
+DSP Report: Generating DSP accum_reg[1][2], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[1][2] is absorbed into DSP accum_reg[1][2].
+DSP Report: register accum_reg[1][2] is absorbed into DSP accum_reg[1][2].
+DSP Report: register accum_reg[1][2] is absorbed into DSP accum_reg[1][2].
+DSP Report: operator accum_reg[1][2]0 is absorbed into DSP accum_reg[1][2].
+DSP Report: operator accum_reg[1][2]0 is absorbed into DSP accum_reg[1][2].
+DSP Report: Generating DSP pairs_reg[0][2], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[0][2] is absorbed into DSP pairs_reg[0][2].
+DSP Report: operator p_111_out is absorbed into DSP pairs_reg[0][2].
+DSP Report: Generating DSP accum_reg[2][2], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[2][2] is absorbed into DSP accum_reg[2][2].
+DSP Report: register accum_reg[2][2] is absorbed into DSP accum_reg[2][2].
+DSP Report: register accum_reg[2][2] is absorbed into DSP accum_reg[2][2].
+DSP Report: operator accum_reg[2][2]0 is absorbed into DSP accum_reg[2][2].
+DSP Report: operator accum_reg[2][2]0 is absorbed into DSP accum_reg[2][2].
+DSP Report: Generating DSP accum_reg[3][2], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[3][2] is absorbed into DSP accum_reg[3][2].
+DSP Report: register accum_reg[3][2] is absorbed into DSP accum_reg[3][2].
+DSP Report: register accum_reg[3][2] is absorbed into DSP accum_reg[3][2].
+DSP Report: operator accum_reg[3][2]0 is absorbed into DSP accum_reg[3][2].
+DSP Report: operator accum_reg[3][2]0 is absorbed into DSP accum_reg[3][2].
+DSP Report: Generating DSP pairs_reg[1][2], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[1][2] is absorbed into DSP pairs_reg[1][2].
+DSP Report: operator p_81_out is absorbed into DSP pairs_reg[1][2].
+DSP Report: Generating DSP halves_reg[0][2], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[0][2] is absorbed into DSP halves_reg[0][2].
+DSP Report: operator p_51_out is absorbed into DSP halves_reg[0][2].
+DSP Report: Generating DSP accum_reg[4][2], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[4][2] is absorbed into DSP accum_reg[4][2].
+DSP Report: register accum_reg[4][2] is absorbed into DSP accum_reg[4][2].
+DSP Report: register accum_reg[4][2] is absorbed into DSP accum_reg[4][2].
+DSP Report: operator accum_reg[4][2]0 is absorbed into DSP accum_reg[4][2].
+DSP Report: operator accum_reg[4][2]0 is absorbed into DSP accum_reg[4][2].
+DSP Report: Generating DSP accum_reg[5][2], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[5][2] is absorbed into DSP accum_reg[5][2].
+DSP Report: register accum_reg[5][2] is absorbed into DSP accum_reg[5][2].
+DSP Report: register accum_reg[5][2] is absorbed into DSP accum_reg[5][2].
+DSP Report: operator accum_reg[5][2]0 is absorbed into DSP accum_reg[5][2].
+DSP Report: operator accum_reg[5][2]0 is absorbed into DSP accum_reg[5][2].
+DSP Report: Generating DSP pairs_reg[2][2], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[2][2] is absorbed into DSP pairs_reg[2][2].
+DSP Report: operator p_51_out is absorbed into DSP pairs_reg[2][2].
+DSP Report: Generating DSP accum_reg[6][2], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[6][2] is absorbed into DSP accum_reg[6][2].
+DSP Report: register accum_reg[6][2] is absorbed into DSP accum_reg[6][2].
+DSP Report: register accum_reg[6][2] is absorbed into DSP accum_reg[6][2].
+DSP Report: operator accum_reg[6][2]0 is absorbed into DSP accum_reg[6][2].
+DSP Report: operator accum_reg[6][2]0 is absorbed into DSP accum_reg[6][2].
+DSP Report: Generating DSP accum_reg[7][2], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[7][2] is absorbed into DSP accum_reg[7][2].
+DSP Report: register accum_reg[7][2] is absorbed into DSP accum_reg[7][2].
+DSP Report: register accum_reg[7][2] is absorbed into DSP accum_reg[7][2].
+DSP Report: operator accum_reg[7][2]0 is absorbed into DSP accum_reg[7][2].
+DSP Report: operator accum_reg[7][2]0 is absorbed into DSP accum_reg[7][2].
+DSP Report: Generating DSP pairs_reg[3][2], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[3][2] is absorbed into DSP pairs_reg[3][2].
+DSP Report: operator p_21_out is absorbed into DSP pairs_reg[3][2].
+DSP Report: Generating DSP halves_reg[1][2], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[1][2] is absorbed into DSP halves_reg[1][2].
+DSP Report: operator p_21_out is absorbed into DSP halves_reg[1][2].
+DSP Report: Generating DSP columns_reg[2], operation Mode is: (C+A:B)'.
+DSP Report: register columns_reg[2] is absorbed into DSP columns_reg[2].
+DSP Report: operator p_21_out is absorbed into DSP columns_reg[2].
+DSP Report: Generating DSP accum_reg[0][3], operation Mode is: (C+((A:0x0):(B:0x0) or P)+CarryIn)'.
+DSP Report: register accum_reg[0][3] is absorbed into DSP accum_reg[0][3].
+DSP Report: operator accum_reg[0][3]0 is absorbed into DSP accum_reg[0][3].
+DSP Report: Generating DSP accum_reg[1][3], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[1][3] is absorbed into DSP accum_reg[1][3].
+DSP Report: register accum_reg[1][3] is absorbed into DSP accum_reg[1][3].
+DSP Report: register accum_reg[1][3] is absorbed into DSP accum_reg[1][3].
+DSP Report: operator accum_reg[1][3]0 is absorbed into DSP accum_reg[1][3].
+DSP Report: operator accum_reg[1][3]0 is absorbed into DSP accum_reg[1][3].
+DSP Report: Generating DSP pairs_reg[0][3], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[0][3] is absorbed into DSP pairs_reg[0][3].
+DSP Report: operator p_108_out is absorbed into DSP pairs_reg[0][3].
+DSP Report: Generating DSP accum_reg[2][3], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[2][3] is absorbed into DSP accum_reg[2][3].
+DSP Report: register accum_reg[2][3] is absorbed into DSP accum_reg[2][3].
+DSP Report: register accum_reg[2][3] is absorbed into DSP accum_reg[2][3].
+DSP Report: operator accum_reg[2][3]0 is absorbed into DSP accum_reg[2][3].
+DSP Report: operator accum_reg[2][3]0 is absorbed into DSP accum_reg[2][3].
+DSP Report: Generating DSP accum_reg[3][3], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[3][3] is absorbed into DSP accum_reg[3][3].
+DSP Report: register accum_reg[3][3] is absorbed into DSP accum_reg[3][3].
+DSP Report: register accum_reg[3][3] is absorbed into DSP accum_reg[3][3].
+DSP Report: operator accum_reg[3][3]0 is absorbed into DSP accum_reg[3][3].
+DSP Report: operator accum_reg[3][3]0 is absorbed into DSP accum_reg[3][3].
+DSP Report: Generating DSP pairs_reg[1][3], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[1][3] is absorbed into DSP pairs_reg[1][3].
+DSP Report: operator p_78_out is absorbed into DSP pairs_reg[1][3].
+DSP Report: Generating DSP halves_reg[0][3], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[0][3] is absorbed into DSP halves_reg[0][3].
+DSP Report: operator p_48_out is absorbed into DSP halves_reg[0][3].
+DSP Report: Generating DSP accum_reg[4][3], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[4][3] is absorbed into DSP accum_reg[4][3].
+DSP Report: register accum_reg[4][3] is absorbed into DSP accum_reg[4][3].
+DSP Report: register accum_reg[4][3] is absorbed into DSP accum_reg[4][3].
+DSP Report: operator accum_reg[4][3]0 is absorbed into DSP accum_reg[4][3].
+DSP Report: operator accum_reg[4][3]0 is absorbed into DSP accum_reg[4][3].
+DSP Report: Generating DSP accum_reg[5][3], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[5][3] is absorbed into DSP accum_reg[5][3].
+DSP Report: register accum_reg[5][3] is absorbed into DSP accum_reg[5][3].
+DSP Report: register accum_reg[5][3] is absorbed into DSP accum_reg[5][3].
+DSP Report: operator accum_reg[5][3]0 is absorbed into DSP accum_reg[5][3].
+DSP Report: operator accum_reg[5][3]0 is absorbed into DSP accum_reg[5][3].
+DSP Report: Generating DSP pairs_reg[2][3], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[2][3] is absorbed into DSP pairs_reg[2][3].
+DSP Report: operator p_48_out is absorbed into DSP pairs_reg[2][3].
+DSP Report: Generating DSP accum_reg[6][3], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[6][3] is absorbed into DSP accum_reg[6][3].
+DSP Report: register accum_reg[6][3] is absorbed into DSP accum_reg[6][3].
+DSP Report: register accum_reg[6][3] is absorbed into DSP accum_reg[6][3].
+DSP Report: operator accum_reg[6][3]0 is absorbed into DSP accum_reg[6][3].
+DSP Report: operator accum_reg[6][3]0 is absorbed into DSP accum_reg[6][3].
+DSP Report: Generating DSP accum_reg[7][3], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[7][3] is absorbed into DSP accum_reg[7][3].
+DSP Report: register accum_reg[7][3] is absorbed into DSP accum_reg[7][3].
+DSP Report: register accum_reg[7][3] is absorbed into DSP accum_reg[7][3].
+DSP Report: operator accum_reg[7][3]0 is absorbed into DSP accum_reg[7][3].
+DSP Report: operator accum_reg[7][3]0 is absorbed into DSP accum_reg[7][3].
+DSP Report: Generating DSP pairs_reg[3][3], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[3][3] is absorbed into DSP pairs_reg[3][3].
+DSP Report: operator p_18_out is absorbed into DSP pairs_reg[3][3].
+DSP Report: Generating DSP halves_reg[1][3], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[1][3] is absorbed into DSP halves_reg[1][3].
+DSP Report: operator p_18_out is absorbed into DSP halves_reg[1][3].
+DSP Report: Generating DSP columns_reg[3], operation Mode is: (C+A:B)'.
+DSP Report: register columns_reg[3] is absorbed into DSP columns_reg[3].
+DSP Report: operator p_18_out is absorbed into DSP columns_reg[3].
+DSP Report: Generating DSP accum_reg[0][4], operation Mode is: (C+((A:0x0):(B:0x0) or P)+CarryIn)'.
+DSP Report: register accum_reg[0][4] is absorbed into DSP accum_reg[0][4].
+DSP Report: operator accum_reg[0][4]0 is absorbed into DSP accum_reg[0][4].
+DSP Report: Generating DSP accum_reg[1][4], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[1][4] is absorbed into DSP accum_reg[1][4].
+DSP Report: register accum_reg[1][4] is absorbed into DSP accum_reg[1][4].
+DSP Report: register accum_reg[1][4] is absorbed into DSP accum_reg[1][4].
+DSP Report: operator accum_reg[1][4]0 is absorbed into DSP accum_reg[1][4].
+DSP Report: operator accum_reg[1][4]0 is absorbed into DSP accum_reg[1][4].
+DSP Report: Generating DSP pairs_reg[0][4], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[0][4] is absorbed into DSP pairs_reg[0][4].
+DSP Report: operator p_105_out is absorbed into DSP pairs_reg[0][4].
+DSP Report: Generating DSP accum_reg[2][4], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[2][4] is absorbed into DSP accum_reg[2][4].
+DSP Report: register accum_reg[2][4] is absorbed into DSP accum_reg[2][4].
+DSP Report: register accum_reg[2][4] is absorbed into DSP accum_reg[2][4].
+DSP Report: operator accum_reg[2][4]0 is absorbed into DSP accum_reg[2][4].
+DSP Report: operator accum_reg[2][4]0 is absorbed into DSP accum_reg[2][4].
+DSP Report: Generating DSP accum_reg[3][4], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[3][4] is absorbed into DSP accum_reg[3][4].
+DSP Report: register accum_reg[3][4] is absorbed into DSP accum_reg[3][4].
+DSP Report: register accum_reg[3][4] is absorbed into DSP accum_reg[3][4].
+DSP Report: operator accum_reg[3][4]0 is absorbed into DSP accum_reg[3][4].
+DSP Report: operator accum_reg[3][4]0 is absorbed into DSP accum_reg[3][4].
+DSP Report: Generating DSP pairs_reg[1][4], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[1][4] is absorbed into DSP pairs_reg[1][4].
+DSP Report: operator p_75_out is absorbed into DSP pairs_reg[1][4].
+DSP Report: Generating DSP halves_reg[0][4], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[0][4] is absorbed into DSP halves_reg[0][4].
+DSP Report: operator p_45_out is absorbed into DSP halves_reg[0][4].
+DSP Report: Generating DSP accum_reg[4][4], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[4][4] is absorbed into DSP accum_reg[4][4].
+DSP Report: register accum_reg[4][4] is absorbed into DSP accum_reg[4][4].
+DSP Report: register accum_reg[4][4] is absorbed into DSP accum_reg[4][4].
+DSP Report: operator accum_reg[4][4]0 is absorbed into DSP accum_reg[4][4].
+DSP Report: operator accum_reg[4][4]0 is absorbed into DSP accum_reg[4][4].
+DSP Report: Generating DSP accum_reg[5][4], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[5][4] is absorbed into DSP accum_reg[5][4].
+DSP Report: register accum_reg[5][4] is absorbed into DSP accum_reg[5][4].
+DSP Report: register accum_reg[5][4] is absorbed into DSP accum_reg[5][4].
+DSP Report: operator accum_reg[5][4]0 is absorbed into DSP accum_reg[5][4].
+DSP Report: operator accum_reg[5][4]0 is absorbed into DSP accum_reg[5][4].
+DSP Report: Generating DSP pairs_reg[2][4], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[2][4] is absorbed into DSP pairs_reg[2][4].
+DSP Report: operator p_45_out is absorbed into DSP pairs_reg[2][4].
+DSP Report: Generating DSP accum_reg[6][4], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[6][4] is absorbed into DSP accum_reg[6][4].
+DSP Report: register accum_reg[6][4] is absorbed into DSP accum_reg[6][4].
+DSP Report: register accum_reg[6][4] is absorbed into DSP accum_reg[6][4].
+DSP Report: operator accum_reg[6][4]0 is absorbed into DSP accum_reg[6][4].
+DSP Report: operator accum_reg[6][4]0 is absorbed into DSP accum_reg[6][4].
+DSP Report: Generating DSP accum_reg[7][4], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[7][4] is absorbed into DSP accum_reg[7][4].
+DSP Report: register accum_reg[7][4] is absorbed into DSP accum_reg[7][4].
+DSP Report: register accum_reg[7][4] is absorbed into DSP accum_reg[7][4].
+DSP Report: operator accum_reg[7][4]0 is absorbed into DSP accum_reg[7][4].
+DSP Report: operator accum_reg[7][4]0 is absorbed into DSP accum_reg[7][4].
+DSP Report: Generating DSP pairs_reg[3][4], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[3][4] is absorbed into DSP pairs_reg[3][4].
+DSP Report: operator p_15_out is absorbed into DSP pairs_reg[3][4].
+DSP Report: Generating DSP halves_reg[1][4], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[1][4] is absorbed into DSP halves_reg[1][4].
+DSP Report: operator p_15_out is absorbed into DSP halves_reg[1][4].
+DSP Report: Generating DSP columns_reg[4], operation Mode is: (C+A:B)'.
+DSP Report: register columns_reg[4] is absorbed into DSP columns_reg[4].
+DSP Report: operator p_15_out is absorbed into DSP columns_reg[4].
+DSP Report: Generating DSP accum_reg[0][5], operation Mode is: (C+((A:0x0):(B:0x0) or P)+CarryIn)'.
+DSP Report: register accum_reg[0][5] is absorbed into DSP accum_reg[0][5].
+DSP Report: operator accum_reg[0][5]0 is absorbed into DSP accum_reg[0][5].
+DSP Report: Generating DSP accum_reg[1][5], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[1][5] is absorbed into DSP accum_reg[1][5].
+DSP Report: register accum_reg[1][5] is absorbed into DSP accum_reg[1][5].
+DSP Report: register accum_reg[1][5] is absorbed into DSP accum_reg[1][5].
+DSP Report: operator accum_reg[1][5]0 is absorbed into DSP accum_reg[1][5].
+DSP Report: operator accum_reg[1][5]0 is absorbed into DSP accum_reg[1][5].
+DSP Report: Generating DSP pairs_reg[0][5], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[0][5] is absorbed into DSP pairs_reg[0][5].
+DSP Report: operator p_102_out is absorbed into DSP pairs_reg[0][5].
+DSP Report: Generating DSP accum_reg[2][5], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[2][5] is absorbed into DSP accum_reg[2][5].
+DSP Report: register accum_reg[2][5] is absorbed into DSP accum_reg[2][5].
+DSP Report: register accum_reg[2][5] is absorbed into DSP accum_reg[2][5].
+DSP Report: operator accum_reg[2][5]0 is absorbed into DSP accum_reg[2][5].
+DSP Report: operator accum_reg[2][5]0 is absorbed into DSP accum_reg[2][5].
+DSP Report: Generating DSP accum_reg[3][5], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[3][5] is absorbed into DSP accum_reg[3][5].
+DSP Report: register accum_reg[3][5] is absorbed into DSP accum_reg[3][5].
+DSP Report: register accum_reg[3][5] is absorbed into DSP accum_reg[3][5].
+DSP Report: operator accum_reg[3][5]0 is absorbed into DSP accum_reg[3][5].
+DSP Report: operator accum_reg[3][5]0 is absorbed into DSP accum_reg[3][5].
+DSP Report: Generating DSP pairs_reg[1][5], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[1][5] is absorbed into DSP pairs_reg[1][5].
+DSP Report: operator p_72_out is absorbed into DSP pairs_reg[1][5].
+DSP Report: Generating DSP halves_reg[0][5], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[0][5] is absorbed into DSP halves_reg[0][5].
+DSP Report: operator p_42_out is absorbed into DSP halves_reg[0][5].
+DSP Report: Generating DSP accum_reg[4][5], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[4][5] is absorbed into DSP accum_reg[4][5].
+DSP Report: register accum_reg[4][5] is absorbed into DSP accum_reg[4][5].
+DSP Report: register accum_reg[4][5] is absorbed into DSP accum_reg[4][5].
+DSP Report: operator accum_reg[4][5]0 is absorbed into DSP accum_reg[4][5].
+DSP Report: operator accum_reg[4][5]0 is absorbed into DSP accum_reg[4][5].
+DSP Report: Generating DSP accum_reg[5][5], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[5][5] is absorbed into DSP accum_reg[5][5].
+DSP Report: register accum_reg[5][5] is absorbed into DSP accum_reg[5][5].
+DSP Report: register accum_reg[5][5] is absorbed into DSP accum_reg[5][5].
+DSP Report: operator accum_reg[5][5]0 is absorbed into DSP accum_reg[5][5].
+DSP Report: operator accum_reg[5][5]0 is absorbed into DSP accum_reg[5][5].
+DSP Report: Generating DSP pairs_reg[2][5], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[2][5] is absorbed into DSP pairs_reg[2][5].
+DSP Report: operator p_42_out is absorbed into DSP pairs_reg[2][5].
+DSP Report: Generating DSP accum_reg[6][5], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[6][5] is absorbed into DSP accum_reg[6][5].
+DSP Report: register accum_reg[6][5] is absorbed into DSP accum_reg[6][5].
+DSP Report: register accum_reg[6][5] is absorbed into DSP accum_reg[6][5].
+DSP Report: operator accum_reg[6][5]0 is absorbed into DSP accum_reg[6][5].
+DSP Report: operator accum_reg[6][5]0 is absorbed into DSP accum_reg[6][5].
+DSP Report: Generating DSP accum_reg[7][5], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[7][5] is absorbed into DSP accum_reg[7][5].
+DSP Report: register accum_reg[7][5] is absorbed into DSP accum_reg[7][5].
+DSP Report: register accum_reg[7][5] is absorbed into DSP accum_reg[7][5].
+DSP Report: operator accum_reg[7][5]0 is absorbed into DSP accum_reg[7][5].
+DSP Report: operator accum_reg[7][5]0 is absorbed into DSP accum_reg[7][5].
+DSP Report: Generating DSP pairs_reg[3][5], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[3][5] is absorbed into DSP pairs_reg[3][5].
+DSP Report: operator p_12_out is absorbed into DSP pairs_reg[3][5].
+DSP Report: Generating DSP halves_reg[1][5], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[1][5] is absorbed into DSP halves_reg[1][5].
+DSP Report: operator p_12_out is absorbed into DSP halves_reg[1][5].
+DSP Report: Generating DSP columns_reg[5], operation Mode is: (C+A:B)'.
+DSP Report: register columns_reg[5] is absorbed into DSP columns_reg[5].
+DSP Report: operator p_12_out is absorbed into DSP columns_reg[5].
+DSP Report: Generating DSP accum_reg[0][6], operation Mode is: (C+((A:0x0):(B:0x0) or P)+CarryIn)'.
+DSP Report: register accum_reg[0][6] is absorbed into DSP accum_reg[0][6].
+DSP Report: operator accum_reg[0][6]0 is absorbed into DSP accum_reg[0][6].
+DSP Report: Generating DSP accum_reg[1][6], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[1][6] is absorbed into DSP accum_reg[1][6].
+DSP Report: register accum_reg[1][6] is absorbed into DSP accum_reg[1][6].
+DSP Report: register accum_reg[1][6] is absorbed into DSP accum_reg[1][6].
+DSP Report: operator accum_reg[1][6]0 is absorbed into DSP accum_reg[1][6].
+DSP Report: operator accum_reg[1][6]0 is absorbed into DSP accum_reg[1][6].
+DSP Report: Generating DSP pairs_reg[0][6], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[0][6] is absorbed into DSP pairs_reg[0][6].
+DSP Report: operator p_99_out is absorbed into DSP pairs_reg[0][6].
+DSP Report: Generating DSP accum_reg[2][6], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[2][6] is absorbed into DSP accum_reg[2][6].
+DSP Report: register accum_reg[2][6] is absorbed into DSP accum_reg[2][6].
+DSP Report: register accum_reg[2][6] is absorbed into DSP accum_reg[2][6].
+DSP Report: operator accum_reg[2][6]0 is absorbed into DSP accum_reg[2][6].
+DSP Report: operator accum_reg[2][6]0 is absorbed into DSP accum_reg[2][6].
+DSP Report: Generating DSP accum_reg[3][6], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[3][6] is absorbed into DSP accum_reg[3][6].
+DSP Report: register accum_reg[3][6] is absorbed into DSP accum_reg[3][6].
+DSP Report: register accum_reg[3][6] is absorbed into DSP accum_reg[3][6].
+DSP Report: operator accum_reg[3][6]0 is absorbed into DSP accum_reg[3][6].
+DSP Report: operator accum_reg[3][6]0 is absorbed into DSP accum_reg[3][6].
+DSP Report: Generating DSP pairs_reg[1][6], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[1][6] is absorbed into DSP pairs_reg[1][6].
+DSP Report: operator p_69_out is absorbed into DSP pairs_reg[1][6].
+DSP Report: Generating DSP halves_reg[0][6], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[0][6] is absorbed into DSP halves_reg[0][6].
+DSP Report: operator p_39_out is absorbed into DSP halves_reg[0][6].
+DSP Report: Generating DSP accum_reg[4][6], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[4][6] is absorbed into DSP accum_reg[4][6].
+DSP Report: register accum_reg[4][6] is absorbed into DSP accum_reg[4][6].
+DSP Report: register accum_reg[4][6] is absorbed into DSP accum_reg[4][6].
+DSP Report: operator accum_reg[4][6]0 is absorbed into DSP accum_reg[4][6].
+DSP Report: operator accum_reg[4][6]0 is absorbed into DSP accum_reg[4][6].
+DSP Report: Generating DSP accum_reg[5][6], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[5][6] is absorbed into DSP accum_reg[5][6].
+DSP Report: register accum_reg[5][6] is absorbed into DSP accum_reg[5][6].
+DSP Report: register accum_reg[5][6] is absorbed into DSP accum_reg[5][6].
+DSP Report: operator accum_reg[5][6]0 is absorbed into DSP accum_reg[5][6].
+DSP Report: operator accum_reg[5][6]0 is absorbed into DSP accum_reg[5][6].
+DSP Report: Generating DSP pairs_reg[2][6], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[2][6] is absorbed into DSP pairs_reg[2][6].
+DSP Report: operator p_39_out is absorbed into DSP pairs_reg[2][6].
+DSP Report: Generating DSP accum_reg[6][6], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[6][6] is absorbed into DSP accum_reg[6][6].
+DSP Report: register accum_reg[6][6] is absorbed into DSP accum_reg[6][6].
+DSP Report: register accum_reg[6][6] is absorbed into DSP accum_reg[6][6].
+DSP Report: operator accum_reg[6][6]0 is absorbed into DSP accum_reg[6][6].
+DSP Report: operator accum_reg[6][6]0 is absorbed into DSP accum_reg[6][6].
+DSP Report: Generating DSP accum_reg[7][6], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[7][6] is absorbed into DSP accum_reg[7][6].
+DSP Report: register accum_reg[7][6] is absorbed into DSP accum_reg[7][6].
+DSP Report: register accum_reg[7][6] is absorbed into DSP accum_reg[7][6].
+DSP Report: operator accum_reg[7][6]0 is absorbed into DSP accum_reg[7][6].
+DSP Report: operator accum_reg[7][6]0 is absorbed into DSP accum_reg[7][6].
+DSP Report: Generating DSP pairs_reg[3][6], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[3][6] is absorbed into DSP pairs_reg[3][6].
+DSP Report: operator p_9_out is absorbed into DSP pairs_reg[3][6].
+DSP Report: Generating DSP halves_reg[1][6], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[1][6] is absorbed into DSP halves_reg[1][6].
+DSP Report: operator p_9_out is absorbed into DSP halves_reg[1][6].
+DSP Report: Generating DSP columns_reg[6], operation Mode is: (C+A:B)'.
+DSP Report: register columns_reg[6] is absorbed into DSP columns_reg[6].
+DSP Report: operator p_9_out is absorbed into DSP columns_reg[6].
+DSP Report: Generating DSP accum_reg[0][7], operation Mode is: (C+((A:0x0):(B:0x0) or P)+CarryIn)'.
+DSP Report: register accum_reg[0][7] is absorbed into DSP accum_reg[0][7].
+DSP Report: operator accum_reg[0][7]0 is absorbed into DSP accum_reg[0][7].
+DSP Report: Generating DSP accum_reg[1][7], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[1][7] is absorbed into DSP accum_reg[1][7].
+DSP Report: register accum_reg[1][7] is absorbed into DSP accum_reg[1][7].
+DSP Report: register accum_reg[1][7] is absorbed into DSP accum_reg[1][7].
+DSP Report: operator accum_reg[1][7]0 is absorbed into DSP accum_reg[1][7].
+DSP Report: operator accum_reg[1][7]0 is absorbed into DSP accum_reg[1][7].
+DSP Report: Generating DSP pairs_reg[0][7], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[0][7] is absorbed into DSP pairs_reg[0][7].
+DSP Report: operator p_96_out is absorbed into DSP pairs_reg[0][7].
+DSP Report: Generating DSP accum_reg[2][7], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[2][7] is absorbed into DSP accum_reg[2][7].
+DSP Report: register accum_reg[2][7] is absorbed into DSP accum_reg[2][7].
+DSP Report: register accum_reg[2][7] is absorbed into DSP accum_reg[2][7].
+DSP Report: operator accum_reg[2][7]0 is absorbed into DSP accum_reg[2][7].
+DSP Report: operator accum_reg[2][7]0 is absorbed into DSP accum_reg[2][7].
+DSP Report: Generating DSP accum_reg[3][7], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[3][7] is absorbed into DSP accum_reg[3][7].
+DSP Report: register accum_reg[3][7] is absorbed into DSP accum_reg[3][7].
+DSP Report: register accum_reg[3][7] is absorbed into DSP accum_reg[3][7].
+DSP Report: operator accum_reg[3][7]0 is absorbed into DSP accum_reg[3][7].
+DSP Report: operator accum_reg[3][7]0 is absorbed into DSP accum_reg[3][7].
+DSP Report: Generating DSP pairs_reg[1][7], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[1][7] is absorbed into DSP pairs_reg[1][7].
+DSP Report: operator p_66_out is absorbed into DSP pairs_reg[1][7].
+DSP Report: Generating DSP halves_reg[0][7], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[0][7] is absorbed into DSP halves_reg[0][7].
+DSP Report: operator p_36_out is absorbed into DSP halves_reg[0][7].
+DSP Report: Generating DSP accum_reg[4][7], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[4][7] is absorbed into DSP accum_reg[4][7].
+DSP Report: register accum_reg[4][7] is absorbed into DSP accum_reg[4][7].
+DSP Report: register accum_reg[4][7] is absorbed into DSP accum_reg[4][7].
+DSP Report: operator accum_reg[4][7]0 is absorbed into DSP accum_reg[4][7].
+DSP Report: operator accum_reg[4][7]0 is absorbed into DSP accum_reg[4][7].
+DSP Report: Generating DSP accum_reg[5][7], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[5][7] is absorbed into DSP accum_reg[5][7].
+DSP Report: register accum_reg[5][7] is absorbed into DSP accum_reg[5][7].
+DSP Report: register accum_reg[5][7] is absorbed into DSP accum_reg[5][7].
+DSP Report: operator accum_reg[5][7]0 is absorbed into DSP accum_reg[5][7].
+DSP Report: operator accum_reg[5][7]0 is absorbed into DSP accum_reg[5][7].
+DSP Report: Generating DSP pairs_reg[2][7], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[2][7] is absorbed into DSP pairs_reg[2][7].
+DSP Report: operator p_36_out is absorbed into DSP pairs_reg[2][7].
+DSP Report: Generating DSP accum_reg[6][7], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[6][7] is absorbed into DSP accum_reg[6][7].
+DSP Report: register accum_reg[6][7] is absorbed into DSP accum_reg[6][7].
+DSP Report: register accum_reg[6][7] is absorbed into DSP accum_reg[6][7].
+DSP Report: operator accum_reg[6][7]0 is absorbed into DSP accum_reg[6][7].
+DSP Report: operator accum_reg[6][7]0 is absorbed into DSP accum_reg[6][7].
+DSP Report: Generating DSP accum_reg[7][7], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[7][7] is absorbed into DSP accum_reg[7][7].
+DSP Report: register accum_reg[7][7] is absorbed into DSP accum_reg[7][7].
+DSP Report: register accum_reg[7][7] is absorbed into DSP accum_reg[7][7].
+DSP Report: operator accum_reg[7][7]0 is absorbed into DSP accum_reg[7][7].
+DSP Report: operator accum_reg[7][7]0 is absorbed into DSP accum_reg[7][7].
+DSP Report: Generating DSP pairs_reg[3][7], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[3][7] is absorbed into DSP pairs_reg[3][7].
+DSP Report: operator p_6_out is absorbed into DSP pairs_reg[3][7].
+DSP Report: Generating DSP halves_reg[1][7], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[1][7] is absorbed into DSP halves_reg[1][7].
+DSP Report: operator p_6_out is absorbed into DSP halves_reg[1][7].
+DSP Report: Generating DSP columns_reg[7], operation Mode is: (C+A:B)'.
+DSP Report: register columns_reg[7] is absorbed into DSP columns_reg[7].
+DSP Report: operator p_6_out is absorbed into DSP columns_reg[7].
+DSP Report: Generating DSP accum_reg[0][8], operation Mode is: (C+((A:0x0):(B:0x0) or P)+CarryIn)'.
+DSP Report: register accum_reg[0][8] is absorbed into DSP accum_reg[0][8].
+DSP Report: operator accum_reg[0][8]0 is absorbed into DSP accum_reg[0][8].
+DSP Report: Generating DSP accum_reg[1][8], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[1][8] is absorbed into DSP accum_reg[1][8].
+DSP Report: register accum_reg[1][8] is absorbed into DSP accum_reg[1][8].
+DSP Report: register accum_reg[1][8] is absorbed into DSP accum_reg[1][8].
+DSP Report: operator accum_reg[1][8]0 is absorbed into DSP accum_reg[1][8].
+DSP Report: operator accum_reg[1][8]0 is absorbed into DSP accum_reg[1][8].
+DSP Report: Generating DSP pairs_reg[0][8], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[0][8] is absorbed into DSP pairs_reg[0][8].
+DSP Report: operator p_93_out is absorbed into DSP pairs_reg[0][8].
+DSP Report: Generating DSP accum_reg[2][8], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[2][8] is absorbed into DSP accum_reg[2][8].
+DSP Report: register accum_reg[2][8] is absorbed into DSP accum_reg[2][8].
+DSP Report: register accum_reg[2][8] is absorbed into DSP accum_reg[2][8].
+DSP Report: operator accum_reg[2][8]0 is absorbed into DSP accum_reg[2][8].
+DSP Report: operator accum_reg[2][8]0 is absorbed into DSP accum_reg[2][8].
+DSP Report: Generating DSP accum_reg[3][8], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[3][8] is absorbed into DSP accum_reg[3][8].
+DSP Report: register accum_reg[3][8] is absorbed into DSP accum_reg[3][8].
+DSP Report: register accum_reg[3][8] is absorbed into DSP accum_reg[3][8].
+DSP Report: operator accum_reg[3][8]0 is absorbed into DSP accum_reg[3][8].
+DSP Report: operator accum_reg[3][8]0 is absorbed into DSP accum_reg[3][8].
+DSP Report: Generating DSP pairs_reg[1][8], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[1][8] is absorbed into DSP pairs_reg[1][8].
+DSP Report: operator p_63_out is absorbed into DSP pairs_reg[1][8].
+DSP Report: Generating DSP halves_reg[0][8], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[0][8] is absorbed into DSP halves_reg[0][8].
+DSP Report: operator p_33_out is absorbed into DSP halves_reg[0][8].
+DSP Report: Generating DSP accum_reg[4][8], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[4][8] is absorbed into DSP accum_reg[4][8].
+DSP Report: register accum_reg[4][8] is absorbed into DSP accum_reg[4][8].
+DSP Report: register accum_reg[4][8] is absorbed into DSP accum_reg[4][8].
+DSP Report: operator accum_reg[4][8]0 is absorbed into DSP accum_reg[4][8].
+DSP Report: operator accum_reg[4][8]0 is absorbed into DSP accum_reg[4][8].
+DSP Report: Generating DSP accum_reg[5][8], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[5][8] is absorbed into DSP accum_reg[5][8].
+DSP Report: register accum_reg[5][8] is absorbed into DSP accum_reg[5][8].
+DSP Report: register accum_reg[5][8] is absorbed into DSP accum_reg[5][8].
+DSP Report: operator accum_reg[5][8]0 is absorbed into DSP accum_reg[5][8].
+DSP Report: operator accum_reg[5][8]0 is absorbed into DSP accum_reg[5][8].
+DSP Report: Generating DSP pairs_reg[2][8], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[2][8] is absorbed into DSP pairs_reg[2][8].
+DSP Report: operator p_33_out is absorbed into DSP pairs_reg[2][8].
+DSP Report: Generating DSP accum_reg[6][8], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[6][8] is absorbed into DSP accum_reg[6][8].
+DSP Report: register accum_reg[6][8] is absorbed into DSP accum_reg[6][8].
+DSP Report: register accum_reg[6][8] is absorbed into DSP accum_reg[6][8].
+DSP Report: operator accum_reg[6][8]0 is absorbed into DSP accum_reg[6][8].
+DSP Report: operator accum_reg[6][8]0 is absorbed into DSP accum_reg[6][8].
+DSP Report: Generating DSP accum_reg[7][8], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[7][8] is absorbed into DSP accum_reg[7][8].
+DSP Report: register accum_reg[7][8] is absorbed into DSP accum_reg[7][8].
+DSP Report: register accum_reg[7][8] is absorbed into DSP accum_reg[7][8].
+DSP Report: operator accum_reg[7][8]0 is absorbed into DSP accum_reg[7][8].
+DSP Report: operator accum_reg[7][8]0 is absorbed into DSP accum_reg[7][8].
+DSP Report: Generating DSP pairs_reg[3][8], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[3][8] is absorbed into DSP pairs_reg[3][8].
+DSP Report: operator p_3_out is absorbed into DSP pairs_reg[3][8].
+DSP Report: Generating DSP halves_reg[1][8], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[1][8] is absorbed into DSP halves_reg[1][8].
+DSP Report: operator p_3_out is absorbed into DSP halves_reg[1][8].
+DSP Report: Generating DSP columns_reg[8], operation Mode is: (C+A:B)'.
+DSP Report: register columns_reg[8] is absorbed into DSP columns_reg[8].
+DSP Report: operator p_3_out is absorbed into DSP columns_reg[8].
+DSP Report: Generating DSP accum_reg[0][9], operation Mode is: (C+((A:0x0):(B:0x0) or P)+CarryIn)'.
+DSP Report: register accum_reg[0][9] is absorbed into DSP accum_reg[0][9].
+DSP Report: operator accum_reg[0][9]0 is absorbed into DSP accum_reg[0][9].
+DSP Report: Generating DSP accum_reg[1][9], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[1][9] is absorbed into DSP accum_reg[1][9].
+DSP Report: register accum_reg[1][9] is absorbed into DSP accum_reg[1][9].
+DSP Report: register accum_reg[1][9] is absorbed into DSP accum_reg[1][9].
+DSP Report: operator accum_reg[1][9]0 is absorbed into DSP accum_reg[1][9].
+DSP Report: operator accum_reg[1][9]0 is absorbed into DSP accum_reg[1][9].
+DSP Report: Generating DSP pairs_reg[0][9], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[0][9] is absorbed into DSP pairs_reg[0][9].
+DSP Report: operator p_90_out is absorbed into DSP pairs_reg[0][9].
+DSP Report: Generating DSP accum_reg[2][9], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[2][9] is absorbed into DSP accum_reg[2][9].
+DSP Report: register accum_reg[2][9] is absorbed into DSP accum_reg[2][9].
+DSP Report: register accum_reg[2][9] is absorbed into DSP accum_reg[2][9].
+DSP Report: operator accum_reg[2][9]0 is absorbed into DSP accum_reg[2][9].
+DSP Report: operator accum_reg[2][9]0 is absorbed into DSP accum_reg[2][9].
+DSP Report: Generating DSP accum_reg[3][9], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[3][9] is absorbed into DSP accum_reg[3][9].
+DSP Report: register accum_reg[3][9] is absorbed into DSP accum_reg[3][9].
+DSP Report: register accum_reg[3][9] is absorbed into DSP accum_reg[3][9].
+DSP Report: operator accum_reg[3][9]0 is absorbed into DSP accum_reg[3][9].
+DSP Report: operator accum_reg[3][9]0 is absorbed into DSP accum_reg[3][9].
+DSP Report: Generating DSP pairs_reg[1][9], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[1][9] is absorbed into DSP pairs_reg[1][9].
+DSP Report: operator p_60_out is absorbed into DSP pairs_reg[1][9].
+DSP Report: Generating DSP halves_reg[0][9], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[0][9] is absorbed into DSP halves_reg[0][9].
+DSP Report: operator p_30_out is absorbed into DSP halves_reg[0][9].
+DSP Report: Generating DSP accum_reg[4][9], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[4][9] is absorbed into DSP accum_reg[4][9].
+DSP Report: register accum_reg[4][9] is absorbed into DSP accum_reg[4][9].
+DSP Report: register accum_reg[4][9] is absorbed into DSP accum_reg[4][9].
+DSP Report: operator accum_reg[4][9]0 is absorbed into DSP accum_reg[4][9].
+DSP Report: operator accum_reg[4][9]0 is absorbed into DSP accum_reg[4][9].
+DSP Report: Generating DSP accum_reg[5][9], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[5][9] is absorbed into DSP accum_reg[5][9].
+DSP Report: register accum_reg[5][9] is absorbed into DSP accum_reg[5][9].
+DSP Report: register accum_reg[5][9] is absorbed into DSP accum_reg[5][9].
+DSP Report: operator accum_reg[5][9]0 is absorbed into DSP accum_reg[5][9].
+DSP Report: operator accum_reg[5][9]0 is absorbed into DSP accum_reg[5][9].
+DSP Report: Generating DSP pairs_reg[2][9], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[2][9] is absorbed into DSP pairs_reg[2][9].
+DSP Report: operator p_30_out is absorbed into DSP pairs_reg[2][9].
+DSP Report: Generating DSP accum_reg[6][9], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[6][9] is absorbed into DSP accum_reg[6][9].
+DSP Report: register accum_reg[6][9] is absorbed into DSP accum_reg[6][9].
+DSP Report: register accum_reg[6][9] is absorbed into DSP accum_reg[6][9].
+DSP Report: operator accum_reg[6][9]0 is absorbed into DSP accum_reg[6][9].
+DSP Report: operator accum_reg[6][9]0 is absorbed into DSP accum_reg[6][9].
+DSP Report: Generating DSP accum_reg[7][9], operation Mode is: (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2).
+DSP Report: register accum_reg[7][9] is absorbed into DSP accum_reg[7][9].
+DSP Report: register accum_reg[7][9] is absorbed into DSP accum_reg[7][9].
+DSP Report: register accum_reg[7][9] is absorbed into DSP accum_reg[7][9].
+DSP Report: operator accum_reg[7][9]0 is absorbed into DSP accum_reg[7][9].
+DSP Report: operator accum_reg[7][9]0 is absorbed into DSP accum_reg[7][9].
+DSP Report: Generating DSP pairs_reg[3][9], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[3][9] is absorbed into DSP pairs_reg[3][9].
+DSP Report: operator p_0_out is absorbed into DSP pairs_reg[3][9].
+DSP Report: Generating DSP halves_reg[1][9], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[1][9] is absorbed into DSP halves_reg[1][9].
+DSP Report: operator p_0_out is absorbed into DSP halves_reg[1][9].
+DSP Report: Generating DSP columns_reg[9], operation Mode is: (C+A:B)'.
+DSP Report: register columns_reg[9] is absorbed into DSP columns_reg[9].
+DSP Report: operator p_0_out is absorbed into DSP columns_reg[9].
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:00:26 . Memory (MB): peak = 3019.680 ; gain = 1440.215 ; free physical = 5553 ; free virtual = 23551
+---------------------------------------------------------------------------------
+ Sort Area is  accum_reg[1][0]_a0 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[1][1]_91 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[1][2]_82 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[1][3]_73 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[1][4]_64 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[1][5]_55 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[1][6]_46 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[1][7]_37 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[1][8]_27 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[1][9]_15 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[2][0]_9e : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[2][1]_8f : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[2][2]_80 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[2][3]_71 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[2][4]_62 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[2][5]_53 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[2][6]_44 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[2][7]_35 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[2][8]_25 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[2][9]_12 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[3][0]_9d : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[3][1]_8e : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[3][2]_7f : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[3][3]_70 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[3][4]_61 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[3][5]_52 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[3][6]_43 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[3][7]_34 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[3][8]_24 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[3][9]_10 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[4][0]_9a : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[4][1]_8b : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[4][2]_7c : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[4][3]_6d : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[4][4]_5e : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[4][5]_4f : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[4][6]_40 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[4][7]_31 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[4][8]_21 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[4][9]_b : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[5][0]_99 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[5][1]_8a : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[5][2]_7b : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[5][3]_6c : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[5][4]_5d : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[5][5]_4e : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[5][6]_3f : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[5][7]_30 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[5][8]_20 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[5][9]_9 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[6][0]_97 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[6][1]_88 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[6][2]_79 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[6][3]_6a : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[6][4]_5b : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[6][5]_4c : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[6][6]_3d : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[6][7]_2e : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[6][8]_1e : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[6][9]_5 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[7][0]_96 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[7][1]_87 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[7][2]_78 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[7][3]_69 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[7][4]_5a : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[7][5]_4b : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[7][6]_3c : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[7][7]_2d : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[7][8]_1d : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  accum_reg[7][9]_2 : 0 0 : 586 586 : Used 1 time 100
+ Sort Area is  product1_reg[0]_16 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[1]_14 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[2]_11 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[3]_f : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[4]_a : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[5]_8 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[6]_4 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[7]_0 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  accum_reg[0][9]_17 : 0 0 : 226 226 : Used 1 time 100
+ Sort Area is  accum_reg[0][0]_a1 : 0 0 : 221 221 : Used 1 time 100
+ Sort Area is  accum_reg[0][1]_92 : 0 0 : 221 221 : Used 1 time 100
+ Sort Area is  accum_reg[0][2]_83 : 0 0 : 221 221 : Used 1 time 100
+ Sort Area is  accum_reg[0][3]_74 : 0 0 : 221 221 : Used 1 time 100
+ Sort Area is  accum_reg[0][4]_65 : 0 0 : 221 221 : Used 1 time 100
+ Sort Area is  accum_reg[0][5]_56 : 0 0 : 221 221 : Used 1 time 100
+ Sort Area is  accum_reg[0][6]_47 : 0 0 : 221 221 : Used 1 time 100
+ Sort Area is  accum_reg[0][7]_38 : 0 0 : 221 221 : Used 1 time 100
+ Sort Area is  accum_reg[0][8]_28 : 0 0 : 221 221 : Used 1 time 100
+ Sort Area is  columns_reg[0]_a4 : 0 0 : 179 179 : Used 1 time 100
+ Sort Area is  columns_reg[1]_95 : 0 0 : 179 179 : Used 1 time 100
+ Sort Area is  columns_reg[2]_86 : 0 0 : 179 179 : Used 1 time 100
+ Sort Area is  columns_reg[3]_77 : 0 0 : 179 179 : Used 1 time 100
+ Sort Area is  columns_reg[4]_68 : 0 0 : 179 179 : Used 1 time 100
+ Sort Area is  columns_reg[5]_59 : 0 0 : 179 179 : Used 1 time 100
+ Sort Area is  columns_reg[6]_4a : 0 0 : 179 179 : Used 1 time 100
+ Sort Area is  columns_reg[7]_3b : 0 0 : 179 179 : Used 1 time 100
+ Sort Area is  columns_reg[8]_2c : 0 0 : 179 179 : Used 1 time 100
+ Sort Area is  columns_reg[9]_1b : 0 0 : 179 179 : Used 1 time 100
+ Sort Area is  halves_reg[0][0]_a3 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[0][1]_94 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[0][2]_85 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[0][3]_76 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[0][4]_67 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[0][5]_58 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[0][6]_49 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[0][7]_3a : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[0][8]_2b : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[0][9]_1a : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[1][0]_9c : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[1][1]_8d : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[1][2]_7e : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[1][3]_6f : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[1][4]_60 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[1][5]_51 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[1][6]_42 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[1][7]_33 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[1][8]_23 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[1][9]_d : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  pairs_reg[0][0]_a2 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[0][1]_93 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[0][2]_84 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[0][3]_75 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[0][4]_66 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[0][5]_57 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[0][6]_48 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[0][7]_39 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[0][8]_2a : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[0][9]_19 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[1][0]_9f : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[1][1]_90 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[1][2]_81 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[1][3]_72 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[1][4]_63 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[1][5]_54 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[1][6]_45 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[1][7]_36 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[1][8]_26 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[1][9]_13 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[2][0]_9b : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[2][1]_8c : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[2][2]_7d : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[2][3]_6e : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[2][4]_5f : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[2][5]_50 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[2][6]_41 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[2][7]_32 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[2][8]_22 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[2][9]_c : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[3][0]_98 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[3][1]_89 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[3][2]_7a : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[3][3]_6b : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[3][4]_5c : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[3][5]_4d : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[3][6]_3e : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[3][7]_2f : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[3][8]_1f : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[3][9]_6 : 0 0 : 171 171 : Used 1 time 100
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++-------------------+--------------------------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name        | DSP Mapping                                      | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------+--------------------------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|lm_head_stream_dot | (A*B)'                                           | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (C+((A:0x0):(B:0x0) or P)+CarryIn)'              | 30     | 18     | 33     | -      | 42     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (A*B)'                                           | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (A*B)'                                           | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (A*B)'                                           | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (A*B)'                                           | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (A*B)'                                           | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (A*B)'                                           | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (A*B)'                                           | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+((A:0x0):(B:0x0) or P)+CarryIn)'              | 30     | 18     | 33     | -      | 42     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+((A:0x0):(B:0x0) or P)+CarryIn)'              | 30     | 18     | 33     | -      | 42     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+((A:0x0):(B:0x0) or P)+CarryIn)'              | 30     | 18     | 33     | -      | 42     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+((A:0x0):(B:0x0) or P)+CarryIn)'              | 30     | 18     | 33     | -      | 42     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+((A:0x0):(B:0x0) or P)+CarryIn)'              | 30     | 18     | 33     | -      | 42     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+((A:0x0):(B:0x0) or P)+CarryIn)'              | 30     | 18     | 33     | -      | 42     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+((A:0x0):(B:0x0) or P)+CarryIn)'              | 30     | 18     | 33     | -      | 42     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+((A:0x0):(B:0x0) or P)+CarryIn)'              | 30     | 18     | 33     | -      | 42     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+((A:0x0):(B:0x0) or P)+CarryIn)'              | 30     | 18     | 28     | -      | 42     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (((C:0x0) or P)+A2:B2) OR (((C:0x0) or P)-A2:B2) | 24     | 18     | 42     | -      | 42     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'                                         | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
++-------------------+--------------------------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:28 ; elapsed = 00:00:26 . Memory (MB): peak = 3019.680 ; gain = 1440.215 ; free physical = 5509 ; free virtual = 23508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:29 ; elapsed = 00:00:28 . Memory (MB): peak = 3019.680 ; gain = 1440.215 ; free physical = 5351 ; free virtual = 23350
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:32 ; elapsed = 00:00:31 . Memory (MB): peak = 3032.555 ; gain = 1453.090 ; free physical = 5420 ; free virtual = 23418
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:32 ; elapsed = 00:00:31 . Memory (MB): peak = 3032.555 ; gain = 1453.090 ; free physical = 5420 ; free virtual = 23418
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:32 ; elapsed = 00:00:31 . Memory (MB): peak = 3032.555 ; gain = 1453.090 ; free physical = 5418 ; free virtual = 23416
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:32 ; elapsed = 00:00:31 . Memory (MB): peak = 3032.555 ; gain = 1453.090 ; free physical = 5418 ; free virtual = 23416
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:33 ; elapsed = 00:00:31 . Memory (MB): peak = 3032.555 ; gain = 1453.090 ; free physical = 5417 ; free virtual = 23416
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:33 ; elapsed = 00:00:31 . Memory (MB): peak = 3032.555 ; gain = 1453.090 ; free physical = 5417 ; free virtual = 23416
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++-------------------+--------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name        | RTL Name           | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++-------------------+--------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|lm_head_stream_dot | last_pipe_reg[3]   | 4      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|lm_head_stream_dot | marker_pipe_reg[3] | 4      | 1     | YES          | NO                 | YES               | 1      | 0       | 
++-------------------+--------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name        | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | Dynamic     | -      | -      | -      | -      | 42     | -    | -    | -    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |CARRY8          |    92|
+|2     |DSP48E2         |    88|
+|3     |DSP_ALU         |    70|
+|4     |DSP_A_B_DATA    |    70|
+|5     |DSP_C_DATA      |    70|
+|6     |DSP_MULTIPLIER  |    70|
+|7     |DSP_M_DATA      |    70|
+|8     |DSP_OUTPUT      |    70|
+|9     |DSP_PREADD      |    70|
+|10    |DSP_PREADD_DATA |    70|
+|11    |LUT1            |    36|
+|12    |LUT2            |   828|
+|13    |LUT3            |   608|
+|14    |LUT4            |  1421|
+|15    |LUT5            |  2209|
+|16    |LUT6            |  1814|
+|17    |MUXF7           |    24|
+|18    |SRL16E          |     2|
+|19    |FDRE            |  2337|
++------+----------------+------+
+
+Report Instance Areas: 
++------+--------------------+-----------------------------+------+
+|      |Instance            |Module                       |Cells |
++------+--------------------+-----------------------------+------+
+|1     |top                 |                             | 10019|
+|2     |  \accum_reg[1][0]  |\accum_reg[5][0]_funnel__36  |     8|
+|3     |  \accum_reg[2][0]  |\accum_reg[5][0]_funnel__31  |     8|
+|4     |  \accum_reg[3][0]  |\accum_reg[5][0]_funnel__60  |     8|
+|5     |  \accum_reg[4][0]  |\accum_reg[5][0]_funnel__39  |     8|
+|6     |  \accum_reg[5][0]  |\accum_reg[5][0]_funnel      |     8|
+|7     |  \accum_reg[6][0]  |\accum_reg[5][0]_funnel__45  |     8|
+|8     |  \accum_reg[7][0]  |\accum_reg[5][0]_funnel__14  |     8|
+|9     |  \accum_reg[1][1]  |\accum_reg[5][0]_funnel__61  |     8|
+|10    |  \accum_reg[2][1]  |\accum_reg[5][0]_funnel__35  |     8|
+|11    |  \accum_reg[3][1]  |\accum_reg[5][0]_funnel__59  |     8|
+|12    |  \accum_reg[4][1]  |\accum_reg[5][0]_funnel__3   |     8|
+|13    |  \accum_reg[5][1]  |\accum_reg[5][0]_funnel__23  |     8|
+|14    |  \accum_reg[6][1]  |\accum_reg[5][0]_funnel__22  |     8|
+|15    |  \accum_reg[7][1]  |\accum_reg[5][0]_funnel__53  |     8|
+|16    |  \accum_reg[1][2]  |\accum_reg[5][0]_funnel__56  |     8|
+|17    |  \accum_reg[2][2]  |\accum_reg[5][0]_funnel__21  |     8|
+|18    |  \accum_reg[3][2]  |\accum_reg[5][0]_funnel__30  |     8|
+|19    |  \accum_reg[4][2]  |\accum_reg[5][0]_funnel__52  |     8|
+|20    |  \accum_reg[5][2]  |\accum_reg[5][0]_funnel__40  |     8|
+|21    |  \accum_reg[6][2]  |\accum_reg[5][0]_funnel__63  |     8|
+|22    |  \accum_reg[7][2]  |\accum_reg[5][0]_funnel__8   |     8|
+|23    |  \accum_reg[1][3]  |\accum_reg[5][0]_funnel__24  |     8|
+|24    |  \accum_reg[2][3]  |\accum_reg[5][0]_funnel__27  |     8|
+|25    |  \accum_reg[3][3]  |\accum_reg[5][0]_funnel__55  |     8|
+|26    |  \accum_reg[4][3]  |\accum_reg[5][0]_funnel__43  |     8|
+|27    |  \accum_reg[5][3]  |\accum_reg[5][0]_funnel__29  |     8|
+|28    |  \accum_reg[6][3]  |\accum_reg[5][0]_funnel__66  |     8|
+|29    |  \accum_reg[7][3]  |\accum_reg[5][0]_funnel__37  |     8|
+|30    |  \accum_reg[1][4]  |\accum_reg[5][0]_funnel__6   |     8|
+|31    |  \accum_reg[2][4]  |\accum_reg[5][0]_funnel__9   |     8|
+|32    |  \accum_reg[3][4]  |\accum_reg[5][0]_funnel__50  |     8|
+|33    |  \accum_reg[4][4]  |\accum_reg[5][0]_funnel__7   |     8|
+|34    |  \accum_reg[5][4]  |\accum_reg[5][0]_funnel__12  |     8|
+|35    |  \accum_reg[6][4]  |\accum_reg[5][0]_funnel__49  |     8|
+|36    |  \accum_reg[7][4]  |\accum_reg[5][0]_funnel__34  |     8|
+|37    |  \accum_reg[1][5]  |\accum_reg[5][0]_funnel__64  |     8|
+|38    |  \accum_reg[2][5]  |\accum_reg[5][0]_funnel__42  |     8|
+|39    |  \accum_reg[3][5]  |\accum_reg[5][0]_funnel__5   |     8|
+|40    |  \accum_reg[4][5]  |\accum_reg[5][0]_funnel__4   |     8|
+|41    |  \accum_reg[5][5]  |\accum_reg[5][0]_funnel__65  |     8|
+|42    |  \accum_reg[6][5]  |\accum_reg[5][0]_funnel__2   |     8|
+|43    |  \accum_reg[7][5]  |\accum_reg[5][0]_funnel__58  |     8|
+|44    |  \accum_reg[1][6]  |\accum_reg[5][0]_funnel__18  |     8|
+|45    |  \accum_reg[2][6]  |\accum_reg[5][0]_funnel__16  |     8|
+|46    |  \accum_reg[3][6]  |\accum_reg[5][0]_funnel__38  |     8|
+|47    |  \accum_reg[4][6]  |\accum_reg[5][0]_funnel__69  |     8|
+|48    |  \accum_reg[5][6]  |\accum_reg[5][0]_funnel__11  |     8|
+|49    |  \accum_reg[6][6]  |\accum_reg[5][0]_funnel__51  |     8|
+|50    |  \accum_reg[7][6]  |\accum_reg[5][0]_funnel__1   |     8|
+|51    |  \accum_reg[1][7]  |\accum_reg[5][0]_funnel__26  |     8|
+|52    |  \accum_reg[2][7]  |\accum_reg[5][0]_funnel__41  |     8|
+|53    |  \accum_reg[3][7]  |\accum_reg[5][0]_funnel__33  |     8|
+|54    |  \accum_reg[4][7]  |\accum_reg[5][0]_funnel__13  |     8|
+|55    |  \accum_reg[5][7]  |\accum_reg[5][0]_funnel__20  |     8|
+|56    |  \accum_reg[6][7]  |\accum_reg[5][0]_funnel__17  |     8|
+|57    |  \accum_reg[7][7]  |\accum_reg[5][0]_funnel__62  |     8|
+|58    |  \accum_reg[1][8]  |\accum_reg[5][0]_funnel__25  |     8|
+|59    |  \accum_reg[2][8]  |\accum_reg[5][0]_funnel__15  |     8|
+|60    |  \accum_reg[3][8]  |\accum_reg[5][0]_funnel__48  |     8|
+|61    |  \accum_reg[4][8]  |\accum_reg[5][0]_funnel__47  |     8|
+|62    |  \accum_reg[5][8]  |\accum_reg[5][0]_funnel__32  |     8|
+|63    |  \accum_reg[6][8]  |\accum_reg[5][0]_funnel__44  |     8|
+|64    |  \accum_reg[7][8]  |\accum_reg[5][0]_funnel__46  |     8|
+|65    |  \accum_reg[1][9]  |\accum_reg[5][0]_funnel__54  |     8|
+|66    |  \accum_reg[2][9]  |\accum_reg[5][0]_funnel__68  |     8|
+|67    |  \accum_reg[3][9]  |\accum_reg[5][0]_funnel__19  |     8|
+|68    |  \accum_reg[4][9]  |\accum_reg[5][0]_funnel__10  |     8|
+|69    |  \accum_reg[5][9]  |\accum_reg[5][0]_funnel__28  |     8|
+|70    |  \accum_reg[6][9]  |\accum_reg[5][0]_funnel__57  |     8|
+|71    |  \accum_reg[7][9]  |\accum_reg[5][0]_funnel__67  |     8|
+|72    |  rounder           |lm_head_round                |  3860|
++------+--------------------+-----------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:33 ; elapsed = 00:00:31 . Memory (MB): peak = 3032.555 ; gain = 1453.090 ; free physical = 5417 ; free virtual = 23416
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:33 ; elapsed = 00:00:31 . Memory (MB): peak = 3032.555 ; gain = 1453.090 ; free physical = 5416 ; free virtual = 23415
+Synthesis Optimization Complete : Time (s): cpu = 00:00:33 ; elapsed = 00:00:31 . Memory (MB): peak = 3032.562 ; gain = 1453.090 ; free physical = 5416 ; free virtual = 23415
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.08 . Memory (MB): peak = 3059.367 ; gain = 0.000 ; free physical = 5564 ; free virtual = 23562
+INFO: [Netlist 29-17] Analyzing 274 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3188.621 ; gain = 0.000 ; free physical = 7688 ; free virtual = 25686
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 158 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 158 instances
+
+Synth Design complete | Checksum: 3fbf1cb8
+INFO: [Common 17-83] Releasing license: Synthesis
+19 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:38 ; elapsed = 00:00:35 . Memory (MB): peak = 3188.656 ; gain = 1609.227 ; free physical = 7639 ; free virtual = 25636
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2346.337; main = 2289.830; forked = 253.009
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4013.910; main = 3188.625; forked = 994.227
+# create_clock -name clk -period 5 [get_ports clk]
+# report_utilization -file build/stream_dot_probe/utilization.rpt
+# report_timing_summary -file build/stream_dot_probe/timing.rpt
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:25 ; elapsed = 00:00:20 . Memory (MB): peak = 4266.176 ; gain = 1077.520 ; free physical = 4513 ; free virtual = 22513
+# write_checkpoint -force build/stream_dot_probe/synthesized.dcp
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.01 . Memory (MB): peak = 4298.191 ; gain = 0.000 ; free physical = 4497 ; free virtual = 22497
+INFO: [Common 17-1381] The checkpoint '/home/kyle/fpga_transformer/.cache/rc6-stream-head-worktree/build/stream_dot_probe/synthesized.dcp' has been generated.
+INFO: [Common 17-206] Exiting Vivado at Wed Oct  7 04:30:05 2026...

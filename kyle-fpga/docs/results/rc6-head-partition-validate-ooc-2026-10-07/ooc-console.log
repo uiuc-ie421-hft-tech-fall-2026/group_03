@@ -1,0 +1,349 @@
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Oct  7 16:51:01 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source tools/probe_head_partition_validate.tcl
+# set root [file normalize [file join [file dirname [info script]] ..]]
+# set output [file join $root build head_partition_validate_probe candidate]
+# file mkdir $output
+# set_param general.maxThreads 2
+# set_param synth.maxThreads 2
+# foreach name {bitnet_board_pkg.sv bitnet_model_pkg.sv lm_head_partition_controller.sv} {
+#     read_verilog -sv [file join $root rtl $name]
+# }
+# synth_design -top lm_head_partition_controller -generic {PORTS=4} \
+#     -part xck26-sfvc784-2LV-c -mode out_of_context
+Command: synth_design -top lm_head_partition_controller -generic PORTS=4 -part xck26-sfvc784-2LV-c -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1276391
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2045.180 ; gain = 466.652 ; free physical = 9791 ; free virtual = 28521
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'lm_head_partition_controller' [/home/kyle/fpga_transformer/.cache/rc6-head-partition-validate-worktree/rtl/lm_head_partition_controller.sv:5]
+	Parameter PORTS bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'lm_head_partition_controller' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-head-partition-validate-worktree/rtl/lm_head_partition_controller.sv:5]
+WARNING: [Synth 8-6014] Unused sequential element split_chunk_reg was removed.  [/home/kyle/fpga_transformer/.cache/rc6-head-partition-validate-worktree/rtl/lm_head_partition_controller.sv:111]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2142.148 ; gain = 563.621 ; free physical = 9672 ; free virtual = 28404
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2156.992 ; gain = 578.465 ; free physical = 9670 ; free virtual = 28401
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2162.930 ; gain = 584.402 ; free physical = 9663 ; free virtual = 28394
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2162.930 ; gain = 584.402 ; free physical = 9649 ; free virtual = 28381
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   41 Bit       Adders := 2     
+	   2 Input   40 Bit       Adders := 3     
+	   2 Input   33 Bit       Adders := 2     
+	   4 Input   32 Bit       Adders := 3     
+	   2 Input   18 Bit       Adders := 3     
+	   2 Input   17 Bit       Adders := 5     
+	   3 Input   17 Bit       Adders := 1     
++---Registers : 
+	               41 Bit    Registers := 2     
+	               40 Bit    Registers := 6     
+	               33 Bit    Registers := 1     
+	               32 Bit    Registers := 20    
+	               18 Bit    Registers := 3     
+	               17 Bit    Registers := 4     
+	               16 Bit    Registers := 7     
+	                4 Bit    Registers := 5     
+	                3 Bit    Registers := 3     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 9     
+	   8 Input   32 Bit        Muxes := 1     
+	   2 Input   17 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 3     
+	   2 Input    4 Bit        Muxes := 11    
+	   6 Input    4 Bit        Muxes := 2     
+	   3 Input    3 Bit        Muxes := 1     
+	   7 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 7     
+	   2 Input    1 Bit        Muxes := 21    
+	   5 Input    1 Bit        Muxes := 2     
+	   3 Input    1 Bit        Muxes := 4     
+	   4 Input    1 Bit        Muxes := 3     
+	   6 Input    1 Bit        Muxes := 5     
+	   7 Input    1 Bit        Muxes := 3     
+	   8 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][31] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][30] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][29] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][28] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][27] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][26] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][25] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][24] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][23] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][22] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][21] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][20] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][19] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][18] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[0][17] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][31] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][30] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][29] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][28] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][27] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][26] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][25] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][24] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][23] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][22] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][21] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][20] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][19] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[1][18] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][31] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][30] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][29] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][28] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][27] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][26] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][25] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][24] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][23] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][22] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][21] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][20] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][19] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[2][18] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][31] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][30] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][29] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][28] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][27] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][26] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][25] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][24] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][23] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][22] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][21] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][20] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][19] driven by constant 0
+WARNING: [Synth 8-3917] design lm_head_partition_controller has port child_first_row[3][18] driven by constant 0
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2961.930 ; gain = 1383.402 ; free physical = 8812 ; free virtual = 27544
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2961.930 ; gain = 1383.402 ; free physical = 8814 ; free virtual = 27546
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2961.930 ; gain = 1383.402 ; free physical = 8817 ; free virtual = 27549
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2993.742 ; gain = 1415.215 ; free physical = 8798 ; free virtual = 27531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2993.742 ; gain = 1415.215 ; free physical = 8798 ; free virtual = 27531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2993.742 ; gain = 1415.215 ; free physical = 8798 ; free virtual = 27531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2993.742 ; gain = 1415.215 ; free physical = 8798 ; free virtual = 27531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2993.742 ; gain = 1415.215 ; free physical = 8798 ; free virtual = 27531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2993.742 ; gain = 1415.215 ; free physical = 8798 ; free virtual = 27531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY8 |    80|
+|2     |LUT1   |     8|
+|3     |LUT2   |   245|
+|4     |LUT3   |    89|
+|5     |LUT4   |   282|
+|6     |LUT5   |   175|
+|7     |LUT6   |   326|
+|8     |FDRE   |   995|
+|9     |FDSE   |   224|
++------+-------+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |  2424|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2993.742 ; gain = 1415.215 ; free physical = 8798 ; free virtual = 27531
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 58 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2993.742 ; gain = 1415.215 ; free physical = 8798 ; free virtual = 27531
+Synthesis Optimization Complete : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2993.750 ; gain = 1415.215 ; free physical = 8798 ; free virtual = 27531
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3008.617 ; gain = 0.000 ; free physical = 8946 ; free virtual = 27679
+INFO: [Netlist 29-17] Analyzing 80 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'lm_head_partition_controller' is not ideal for floorplanning, since the cellview 'lm_head_partition_controller' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3105.090 ; gain = 0.000 ; free physical = 8869 ; free virtual = 27601
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: ae508b19
+INFO: [Common 17-83] Releasing license: Synthesis
+15 Infos, 59 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:16 . Memory (MB): peak = 3105.125 ; gain = 1526.633 ; free physical = 8873 ; free virtual = 27605
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2591.682; main = 2552.388; forked = 341.707
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3956.168; main = 3105.094; forked = 994.234
+# create_clock -name clk -period 4.000 [get_ports clk]
+# set_input_delay 0 -clock clk [get_ports -filter {DIRECTION == IN && NAME != clk}]
+# set_output_delay 0 -clock clk [get_ports -filter {DIRECTION == OUT}]
+# report_utilization -file [file join $output utilization.rpt]
+# report_timing_summary -file [file join $output timing.rpt]
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 4157.434 ; gain = 1052.309 ; free physical = 8036 ; free virtual = 26768
+# report_timing -max_paths 20 -file [file join $output critical.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 20 -nworst 1 -delay_type max -sort_by slack.
+# set full_rows [get_cells -quiet -filter {NAME =~ saved_rows_full_reg* || NAME =~ saved_first_row_full_reg*}]
+# set saved_addresses [get_cells -quiet -filter {NAME =~ saved_logits_addr_reg* || NAME =~ child_hidden_addr_reg*}]
+# set endpoints [get_cells -quiet -filter {NAME =~ row_end_reg* || NAME =~ hidden_end_reg* || NAME =~ logits_end_reg*}]
+# set decision [get_cells -quiet -filter {
+#     NAME =~ busy_reg* || NAME =~ state_reg* || NAME =~ FSM_sequential_state_reg* || NAME =~ saved_split_reg*
+# }]
+# set saved_split [get_cells -quiet -filter {NAME =~ saved_split_reg*}]
+# set live_command [get_ports -quiet {
+#     cmd_rows[*] cmd_first_row[*] cmd_hidden_addr[*] cmd_logits_addr[*] cmd_capture
+# }]
+# proc report_family {output label sources targets} {
+#     set filename [file join $output ${label}.rpt]
+#     if {![llength $sources] || ![llength $targets]} {
+#         set f [open $filename w]
+#         puts $f "NO_OBJECTS: sources=[llength $sources] targets=[llength $targets]"
+#         close $f
+#         return
+#     }
+#     set paths [get_timing_paths -quiet -setup -from $sources -to $targets -max_paths 1]
+#     if {![llength $paths]} {
+#         set f [open $filename w]
+#         puts $f "NO_PATH: sources=[llength $sources] targets=[llength $targets]"
+#         close $f
+#         return
+#     }
+#     report_timing -from $sources -to $targets -max_paths 10 -file $filename
+# }
+# report_family $output full-rows-to-endpoints $full_rows $endpoints
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+# report_family $output endpoints-to-decision $endpoints $decision
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+# report_family $output captured-rows-to-decision $full_rows $decision
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+# report_family $output captured-address-to-overlap-split $saved_addresses $saved_split
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+# report_family $output endpoints-to-overlap-split $endpoints $saved_split
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+# report_family $output live-command-to-decision $live_command $decision
+# set f [open [file join $output collections.txt] w]
+# foreach {name collection} [list full_rows $full_rows saved_addresses $saved_addresses \
+#                               endpoints $endpoints decision $decision saved_split $saved_split \
+#                               live_command $live_command] {
+#     puts $f "$name [llength $collection]"
+# }
+# close $f
+# puts "HEAD_PARTITION_VALIDATE_OOC output=$output"
+HEAD_PARTITION_VALIDATE_OOC output=/home/kyle/fpga_transformer/.cache/rc6-head-partition-validate-worktree/build/head_partition_validate_probe/candidate
+INFO: [Common 17-206] Exiting Vivado at Wed Oct  7 16:51:37 2026...

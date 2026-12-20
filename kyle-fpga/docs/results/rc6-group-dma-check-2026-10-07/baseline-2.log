@@ -1,0 +1,98 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/bitnet_float_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/bitnet_board_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/bitnet_fp32_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/fp32_fma.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_fma
+WARNING: [VRFC 10-9547] assignment pattern cannot be used in static casting [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/fp32_fma.sv:195]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/fp32_exp_negative.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_exp_negative
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/fp32_divide.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_divide
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/softmax_row_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module softmax_row_engine
+INFO: [VRFC 10-311] analyzing module softmax_exponential_buffer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_qk_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_qk_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_group_qk.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_qk
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_weighted_v.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_weighted_v
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_group_v.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_v
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_group_head.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_head
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/axi_read_stream.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_read_stream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/axi_write_stream.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_write_stream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/rc6_attention_group_dma_baseline.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/tests/axi_test_memory.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_test_memory
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/tests/attention_group_dma_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_dma_tb
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab attention_group_dma_tb -generic_top HEADS=2 -s group_dma_sim 
+Multi-threading is on. Using 18 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.bitnet_board_pkg
+Compiling package work.bitnet_fp32_pkg
+Compiling package work.bitnet_float_pkg
+Compiling module work.attention_qk_engine
+Compiling module work.attention_group_qk_default
+Compiling module work.fp32_fma
+Compiling module work.fp32_exp_negative
+Compiling module work.fp32_divide
+Compiling module work.softmax_exponential_buffer
+Compiling module work.softmax_row_engine
+Compiling module work.attention_weighted_v
+Compiling module work.attention_group_v_default
+Compiling module work.attention_group_head_default
+Compiling module work.axi_read_stream_default
+Compiling module work.axi_write_stream_default
+Compiling module work.attention_group_dma_default
+Compiling module work.axi_test_memory(ADDRESS_BITS=19)
+Compiling module work.attention_group_dma_tb
+Built simulation snapshot group_dma_sim
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Oct  7 17:37:21 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/group_dma_sim/xsim_script.tcl
+# xsim {group_dma_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PROFILE case=0 heads=2 tokens=1 cycles=1909 read_beats=64 write_beats=32 read_wait=46
+PROFILE case=1 heads=2 tokens=2 cycles=2342 read_beats=96 write_beats=32 read_wait=49
+PROFILE case=2 heads=2 tokens=3 cycles=2775 read_beats=128 write_beats=32 read_wait=52
+PROFILE case=3 heads=2 tokens=5 cycles=3724 read_beats=192 write_beats=32 read_wait=112
+PROFILE case=4 heads=2 tokens=17 cycles=10758 read_beats=576 write_beats=32 read_wait=357
+PROFILE case=5 heads=2 tokens=17 cycles=6132 read_beats=576 write_beats=32 read_wait=302
+PROFILE case=6 heads=2 tokens=31 cycles=19414 read_beats=1024 write_beats=32 read_wait=500
+PROFILE case=7 heads=2 tokens=32 cycles=19798 read_beats=1056 write_beats=32 read_wait=458
+PROFILE case=8 heads=2 tokens=32 cycles=10926 read_beats=1056 write_beats=32 read_wait=523
+PROFILE case=9 heads=2 tokens=5 cycles=2558 read_beats=192 write_beats=32 read_wait=117
+PROFILE case=10 heads=2 tokens=5 cycles=2537 read_beats=192 write_beats=32 read_wait=88
+PROFILE case=11 heads=2 tokens=5 cycles=2554 read_beats=192 write_beats=32 read_wait=82
+PROFILE case=12 heads=2 tokens=2 cycles=1857 read_beats=96 write_beats=32 read_wait=65
+PROFILE case=13 heads=2 tokens=2 cycles=2081 read_beats=96 write_beats=32 read_wait=64
+PROFILE case=14 heads=2 tokens=2 cycles=2041 read_beats=96 write_beats=32 read_wait=28
+PASS: 47 grouped attention DMA commands at 2 heads, exact DDR results, canaries, faults, aliases and reset
+$finish called at time : 1117671 ns : File "/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/tests/attention_group_dma_tb.sv" Line 193
+exit
+INFO: xsimkernel Simulation Memory Usage: 292812 KB (Peak: 337084 KB), Simulation CPU Usage: 1450 ms
+INFO: [Common 17-206] Exiting xsim at Wed Oct  7 17:37:24 2026...

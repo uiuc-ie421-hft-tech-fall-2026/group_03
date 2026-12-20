@@ -1,0 +1,305 @@
+{
+  "passed": true,
+  "clock_hz": 245000000,
+  "capabilities": 65535,
+  "head_ports": 4,
+  "repeats": [
+    {
+      "repeat": 0,
+      "prompt_token": 13,
+      "output_token": 578,
+      "generation_cycles": 24395404,
+      "generation_bandwidth": {
+        "scope": "physical_hp_axi_128bit",
+        "clock_hz": 245000000,
+        "window_cycles": 24395404,
+        "beat_bytes": 16,
+        "counter_overflow": false,
+        "protocol_invalid": false,
+        "ports": [
+          {
+            "port": 0,
+            "read_beats": 16785170,
+            "write_beats": 21360,
+            "read_backpressure": 0,
+            "memory_wait": 623568,
+            "ar_stall": 1478
+          },
+          {
+            "port": 1,
+            "read_beats": 16868690,
+            "write_beats": 21360,
+            "read_backpressure": 0,
+            "memory_wait": 4092776,
+            "ar_stall": 2948
+          },
+          {
+            "port": 2,
+            "read_beats": 17028530,
+            "write_beats": 164560,
+            "read_backpressure": 1560891,
+            "memory_wait": 4119937,
+            "ar_stall": 4889
+          },
+          {
+            "port": 3,
+            "read_beats": 16804370,
+            "write_beats": 30960,
+            "read_backpressure": 9000,
+            "memory_wait": 675793,
+            "ar_stall": 1478
+          }
+        ]
+      },
+      "head_cycles": 12383504,
+      "head_read_beats": 41043200,
+      "head_write_beats": 0,
+      "head_completed_rows": 128256,
+      "head_errors": 0,
+      "interior": {
+        "sample_count": 46,
+        "flags_first": 0,
+        "flags_last": 0,
+        "first_monotonic_seconds": 85705.288263821,
+        "last_monotonic_seconds": 85705.337513805,
+        "sampled_cycles": 12078544,
+        "ports": [
+          {
+            "port": 0,
+            "read_beats": 10038940,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 223935,
+            "ar_stall": 0
+          },
+          {
+            "port": 1,
+            "read_beats": 10027126,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 2041673,
+            "ar_stall": 0
+          },
+          {
+            "port": 2,
+            "read_beats": 10029397,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 2039742,
+            "ar_stall": 0
+          },
+          {
+            "port": 3,
+            "read_beats": 10018813,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 224882,
+            "ar_stall": 0
+          }
+        ],
+        "fraction_of_head_read_beats": 0.9773671643536567,
+        "fraction_of_head_cycles": 0.9753736906775335
+      }
+    },
+    {
+      "repeat": 1,
+      "prompt_token": 13,
+      "output_token": 578,
+      "generation_cycles": 24272783,
+      "generation_bandwidth": {
+        "scope": "physical_hp_axi_128bit",
+        "clock_hz": 245000000,
+        "window_cycles": 24272783,
+        "beat_bytes": 16,
+        "counter_overflow": false,
+        "protocol_invalid": false,
+        "ports": [
+          {
+            "port": 0,
+            "read_beats": 16785170,
+            "write_beats": 21360,
+            "read_backpressure": 0,
+            "memory_wait": 645023,
+            "ar_stall": 1478
+          },
+          {
+            "port": 1,
+            "read_beats": 16868690,
+            "write_beats": 21360,
+            "read_backpressure": 0,
+            "memory_wait": 3970732,
+            "ar_stall": 2948
+          },
+          {
+            "port": 2,
+            "read_beats": 17028530,
+            "write_beats": 164560,
+            "read_backpressure": 1560419,
+            "memory_wait": 3997541,
+            "ar_stall": 4889
+          },
+          {
+            "port": 3,
+            "read_beats": 16804370,
+            "write_beats": 30960,
+            "read_backpressure": 9000,
+            "memory_wait": 698654,
+            "ar_stall": 1478
+          }
+        ]
+      },
+      "head_cycles": 12269548,
+      "head_read_beats": 41043200,
+      "head_write_beats": 0,
+      "head_completed_rows": 128256,
+      "head_errors": 0,
+      "interior": {
+        "sample_count": 46,
+        "flags_first": 0,
+        "flags_last": 0,
+        "first_monotonic_seconds": 85705.387857835,
+        "last_monotonic_seconds": 85705.43714804,
+        "sampled_cycles": 12077282,
+        "ports": [
+          {
+            "port": 0,
+            "read_beats": 10239895,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 259270,
+            "ar_stall": 0
+          },
+          {
+            "port": 1,
+            "read_beats": 10080685,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 1994587,
+            "ar_stall": 0
+          },
+          {
+            "port": 2,
+            "read_beats": 10083282,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 1992415,
+            "ar_stall": 0
+          },
+          {
+            "port": 3,
+            "read_beats": 10222933,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 261424,
+            "ar_stall": 0
+          }
+        ],
+        "fraction_of_head_read_beats": 0.9898544704116639,
+        "fraction_of_head_cycles": 0.9843298220928758
+      }
+    },
+    {
+      "repeat": 2,
+      "prompt_token": 13,
+      "output_token": 578,
+      "generation_cycles": 25032667,
+      "generation_bandwidth": {
+        "scope": "physical_hp_axi_128bit",
+        "clock_hz": 245000000,
+        "window_cycles": 25032667,
+        "beat_bytes": 16,
+        "counter_overflow": false,
+        "protocol_invalid": false,
+        "ports": [
+          {
+            "port": 0,
+            "read_beats": 16785170,
+            "write_beats": 21360,
+            "read_backpressure": 0,
+            "memory_wait": 909863,
+            "ar_stall": 1478
+          },
+          {
+            "port": 1,
+            "read_beats": 16868690,
+            "write_beats": 21360,
+            "read_backpressure": 0,
+            "memory_wait": 4729197,
+            "ar_stall": 2948
+          },
+          {
+            "port": 2,
+            "read_beats": 17028530,
+            "write_beats": 164560,
+            "read_backpressure": 1560058,
+            "memory_wait": 4757473,
+            "ar_stall": 4889
+          },
+          {
+            "port": 3,
+            "read_beats": 16804370,
+            "write_beats": 30960,
+            "read_backpressure": 9000,
+            "memory_wait": 957600,
+            "ar_stall": 1478
+          }
+        ]
+      },
+      "head_cycles": 12422829,
+      "head_read_beats": 41043200,
+      "head_write_beats": 0,
+      "head_completed_rows": 128256,
+      "head_errors": 0,
+      "interior": {
+        "sample_count": 46,
+        "flags_first": 0,
+        "flags_last": 0,
+        "first_monotonic_seconds": 85705.491335564,
+        "last_monotonic_seconds": 85705.540659119,
+        "sampled_cycles": 12099398,
+        "ports": [
+          {
+            "port": 0,
+            "read_beats": 10041044,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 332580,
+            "ar_stall": 0
+          },
+          {
+            "port": 1,
+            "read_beats": 10036582,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 2046167,
+            "ar_stall": 0
+          },
+          {
+            "port": 2,
+            "read_beats": 10040083,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 2044093,
+            "ar_stall": 0
+          },
+          {
+            "port": 3,
+            "read_beats": 10019632,
+            "write_beats": 0,
+            "read_backpressure": 0,
+            "memory_wait": 328955,
+            "ar_stall": 0
+          }
+        ],
+        "fraction_of_head_read_beats": 0.9779291332059878,
+        "fraction_of_head_cycles": 0.9739647869257477
+      }
+    }
+  ],
+  "poll_interval_seconds": 0.001,
+  "source_sha256": "f4b4d19ba073d25fad220ab5a41392c572a4ae6e553dc069219139152afedfcb",
+  "transport_sha256": "8d8e85fc105864488b5e2667b8b952dbea87a7d754c55a4518cd3c80448db92b",
+  "boot_id": "8585327c-e55d-47ba-b5ca-ae77b0dc720b",
+  "scope": "Per-port deltas between first and last snapshots wholly inside head_busy. Interior values omit head-stage boundary traffic; generation telemetry covers the whole command.",
+  "limitations": "Snapshots are sequential read-only MMIO at 1 ms cadence, not an atomic counter latch. They add PS read traffic and bound neither the omitted edge counts nor DDR-controller service time."
+}

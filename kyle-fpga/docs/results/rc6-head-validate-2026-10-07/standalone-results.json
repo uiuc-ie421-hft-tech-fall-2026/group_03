@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "commands": 37,
+  "model_cases": 0,
+  "sources": {
+    "rtl/bitnet_board_pkg.sv": "a2bfcd378b7dbfb66e34e39e96ea34c73e088e0203f2f8a0d77f4a5e8357f0ab",
+    "rtl/bitnet_model_pkg.sv": "6253356929cbd74fa429f0501817bee022df0159580612c330c05e73a9146ed1",
+    "rtl/bitnet_layer_pkg.sv": "b246a0f901f33bf4839d3a5ad263c997d111a4ba6a15a3d0971d7e3564e3e0d1",
+    "rtl/axi_read_stream.sv": "c4dcc36f2f0c86c94d970fc3d1aa1e6b3fe6309e74a30d5a1bbacf9f3f2b0a01",
+    "rtl/axi_write_stream.sv": "691e5f51f2bc56408e983757b77a4081554fa42732b17033db028aaaf950ac70",
+    "rtl/lm_head_round.sv": "5e93c4beb9366478cfcb331cdb9b596a0fdf4cbd896a01e935d49eb0747dad9b",
+    "rtl/lm_head_dot.sv": "cc304bf740e370a5ffdcb3f2e97a38c945559e77e28a7a5afe7f0269a4d1db3c",
+    "rtl/lm_head_stream_dot.sv": "43f22553e8eb4d12926df94521b2eb941ac6eb3a34cffda11a23dcc5d3fd8e8e",
+    "rtl/lm_head_engine.sv": "b7df406311431eab09b3c4515615b95b4d56f04d58d7053da3c391bddb4698b0",
+    "rtl/lm_head_dma.sv": "245aa1715186dea830059da5b472b894ddec39f1b316d4e6ad1fa09a6dcc26b8",
+    "tests/axi_test_memory.sv": "343ddd740ef926f84d6d7e32001bfa235b63cf4596a77a873dff432d083b3d3c",
+    "tests/lm_head_dma_tb.sv": "9e366ed38ac53d99db3adde6748550f26f255d3280c64c3e8b17ea5573dab0e6",
+    "tools/sim_lm_head_dma.py": "3da98817d289a3bb8ffdaf39cad344780009a7a357fc9064c3056b2602e63572",
+    "tools/lm_head_audit.py": "fb4a2f153904543bac366776adb31e6a851a9bda721bec84aa5138e8fb7c7c68"
+  },
+  "provenance": {},
+  "vectors_sha256": "3129e6da915d25e4eae031d5bfe7b3a8dd36c657fef7f69b30731df2e73499ab",
+  "scope": "Actual LM-head arithmetic, cache and AXI reader/writer; sampled model rows, optional/in-place/partial-beat capture, bounds/canaries/model integrity, AXI response and last faults, phase-specific errors, hostile busy commands and joint reset. No full-vocabulary hardware run or deployment."
+}

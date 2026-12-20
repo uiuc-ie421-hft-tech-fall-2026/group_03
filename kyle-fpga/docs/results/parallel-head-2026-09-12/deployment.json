@@ -1,0 +1,24 @@
+{
+  "boot_id": "fbe16a3c-05d1-484e-bddb-3183a73c37be",
+  "capabilities": 32767,
+  "uio": "/dev/uio4",
+  "control_base": "0xa4000000",
+  "clock_hz": 100000000,
+  "wns_ns": 0.061,
+  "whs_ns": 0.011,
+  "luts": 83418,
+  "registers": 52472,
+  "bram_tiles": 51,
+  "dsps": 48,
+  "installed_manifest_sha256": "4bb736e39226d0972b880e233ac97ad2c44a3d123356eb2424c6653bf067fd07",
+  "smoke": {
+    "mmio_round_trips": 1024,
+    "measured_clock_mhz": 100.004,
+    "irq_count": 1,
+    "scalar_packets": 39,
+    "scalar_beats": 3857,
+    "scalar_seconds": 0.012144
+  },
+  "build_receipt_sha256": "c7270b4c6323f346ebd270c4b83f8233c80b6098aa70442c694f2fa242985f02",
+  "scope": "Timing-checked firmware activated via xmutil; installed/local manifest hashes match and control smoke passes. Head/autonomous numerical and performance verification recorded separately."
+}

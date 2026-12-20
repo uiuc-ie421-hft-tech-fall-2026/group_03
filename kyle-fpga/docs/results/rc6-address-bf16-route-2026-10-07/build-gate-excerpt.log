@@ -1,0 +1,12 @@
+Writing bitstream ./system_wrapper.bit...
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+INFO: [Common 17-83] Releasing license: Implementation
+673 Infos, 4 Warnings, 1 Critical Warnings and 0 Errors encountered.
+write_bitstream completed successfully
+write_bitstream: Time (s): cpu = 00:01:43 ; elapsed = 00:00:53 . Memory (MB): peak = 7177.727 ; gain = 0.000 ; free physical = 3647 ; free virtual = 22348
+INFO: [Common 17-206] Exiting Vivado at Wed Oct  7 13:56:30 2026...
+[Wed Oct  7 13:56:36 2026] impl_1 finished
+wait_on_runs: Time (s): cpu = 00:00:02 ; elapsed = 00:35:01 . Memory (MB): peak = 3133.133 ; gain = 0.000 ; free physical = 9370 ; free virtual = 28070
+# if {$setup_slack < 0 || $hold_slack < 0} { error "Timing failed: WNS=$setup_slack WHS=$hold_slack" }
+Timing failed: WNS=-0.695 WHS=0.008
+INFO: [Common 17-206] Exiting Vivado at Wed Oct  7 13:57:36 2026...

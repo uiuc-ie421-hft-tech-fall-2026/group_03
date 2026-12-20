@@ -1,0 +1,205 @@
+{
+  "passed": true,
+  "commands": 26,
+  "scores": 206,
+  "records": [
+    {
+      "tokens": 1,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 17,
+      "position": 8,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 1,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 2,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 4,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 8,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 32,
+      "position": 31,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 2,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 4,
+      "checkpoint": false
+    },
+    {
+      "tokens": 2,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 4,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 2,
+      "position": 1,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 3,
+      "position": 2,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 4,
+      "position": 3,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 6,
+      "position": 5,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 7,
+      "position": 6,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 8,
+      "position": 7,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 11,
+      "position": 10,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 12,
+      "position": 11,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 13,
+      "position": 12,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 31,
+      "position": 30,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    }
+  ],
+  "output_kind": "scores",
+  "reference_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "574ac55a27edd4f2bf46977da85203b7989ef94ba73a13eb246e358a81dabb90",
+    "rtl/bf16_attention_score.sv": "4e18226fe6e49f297b934e1434c427cf1198a064a82b436b1be9fa45f69f6306",
+    "rtl/attention_qk_engine.sv": "c84c715ac760f6c5f5e839d3288ac220b83c11630a75eed3abd2b4abdbae5430",
+    "tests/attention_qk_tb.sv": "4ff1905473cdc9a7fc9c17acbd2a276491ffc03333dbfbd7d81d0f383c1902b8",
+    "tools/sim_attention_qk.py": "5b2b247d6ce150505c9e420dfb6290b9b24b9fa95acbb4b1445a8872ff34a1a1",
+    "tools/qk_contract.py": "3a2c1a5085ca612b48826d04a1566552026a64436d3c27cefcdf4517f29cecf2",
+    "tools/sim_exp_negative.py": "c4a511087e65dd05778619662570daa0e803800d756c8fed8b796d17628607a1",
+    "tools/exp_approximation.py": "abf3aef488255578cc92e4848b7b0da9517cbce44693d2ab363d70df5245eac0",
+    "tools/sleef_exp_contract.py": "fd43bbb5f704e8ffcbe93ffd05f66cd248cffb475fafbe1e6e574957d611cf0b",
+    "tools/softmax_contract.py": "4ac102aeb370ebff07f23876ef21cdb66f86a2cc755f1c46f524433a2d746d0e",
+    "tools/numerical.py": "258403ce6881811f11ee61046bcca411b79fee042ee24ab963d99240b764579e"
+  }
+}

@@ -1,0 +1,145 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/ternary_dot.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_dot
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/ternary_matvec.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_matvec
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/radix3_decode.sv" into library work
+INFO: [VRFC 10-311] analyzing module radix3_decode
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/radix3_matvec.sv" into library work
+INFO: [VRFC 10-311] analyzing module radix3_matvec
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/bitnet_float_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/bf16_quant_params.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quant_params
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/bf16_quant_element.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quant_element
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/bf16_quantizer.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quantizer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/bf16_mul.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_mul
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/bf16_projection_scale.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_projection_scale
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/bitnet_board_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/bitnet_model_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/axi_read_stream.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_read_stream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/axi_write_stream.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_write_stream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/matvec_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/tests/axi_test_memory.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_test_memory
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/quantized_activation_fanout.sv" into library work
+INFO: [VRFC 10-311] analyzing module quantized_activation_fanout
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/bf16_shared_quantizer.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_shared_quantizer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/matvec_partition_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_partition_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/rtl/matvec_parallel_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_parallel_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/tests/matvec_parallel_dma_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_parallel_dma_tb
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab matvec_parallel_dma_tb -generic_top RADIX3=1 -generic_top PORTS=4 -generic_top SHARED_QUANT=1 -s radix3_matvec_sim 
+Multi-threading is on. Using 18 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.bitnet_float_pkg
+Compiling package work.bitnet_board_pkg
+Compiling package work.bitnet_model_pkg
+Compiling module work.bf16_quant_params
+Compiling module work.bf16_quant_element
+Compiling module work.bf16_quantizer_default
+Compiling module work.quantized_activation_fanout
+Compiling module work.bf16_shared_quantizer
+Compiling module work.axi_read_stream_default
+Compiling module work.matvec_partition_controller(PORT...
+Compiling module work.bf16_mul
+Compiling module work.bf16_projection_scale
+Compiling module work.radix3_decode
+Compiling module work.ternary_dot(LANES=128,ACT_W=16)
+Compiling module work.radix3_matvec_default
+Compiling module work.axi_read_stream(BURST_BEATS=64)
+Compiling module work.axi_write_stream_default
+Compiling module work.matvec_dma(RADIX3=1,EXTERNAL_QUA...
+Compiling module work.matvec_parallel_dma(PORTS=4,SHAR...
+Compiling module work.axi_test_memory_default
+Compiling module work.matvec_parallel_dma_tb(PORTS=4,S...
+Built simulation snapshot radix3_matvec_sim
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Oct  7 14:06:33 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/radix3_matvec_sim/xsim_script.tcl
+# xsim {radix3_matvec_sim} -testplusarg CASES=7 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PROFILE command=0 rows=1 cols=64 cycles=49 reads=5 writes=1 errors=0
+PROFILE command=1 rows=9 cols=64 cycles=55 reads=21 writes=3 errors=0
+PROFILE command=2 rows=9 cols=64 cycles=65 reads=33 writes=3 errors=0
+PROFILE command=3 rows=5 cols=64 cycles=77 reads=13 writes=1 errors=80
+PROFILE command=4 rows=5 cols=64 cycles=80 reads=14 writes=1 errors=80
+PROFILE command=5 rows=5 cols=64 cycles=75 reads=13 writes=1 errors=c0
+PROFILE command=6 rows=5 cols=64 cycles=99 reads=14 writes=1 errors=c0
+PROFILE command=7 rows=5 cols=64 cycles=147 reads=13 writes=1 errors=0
+PROFILE command=8 rows=5 cols=64 cycles=171 reads=14 writes=1 errors=0
+PROFILE command=9 rows=25 cols=2560 cycles=3506 reads=1120 writes=4 errors=0
+PROFILE command=10 rows=25 cols=2560 cycles=3448 reads=1124 writes=4 errors=0
+PROFILE command=12 rows=25 cols=2560 cycles=3498 reads=1124 writes=4 errors=0
+PROFILE command=14 rows=25 cols=2560 cycles=3499 reads=1124 writes=4 errors=0
+PROFILE command=16 rows=25 cols=2560 cycles=3468 reads=1124 writes=4 errors=0
+PROFILE command=18 rows=25 cols=2560 cycles=3428 reads=1124 writes=4 errors=0
+PROFILE command=20 rows=25 cols=2560 cycles=3467 reads=1124 writes=4 errors=0
+PROFILE command=22 rows=25 cols=2560 cycles=3450 reads=1124 writes=4 errors=0
+PROFILE command=23 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=24 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=25 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=26 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=27 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=28 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=29 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=30 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=31 rows=25 cols=2560 cycles=3476 reads=1124 writes=4 errors=0
+PROFILE command=32 rows=25 cols=2560 cycles=3452 reads=1124 writes=4 errors=0
+PROFILE command=33 rows=25 cols=2560 cycles=3551 reads=1124 writes=4 errors=0
+PROFILE command=34 rows=25 cols=2560 cycles=3495 reads=1120 writes=4 errors=0
+PROFILE command=35 rows=25 cols=2560 cycles=3464 reads=1120 writes=4 errors=2
+PROFILE command=36 rows=25 cols=2560 cycles=3477 reads=1120 writes=4 errors=4
+PROFILE command=37 rows=25 cols=2560 cycles=3515 reads=1120 writes=4 errors=2
+PROFILE command=38 rows=25 cols=2560 cycles=3516 reads=1120 writes=4 errors=4
+PROFILE command=39 rows=25 cols=2560 cycles=3476 reads=1120 writes=4 errors=2
+PROFILE command=40 rows=25 cols=2560 cycles=3490 reads=1120 writes=4 errors=4
+PROFILE command=41 rows=25 cols=2560 cycles=3463 reads=1120 writes=4 errors=2
+PROFILE command=42 rows=25 cols=2560 cycles=3481 reads=1120 writes=4 errors=4
+PROFILE command=43 rows=25 cols=2560 cycles=3483 reads=1120 writes=4 errors=2
+PROFILE command=44 rows=25 cols=2560 cycles=3523 reads=1120 writes=4 errors=4
+PROFILE command=45 rows=25 cols=2560 cycles=3464 reads=1120 writes=4 errors=6
+PROFILE command=46 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=47 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=48 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=49 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=50 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=51 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=52 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=53 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=54 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=55 rows=25 cols=2560 cycles=5 reads=0 writes=0 errors=1
+PROFILE command=56 rows=25 cols=2560 cycles=3548 reads=1120 writes=4 errors=0
+PROFILE command=57 rows=25 cols=2560 cycles=3442 reads=1120 writes=4 errors=0
+Concurrent read cycles: 236
+PASS: 58 multiport DMA commands, CPU-reference row sums, padding, canaries, bounds, errors and reset
+$finish called at time : 1093761 ns : File "/home/kyle/fpga_transformer/.cache/rc6-weight-buffer-worktree/tests/matvec_parallel_dma_tb.sv" Line 390
+exit
+INFO: xsimkernel Simulation Memory Usage: 282900 KB (Peak: 344076 KB), Simulation CPU Usage: 3290 ms
+INFO: [Common 17-206] Exiting xsim at Wed Oct  7 14:06:38 2026...

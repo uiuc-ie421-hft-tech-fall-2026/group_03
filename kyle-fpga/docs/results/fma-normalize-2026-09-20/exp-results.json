@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "simulation_passed": true,
+  "cases": 169359,
+  "valid_cases": 169154,
+  "max_observed_fp32_ulp": 1,
+  "fp32_reference_differences": 11457,
+  "checkpoint_probabilities": 500,
+  "checkpoint_probability_mismatches": 0,
+  "decode_probabilities": [
+    {
+      "context": 128,
+      "probabilities": 2560,
+      "mismatches": 0
+    },
+    {
+      "context": 512,
+      "probabilities": 10240,
+      "mismatches": 0
+    },
+    {
+      "context": 4096,
+      "probabilities": 81920,
+      "mismatches": 0
+    }
+  ],
+  "reference_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+  "attention_vectors_sha256": "4fa1ad9e843ee78199db726a0930b546478d1a9c787fa477ca39e0a8f0277120",
+  "torch": "2.8.0+cpu",
+  "cpu_capability": "AVX512",
+  "sources": {
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/fp32_fma.sv": "a563452724fcb490148f41480ea9dc3e94f5b04e178ee6808584bd32e11727c0",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "tests/fp32_exp_negative_tb.sv": "234efdb5545995a333adc5700e308ff6fd353807af464ac6bebe9451e3bec59d",
+    "tools/exp_approximation.py": "abf3aef488255578cc92e4848b7b0da9517cbce44693d2ab363d70df5245eac0",
+    "tools/sleef_exp_contract.py": "fd43bbb5f704e8ffcbe93ffd05f66cd248cffb475fafbe1e6e574957d611cf0b",
+    "tools/softmax_contract.py": "4ac102aeb370ebff07f23876ef21cdb66f86a2cc755f1c46f524433a2d746d0e",
+    "tools/sim_exp_negative.py": "c4a511087e65dd05778619662570daa0e803800d756c8fed8b796d17628607a1",
+    "tools/numerical.py": "258403ce6881811f11ee61046bcca411b79fee042ee24ab963d99240b764579e"
+  }
+}

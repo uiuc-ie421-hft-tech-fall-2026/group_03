@@ -1,0 +1,354 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Oct  7 14:53:53 2026
+# Process ID         : 1086357
+# Current directory  : /home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree
+# Command line       : vivado -mode batch -source tools/probe_rope_round_stage.tcl -log build/rope_round_stage_probe/synthesis.log -journal build/rope_round_stage_probe/synthesis.jou
+# Log file           : /home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/build/rope_round_stage_probe/synthesis.log
+# Journal file       : /home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/build/rope_round_stage_probe/synthesis.jou
+# Running On         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen AI 9 365 w/ Radeon 880M
+# CPU Frequency      : 5046.646 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 16349 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 33529 MB
+# Available Virtual  : 31075 MB
+#-----------------------------------------------------------
+source tools/probe_rope_round_stage.tcl
+# set root [file normalize [file join [file dirname [info script]] ..]]
+# set output [file join $root build rope_round_stage_probe]
+# file mkdir $output
+# foreach name {rope_frequency.mem rope_atan.mem} {
+#     file copy -force [file join $root rtl $name] [file join $output $name]
+# }
+# cd $output
+# set_param general.maxThreads 2
+# set_param synth.maxThreads 2
+# foreach source {bitnet_float_pkg bitnet_fp32_pkg bitnet_rope_pkg rope_coefficients} {
+#     read_verilog -sv [file join $root rtl ${source}.sv]
+# }
+# synth_design -top rope_coefficients -part xck26-sfvc784-2LV-c -mode out_of_context
+Command: synth_design -top rope_coefficients -part xck26-sfvc784-2LV-c -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1086393
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2045.758 ; gain = 472.621 ; free physical = 9808 ; free virtual = 28498
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'rope_coefficients' [/home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/rtl/rope_coefficients.sv:5]
+INFO: [Synth 8-3876] $readmem data file 'rope_frequency.mem' is read successfully [/home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/rtl/rope_coefficients.sv:29]
+INFO: [Synth 8-3876] $readmem data file 'rope_atan.mem' is read successfully [/home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/rtl/rope_coefficients.sv:30]
+INFO: [Synth 8-6155] done synthesizing module 'rope_coefficients' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/rtl/rope_coefficients.sv:5]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2148.727 ; gain = 575.590 ; free physical = 9744 ; free virtual = 28436
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2157.633 ; gain = 584.496 ; free physical = 9758 ; free virtual = 28449
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2166.539 ; gain = 593.402 ; free physical = 9758 ; free virtual = 28449
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 3499.383 ; gain = 1926.246 ; free physical = 8456 ; free virtual = 27148
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   54 Bit       Adders := 2     
+	   2 Input   54 Bit       Adders := 1     
+	   2 Input   44 Bit       Adders := 5     
+	   3 Input   44 Bit       Adders := 2     
+	   2 Input   32 Bit       Adders := 4     
+	   3 Input   32 Bit       Adders := 2     
+	   2 Input   25 Bit       Adders := 3     
+	   3 Input   13 Bit       Adders := 3     
+	   2 Input   13 Bit       Adders := 8     
+	   3 Input   12 Bit       Adders := 1     
+	   3 Input    9 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 2     
+	   2 Input    6 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               54 Bit    Registers := 2     
+	               48 Bit    Registers := 3     
+	               44 Bit    Registers := 12    
+	               32 Bit    Registers := 16    
+	               30 Bit    Registers := 1     
+	               25 Bit    Registers := 3     
+	               18 Bit    Registers := 2     
+	               16 Bit    Registers := 2     
+	               13 Bit    Registers := 9     
+	               12 Bit    Registers := 4     
+	                6 Bit    Registers := 4     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 35    
++---ROMs : 
+	                    ROMs := 1     
++---Muxes : 
+	   2 Input   66 Bit        Muxes := 18    
+	   2 Input   54 Bit        Muxes := 3     
+	  41 Input   54 Bit        Muxes := 1     
+	   2 Input   48 Bit        Muxes := 3     
+	   2 Input   44 Bit        Muxes := 6     
+	  21 Input   44 Bit        Muxes := 2     
+	   2 Input   32 Bit        Muxes := 22    
+	   2 Input   25 Bit        Muxes := 4     
+	   2 Input   23 Bit        Muxes := 4     
+	   2 Input   16 Bit        Muxes := 5     
+	  21 Input   16 Bit        Muxes := 2     
+	   2 Input   13 Bit        Muxes := 9     
+	   2 Input   12 Bit        Muxes := 3     
+	   2 Input    8 Bit        Muxes := 3     
+	  21 Input    6 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 4     
+	  21 Input    4 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 3     
+	  21 Input    1 Bit        Muxes := 27    
+	   2 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP p_0_in, operation Mode is: A*B2.
+DSP Report: register p_0_in is absorbed into DSP p_0_in.
+DSP Report: operator p_0_in is absorbed into DSP p_0_in.
+DSP Report: operator p_0_in is absorbed into DSP p_0_in.
+DSP Report: Generating DSP p_0_in, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator p_0_in is absorbed into DSP p_0_in.
+DSP Report: operator p_0_in is absorbed into DSP p_0_in.
+WARNING: [Synth 8-3332] Sequential element (p_0_in) is unused and will be removed from module rope_coefficients.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:18 . Memory (MB): peak = 3499.383 ; gain = 1926.246 ; free physical = 8432 ; free virtual = 27125
+---------------------------------------------------------------------------------
+ Sort Area is  p_0_in_0 : 0 0 : 3570 5146 : Used 1 time 0
+ Sort Area is  p_0_in_0 : 0 1 : 1576 5146 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------------+---------------+---------------+----------------+
+|Module Name       | RTL Object    | Depth x Width | Implemented As | 
++------------------+---------------+---------------+----------------+
+|rope_coefficients | frequency_reg | 64x30         | Block RAM      | 
+|rope_coefficients | frequency_reg | 64x30         | Block RAM      | 
++------------------+---------------+---------------+----------------+
+
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name       | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|rope_coefficients | A*B2           | 26     | 18     | -      | -      | 48     | 0    | 1    | -    | -    | -     | 0    | 0    | 
+|rope_coefficients | (PCIN>>17)+A*B | 26     | 9      | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:18 . Memory (MB): peak = 3499.383 ; gain = 1926.246 ; free physical = 8432 ; free virtual = 27125
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:21 ; elapsed = 00:00:19 . Memory (MB): peak = 3499.383 ; gain = 1926.246 ; free physical = 8431 ; free virtual = 27123
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:24 ; elapsed = 00:00:21 . Memory (MB): peak = 3563.195 ; gain = 1990.059 ; free physical = 8375 ; free virtual = 27067
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:24 ; elapsed = 00:00:21 . Memory (MB): peak = 3563.195 ; gain = 1990.059 ; free physical = 8375 ; free virtual = 27067
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:24 ; elapsed = 00:00:21 . Memory (MB): peak = 3563.195 ; gain = 1990.059 ; free physical = 8367 ; free virtual = 27059
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:24 ; elapsed = 00:00:21 . Memory (MB): peak = 3563.195 ; gain = 1990.059 ; free physical = 8368 ; free virtual = 27060
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:24 ; elapsed = 00:00:21 . Memory (MB): peak = 3563.195 ; gain = 1990.059 ; free physical = 8367 ; free virtual = 27060
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:24 ; elapsed = 00:00:21 . Memory (MB): peak = 3563.195 ; gain = 1990.059 ; free physical = 8367 ; free virtual = 27060
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name       | DSP Mapping  | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|rope_coefficients | A*B'         | 24     | 17     | -      | -      | 48     | 0    | 1    | -    | -    | -     | 0    | 0    | 
+|rope_coefficients | PCIN>>17+A*B | 24     | 7      | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY8   |   113|
+|2     |DSP48E2  |     2|
+|3     |LUT1     |   116|
+|4     |LUT2     |   522|
+|5     |LUT3     |   292|
+|6     |LUT4     |   301|
+|7     |LUT5     |   487|
+|8     |LUT6     |  1144|
+|9     |RAMB18E2 |     1|
+|10    |FDRE     |  1190|
+|11    |FDSE     |     3|
++------+---------+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |  4171|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:24 ; elapsed = 00:00:21 . Memory (MB): peak = 3563.195 ; gain = 1990.059 ; free physical = 8367 ; free virtual = 27060
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:24 ; elapsed = 00:00:21 . Memory (MB): peak = 3563.195 ; gain = 1990.059 ; free physical = 8367 ; free virtual = 27060
+Synthesis Optimization Complete : Time (s): cpu = 00:00:24 ; elapsed = 00:00:21 . Memory (MB): peak = 3563.203 ; gain = 1990.059 ; free physical = 8367 ; free virtual = 27060
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3590.008 ; gain = 0.000 ; free physical = 8512 ; free virtual = 27204
+INFO: [Netlist 29-17] Analyzing 115 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'rope_coefficients' is not ideal for floorplanning, since the cellview 'rope_coefficients' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell frequency_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3672.605 ; gain = 0.000 ; free physical = 8441 ; free virtual = 27134
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 2 instances
+
+Synth Design complete | Checksum: 574e309c
+INFO: [Common 17-83] Releasing license: Synthesis
+18 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:28 ; elapsed = 00:00:23 . Memory (MB): peak = 3672.641 ; gain = 2099.539 ; free physical = 8441 ; free virtual = 27134
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3116.497; main = 3116.497; forked = 341.574
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4493.621; main = 3672.609; forked = 994.234
+# create_clock -name rope_clock -period 4.000 [get_ports clk]
+# set_input_delay 0 -clock rope_clock [get_ports -filter {DIRECTION == IN && NAME != clk}]
+# set_output_delay 0 -clock rope_clock [get_ports -filter {DIRECTION == OUT}]
+# report_utilization -file [file join $output utilization.rpt]
+# report_timing_summary -file [file join $output timing.rpt]
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 4695.598 ; gain = 1022.957 ; free physical = 7526 ; free virtual = 26219
+# report_timing -max_paths 5 -file [file join $output critical.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 5 -nworst 1 -delay_type max -sort_by slack.
+# foreach channel {product cos sin} {
+#     report_timing -from [get_cells -hier -filter "NAME =~ ${channel}_reg* || NAME =~ ${channel}_partial_reg*"] \
+#         -to [get_cells -hier -filter "NAME =~ ${channel}_leading_reg*"] \
+#         -max_paths 3 -file [file join $output ${channel}-classify-target.rpt]
+#     report_timing -from [get_cells -hier -filter "NAME =~ ${channel}_leading_reg*"] \
+#         -to [get_cells -hier -filter "NAME =~ ${channel}_prepared_reg*"] \
+#         -max_paths 3 -file [file join $output ${channel}-prepare-target.rpt]
+# }
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 3 -nworst 1 -delay_type max -sort_by slack.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 3 -nworst 1 -delay_type max -sort_by slack.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 3 -nworst 1 -delay_type max -sort_by slack.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 3 -nworst 1 -delay_type max -sort_by slack.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 3 -nworst 1 -delay_type max -sort_by slack.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 3 -nworst 1 -delay_type max -sort_by slack.
+INFO: [Common 17-206] Exiting Vivado at Wed Oct  7 14:54:37 2026...

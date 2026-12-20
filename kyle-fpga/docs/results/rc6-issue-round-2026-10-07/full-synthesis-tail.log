@@ -1,0 +1,40 @@
+|8     |system_memory_fabric    |     1|
+|9     |system_memory_slice     |     1|
+|10    |system_ps               |     1|
+|11    |system_reset            |     1|
+|12    |system_vector_fabric    |     1|
+|13    |system_vector_slice     |     1|
++------+------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 3818.781 ; gain = 1144.992 ; free physical = 8089 ; free virtual = 25440
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 3818.781 ; gain = 1104.938 ; free physical = 8089 ; free virtual = 25440
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 3818.781 ; gain = 1144.992 ; free physical = 8089 ; free virtual = 25440
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3818.781 ; gain = 0.000 ; free physical = 8238 ; free virtual = 25590
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3818.781 ; gain = 0.000 ; free physical = 8239 ; free virtual = 25591
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 44ea23b4
+INFO: [Common 17-83] Releasing license: Synthesis
+52 Infos, 126 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:26 ; elapsed = 00:00:25 . Memory (MB): peak = 3818.781 ; gain = 2185.789 ; free physical = 8240 ; free virtual = 25591
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2852.229; main = 2852.229; forked = 280.783
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3951.691; main = 3745.098; forked = 994.223
+INFO: [Common 17-1381] The checkpoint '/home/kyle/fpga_transformer/.cache/rc6-issue-round-worktree/build/control/project/bitnet_control.runs/synth_1/system_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file system_wrapper_utilization_synth.rpt -pb system_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Oct  7 09:04:14 2026...
+[Wed Oct  7 09:04:14 2026] synth_1 finished
+wait_on_runs: Time (s): cpu = 00:15:16 ; elapsed = 00:13:18 . Memory (MB): peak = 3116.914 ; gain = 0.000 ; free physical = 10848 ; free virtual = 28192
+# if {$phase eq "synth"} {
+#     puts "PASS: synthesis complete; implementation and firmware acceptance remain pending"
+#     close_project
+#     exit
+# }
+PASS: synthesis complete; implementation and firmware acceptance remain pending
+INFO: [Common 17-206] Exiting Vivado at Wed Oct  7 09:04:15 2026...

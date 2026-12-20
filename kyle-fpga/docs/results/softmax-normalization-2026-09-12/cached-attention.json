@@ -1,0 +1,107 @@
+{
+  "passed": true,
+  "seed": 409620,
+  "torch": "2.8.0+cpu",
+  "cpu_capability": "AVX512",
+  "geometry": {
+    "query_heads": 20,
+    "kv_heads": 5,
+    "head_dim": 128
+  },
+  "records": [
+    {
+      "context": 128,
+      "qk_dot": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "scaled_logits": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "probabilities": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "weighted_v_with_reference_probabilities": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "output": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      }
+    },
+    {
+      "context": 512,
+      "qk_dot": {
+        "elements": 10240,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "scaled_logits": {
+        "elements": 10240,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "probabilities": {
+        "elements": 10240,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "weighted_v_with_reference_probabilities": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "output": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      }
+    },
+    {
+      "context": 4096,
+      "qk_dot": {
+        "elements": 81920,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "scaled_logits": {
+        "elements": 81920,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "probabilities": {
+        "elements": 81920,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "weighted_v_with_reference_probabilities": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "output": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0
+      }
+    }
+  ],
+  "source_sha256": {
+    "tools/attention_reference.py": "7652f6b29acd4aca2aaa414cb9df89c46061007763458c3f9f86fa3a07f818f9",
+    "tools/audit_attention_decode.py": "69bf0c817ab77f10331bab44f88569cb320b5a600c672a167f4404672293bb02",
+    "tools/numerical.py": "258403ce6881811f11ee61046bcca411b79fee042ee24ab963d99240b764579e",
+    "tools/weighted_v_contract.py": "8b6307c3b558490f8802521ec1a9431d389eb3332d89e055621348d20a8bd6f6",
+    "tools/softmax_contract.py": "18d34bb54b362c57f57414bfed81eeaa481c884f751e2fc20617d44ca8f412fa",
+    "tools/exp_approximation.py": "6ec6fed48b3f70c6364b65889a91639b5b05d40a7fad0c4eafd460538c22ad8d",
+    "tools/exp_constants.py": "29de235134403bc0b94717f2957dafb3cd2695ce229ff0bd43ead704a2474e3a"
+  },
+  "scope": "Synthetic cached decode, last query position; no RoPE or end-to-end inference claim"
+}

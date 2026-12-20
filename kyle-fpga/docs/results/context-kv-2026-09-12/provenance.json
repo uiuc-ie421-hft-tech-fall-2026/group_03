@@ -1,0 +1,36 @@
+{
+  "base_commit": "29d0694b8555ab2dd76439a7570a7882c3ff8685",
+  "remote_sha256": {
+    "tools/context_hidden_capture.py": "82db30e05e33397a27a55c144cdef50fa0f71db4eb1ea45f21bbc558a33cb5ec",
+    "ps/layer_sequence_probe.c": "65ddb0ccc9cea124ab4be4c9d94d0fef532905e2471589c1f809717e5188dc69",
+    "ps/layer_sequence_probe": "586fffa00acb83d0c42306b0811951a9352a62c0252d6e97d7504c3aaba99453",
+    "ps/uio_control.c": "1d329e83229053da894755eaa0d50855a84b05549575a2965cab952c4fed227c",
+    "ps/reserved_memory.c": "1de967057c5d497e1d2aad13ed26564f817da8b9d4c57eaf7c3a06a23591f1d6",
+    "ps/board_config.h": "9fb6eda66f1bf5f53b7503402d417b863691d748eb644fd5df97e90fb12189aa",
+    "/lib/firmware/xilinx/bitnet-control/manifest.json": "4bb736e39226d0972b880e233ac97ad2c44a3d123356eb2424c6653bf067fd07"
+  },
+  "host_sources_sha256": {
+    "tools/context_layer_trace.py": "537d40a1fcfa2a08dfdbba071aed6440514f52ac97d686d94f0c3afe94fb4b25",
+    "tools/context_kv_compare.py": "765b885c9eb3af72d4d9b509a20d56637f08b59af99de55e974f9cbd49c998aa",
+    "tools/context_layer_probe.py": "9bded4f7058e0e235fff7716982fb2c62d255eb8640bd2d2c03f712b6a935ddd",
+    "tools/context_stage_compare.py": "e5cd21bd2893ba6d397fa0756612e72837b8fa306cedf43d9d9cb3f4ac305294",
+    "tools/attention_reference.py": "2d8d419a477adcab6e12ce7b8ab5bd09fcde896000d861409128d41f8407cd7a",
+    "tools/sim_weighted_v_repro.py": "04c708a32acdbbe8eb34e8bac511cb08a655bb452f5fb7d2105214ac6a0d567f"
+  },
+  "artifacts_sha256": {
+    "weighted-v-case.npz": "e8feab027916518a7f091e7cc9accc6cbd025d93a9aac01fc4ddfca87d7f36e7",
+    "onednn.log": "9496f74ae612420c644980c5fd2867d1c45466deeb72429119ec8badb18dd678",
+    "context-kv-model-after.json": "11b0e48fb027c5679bc207a42009c033646804de813b8a29f32a77f20f9e3953",
+    "kv-capture.json": "45fdc17357e7cb9ba4a81967e3ce1b75ae5281470c72fb14ea5a1e1f710a04e3",
+    "context-layer-probes-model-after.json": "8920248f7cbf834010f67b9563279b6edba0de783cbcff32a0fa442ef39f5485",
+    "cpu-trace.json": "182e7cc933b70c8001d6e7c2d35987e5e52f897a6cca17ab249d2a2f26e6c8f9",
+    "stage-comparison.json": "358625312858cc6deccddb59fdafb424017ef9dc901034bb45ddb60cf17b172a",
+    "isolated-layer-comparison.json": "287a1ff8062d399fd381df8412182f3d6aaa0f828f472aa166fa1718b7fabbce",
+    "rtl-repro.json": "cd3a2de79a1233e5b1d04d864e10a8e2a3263d942dfe72f298ba48d72fe1a403",
+    "kv-comparison.json": "3d19b95813f3179605ae8ef9099d8743a1583b8a1144f236e6daceb31f1342fb",
+    "rtl-repro.log": "cc48403e84993ab31bd5b345f52cbdedb2d371c04a429f318a1e71842e9bb61b"
+  },
+  "validation": "Validated CPU trace, 144 completed physical layer commands, unchanged model, directed RTL mismatch at captured weighted-V coordinate. Syntax checks pass.",
+  "root_cause_isolated": "Weighted-V serial FP32 accumulation differs from pinned CPU on captured case",
+  "hardware_fix_completed": false
+}

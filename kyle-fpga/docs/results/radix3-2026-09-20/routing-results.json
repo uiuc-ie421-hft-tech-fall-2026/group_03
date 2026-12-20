@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "clock_hz": 200000000,
+  "setup_slack_ns": 1.993,
+  "hold_slack_ns": 0.05,
+  "luts": 4,
+  "registers_including_fixture": 298,
+  "ramb18": 8,
+  "source_files": {
+    "rtl/radix3_decode.sv": "59c82639e76a327f213de5d93e24876e4ec4093c5e76c0c028c2dc03db8e4742",
+    "tests/radix3_decode_timing.sv": "e39095db58c826a5036d73da9c8786a915a4dc1335480de724b378e9ec0828ec",
+    "scripts/synth_radix3.tcl": "8059dc090ca23ab2f3a67866afdd905d51f188a6ba18eb4c008b47b39e663e3c"
+  },
+  "files": {
+    "radix3-synthesis-console.log": "bfd8ee69fad1544255255f7db6fa3af5e3b3b1ee5ac4f1d7a68eadb472ef42fe",
+    "timing_route.rpt": "e1cdac06bc9ec51e079f1e20156085a46a461804fa1300d26a3be8239e3eb4fe",
+    "utilization_route.rpt": "d32884c1076187920de227612c7143ae458e8e08b22afaa20a6c744cc573a883"
+  },
+  "checkpoint_sha256": "ec26c44cacacfee544dacdbfc46dff52170b480e9f1c107160ce82d4fe5ca450",
+  "scope": "Completed standalone decoder place/route with launch/capture fixture; no full accelerator build or physical inference claim"
+}

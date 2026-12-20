@@ -1,0 +1,232 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Oct  8 00:17:18 2026
+# Process ID         : 1916675
+# Current directory  : /home/kyle/fpga_transformer/.cache/rc7-exp2-worktree
+# Command line       : vivado -mode batch -source scripts/report_head_300_checkpoint.tcl -log build/head-300-recovery.log -journal build/head-300-recovery.jou
+# Log file           : /home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/build/head-300-recovery.log
+# Journal file       : /home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/build/head-300-recovery.jou
+# Running On         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen AI 9 365 w/ Radeon 880M
+# CPU Frequency      : 5032.547 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 16349 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 33529 MB
+# Available Virtual  : 30623 MB
+#-----------------------------------------------------------
+source scripts/report_head_300_checkpoint.tcl
+# set root [file normalize [file join [file dirname [info script]] ..]]
+# set checkpoint [file join $root build head-300-probe head_300_routed.dcp]
+# set original_script [file join $root build head-300-probe probe_head_300.original.tcl]
+# set original_xdc [file join $root build head-300-probe head_300_constraints.xdc]
+# set output [file join $root build head-300-probe-recovered]
+# if {![file isfile $checkpoint]} {error "Missing preserved routed checkpoint: $checkpoint"}
+# if {![file isfile $original_script]} {error "Missing preserved original probe script: $original_script"}
+# if {![file isfile $original_xdc]} {error "Missing original XDC: $original_xdc"}
+# if {[file exists $output]} {error "Refusing to overwrite recovery reports: $output"}
+# file mkdir $output
+# cd $output
+# set_param general.maxThreads 2
+# open_checkpoint $checkpoint
+Command: open_checkpoint /home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/build/head-300-probe/head_300_routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 1557.137 ; gain = 0.000 ; free physical = 9831 ; free virtual = 28771
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+Netlist sorting complete. Time (s): cpu = 00:00:00.1 ; elapsed = 00:00:00.1 . Memory (MB): peak = 2592.711 ; gain = 0.000 ; free physical = 8792 ; free virtual = 27732
+INFO: [Netlist 29-17] Analyzing 4034 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2592.711 ; gain = 0.000 ; free physical = 8775 ; free virtual = 27715
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  synth.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2954.016 ; gain = 0.000 ; free physical = 8573 ; free virtual = 27513
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2954.016 ; gain = 0.000 ; free physical = 8565 ; free virtual = 27505
+Read PlaceDB: Time (s): cpu = 00:00:00.85 ; elapsed = 00:00:00.86 . Memory (MB): peak = 3000.359 ; gain = 43.961 ; free physical = 8526 ; free virtual = 27466
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3000.359 ; gain = 0.000 ; free physical = 8526 ; free virtual = 27466
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.66 ; elapsed = 00:00:00.4 . Memory (MB): peak = 3021.664 ; gain = 21.305 ; free physical = 8511 ; free virtual = 27452
+Read Physdb Files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3021.664 ; gain = 67.648 ; free physical = 8511 ; free virtual = 27452
+Restored from archive | CPU: 1.620000 secs | Memory: 61.610550 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3021.664 ; gain = 67.648 ; free physical = 8511 ; free virtual = 27452
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3411.430 ; gain = 0.000 ; free physical = 8148 ; free virtual = 27089
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2756 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 4 instances
+  DSP48E2 => DSP48E2 (inverted pins: RSTA, RSTB, RSTC, RSTP) (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 16 instances
+  DSP48E2 => DSP48E2 (inverted pins: RSTP) (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 40 instances
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 2688 instances
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 8 instances
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2025.2 (64-bit) build 6299465
+open_checkpoint: Time (s): cpu = 00:00:21 ; elapsed = 00:00:19 . Memory (MB): peak = 3411.465 ; gain = 1854.328 ; free physical = 8149 ; free virtual = 27089
+# set clocks [get_clocks head_clk]
+# if {[llength $clocks] != 1} {error "Expected one preserved head_clk clock"}
+# set head_clock [lindex $clocks 0]
+# set period_ns [get_property PERIOD $head_clock]
+# if {abs($period_ns - 3.333) > 0.001} {error "Unexpected preserved clock period: $period_ns ns"}
+# set inputs [get_ports -filter {DIRECTION == IN && NAME != clk}]
+# set outputs [all_outputs]
+# if {![llength $inputs]} {error "No non-clock input ports found"}
+# if {![llength $outputs]} {error "No output ports found"}
+# set_input_delay -clock $head_clock -min 0.000 $inputs
+# set_input_delay -clock $head_clock -max 0.000 $inputs
+# set provenance [open [file join $output postroute-input-delay-assumption.txt] w]
+# puts $provenance "Applied after opening the routed checkpoint, for report recalculation only:"
+# puts $provenance {set head_inputs [get_ports -filter {DIRECTION == IN && NAME != clk}]}
+# puts $provenance {set_input_delay -clock head_clk -min 0.000 $head_inputs}
+# puts $provenance {set_input_delay -clock head_clk -max 0.000 $head_inputs}
+# puts $provenance "The 3.333 ns clock and zero output-delay assumptions are preserved from the original XDC."
+# puts $provenance "No placement, routing, or checkpoint was modified by this report script."
+# close $provenance
+# report_utilization -file [file join $output utilization-routed.rpt]
+# report_utilization -hierarchical -file [file join $output utilization-routed-hierarchical.rpt]
+# report_timing_summary -delay_type min_max -report_unconstrained -max_paths 50 \
+#     -file [file join $output timing-summary-routed-postconstraint.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:17 ; elapsed = 00:00:11 . Memory (MB): peak = 3574.094 ; gain = 162.629 ; free physical = 7990 ; free virtual = 26930
+# check_timing -verbose -file [file join $output timing-coverage-routed-postconstraint.rpt]
+# report_route_status -file [file join $output route-status.rpt]
+# report_drc -file [file join $output drc-routed.rpt]
+Command: report_drc -file /home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/build/head-300-probe-recovered/drc-routed.rpt
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/Xilinx/2025.2/data/ip'.
+INFO: [DRC 23-27] Running DRC with 2 threads
+WARNING: [DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file /home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/build/head-300-probe-recovered/drc-routed.rpt.
+report_drc completed successfully
+# set registers [all_registers]
+# set shifted_bin_cells [get_cells -hier -filter {NAME =~ *head/dot/shifted_bin_reg*}]
+# set even_mem_cells [get_cells -hier -filter {NAME =~ *head/dot/operands*even_mem_reg* && REF_NAME =~ RAM*}]
+# set odd_mem_cells [get_cells -hier -filter {NAME =~ *head/dot/operands*odd_mem_reg* && REF_NAME =~ RAM*}]
+# if {![llength $registers]} {error "No register endpoints found"}
+# if {![llength $shifted_bin_cells]} {error "No shifted_bin launch registers matched"}
+# if {![llength $even_mem_cells]} {error "No distributed even_mem cells matched"}
+# if {![llength $odd_mem_cells]} {error "No distributed odd_mem cells matched"}
+# set even_setup_paths [get_timing_paths -from $shifted_bin_cells -to $even_mem_cells -max_paths 1 -delay_type max]
+# set even_hold_paths [get_timing_paths -from $shifted_bin_cells -to $even_mem_cells -max_paths 1 -delay_type min]
+# set odd_setup_paths [get_timing_paths -from $shifted_bin_cells -to $odd_mem_cells -max_paths 1 -delay_type max]
+# set odd_hold_paths [get_timing_paths -from $shifted_bin_cells -to $odd_mem_cells -max_paths 1 -delay_type min]
+# if {![llength $even_setup_paths] || ![llength $even_hold_paths]} {
+#     error "No shifted_bin-to-even_mem setup/hold paths matched"
+# }
+# if {![llength $odd_setup_paths] || ![llength $odd_hold_paths]} {
+#     error "No shifted_bin-to-odd_mem setup/hold paths matched"
+# }
+# set even_setup_slack [get_property SLACK [lindex $even_setup_paths 0]]
+# set even_hold_slack [get_property SLACK [lindex $even_hold_paths 0]]
+# set odd_setup_slack [get_property SLACK [lindex $odd_setup_paths 0]]
+# set odd_hold_slack [get_property SLACK [lindex $odd_hold_paths 0]]
+# report_timing -from $registers -to $registers -delay_type max -max_paths 50 -nworst 1 \
+#     -file [file join $output internal-reg-to-reg-setup.rpt]
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 50 -nworst 1 -delay_type max -sort_by slack.
+# report_timing -from $registers -to $registers -delay_type min -max_paths 50 -nworst 1 \
+#     -file [file join $output internal-reg-to-reg-hold.rpt]
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 50 -nworst 1 -delay_type min -sort_by slack.
+# report_timing -from $shifted_bin_cells -to $even_mem_cells -delay_type max -max_paths 20 -nworst 1 \
+#     -file [file join $output shifted-bin-to-even-mem-setup.rpt]
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 20 -nworst 1 -delay_type max -sort_by slack.
+# report_timing -from $shifted_bin_cells -to $even_mem_cells -delay_type min -max_paths 20 -nworst 1 \
+#     -file [file join $output shifted-bin-to-even-mem-hold.rpt]
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 20 -nworst 1 -delay_type min -sort_by slack.
+# report_timing -from $shifted_bin_cells -to $odd_mem_cells -delay_type max -max_paths 20 -nworst 1 \
+#     -file [file join $output shifted-bin-to-odd-mem-setup.rpt]
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 20 -nworst 1 -delay_type max -sort_by slack.
+# report_timing -from $shifted_bin_cells -to $odd_mem_cells -delay_type min -max_paths 20 -nworst 1 \
+#     -file [file join $output shifted-bin-to-odd-mem-hold.rpt]
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 20 -nworst 1 -delay_type min -sort_by slack.
+# report_timing -from $inputs -to $registers -delay_type max -max_paths 50 -nworst 1 \
+#     -file [file join $output input-to-reg-postconstraint.rpt]
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 50 -nworst 1 -delay_type max -sort_by slack.
+# report_timing -from $registers -to $outputs -delay_type max -max_paths 50 -nworst 1 \
+#     -file [file join $output reg-to-output.rpt]
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 50 -nworst 1 -delay_type max -sort_by slack.
+# report_timing -from $inputs -to $outputs -delay_type max -max_paths 50 -nworst 1 \
+#     -file [file join $output input-to-output-postconstraint.rpt]
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 50 -nworst 1 -delay_type max -sort_by slack.
+# proc first_resource {report expression} {
+#     set fd [open $report r]
+#     set value ""
+#     while {[gets $fd line] >= 0} {
+#         if {[regexp $expression $line -> found]} {set value $found; break}
+#     }
+#     close $fd
+#     if {$value eq ""} {error "Missing utilization row in $report: $expression"}
+#     return $value
+# }
+# proc internal_slack {registers delay_type} {
+#     set paths [get_timing_paths -from $registers -to $registers -max_paths 1 -delay_type $delay_type]
+#     if {![llength $paths]} {return ""}
+#     return [get_property SLACK [lindex $paths 0]]
+# }
+# proc sha256 {path} {return [lindex [exec sha256sum $path] 0]}
+# set util [file join $output utilization-routed.rpt]
+# set lut [first_resource $util {^\|\s*CLB LUTs\*?\s*\|\s*([0-9]+)}]
+# set regs_used [first_resource $util {^\|\s*CLB Registers\s*\|\s*([0-9]+)}]
+# set bram36 [first_resource $util {^\|\s*RAMB36/FIFO\*?\s*\|\s*([0-9]+)}]
+# set bram18 [first_resource $util {^\|\s*RAMB18\s*\|\s*([0-9]+)}]
+# set dsp [first_resource $util {^\|\s*DSPs\s*\|\s*([0-9]+)}]
+# set bram36_equivalent [expr {double($bram36) + double($bram18) / 2.0}]
+# set internal_setup [internal_slack $registers max]
+# set internal_hold [internal_slack $registers min]
+# if {$internal_setup eq ""} {error "No internal register-to-register setup path matched"}
+# if {$internal_hold eq ""} {error "No internal register-to-register hold path matched"}
+# set result [open [file join $output report-result.json] w]
+# puts $result "{"
+# puts $result {  "top": "lm_head_parallel_dma",}
+# puts $result {  "part": "xck26-sfvc784-2LV-c",}
+# puts $result {  "generics": {"PORTS": 4},}
+# puts $result "  \"preserved_checkpoint_sha256\": \"[sha256 $checkpoint]\","
+# puts $result "  \"original_probe_script_sha256\": \"[sha256 $original_script]\","
+# puts $result "  \"original_xdc_sha256\": \"[sha256 $original_xdc]\","
+# puts $result "  \"report_script_sha256\": \"[sha256 [file join $root scripts report_head_300_checkpoint.tcl]]\","
+# puts $result "  \"clock_period_ns\": $period_ns,"
+# puts $result {  "input_delay_assumption_ns": 0.0,}
+# puts $result {  "input_delay_applied_after_route": true,}
+# puts $result {  "route_reexecuted": false,}
+# puts $result {  "timing_closure_claim": false,}
+# puts $result "  \"nonclock_input_ports\": [llength $inputs],"
+# puts $result "  \"output_ports\": [llength $outputs],"
+# puts $result "  \"utilization_routed\": {\"lut\": $lut, \"registers\": $regs_used, \"bram36\": $bram36, \"bram18\": $bram18, \"bram36_equivalent\": $bram36_equivalent, \"dsp\": $dsp},"
+# puts $result "  \"internal_register_to_register_setup_slack_ns\": $internal_setup,"
+# puts $result "  \"internal_register_to_register_hold_slack_ns\": $internal_hold,"
+# puts $result "  \"shifted_bin_register_matches\": [llength $shifted_bin_cells],"
+# puts $result "  \"distributed_even_mem_cell_matches\": [llength $even_mem_cells],"
+# puts $result "  \"distributed_odd_mem_cell_matches\": [llength $odd_mem_cells],"
+# puts $result {  "shifted_bin_to_even_mem_setup_path_matches": 1,}
+# puts $result {  "shifted_bin_to_even_mem_hold_path_matches": 1,}
+# puts $result {  "shifted_bin_to_odd_mem_setup_path_matches": 1,}
+# puts $result {  "shifted_bin_to_odd_mem_hold_path_matches": 1,}
+# puts $result "  \"shifted_bin_to_even_mem_setup_slack_ns\": $even_setup_slack,"
+# puts $result "  \"shifted_bin_to_even_mem_hold_slack_ns\": $even_hold_slack,"
+# puts $result "  \"shifted_bin_to_odd_mem_setup_slack_ns\": $odd_setup_slack,"
+# puts $result "  \"shifted_bin_to_odd_mem_hold_slack_ns\": $odd_hold_slack,"
+# puts $result {  "register_to_register_scope": "All-register endpoints; distributed RAM input endpoints are separate targeted paths.",}
+# puts $result {  "provenance_limit": "Input delay assumptions were added after route for report recovery; this is not implementation timing closure.",}
+# puts $result {  "reports": ["utilization-routed.rpt", "utilization-routed-hierarchical.rpt", "timing-summary-routed-postconstraint.rpt", "timing-coverage-routed-postconstraint.rpt", "route-status.rpt", "drc-routed.rpt", "internal-reg-to-reg-setup.rpt", "internal-reg-to-reg-hold.rpt", "shifted-bin-to-even-mem-setup.rpt", "shifted-bin-to-even-mem-hold.rpt", "shifted-bin-to-odd-mem-setup.rpt", "shifted-bin-to-odd-mem-hold.rpt", "input-to-reg-postconstraint.rpt", "reg-to-output.rpt", "input-to-output-postconstraint.rpt"],}
+# puts $result {  "claim_limit": "Report-only OOC checkpoint analysis; not an implementation rerun, full-design timing, bitstream, or board acceptance."}
+# puts $result "}"
+# close $result
+# puts "HEAD_300_REPORT_RECOVERY clock_ns=$period_ns input_ports=[llength $inputs] internal_setup_ns=$internal_setup internal_hold_ns=$internal_hold"
+HEAD_300_REPORT_RECOVERY clock_ns=3.333 input_ports=748 internal_setup_ns=-0.307 internal_hold_ns=0.034
+INFO: [Common 17-206] Exiting Vivado at Thu Oct  8 00:18:06 2026...

@@ -1,0 +1,22 @@
+{
+  "variant": "candidate",
+  "top": "softmax_row_engine",
+  "baseline_ref": null,
+  "part": "xck26-sfvc784-2LV-c",
+  "clock_period_ns": 4.081632653,
+  "threads": 2,
+  "synthesis_elapsed_seconds": 45,
+  "utilization": {"lut": 9126, "registers": 7407, "bram36": 6, "bram18": 0, "bram36_equivalent": 6.0, "dsp": 10},
+  "worst_register_to_register_setup_slack_ns": 0.426,
+  "reports": ["utilization.rpt", "utilization_hierarchical.rpt", "timing_summary.rpt", "register_to_register_paths.rpt"],
+  "checkpoint": "softmax_row_engine_synth.dcp",
+  "source_sha256": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "e1a93ce74f401810009ea17a252ced3b4ae84e67027562d4127d2519e188557d",
+    "rtl/fp32_fma.sv": "6b8ca64be58bb16a1f1f3f2360cefae083d6980d354e056dbf1a740998b82f82",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "rtl/fp32_divide.sv": "7dfa2142aee233413ff64787f6efa65f1d41cdef03a63b8041160e3822839a16",
+    "rtl/softmax_row_engine.sv": "6d832c47987539d257bb48954ffd8896e078834228653a6c9ec2c1d8a3904476"
+  },
+  "timing_status": "unplaced synthesis estimate; not timing acceptance"
+}

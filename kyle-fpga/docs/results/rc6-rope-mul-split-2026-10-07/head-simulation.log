@@ -1,0 +1,74 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/rtl/bitnet_float_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/rtl/bitnet_fp32_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/rtl/bitnet_rope_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/rtl/rope_coefficients.sv" into library work
+INFO: [VRFC 10-311] analyzing module rope_coefficients
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/rtl/bf16_rope_pair.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_rope_pair
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/rtl/rope_head_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module rope_head_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/tests/rope_head_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module rope_head_tb
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab rope_head_tb -s head_sim 
+Multi-threading is on. Using 18 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.bitnet_fp32_pkg
+Compiling package work.bitnet_rope_pkg
+Compiling package work.bitnet_float_pkg
+Compiling module work.rope_coefficients
+Compiling module work.bf16_rope_pair
+Compiling module work.rope_head_engine
+Compiling module work.rope_head_tb
+Built simulation snapshot head_sim
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Oct  7 14:58:56 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/head_sim/xsim_script.tcl
+# xsim {head_sim} -testplusarg COMMANDS=21 -testplusarg BEATS=2880 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS: head command 0, 320 beats, 3060 cycles
+PASS: head command 1, 80 beats, 607 cycles
+PASS: head command 2, 320 beats, 9330 cycles
+PASS: head command 3, 80 beats, 607 cycles
+PASS: head command 4, 320 beats, 9330 cycles
+PASS: head command 5, 80 beats, 607 cycles
+PASS: head command 6, 320 beats, 9330 cycles
+PASS: head command 7, 80 beats, 607 cycles
+PASS: head command 8, 320 beats, 9330 cycles
+PASS: head command 9, 80 beats, 607 cycles
+PASS: head command 10, 400 beats, 9935 cycles
+PASS: head command 11, 16 beats, 123 cycles
+PASS: head command 12, 80 beats, 7515 cycles
+PASS: head command 13, 320 beats, 9330 cycles
+PASS: head command 14, 16 beats, 761 cycles
+PASS: head command 15, 16 beats, 123 cycles
+PASS: head command 16, 16 beats, 7032 cycles
+PASS: head command 17, 0 beats, 0 cycles
+PASS: head command 18, 0 beats, 0 cycles
+PASS: head command 19, 0 beats, 0 cycles
+PASS: head command 20, 16 beats, 123 cycles
+PASS: head command 0, 320 beats, 3060 cycles
+PASS: head command 0, 320 beats, 3060 cycles
+PASS: head command 0, 320 beats, 3060 cycles
+PASS: 21 RoPE head commands, coefficient caching, stalls, descriptor/marker errors and reset
+$finish called at time : 877781 ns : File "/home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/tests/rope_head_tb.sv" Line 95
+exit
+INFO: xsimkernel Simulation Memory Usage: 275260 KB (Peak: 340536 KB), Simulation CPU Usage: 1010 ms
+INFO: [Common 17-206] Exiting xsim at Wed Oct  7 14:58:59 2026...

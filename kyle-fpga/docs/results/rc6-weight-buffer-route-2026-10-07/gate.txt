@@ -1,0 +1,9 @@
+Terminal build gate
+===================
+
+- Route completed successfully; all routable nets were routed (0 routing errors). Routed DRC completed with 0 errors.
+- Bitstream generation (`write_bitstream`) completed successfully. Bitstream remains a local build artifact and was not exported or deployed. SHA-256: `4992753eb7dc61ce3989b37c4b616ea29a14f5b89b5f0d4cbc5a59948a16a1ca`.
+- Strict timing gate FAILED. Outer control script exited 1 with exact message: `Timing failed: WNS=-0.593 WHS=0.005`.
+- Required setup allowance: WNS ≥ −0.20 ns. Final setup is 0.393 ns below allowance; 7,036 endpoints fail setup out of 335,366.
+- Hold: WHS +0.005 ns, THS 0, zero failing endpoints. Pulse-width WNS +0.500 ns, zero failing endpoints. Unconstrained paths: none.
+- The `-0.593 ns` value is final post-route physical-optimization timing, not an intermediate placement estimate.

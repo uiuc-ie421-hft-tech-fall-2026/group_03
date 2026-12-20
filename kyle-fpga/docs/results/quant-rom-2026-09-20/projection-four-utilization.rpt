@@ -1,0 +1,91 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Sun Sep 20 06:35:45 2026
+| Host         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command      : report_utilization -hierarchical -file utilization_synth.rpt
+| Design       : matvec_parallel_dma_timing
+| Device       : xck26-sfvc784-2LV-c
+| Speed File   : -2LV
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------------+-----------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+|            Instance            |            Module           | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++--------------------------------+-----------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+| matvec_parallel_dma_timing     |                       (top) |      35507 |      35443 |      64 |    0 | 14961 |    116 |     40 |    0 |         19 |
+|   (matvec_parallel_dma_timing) |                       (top) |       1376 |       1376 |       0 |    0 |  1911 |      0 |      0 |    0 |          0 |
+|   dut                          |         matvec_parallel_dma |      34131 |      34067 |      64 |    0 | 13050 |    116 |     40 |    0 |         19 |
+|     controller                 | matvec_partition_controller |       2438 |       2438 |       0 |    0 |   926 |      0 |      0 |    0 |          7 |
+|     lane[0].dma                |                  matvec_dma |       7948 |       7932 |      16 |    0 |  3031 |     29 |     10 |    0 |          3 |
+|       (lane[0].dma)            |                  matvec_dma |         72 |         72 |       0 |    0 |   535 |      0 |      0 |    0 |          2 |
+|       quantizer                |           bf16_quantizer_23 |       1653 |       1653 |       0 |    0 |   442 |     11 |      2 |    0 |          1 |
+|         (quantizer)            |           bf16_quantizer_23 |        696 |        696 |       0 |    0 |   253 |      4 |      0 |    0 |          0 |
+|         element                |       bf16_quant_element_31 |        900 |        900 |       0 |    0 |   128 |      7 |      1 |    0 |          1 |
+|         params                 |        bf16_quant_params_32 |         57 |         57 |       0 |    0 |    61 |      0 |      1 |    0 |          0 |
+|       radix3_path.core         |            radix3_matvec_24 |       4303 |       4303 |       0 |    0 |  1576 |     18 |      8 |    0 |          0 |
+|         (radix3_path.core)     |            radix3_matvec_24 |       1570 |       1570 |       0 |    0 |  1405 |     18 |      0 |    0 |          0 |
+|         decoder                |            radix3_decode_29 |       1389 |       1389 |       0 |    0 |     2 |      0 |      8 |    0 |          0 |
+|         dot                    |              ternary_dot_30 |       1388 |       1388 |       0 |    0 |   169 |      0 |      0 |    0 |          0 |
+|       reader                   |          axi_read_stream_25 |        496 |        488 |       8 |    0 |   181 |      0 |      0 |    0 |          0 |
+|       scaler                   |    bf16_projection_scale_26 |       1151 |       1151 |       0 |    0 |   144 |      0 |      0 |    0 |          0 |
+|         (scaler)               |    bf16_projection_scale_26 |        474 |        474 |       0 |    0 |    92 |      0 |      0 |    0 |          0 |
+|         multiply               |                 bf16_mul_28 |        677 |        677 |       0 |    0 |    52 |      0 |      0 |    0 |          0 |
+|       writer                   |         axi_write_stream_27 |        273 |        265 |       8 |    0 |   153 |      0 |      0 |    0 |          0 |
+|     lane[1].dma                |                matvec_dma_0 |       7939 |       7923 |      16 |    0 |  3031 |     29 |     10 |    0 |          3 |
+|       (lane[1].dma)            |                matvec_dma_0 |         63 |         63 |       0 |    0 |   535 |      0 |      0 |    0 |          2 |
+|       quantizer                |           bf16_quantizer_13 |       1653 |       1653 |       0 |    0 |   442 |     11 |      2 |    0 |          1 |
+|         (quantizer)            |           bf16_quantizer_13 |        696 |        696 |       0 |    0 |   253 |      4 |      0 |    0 |          0 |
+|         element                |       bf16_quant_element_21 |        900 |        900 |       0 |    0 |   128 |      7 |      1 |    0 |          1 |
+|         params                 |        bf16_quant_params_22 |         57 |         57 |       0 |    0 |    61 |      0 |      1 |    0 |          0 |
+|       radix3_path.core         |            radix3_matvec_14 |       4303 |       4303 |       0 |    0 |  1576 |     18 |      8 |    0 |          0 |
+|         (radix3_path.core)     |            radix3_matvec_14 |       1570 |       1570 |       0 |    0 |  1405 |     18 |      0 |    0 |          0 |
+|         decoder                |            radix3_decode_19 |       1389 |       1389 |       0 |    0 |     2 |      0 |      8 |    0 |          0 |
+|         dot                    |              ternary_dot_20 |       1388 |       1388 |       0 |    0 |   169 |      0 |      0 |    0 |          0 |
+|       reader                   |          axi_read_stream_15 |        496 |        488 |       8 |    0 |   181 |      0 |      0 |    0 |          0 |
+|       scaler                   |    bf16_projection_scale_16 |       1151 |       1151 |       0 |    0 |   144 |      0 |      0 |    0 |          0 |
+|         (scaler)               |    bf16_projection_scale_16 |        474 |        474 |       0 |    0 |    92 |      0 |      0 |    0 |          0 |
+|         multiply               |                 bf16_mul_18 |        677 |        677 |       0 |    0 |    52 |      0 |      0 |    0 |          0 |
+|       writer                   |         axi_write_stream_17 |        273 |        265 |       8 |    0 |   153 |      0 |      0 |    0 |          0 |
+|     lane[2].dma                |                matvec_dma_1 |       7948 |       7932 |      16 |    0 |  3031 |     29 |     10 |    0 |          3 |
+|       (lane[2].dma)            |                matvec_dma_1 |         71 |         71 |       0 |    0 |   535 |      0 |      0 |    0 |          2 |
+|       quantizer                |            bf16_quantizer_3 |       1654 |       1654 |       0 |    0 |   442 |     11 |      2 |    0 |          1 |
+|         (quantizer)            |            bf16_quantizer_3 |        696 |        696 |       0 |    0 |   253 |      4 |      0 |    0 |          0 |
+|         element                |       bf16_quant_element_11 |        901 |        901 |       0 |    0 |   128 |      7 |      1 |    0 |          1 |
+|         params                 |        bf16_quant_params_12 |         57 |         57 |       0 |    0 |    61 |      0 |      1 |    0 |          0 |
+|       radix3_path.core         |             radix3_matvec_4 |       4303 |       4303 |       0 |    0 |  1576 |     18 |      8 |    0 |          0 |
+|         (radix3_path.core)     |             radix3_matvec_4 |       1570 |       1570 |       0 |    0 |  1405 |     18 |      0 |    0 |          0 |
+|         decoder                |             radix3_decode_9 |       1389 |       1389 |       0 |    0 |     2 |      0 |      8 |    0 |          0 |
+|         dot                    |              ternary_dot_10 |       1388 |       1388 |       0 |    0 |   169 |      0 |      0 |    0 |          0 |
+|       reader                   |           axi_read_stream_5 |        496 |        488 |       8 |    0 |   181 |      0 |      0 |    0 |          0 |
+|       scaler                   |     bf16_projection_scale_6 |       1151 |       1151 |       0 |    0 |   144 |      0 |      0 |    0 |          0 |
+|         (scaler)               |     bf16_projection_scale_6 |        474 |        474 |       0 |    0 |    92 |      0 |      0 |    0 |          0 |
+|         multiply               |                  bf16_mul_8 |        677 |        677 |       0 |    0 |    52 |      0 |      0 |    0 |          0 |
+|       writer                   |          axi_write_stream_7 |        273 |        265 |       8 |    0 |   153 |      0 |      0 |    0 |          0 |
+|     lane[3].dma                |                matvec_dma_2 |       7938 |       7922 |      16 |    0 |  3031 |     29 |     10 |    0 |          3 |
+|       (lane[3].dma)            |                matvec_dma_2 |         62 |         62 |       0 |    0 |   535 |      0 |      0 |    0 |          2 |
+|       quantizer                |              bf16_quantizer |       1653 |       1653 |       0 |    0 |   442 |     11 |      2 |    0 |          1 |
+|         (quantizer)            |              bf16_quantizer |        696 |        696 |       0 |    0 |   253 |      4 |      0 |    0 |          0 |
+|         element                |          bf16_quant_element |        900 |        900 |       0 |    0 |   128 |      7 |      1 |    0 |          1 |
+|         params                 |           bf16_quant_params |         57 |         57 |       0 |    0 |    61 |      0 |      1 |    0 |          0 |
+|       radix3_path.core         |               radix3_matvec |       4303 |       4303 |       0 |    0 |  1576 |     18 |      8 |    0 |          0 |
+|         (radix3_path.core)     |               radix3_matvec |       1570 |       1570 |       0 |    0 |  1405 |     18 |      0 |    0 |          0 |
+|         decoder                |               radix3_decode |       1389 |       1389 |       0 |    0 |     2 |      0 |      8 |    0 |          0 |
+|         dot                    |                 ternary_dot |       1388 |       1388 |       0 |    0 |   169 |      0 |      0 |    0 |          0 |
+|       reader                   |             axi_read_stream |        496 |        488 |       8 |    0 |   181 |      0 |      0 |    0 |          0 |
+|       scaler                   |       bf16_projection_scale |       1151 |       1151 |       0 |    0 |   144 |      0 |      0 |    0 |          0 |
+|         (scaler)               |       bf16_projection_scale |        474 |        474 |       0 |    0 |    92 |      0 |      0 |    0 |          0 |
+|         multiply               |                    bf16_mul |        677 |        677 |       0 |    0 |    52 |      0 |      0 |    0 |          0 |
+|       writer                   |            axi_write_stream |        273 |        265 |       8 |    0 |   153 |      0 |      0 |    0 |          0 |
++--------------------------------+-----------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+
+

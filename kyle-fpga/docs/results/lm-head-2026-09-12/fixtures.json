@@ -1,0 +1,143 @@
+{
+  "abi_version": 1,
+  "fixtures": [
+    {
+      "file": "prompt0.bin",
+      "sha256": "fbf16c28e1adfd7da3219f65b90823312332b96bbf642d8dceed55180d649e93",
+      "bytes": 261664,
+      "selected_token": 11,
+      "selected_logit": 16688,
+      "cpu_logit_differences": 15
+    },
+    {
+      "file": "prompt1.bin",
+      "sha256": "8927cf7bbf3fd40bd9baf7d1a3fd26457bdf2d7e9ad73e4b2a0edef144ab8973",
+      "bytes": 261664,
+      "selected_token": 11,
+      "selected_logit": 16741,
+      "cpu_logit_differences": 25
+    },
+    {
+      "file": "prompt2.bin",
+      "sha256": "dedf3da01e5ce458ce6ad42bb6a98ec354add7faafacdf364c779f45bedcd1fa",
+      "bytes": 261664,
+      "selected_token": 358,
+      "selected_logit": 16779,
+      "cpu_logit_differences": 32
+    },
+    {
+      "file": "prompt3.bin",
+      "sha256": "52951626359fd0a6568783b866f5ee3683f494503555d33c27983f1520942ce7",
+      "bytes": 261664,
+      "selected_token": 2268,
+      "selected_logit": 16776,
+      "cpu_logit_differences": 18
+    },
+    {
+      "file": "prompt4.bin",
+      "sha256": "bb20e8269d84c2e3d6f4217ed501bb4d3ee16323ea99f9053a2af291b52e6ac5",
+      "bytes": 261664,
+      "selected_token": 1115,
+      "selected_logit": 16709,
+      "cpu_logit_differences": 16
+    },
+    {
+      "file": "decode0.bin",
+      "sha256": "bb20e8269d84c2e3d6f4217ed501bb4d3ee16323ea99f9053a2af291b52e6ac5",
+      "bytes": 261664,
+      "selected_token": 1115,
+      "selected_logit": 16709,
+      "cpu_logit_differences": 14
+    },
+    {
+      "file": "decode1.bin",
+      "sha256": "b305e08dd3b264f97ac7e7766e0099011265d1f9548ee0adc121735c7416b1dd",
+      "bytes": 261664,
+      "selected_token": 374,
+      "selected_logit": 16808,
+      "cpu_logit_differences": 43
+    },
+    {
+      "file": "decode2.bin",
+      "sha256": "aa97ab2042f06e9407865bf742bb49a24e5bf437adec12d44542a9d6be0ce632",
+      "bytes": 261664,
+      "selected_token": 264,
+      "selected_logit": 16691,
+      "cpu_logit_differences": 3
+    },
+    {
+      "file": "decode3.bin",
+      "sha256": "c1a6178f6e010ce8bff8e6a26813d06ca57133a88050b14daee807ee20fe1f1a",
+      "bytes": 261664,
+      "selected_token": 4382,
+      "selected_logit": 16790,
+      "cpu_logit_differences": 47
+    },
+    {
+      "file": "decode4.bin",
+      "sha256": "96628b7cf1fcfaa2dfeab5ac8fe16863e5a9cfadbaa8c72ffe20c9931643af46",
+      "bytes": 261664,
+      "selected_token": 3187,
+      "selected_logit": 16742,
+      "cpu_logit_differences": 12
+    },
+    {
+      "file": "decode5.bin",
+      "sha256": "fb4b4306f28468de47f248f7939328abfa3b27cac4c4509a8f3d80c5dca04efd",
+      "bytes": 261664,
+      "selected_token": 315,
+      "selected_logit": 16773,
+      "cpu_logit_differences": 8
+    },
+    {
+      "file": "decode6.bin",
+      "sha256": "56ddded4ade23bcd1bdd46e9b49dc9161ef9674555501a31d163449d9b6a8469",
+      "bytes": 261664,
+      "selected_token": 264,
+      "selected_logit": 16773,
+      "cpu_logit_differences": 15
+    },
+    {
+      "file": "decode7.bin",
+      "sha256": "7fe5b6c4c46780be5d16417d9120d792f4b7e7ec540e0b3bfcf4bdc4c9d4ca95",
+      "bytes": 261664,
+      "selected_token": 13325,
+      "selected_logit": 16758,
+      "cpu_logit_differences": 22
+    }
+  ],
+  "provenance": {
+    "build/reference/full_model/results.json": "d4df567913ff875ae8a01d0fc4e2e86d232c7fc91c6d3561277067d13cb88a4c",
+    "build/reference/full_model/model_vectors.npz": "f506208fd64062a1c688db4994f92814081124ed45ebb2d6362a21f504041b3e",
+    "build/lm_head_full_audit/results.json": "bad60039a236da50db344fe312c3988b80bb0d7066f98979aa759711a022ded8",
+    "build/lm_head_full_audit/exact_logits.npz": "712f11d9d41c1476e84870a1d080c61dfca703bf74b23daabca67ade49a950ae",
+    "build/lm_head_decode_audit/results.json": "9934feecd1b04a287708904308afaae2318651e5c9a78f748e4300752c9d23d3",
+    "build/lm_head_decode_audit/vectors.npz": "1d73b4d0767d97b316dfc2826584841a84ebc1d6299e7991ceab2593ec9bb5b2",
+    "build/model/manifest.json": "4293f7744c1e120626c9b61ab9e57deaa20e7d8e3c0a38492b51beedc05baa2c"
+  },
+  "prompt": {
+    "file": "prompt.tokens",
+    "bytes": 32,
+    "sha256": "1c14cbd1df171957cf0500e1e4d09fea678be8a0185a988d00707c4e4bc09d1b",
+    "tokens": [
+      128000,
+      9906,
+      11,
+      1917,
+      0
+    ]
+  },
+  "decode_fixtures": [
+    "decode0.bin",
+    "decode1.bin",
+    "decode2.bin",
+    "decode3.bin",
+    "decode4.bin",
+    "decode5.bin",
+    "decode6.bin",
+    "decode7.bin"
+  ],
+  "model_image_sha256": "3fd994987d8f655792a2092b3dcddd760e6050b075690ec20c74bbb422bb1a67",
+  "generator_sha256": "5c2d56ab9a4765748272db16af17a5822a22330e8e0f1f2a27d4e72184234e3d",
+  "scope": "Standalone head fixtures; no physical verification or decoder chaining implied"
+}

@@ -1,0 +1,168 @@
+{
+  "passed": true,
+  "layer": 17,
+  "position": 0,
+  "stages": [
+    {
+      "stage": 0,
+      "name": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 3,
+      "name": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 4,
+      "name": "q_rope",
+      "elements": 2560,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 5,
+      "name": "k_rope",
+      "elements": 640,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 6,
+      "name": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 7,
+      "name": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 8,
+      "name": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 9,
+      "name": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 10,
+      "name": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 11,
+      "name": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 12,
+      "name": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 13,
+      "name": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 14,
+      "name": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 15,
+      "name": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 16,
+      "name": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    },
+    {
+      "stage": 17,
+      "name": "layer_output",
+      "elements": 2560,
+      "mismatches": 0,
+      "max_abs": 0.0,
+      "examples": []
+    }
+  ],
+  "execution": {
+    "layer": 17,
+    "position": 0,
+    "status": 2,
+    "cycles": 1274484,
+    "stages": 4625,
+    "detail": 0,
+    "attention": 0,
+    "model_before_seconds": 36.968299,
+    "model_after_seconds": 34.197433,
+    "model_verified_bytes": 1179783168,
+    "execution_passed": true
+  },
+  "reference": {
+    "passed": true,
+    "layer": 17,
+    "position": 0,
+    "token": 128000,
+    "full_model_reference_sha256": "f506208fd64062a1c688db4994f92814081124ed45ebb2d6362a21f504041b3e",
+    "checkpoint_sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b",
+    "vectors_sha256": "6e46556272e4d46b21e5422c3e9b371fe3639a8ba47493811d1029ea2233d06d",
+    "input_sha256": "9260c3a0fba20b3fd5d96af80c51aa7d5003f7ea2941c3ede3cdbd121ea1db9d",
+    "generator_sha256": "cb90ef3cf4718553d3ac693d1c2c35dace3e2c1acb6060d1b976fe97c75bc10f",
+    "scope": "CPU intermediate probe using exact full-model input; not physical verification"
+  },
+  "capture_sha256": "0d6d30a0de7bea814c45e47d50107ebb2cd40d643d9ff3982784bde68e9337b0",
+  "sources": {
+    "tools/layer_probe_analyze.py": "9d6b50ab4fc5d1337acab635d24318313449a2612094738ab20111401d457a29",
+    "tools/attention_reference.py": "2d8d419a477adcab6e12ce7b8ab5bd09fcde896000d861409128d41f8407cd7a",
+    "tools/layer_board_fixtures.py": "428ffc6c71a535b8d8d52e58bd3c56ad410868672eeec6639c11c5049f2300eb",
+    "ps/layer_probe.c": "294a5d2a768c3b608825c682bba1b30e72185bdab41c18a9ff8f14d41d8a2210"
+  },
+  "scope": "Physical position-zero layer probe using verified full-model input; retained stages only"
+}

@@ -1,0 +1,26 @@
+{
+  "setup_slack_ns": 0.218,
+  "hold_slack_ns": 0.01,
+  "clock_hz": 100000000,
+  "luts": 63572,
+  "registers": 40324,
+  "bram_tiles": 49,
+  "dsps": 48,
+  "smoke": {
+    "mmio_round_trips": 1024,
+    "clock_mhz": 100.004,
+    "irq_count": 1,
+    "packets": 67,
+    "beats": 9425,
+    "seconds": 0.029345
+  },
+  "sources": {
+    "ps/generation_bench.c": "bb497c175ee2adf23d4af3ea6ad64ce07a6e60beec06039157260d115eed4886",
+    "ps/token_transport.c": "6fd5d321df75d0b4145cb6ea8674cf52d072cdca4bdcdf61ea45988843866aeb",
+    "ps/uio_control.c": "1d329e83229053da894755eaa0d50855a84b05549575a2965cab952c4fed227c",
+    "tools/board_generation.py": "6d31d1bcf33d9c6f93136a770689094599a2b4d92e511c5cee2b4cfa38c8056d",
+    "tools/chat.py": "1bc06fab7b6db6c80efcbb2ebec8209f083f0f7b3c734069c52df18b20d9ab80",
+    "tools/chat_tokenizer.py": "73e213df2c022b144dff0764e9cbeb7b55d42cf3dc15b241a7a2824c3d9b21f2"
+  },
+  "scope": "Physical autonomous fixed-token suite and initial chatbot prompt; broader correctness/performance audit unfinished"
+}

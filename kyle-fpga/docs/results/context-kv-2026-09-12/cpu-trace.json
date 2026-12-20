@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "positions": 134,
+  "final_hidden_mismatches": 0,
+  "sources": {
+    "tools/model_reference.py": "ba8cfcc9aa46a4048c977e901bd3ffa12cbb8e40d050f48d0bc4b6369398fc4c",
+    "tools/layer_reference.py": "4d1cc4f5637617293d9773bae9e1cc13e4c8036bc693a72a29522c62e4fcc9a3",
+    "tools/reference_oracle.py": "0307e32c6e5415ecc34d8a490e9e66778b6de26d6de710bca9dac7487702f30b",
+    "tools/model_spec.py": "0270d282293fb57593d5b6160af19e3c93397e2ec31b1c7debe9f6d2ba581a4e",
+    "tools/pack_model.py": "1eaf8cbdcce9e9fa6f839fadae5d958a57ebf8ce0104319877c100d8ad96bf04",
+    "model/source.lock.json": "47c63a75b527d57e0439a8746039f09292de450410d065d08e6898f6d2e6e3b5",
+    "model/config.json": "2b43e80788972e6d53967b01ac3609d7df23cf0aabb0c866e51be694a59c1149",
+    "tools/chat_reference_audit.py": "a008cf289a6000ef58b5b27d6beb90d658f0fb5e40a2fc64df82d732d8be27b1",
+    "tools/lm_head_full_audit.py": "49e995508e8d1ace49c77823bb8f5d823b1cb31bb32410fdad3ace1bf702a1ef",
+    "tools/lm_head_audit.py": "fb4a2f153904543bac366776adb31e6a851a9bda721bec84aa5138e8fb7c7c68",
+    "tools/numerical.py": "258403ce6881811f11ee61046bcca411b79fee042ee24ab963d99240b764579e",
+    "tools/context_layer_trace.py": "537d40a1fcfa2a08dfdbba071aed6440514f52ac97d686d94f0c3afe94fb4b25"
+  },
+  "reference_results_sha256": "02d4772928041a50548e3d9327660c40f88d2caf900679385489a639c09070ec",
+  "vectors_sha256": "9721885760118acd8d0acfb1185cc130f770b2ef9644d8e1a30974f1d27eb15e",
+  "scope": "CPU layer/KV trace of agreed prefix, validated against independently audited final hidden"
+}

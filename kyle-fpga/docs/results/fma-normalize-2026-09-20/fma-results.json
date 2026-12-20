@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "cases": 48859,
+  "sources": {
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/fp32_fma.sv": "a563452724fcb490148f41480ea9dc3e94f5b04e178ee6808584bd32e11727c0",
+    "tests/fp32_fma_tb.sv": "a72c17ce6c96a03fd9814e35dffbf05bf0991c4a953e57ba6a0a70460578b920",
+    "tools/sim_fp32_fma.py": "3fa478bdec9aaa2f4cb6e8342784050081e3bd1c09d1e6c55bde38c3052e9569",
+    "tools/sleef_exp_contract.py": "fd43bbb5f704e8ffcbe93ffd05f66cd248cffb475fafbe1e6e574957d611cf0b"
+  },
+  "vectors_sha256": "fe042ca54d12dd722258368af7af77a4af698b63b97457f3b7069bcea608e3aa",
+  "log_sha256": "244af9a0110865b2de79d822b6b4e41e265c42e7da29178f62b1f8f9a08cbae9",
+  "scope": "Standalone fused operator vs native fmaf; not integrated exponential"
+}

@@ -1,0 +1,473 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Oct  7 14:01:14 2026
+# Process ID         : 993822
+# Current directory  : /home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree
+# Command line       : vivado -mode batch -source tools/probe_layer_validate.tcl -log build/layer_validate_probe/baseline.log -journal build/layer_validate_probe/baseline.jou -tclargs baseline /home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/build/layer_validate_probe/layer_controller_baseline.sv
+# Log file           : /home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/build/layer_validate_probe/baseline.log
+# Journal file       : /home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/build/layer_validate_probe/baseline.jou
+# Running On         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen AI 9 365 w/ Radeon 880M
+# CPU Frequency      : 5041.501 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 16349 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 33529 MB
+# Available Virtual  : 31042 MB
+#-----------------------------------------------------------
+source tools/probe_layer_validate.tcl
+# set root [file normalize [file join [file dirname [info script]] ..]]
+# set label [lindex $argv 0]
+# set source_file [file normalize [lindex $argv 1]]
+# if {$argc != 2 || $label ni {baseline candidate} || ![file exists $source_file]} {
+#     error "Expected baseline|candidate SOURCE"
+# }
+# set output [file join $root build layer_validate_probe $label]
+# file mkdir $output
+# set_param general.maxThreads 2
+# set_param synth.maxThreads 2
+# foreach source {bitnet_board_pkg bitnet_model_pkg bitnet_layer_pkg kv_cache_controller multihead_attention_controller} {
+#     read_verilog -sv [file join $root rtl ${source}.sv]
+# }
+# read_verilog -sv $source_file
+# synth_design -top layer_controller -part xck26-sfvc784-2LV-c -mode out_of_context
+Command: synth_design -top layer_controller -part xck26-sfvc784-2LV-c -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 994045
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2045.148 ; gain = 465.652 ; free physical = 9513 ; free virtual = 28431
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'layer_controller' [/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/build/layer_validate_probe/layer_controller_baseline.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'multihead_attention_controller' [/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/multihead_attention_controller.sv:4]
+	Parameter GROUP_HEADS bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'kv_cache_controller' [/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/kv_cache_controller.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'kv_cache_controller' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/kv_cache_controller.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'multihead_attention_controller' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/multihead_attention_controller.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'layer_controller' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/build/layer_validate_probe/layer_controller_baseline.sv:5]
+WARNING: [Synth 8-3917] design layer_controller has port vec_position[15] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_position[14] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_position[13] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[31] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[30] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[29] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[28] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[27] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[26] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[25] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[24] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[23] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[22] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[21] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[20] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[19] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[18] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[17] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[16] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[15] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[14] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[13] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[12] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[11] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[10] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[9] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[8] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[7] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[6] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[5] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[4] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[3] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[2] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[1] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[0] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_cols[15] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_cols[14] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_cols[13] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_rows[15] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_rows[14] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_rows[13] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[15] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[14] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[13] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[12] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[11] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[10] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[9] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[8] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[7] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[6] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[5] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[4] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[3] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[2] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[1] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_weight_scale[0] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_int16 driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_bf16_input driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port mv_bf16_output driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port mv_scale_from_ddr driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port mv_shift[8] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_shift[7] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_shift[6] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_shift[5] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_shift[4] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_shift[3] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_shift[2] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_shift[1] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port mv_shift[0] driven by constant 0
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2158.117 ; gain = 578.621 ; free physical = 9176 ; free virtual = 28095
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2172.961 ; gain = 593.465 ; free physical = 9142 ; free virtual = 28061
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2181.867 ; gain = 602.371 ; free physical = 9141 ; free virtual = 28061
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'multihead_attention_controller'
+DSP Debug: swapped A/B pins for adder 0x478893e0
+DSP Debug: swapped A/B pins for adder 0x47889020
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'layer_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                             0101 |                             0000
+           CACHE_PREPARE |                             0110 |                             0001
+             CACHE_ISSUE |                             0100 |                             0010
+              CACHE_WAIT |                             0000 |                             0011
+          LOOKUP_PREPARE |                             0010 |                             0100
+            LOOKUP_ISSUE |                             0011 |                             0101
+             LOOKUP_WAIT |                             1010 |                             0110
+            ATTN_PREPARE |                             0111 |                             0111
+              ATTN_ISSUE |                             1000 |                             1000
+               ATTN_WAIT |                             1001 |                             1001
+                  FINISH |                             0001 |                             1010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'multihead_attention_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+                 PREPARE |                              011 |                              001
+                   ISSUE |                              100 |                              010
+             WAIT_ENGINE |                              010 |                              011
+                  FINISH |                              001 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'layer_controller'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:06 . Memory (MB): peak = 2338.266 ; gain = 758.770 ; free physical = 9243 ; free virtual = 28163
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   41 Bit       Adders := 7     
+	   2 Input   40 Bit       Adders := 19    
+	   2 Input   37 Bit       Adders := 3     
+	   2 Input   32 Bit       Adders := 3     
+	   2 Input   13 Bit       Adders := 3     
+	   3 Input    9 Bit       Adders := 1     
+	   4 Input    9 Bit       Adders := 2     
+	   2 Input    6 Bit       Adders := 2     
+	   2 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
++---Registers : 
+	               40 Bit    Registers := 13    
+	               37 Bit    Registers := 1     
+	               36 Bit    Registers := 1     
+	               32 Bit    Registers := 3     
+	               13 Bit    Registers := 66    
+	                9 Bit    Registers := 1     
+	                7 Bit    Registers := 4     
+	                6 Bit    Registers := 8     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 5     
+	                1 Bit    Registers := 10    
++---Muxes : 
+	   2 Input   40 Bit        Muxes := 14    
+	  18 Input   40 Bit        Muxes := 1     
+	   6 Input   32 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 3     
+	  11 Input   32 Bit        Muxes := 1     
+	   5 Input   32 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 1     
+	   6 Input   13 Bit        Muxes := 1     
+	   2 Input   13 Bit        Muxes := 5     
+	  18 Input   13 Bit        Muxes := 3     
+	   2 Input    9 Bit        Muxes := 4     
+	   5 Input    9 Bit        Muxes := 1     
+	   6 Input    7 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 10    
+	  11 Input    7 Bit        Muxes := 1     
+	   5 Input    7 Bit        Muxes := 2     
+	   2 Input    6 Bit        Muxes := 5     
+	  11 Input    6 Bit        Muxes := 3     
+	   6 Input    6 Bit        Muxes := 1     
+	   5 Input    6 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 3     
+	   5 Input    5 Bit        Muxes := 2     
+	   6 Input    4 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 1     
+	  11 Input    4 Bit        Muxes := 3     
+	   2 Input    4 Bit        Muxes := 10    
+	   5 Input    4 Bit        Muxes := 1     
+	   6 Input    3 Bit        Muxes := 4     
+	   2 Input    3 Bit        Muxes := 11    
+	   3 Input    3 Bit        Muxes := 3     
+	  11 Input    3 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 2     
+	  19 Input    3 Bit        Muxes := 1     
+	   3 Input    2 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 1     
+	   6 Input    1 Bit        Muxes := 44    
+	   2 Input    1 Bit        Muxes := 95    
+	  11 Input    1 Bit        Muxes := 16    
+	   5 Input    1 Bit        Muxes := 44    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP layer_base_reg, operation Mode is: (C:0x827241000)+(A:0xd57000)*B.
+DSP Report: register layer_base_reg is absorbed into DSP layer_base_reg.
+DSP Report: operator layer_base0 is absorbed into DSP layer_base_reg.
+DSP Report: operator layer_base1 is absorbed into DSP layer_base_reg.
+WARNING: [Synth 8-3917] design layer_controller has port vec_position[15] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_position[14] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_position[13] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[31] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[30] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[29] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[28] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[27] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[26] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[25] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[24] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[23] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[22] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[21] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[20] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[19] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[18] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[17] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[16] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[15] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[14] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[13] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[12] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[11] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[10] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[9] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[8] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[7] driven by constant 1
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[6] driven by constant 0
+WARNING: [Synth 8-3917] design layer_controller has port vec_epsilon[5] driven by constant 1
+INFO: [Common 17-14] Message 'Synth 8-3917' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2970.688 ; gain = 1391.191 ; free physical = 8633 ; free virtual = 27554
+---------------------------------------------------------------------------------
+ Sort Area is  layer_base_reg_0 : 0 0 : 409 409 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++-----------------+--------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name      | DSP Mapping                    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-----------------+--------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|layer_controller | (C:0x827241000)+(A:0xd57000)*B | 24     | 6      | 36     | -      | 36     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
++-----------------+--------------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:16 . Memory (MB): peak = 2970.688 ; gain = 1391.191 ; free physical = 8633 ; free virtual = 27554
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 2970.688 ; gain = 1391.191 ; free physical = 8643 ; free virtual = 27564
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:19 . Memory (MB): peak = 3006.500 ; gain = 1427.004 ; free physical = 8659 ; free virtual = 27580
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:19 . Memory (MB): peak = 3006.500 ; gain = 1427.004 ; free physical = 8659 ; free virtual = 27580
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:19 . Memory (MB): peak = 3006.500 ; gain = 1427.004 ; free physical = 8662 ; free virtual = 27583
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 3006.500 ; gain = 1427.004 ; free physical = 8662 ; free virtual = 27583
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 3006.500 ; gain = 1427.004 ; free physical = 8662 ; free virtual = 27583
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 3006.500 ; gain = 1427.004 ; free physical = 8662 ; free virtual = 27583
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name      | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|layer_controller | (C+A*B)'    | 24     | 6      | 36     | -      | 36     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
++-----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |CARRY8  |   155|
+|2     |DSP48E2 |     1|
+|3     |LUT1    |    60|
+|4     |LUT2    |   106|
+|5     |LUT3    |   159|
+|6     |LUT4    |   463|
+|7     |LUT5    |   344|
+|8     |LUT6    |   769|
+|9     |MUXF7   |   103|
+|10    |MUXF8   |    11|
+|11    |FDRE    |  1506|
+|12    |FDSE    |     2|
++------+--------+------+
+
+Report Instance Areas: 
++------+------------+-------------------------------+------+
+|      |Instance    |Module                         |Cells |
++------+------------+-------------------------------+------+
+|1     |top         |                               |  3679|
+|2     |  attention |multihead_attention_controller |  2557|
+|3     |    cache   |kv_cache_controller            |  1386|
++------+------------+-------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 3006.500 ; gain = 1427.004 ; free physical = 8662 ; free virtual = 27583
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 160 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 3006.500 ; gain = 1427.004 ; free physical = 8662 ; free virtual = 27583
+Synthesis Optimization Complete : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 3006.508 ; gain = 1427.004 ; free physical = 8663 ; free virtual = 27584
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3030.344 ; gain = 0.000 ; free physical = 8808 ; free virtual = 27729
+INFO: [Netlist 29-17] Analyzing 270 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3117.910 ; gain = 0.000 ; free physical = 8733 ; free virtual = 27654
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 1 instance 
+
+Synth Design complete | Checksum: ddd7457d
+INFO: [Common 17-83] Releasing license: Synthesis
+24 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:24 ; elapsed = 00:00:22 . Memory (MB): peak = 3117.945 ; gain = 1538.484 ; free physical = 8734 ; free virtual = 27656
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2576.396; main = 2573.974; forked = 341.612
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3964.926; main = 3117.914; forked = 994.234
+# create_clock -name layer_clock -period 4.000 [get_ports clk]
+# set_input_delay 0 -clock layer_clock [get_ports -filter {DIRECTION == IN && NAME != clk}]
+# set_output_delay 0 -clock layer_clock [get_ports -filter {DIRECTION == OUT}]
+# report_utilization -file [file join $output utilization.rpt]
+# report_timing_summary -file [file join $output timing.rpt]
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 4147.637 ; gain = 1029.691 ; free physical = 7818 ; free virtual = 26739
+# report_timing -max_paths 5 -file [file join $output critical.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 5 -nworst 1 -delay_type max -sort_by slack.
+# set states [get_cells -hier -filter {NAME =~ FSM_sequential_state_reg* || NAME =~ state_reg*}]
+# report_timing -from [get_ports {cmd_layer[*] cmd_position[*] cmd_x_addr[*] cmd_y_addr[*] cmd_workspace_addr[*]}] \
+#     -to $states -max_paths 5 -file [file join $output live-descriptor-to-state.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 5 -nworst 1 -delay_type max -sort_by slack.
+# if {$label eq "candidate"} {
+#     foreach {target filename} {descriptor_valid_reg* descriptor-target expected_position_reg* lookup-target} {
+#         report_timing -to [get_cells -hier -filter "NAME =~ $target"] \
+#             -max_paths 5 -file [file join $output ${filename}.rpt]
+#     }
+#     report_timing -from [get_cells -hier -filter {NAME =~ descriptor_valid_reg* || NAME =~ expected_position_reg* || NAME =~ position_reg*}] \
+#         -to $states -max_paths 5 -file [file join $output check-target.rpt]
+# }
+INFO: [Common 17-206] Exiting Vivado at Wed Oct  7 14:01:56 2026...

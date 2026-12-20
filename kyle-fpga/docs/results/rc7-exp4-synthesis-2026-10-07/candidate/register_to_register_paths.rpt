@@ -1,0 +1,1494 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Wed Oct  7 21:33:19 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing -from [all_registers] -to [all_registers] -delay_type max -max_paths 20 -nworst 1 -file /home/kyle/fpga_transformer/.cache/rc7-exp4-worktree/build/softmax-exp4-probe/candidate/register_to_register_paths.rpt
+| Design            : softmax_row_engine
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Synthesized
+| Temperature Grade : C
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.426ns  (required time - arrival time)
+  Source:                 exponentials[0].exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            exponentials[0].exponential/fused/ordered_reg[distance][1]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.653ns  (logic 1.515ns (41.473%)  route 2.138ns (58.527%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    exponentials[0].exponential/fused/clk
+                         FDRE                                         r  exponentials[0].exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  exponentials[0].exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    exponentials[0].exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  exponentials[0].exponential/fused/ordered[major_sign]_i_71/O
+                         net (fo=1, unplaced)         0.276     0.744    exponentials[0].exponential/fused/ordered[major_sign]_i_71_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  exponentials[0].exponential/fused/ordered_reg[major_sign]_i_47/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    exponentials[0].exponential/fused/ordered_reg[major_sign]_i_47_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  exponentials[0].exponential/fused/ordered_reg[major_sign]_i_30/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    exponentials[0].exponential/fused/ordered_reg[major_sign]_i_30_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  exponentials[0].exponential/fused/ordered_reg[major_sign]_i_23/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    exponentials[0].exponential/fused/ordered_reg[major_sign]_i_23_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  exponentials[0].exponential/fused/ordered_reg[major_sign]_i_6/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    exponentials[0].exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  exponentials[0].exponential/fused/ordered[major_sign]_i_2/O
+                         net (fo=130, unplaced)       0.302     1.740    exponentials[0].exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  exponentials[0].exponential/fused/ordered[distance][5]_i_13/O
+                         net (fo=1, unplaced)         0.276     2.111    exponentials[0].exponential/fused/ordered[distance][5]_i_13_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  exponentials[0].exponential/fused/ordered_reg[distance][5]_i_3/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    exponentials[0].exponential/fused/ordered_reg[distance][5]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  exponentials[0].exponential/fused/ordered_reg[distance][5]_i_4/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    exponentials[0].exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  exponentials[0].exponential/fused/ordered[distance][5]_i_5/O
+                         net (fo=1, unplaced)         0.211     2.976    exponentials[0].exponential/fused/ordered[distance][5]_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  exponentials[0].exponential/fused/ordered[distance][5]_i_2/O
+                         net (fo=4, unplaced)         0.223     3.257    exponentials[0].exponential/fused/ordered[distance][5]_i_2_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  exponentials[0].exponential/fused/ordered[distance][3]_i_2/O
+                         net (fo=3, unplaced)         0.217     3.532    exponentials[0].exponential/fused/ordered[distance][3]_i_2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     3.627 r  exponentials[0].exponential/fused/ordered[distance][1]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.694    exponentials[0].exponential/fused/order_operands[distance]_return[1]
+                         FDRE                                         r  exponentials[0].exponential/fused/ordered_reg[distance][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    exponentials[0].exponential/fused/clk
+                         FDRE                                         r  exponentials[0].exponential/fused/ordered_reg[distance][1]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    exponentials[0].exponential/fused/ordered_reg[distance][1]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.694    
+  -------------------------------------------------------------------
+                         slack                                  0.426    
+
+Slack (MET) :             0.426ns  (required time - arrival time)
+  Source:                 exponentials[1].exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            exponentials[1].exponential/fused/ordered_reg[distance][1]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.653ns  (logic 1.515ns (41.473%)  route 2.138ns (58.527%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    exponentials[1].exponential/fused/clk
+                         FDRE                                         r  exponentials[1].exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  exponentials[1].exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    exponentials[1].exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  exponentials[1].exponential/fused/ordered[major_sign]_i_71__0/O
+                         net (fo=1, unplaced)         0.276     0.744    exponentials[1].exponential/fused/ordered[major_sign]_i_71__0_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  exponentials[1].exponential/fused/ordered_reg[major_sign]_i_47__0/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    exponentials[1].exponential/fused/ordered_reg[major_sign]_i_47__0_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  exponentials[1].exponential/fused/ordered_reg[major_sign]_i_30__0/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    exponentials[1].exponential/fused/ordered_reg[major_sign]_i_30__0_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  exponentials[1].exponential/fused/ordered_reg[major_sign]_i_23__0/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    exponentials[1].exponential/fused/ordered_reg[major_sign]_i_23__0_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  exponentials[1].exponential/fused/ordered_reg[major_sign]_i_6__0/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    exponentials[1].exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  exponentials[1].exponential/fused/ordered[major_sign]_i_2__0/O
+                         net (fo=130, unplaced)       0.302     1.740    exponentials[1].exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  exponentials[1].exponential/fused/ordered[distance][5]_i_13__0/O
+                         net (fo=1, unplaced)         0.276     2.111    exponentials[1].exponential/fused/ordered[distance][5]_i_13__0_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  exponentials[1].exponential/fused/ordered_reg[distance][5]_i_3__0/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    exponentials[1].exponential/fused/ordered_reg[distance][5]_i_3__0_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  exponentials[1].exponential/fused/ordered_reg[distance][5]_i_4__0/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    exponentials[1].exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  exponentials[1].exponential/fused/ordered[distance][5]_i_5__0/O
+                         net (fo=1, unplaced)         0.211     2.976    exponentials[1].exponential/fused/ordered[distance][5]_i_5__0_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  exponentials[1].exponential/fused/ordered[distance][5]_i_2__0/O
+                         net (fo=4, unplaced)         0.223     3.257    exponentials[1].exponential/fused/ordered[distance][5]_i_2__0_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  exponentials[1].exponential/fused/ordered[distance][3]_i_2__0/O
+                         net (fo=3, unplaced)         0.217     3.532    exponentials[1].exponential/fused/ordered[distance][3]_i_2__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     3.627 r  exponentials[1].exponential/fused/ordered[distance][1]_i_1__0/O
+                         net (fo=1, unplaced)         0.067     3.694    exponentials[1].exponential/fused/order_operands[distance]_return[1]
+                         FDRE                                         r  exponentials[1].exponential/fused/ordered_reg[distance][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    exponentials[1].exponential/fused/clk
+                         FDRE                                         r  exponentials[1].exponential/fused/ordered_reg[distance][1]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    exponentials[1].exponential/fused/ordered_reg[distance][1]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.694    
+  -------------------------------------------------------------------
+                         slack                                  0.426    
+
+Slack (MET) :             0.426ns  (required time - arrival time)
+  Source:                 exponentials[2].exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            exponentials[2].exponential/fused/ordered_reg[distance][1]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.653ns  (logic 1.515ns (41.473%)  route 2.138ns (58.527%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    exponentials[2].exponential/fused/clk
+                         FDRE                                         r  exponentials[2].exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  exponentials[2].exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    exponentials[2].exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  exponentials[2].exponential/fused/ordered[major_sign]_i_71__1/O
+                         net (fo=1, unplaced)         0.276     0.744    exponentials[2].exponential/fused/ordered[major_sign]_i_71__1_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  exponentials[2].exponential/fused/ordered_reg[major_sign]_i_47__1/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    exponentials[2].exponential/fused/ordered_reg[major_sign]_i_47__1_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  exponentials[2].exponential/fused/ordered_reg[major_sign]_i_30__1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    exponentials[2].exponential/fused/ordered_reg[major_sign]_i_30__1_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  exponentials[2].exponential/fused/ordered_reg[major_sign]_i_23__1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    exponentials[2].exponential/fused/ordered_reg[major_sign]_i_23__1_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  exponentials[2].exponential/fused/ordered_reg[major_sign]_i_6__1/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    exponentials[2].exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  exponentials[2].exponential/fused/ordered[major_sign]_i_2__1/O
+                         net (fo=130, unplaced)       0.302     1.740    exponentials[2].exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  exponentials[2].exponential/fused/ordered[distance][5]_i_13__1/O
+                         net (fo=1, unplaced)         0.276     2.111    exponentials[2].exponential/fused/ordered[distance][5]_i_13__1_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  exponentials[2].exponential/fused/ordered_reg[distance][5]_i_3__1/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    exponentials[2].exponential/fused/ordered_reg[distance][5]_i_3__1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  exponentials[2].exponential/fused/ordered_reg[distance][5]_i_4__1/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    exponentials[2].exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  exponentials[2].exponential/fused/ordered[distance][5]_i_5__1/O
+                         net (fo=1, unplaced)         0.211     2.976    exponentials[2].exponential/fused/ordered[distance][5]_i_5__1_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  exponentials[2].exponential/fused/ordered[distance][5]_i_2__1/O
+                         net (fo=4, unplaced)         0.223     3.257    exponentials[2].exponential/fused/ordered[distance][5]_i_2__1_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  exponentials[2].exponential/fused/ordered[distance][3]_i_2__1/O
+                         net (fo=3, unplaced)         0.217     3.532    exponentials[2].exponential/fused/ordered[distance][3]_i_2__1_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     3.627 r  exponentials[2].exponential/fused/ordered[distance][1]_i_1__1/O
+                         net (fo=1, unplaced)         0.067     3.694    exponentials[2].exponential/fused/order_operands[distance]_return[1]
+                         FDRE                                         r  exponentials[2].exponential/fused/ordered_reg[distance][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    exponentials[2].exponential/fused/clk
+                         FDRE                                         r  exponentials[2].exponential/fused/ordered_reg[distance][1]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    exponentials[2].exponential/fused/ordered_reg[distance][1]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.694    
+  -------------------------------------------------------------------
+                         slack                                  0.426    
+
+Slack (MET) :             0.426ns  (required time - arrival time)
+  Source:                 exponentials[3].exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            exponentials[3].exponential/fused/ordered_reg[distance][1]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.653ns  (logic 1.515ns (41.473%)  route 2.138ns (58.527%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    exponentials[3].exponential/fused/clk
+                         FDRE                                         r  exponentials[3].exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  exponentials[3].exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    exponentials[3].exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  exponentials[3].exponential/fused/ordered[major_sign]_i_71__2/O
+                         net (fo=1, unplaced)         0.276     0.744    exponentials[3].exponential/fused/ordered[major_sign]_i_71__2_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  exponentials[3].exponential/fused/ordered_reg[major_sign]_i_47__2/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    exponentials[3].exponential/fused/ordered_reg[major_sign]_i_47__2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  exponentials[3].exponential/fused/ordered_reg[major_sign]_i_30__2/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    exponentials[3].exponential/fused/ordered_reg[major_sign]_i_30__2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  exponentials[3].exponential/fused/ordered_reg[major_sign]_i_23__2/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    exponentials[3].exponential/fused/ordered_reg[major_sign]_i_23__2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  exponentials[3].exponential/fused/ordered_reg[major_sign]_i_6__2/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    exponentials[3].exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  exponentials[3].exponential/fused/ordered[major_sign]_i_2__2/O
+                         net (fo=130, unplaced)       0.302     1.740    exponentials[3].exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  exponentials[3].exponential/fused/ordered[distance][5]_i_13__2/O
+                         net (fo=1, unplaced)         0.276     2.111    exponentials[3].exponential/fused/ordered[distance][5]_i_13__2_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  exponentials[3].exponential/fused/ordered_reg[distance][5]_i_3__2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    exponentials[3].exponential/fused/ordered_reg[distance][5]_i_3__2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  exponentials[3].exponential/fused/ordered_reg[distance][5]_i_4__2/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    exponentials[3].exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  exponentials[3].exponential/fused/ordered[distance][5]_i_5__2/O
+                         net (fo=1, unplaced)         0.211     2.976    exponentials[3].exponential/fused/ordered[distance][5]_i_5__2_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  exponentials[3].exponential/fused/ordered[distance][5]_i_2__2/O
+                         net (fo=4, unplaced)         0.223     3.257    exponentials[3].exponential/fused/ordered[distance][5]_i_2__2_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  exponentials[3].exponential/fused/ordered[distance][3]_i_2__2/O
+                         net (fo=3, unplaced)         0.217     3.532    exponentials[3].exponential/fused/ordered[distance][3]_i_2__2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     3.627 r  exponentials[3].exponential/fused/ordered[distance][1]_i_1__2/O
+                         net (fo=1, unplaced)         0.067     3.694    exponentials[3].exponential/fused/order_operands[distance]_return[1]
+                         FDRE                                         r  exponentials[3].exponential/fused/ordered_reg[distance][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    exponentials[3].exponential/fused/clk
+                         FDRE                                         r  exponentials[3].exponential/fused/ordered_reg[distance][1]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    exponentials[3].exponential/fused/ordered_reg[distance][1]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.694    
+  -------------------------------------------------------------------
+                         slack                                  0.426    
+
+Slack (MET) :             0.463ns  (required time - arrival time)
+  Source:                 exponentials[0].exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            exponentials[0].exponential/fused/ordered_reg[distance][0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.616ns  (logic 1.478ns (40.874%)  route 2.138ns (59.126%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    exponentials[0].exponential/fused/clk
+                         FDRE                                         r  exponentials[0].exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  exponentials[0].exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    exponentials[0].exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  exponentials[0].exponential/fused/ordered[major_sign]_i_71/O
+                         net (fo=1, unplaced)         0.276     0.744    exponentials[0].exponential/fused/ordered[major_sign]_i_71_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  exponentials[0].exponential/fused/ordered_reg[major_sign]_i_47/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    exponentials[0].exponential/fused/ordered_reg[major_sign]_i_47_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  exponentials[0].exponential/fused/ordered_reg[major_sign]_i_30/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    exponentials[0].exponential/fused/ordered_reg[major_sign]_i_30_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  exponentials[0].exponential/fused/ordered_reg[major_sign]_i_23/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    exponentials[0].exponential/fused/ordered_reg[major_sign]_i_23_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  exponentials[0].exponential/fused/ordered_reg[major_sign]_i_6/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    exponentials[0].exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  exponentials[0].exponential/fused/ordered[major_sign]_i_2/O
+                         net (fo=130, unplaced)       0.302     1.740    exponentials[0].exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  exponentials[0].exponential/fused/ordered[distance][5]_i_13/O
+                         net (fo=1, unplaced)         0.276     2.111    exponentials[0].exponential/fused/ordered[distance][5]_i_13_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  exponentials[0].exponential/fused/ordered_reg[distance][5]_i_3/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    exponentials[0].exponential/fused/ordered_reg[distance][5]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  exponentials[0].exponential/fused/ordered_reg[distance][5]_i_4/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    exponentials[0].exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  exponentials[0].exponential/fused/ordered[distance][5]_i_5/O
+                         net (fo=1, unplaced)         0.211     2.976    exponentials[0].exponential/fused/ordered[distance][5]_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  exponentials[0].exponential/fused/ordered[distance][5]_i_2/O
+                         net (fo=4, unplaced)         0.223     3.257    exponentials[0].exponential/fused/ordered[distance][5]_i_2_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  exponentials[0].exponential/fused/ordered[distance][3]_i_2/O
+                         net (fo=3, unplaced)         0.217     3.532    exponentials[0].exponential/fused/ordered[distance][3]_i_2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     3.590 r  exponentials[0].exponential/fused/ordered[distance][0]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.657    exponentials[0].exponential/fused/order_operands[distance]_return[0]
+                         FDRE                                         r  exponentials[0].exponential/fused/ordered_reg[distance][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    exponentials[0].exponential/fused/clk
+                         FDRE                                         r  exponentials[0].exponential/fused/ordered_reg[distance][0]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    exponentials[0].exponential/fused/ordered_reg[distance][0]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.657    
+  -------------------------------------------------------------------
+                         slack                                  0.463    
+
+Slack (MET) :             0.463ns  (required time - arrival time)
+  Source:                 exponentials[0].exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            exponentials[0].exponential/fused/ordered_reg[distance][3]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.616ns  (logic 1.478ns (40.874%)  route 2.138ns (59.126%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    exponentials[0].exponential/fused/clk
+                         FDRE                                         r  exponentials[0].exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  exponentials[0].exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    exponentials[0].exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  exponentials[0].exponential/fused/ordered[major_sign]_i_71/O
+                         net (fo=1, unplaced)         0.276     0.744    exponentials[0].exponential/fused/ordered[major_sign]_i_71_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  exponentials[0].exponential/fused/ordered_reg[major_sign]_i_47/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    exponentials[0].exponential/fused/ordered_reg[major_sign]_i_47_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  exponentials[0].exponential/fused/ordered_reg[major_sign]_i_30/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    exponentials[0].exponential/fused/ordered_reg[major_sign]_i_30_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  exponentials[0].exponential/fused/ordered_reg[major_sign]_i_23/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    exponentials[0].exponential/fused/ordered_reg[major_sign]_i_23_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  exponentials[0].exponential/fused/ordered_reg[major_sign]_i_6/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    exponentials[0].exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  exponentials[0].exponential/fused/ordered[major_sign]_i_2/O
+                         net (fo=130, unplaced)       0.302     1.740    exponentials[0].exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  exponentials[0].exponential/fused/ordered[distance][5]_i_13/O
+                         net (fo=1, unplaced)         0.276     2.111    exponentials[0].exponential/fused/ordered[distance][5]_i_13_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  exponentials[0].exponential/fused/ordered_reg[distance][5]_i_3/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    exponentials[0].exponential/fused/ordered_reg[distance][5]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  exponentials[0].exponential/fused/ordered_reg[distance][5]_i_4/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    exponentials[0].exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  exponentials[0].exponential/fused/ordered[distance][5]_i_5/O
+                         net (fo=1, unplaced)         0.211     2.976    exponentials[0].exponential/fused/ordered[distance][5]_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  exponentials[0].exponential/fused/ordered[distance][5]_i_2/O
+                         net (fo=4, unplaced)         0.223     3.257    exponentials[0].exponential/fused/ordered[distance][5]_i_2_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  exponentials[0].exponential/fused/ordered[distance][3]_i_2/O
+                         net (fo=3, unplaced)         0.217     3.532    exponentials[0].exponential/fused/ordered[distance][3]_i_2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     3.590 r  exponentials[0].exponential/fused/ordered[distance][3]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.657    exponentials[0].exponential/fused/order_operands[distance]_return[3]
+                         FDRE                                         r  exponentials[0].exponential/fused/ordered_reg[distance][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    exponentials[0].exponential/fused/clk
+                         FDRE                                         r  exponentials[0].exponential/fused/ordered_reg[distance][3]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    exponentials[0].exponential/fused/ordered_reg[distance][3]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.657    
+  -------------------------------------------------------------------
+                         slack                                  0.463    
+
+Slack (MET) :             0.463ns  (required time - arrival time)
+  Source:                 exponentials[1].exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            exponentials[1].exponential/fused/ordered_reg[distance][0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.616ns  (logic 1.478ns (40.874%)  route 2.138ns (59.126%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    exponentials[1].exponential/fused/clk
+                         FDRE                                         r  exponentials[1].exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  exponentials[1].exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    exponentials[1].exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  exponentials[1].exponential/fused/ordered[major_sign]_i_71__0/O
+                         net (fo=1, unplaced)         0.276     0.744    exponentials[1].exponential/fused/ordered[major_sign]_i_71__0_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  exponentials[1].exponential/fused/ordered_reg[major_sign]_i_47__0/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    exponentials[1].exponential/fused/ordered_reg[major_sign]_i_47__0_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  exponentials[1].exponential/fused/ordered_reg[major_sign]_i_30__0/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    exponentials[1].exponential/fused/ordered_reg[major_sign]_i_30__0_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  exponentials[1].exponential/fused/ordered_reg[major_sign]_i_23__0/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    exponentials[1].exponential/fused/ordered_reg[major_sign]_i_23__0_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  exponentials[1].exponential/fused/ordered_reg[major_sign]_i_6__0/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    exponentials[1].exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  exponentials[1].exponential/fused/ordered[major_sign]_i_2__0/O
+                         net (fo=130, unplaced)       0.302     1.740    exponentials[1].exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  exponentials[1].exponential/fused/ordered[distance][5]_i_13__0/O
+                         net (fo=1, unplaced)         0.276     2.111    exponentials[1].exponential/fused/ordered[distance][5]_i_13__0_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  exponentials[1].exponential/fused/ordered_reg[distance][5]_i_3__0/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    exponentials[1].exponential/fused/ordered_reg[distance][5]_i_3__0_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  exponentials[1].exponential/fused/ordered_reg[distance][5]_i_4__0/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    exponentials[1].exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  exponentials[1].exponential/fused/ordered[distance][5]_i_5__0/O
+                         net (fo=1, unplaced)         0.211     2.976    exponentials[1].exponential/fused/ordered[distance][5]_i_5__0_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  exponentials[1].exponential/fused/ordered[distance][5]_i_2__0/O
+                         net (fo=4, unplaced)         0.223     3.257    exponentials[1].exponential/fused/ordered[distance][5]_i_2__0_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  exponentials[1].exponential/fused/ordered[distance][3]_i_2__0/O
+                         net (fo=3, unplaced)         0.217     3.532    exponentials[1].exponential/fused/ordered[distance][3]_i_2__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     3.590 r  exponentials[1].exponential/fused/ordered[distance][0]_i_1__0/O
+                         net (fo=1, unplaced)         0.067     3.657    exponentials[1].exponential/fused/order_operands[distance]_return[0]
+                         FDRE                                         r  exponentials[1].exponential/fused/ordered_reg[distance][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    exponentials[1].exponential/fused/clk
+                         FDRE                                         r  exponentials[1].exponential/fused/ordered_reg[distance][0]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    exponentials[1].exponential/fused/ordered_reg[distance][0]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.657    
+  -------------------------------------------------------------------
+                         slack                                  0.463    
+
+Slack (MET) :             0.463ns  (required time - arrival time)
+  Source:                 exponentials[1].exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            exponentials[1].exponential/fused/ordered_reg[distance][3]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.616ns  (logic 1.478ns (40.874%)  route 2.138ns (59.126%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    exponentials[1].exponential/fused/clk
+                         FDRE                                         r  exponentials[1].exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  exponentials[1].exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    exponentials[1].exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  exponentials[1].exponential/fused/ordered[major_sign]_i_71__0/O
+                         net (fo=1, unplaced)         0.276     0.744    exponentials[1].exponential/fused/ordered[major_sign]_i_71__0_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  exponentials[1].exponential/fused/ordered_reg[major_sign]_i_47__0/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    exponentials[1].exponential/fused/ordered_reg[major_sign]_i_47__0_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  exponentials[1].exponential/fused/ordered_reg[major_sign]_i_30__0/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    exponentials[1].exponential/fused/ordered_reg[major_sign]_i_30__0_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  exponentials[1].exponential/fused/ordered_reg[major_sign]_i_23__0/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    exponentials[1].exponential/fused/ordered_reg[major_sign]_i_23__0_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  exponentials[1].exponential/fused/ordered_reg[major_sign]_i_6__0/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    exponentials[1].exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  exponentials[1].exponential/fused/ordered[major_sign]_i_2__0/O
+                         net (fo=130, unplaced)       0.302     1.740    exponentials[1].exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  exponentials[1].exponential/fused/ordered[distance][5]_i_13__0/O
+                         net (fo=1, unplaced)         0.276     2.111    exponentials[1].exponential/fused/ordered[distance][5]_i_13__0_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  exponentials[1].exponential/fused/ordered_reg[distance][5]_i_3__0/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    exponentials[1].exponential/fused/ordered_reg[distance][5]_i_3__0_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  exponentials[1].exponential/fused/ordered_reg[distance][5]_i_4__0/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    exponentials[1].exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  exponentials[1].exponential/fused/ordered[distance][5]_i_5__0/O
+                         net (fo=1, unplaced)         0.211     2.976    exponentials[1].exponential/fused/ordered[distance][5]_i_5__0_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  exponentials[1].exponential/fused/ordered[distance][5]_i_2__0/O
+                         net (fo=4, unplaced)         0.223     3.257    exponentials[1].exponential/fused/ordered[distance][5]_i_2__0_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  exponentials[1].exponential/fused/ordered[distance][3]_i_2__0/O
+                         net (fo=3, unplaced)         0.217     3.532    exponentials[1].exponential/fused/ordered[distance][3]_i_2__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     3.590 r  exponentials[1].exponential/fused/ordered[distance][3]_i_1__0/O
+                         net (fo=1, unplaced)         0.067     3.657    exponentials[1].exponential/fused/order_operands[distance]_return[3]
+                         FDRE                                         r  exponentials[1].exponential/fused/ordered_reg[distance][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    exponentials[1].exponential/fused/clk
+                         FDRE                                         r  exponentials[1].exponential/fused/ordered_reg[distance][3]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    exponentials[1].exponential/fused/ordered_reg[distance][3]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.657    
+  -------------------------------------------------------------------
+                         slack                                  0.463    
+
+Slack (MET) :             0.463ns  (required time - arrival time)
+  Source:                 exponentials[2].exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            exponentials[2].exponential/fused/ordered_reg[distance][0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.616ns  (logic 1.478ns (40.874%)  route 2.138ns (59.126%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    exponentials[2].exponential/fused/clk
+                         FDRE                                         r  exponentials[2].exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  exponentials[2].exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    exponentials[2].exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  exponentials[2].exponential/fused/ordered[major_sign]_i_71__1/O
+                         net (fo=1, unplaced)         0.276     0.744    exponentials[2].exponential/fused/ordered[major_sign]_i_71__1_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  exponentials[2].exponential/fused/ordered_reg[major_sign]_i_47__1/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    exponentials[2].exponential/fused/ordered_reg[major_sign]_i_47__1_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  exponentials[2].exponential/fused/ordered_reg[major_sign]_i_30__1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    exponentials[2].exponential/fused/ordered_reg[major_sign]_i_30__1_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  exponentials[2].exponential/fused/ordered_reg[major_sign]_i_23__1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    exponentials[2].exponential/fused/ordered_reg[major_sign]_i_23__1_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  exponentials[2].exponential/fused/ordered_reg[major_sign]_i_6__1/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    exponentials[2].exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  exponentials[2].exponential/fused/ordered[major_sign]_i_2__1/O
+                         net (fo=130, unplaced)       0.302     1.740    exponentials[2].exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  exponentials[2].exponential/fused/ordered[distance][5]_i_13__1/O
+                         net (fo=1, unplaced)         0.276     2.111    exponentials[2].exponential/fused/ordered[distance][5]_i_13__1_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  exponentials[2].exponential/fused/ordered_reg[distance][5]_i_3__1/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    exponentials[2].exponential/fused/ordered_reg[distance][5]_i_3__1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  exponentials[2].exponential/fused/ordered_reg[distance][5]_i_4__1/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    exponentials[2].exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  exponentials[2].exponential/fused/ordered[distance][5]_i_5__1/O
+                         net (fo=1, unplaced)         0.211     2.976    exponentials[2].exponential/fused/ordered[distance][5]_i_5__1_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  exponentials[2].exponential/fused/ordered[distance][5]_i_2__1/O
+                         net (fo=4, unplaced)         0.223     3.257    exponentials[2].exponential/fused/ordered[distance][5]_i_2__1_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  exponentials[2].exponential/fused/ordered[distance][3]_i_2__1/O
+                         net (fo=3, unplaced)         0.217     3.532    exponentials[2].exponential/fused/ordered[distance][3]_i_2__1_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     3.590 r  exponentials[2].exponential/fused/ordered[distance][0]_i_1__1/O
+                         net (fo=1, unplaced)         0.067     3.657    exponentials[2].exponential/fused/order_operands[distance]_return[0]
+                         FDRE                                         r  exponentials[2].exponential/fused/ordered_reg[distance][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    exponentials[2].exponential/fused/clk
+                         FDRE                                         r  exponentials[2].exponential/fused/ordered_reg[distance][0]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    exponentials[2].exponential/fused/ordered_reg[distance][0]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.657    
+  -------------------------------------------------------------------
+                         slack                                  0.463    
+
+Slack (MET) :             0.463ns  (required time - arrival time)
+  Source:                 exponentials[2].exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            exponentials[2].exponential/fused/ordered_reg[distance][3]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.616ns  (logic 1.478ns (40.874%)  route 2.138ns (59.126%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    exponentials[2].exponential/fused/clk
+                         FDRE                                         r  exponentials[2].exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  exponentials[2].exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    exponentials[2].exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  exponentials[2].exponential/fused/ordered[major_sign]_i_71__1/O
+                         net (fo=1, unplaced)         0.276     0.744    exponentials[2].exponential/fused/ordered[major_sign]_i_71__1_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  exponentials[2].exponential/fused/ordered_reg[major_sign]_i_47__1/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    exponentials[2].exponential/fused/ordered_reg[major_sign]_i_47__1_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  exponentials[2].exponential/fused/ordered_reg[major_sign]_i_30__1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    exponentials[2].exponential/fused/ordered_reg[major_sign]_i_30__1_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  exponentials[2].exponential/fused/ordered_reg[major_sign]_i_23__1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    exponentials[2].exponential/fused/ordered_reg[major_sign]_i_23__1_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  exponentials[2].exponential/fused/ordered_reg[major_sign]_i_6__1/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    exponentials[2].exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  exponentials[2].exponential/fused/ordered[major_sign]_i_2__1/O
+                         net (fo=130, unplaced)       0.302     1.740    exponentials[2].exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  exponentials[2].exponential/fused/ordered[distance][5]_i_13__1/O
+                         net (fo=1, unplaced)         0.276     2.111    exponentials[2].exponential/fused/ordered[distance][5]_i_13__1_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  exponentials[2].exponential/fused/ordered_reg[distance][5]_i_3__1/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    exponentials[2].exponential/fused/ordered_reg[distance][5]_i_3__1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  exponentials[2].exponential/fused/ordered_reg[distance][5]_i_4__1/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    exponentials[2].exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  exponentials[2].exponential/fused/ordered[distance][5]_i_5__1/O
+                         net (fo=1, unplaced)         0.211     2.976    exponentials[2].exponential/fused/ordered[distance][5]_i_5__1_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  exponentials[2].exponential/fused/ordered[distance][5]_i_2__1/O
+                         net (fo=4, unplaced)         0.223     3.257    exponentials[2].exponential/fused/ordered[distance][5]_i_2__1_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  exponentials[2].exponential/fused/ordered[distance][3]_i_2__1/O
+                         net (fo=3, unplaced)         0.217     3.532    exponentials[2].exponential/fused/ordered[distance][3]_i_2__1_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     3.590 r  exponentials[2].exponential/fused/ordered[distance][3]_i_1__1/O
+                         net (fo=1, unplaced)         0.067     3.657    exponentials[2].exponential/fused/order_operands[distance]_return[3]
+                         FDRE                                         r  exponentials[2].exponential/fused/ordered_reg[distance][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    exponentials[2].exponential/fused/clk
+                         FDRE                                         r  exponentials[2].exponential/fused/ordered_reg[distance][3]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    exponentials[2].exponential/fused/ordered_reg[distance][3]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.657    
+  -------------------------------------------------------------------
+                         slack                                  0.463    
+
+Slack (MET) :             0.463ns  (required time - arrival time)
+  Source:                 exponentials[3].exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            exponentials[3].exponential/fused/ordered_reg[distance][0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.616ns  (logic 1.478ns (40.874%)  route 2.138ns (59.126%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    exponentials[3].exponential/fused/clk
+                         FDRE                                         r  exponentials[3].exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  exponentials[3].exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    exponentials[3].exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  exponentials[3].exponential/fused/ordered[major_sign]_i_71__2/O
+                         net (fo=1, unplaced)         0.276     0.744    exponentials[3].exponential/fused/ordered[major_sign]_i_71__2_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  exponentials[3].exponential/fused/ordered_reg[major_sign]_i_47__2/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    exponentials[3].exponential/fused/ordered_reg[major_sign]_i_47__2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  exponentials[3].exponential/fused/ordered_reg[major_sign]_i_30__2/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    exponentials[3].exponential/fused/ordered_reg[major_sign]_i_30__2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  exponentials[3].exponential/fused/ordered_reg[major_sign]_i_23__2/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    exponentials[3].exponential/fused/ordered_reg[major_sign]_i_23__2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  exponentials[3].exponential/fused/ordered_reg[major_sign]_i_6__2/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    exponentials[3].exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  exponentials[3].exponential/fused/ordered[major_sign]_i_2__2/O
+                         net (fo=130, unplaced)       0.302     1.740    exponentials[3].exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  exponentials[3].exponential/fused/ordered[distance][5]_i_13__2/O
+                         net (fo=1, unplaced)         0.276     2.111    exponentials[3].exponential/fused/ordered[distance][5]_i_13__2_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  exponentials[3].exponential/fused/ordered_reg[distance][5]_i_3__2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    exponentials[3].exponential/fused/ordered_reg[distance][5]_i_3__2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  exponentials[3].exponential/fused/ordered_reg[distance][5]_i_4__2/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    exponentials[3].exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  exponentials[3].exponential/fused/ordered[distance][5]_i_5__2/O
+                         net (fo=1, unplaced)         0.211     2.976    exponentials[3].exponential/fused/ordered[distance][5]_i_5__2_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  exponentials[3].exponential/fused/ordered[distance][5]_i_2__2/O
+                         net (fo=4, unplaced)         0.223     3.257    exponentials[3].exponential/fused/ordered[distance][5]_i_2__2_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  exponentials[3].exponential/fused/ordered[distance][3]_i_2__2/O
+                         net (fo=3, unplaced)         0.217     3.532    exponentials[3].exponential/fused/ordered[distance][3]_i_2__2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     3.590 r  exponentials[3].exponential/fused/ordered[distance][0]_i_1__2/O
+                         net (fo=1, unplaced)         0.067     3.657    exponentials[3].exponential/fused/order_operands[distance]_return[0]
+                         FDRE                                         r  exponentials[3].exponential/fused/ordered_reg[distance][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    exponentials[3].exponential/fused/clk
+                         FDRE                                         r  exponentials[3].exponential/fused/ordered_reg[distance][0]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    exponentials[3].exponential/fused/ordered_reg[distance][0]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.657    
+  -------------------------------------------------------------------
+                         slack                                  0.463    
+
+Slack (MET) :             0.463ns  (required time - arrival time)
+  Source:                 exponentials[3].exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            exponentials[3].exponential/fused/ordered_reg[distance][3]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.616ns  (logic 1.478ns (40.874%)  route 2.138ns (59.126%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    exponentials[3].exponential/fused/clk
+                         FDRE                                         r  exponentials[3].exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  exponentials[3].exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    exponentials[3].exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  exponentials[3].exponential/fused/ordered[major_sign]_i_71__2/O
+                         net (fo=1, unplaced)         0.276     0.744    exponentials[3].exponential/fused/ordered[major_sign]_i_71__2_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  exponentials[3].exponential/fused/ordered_reg[major_sign]_i_47__2/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    exponentials[3].exponential/fused/ordered_reg[major_sign]_i_47__2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  exponentials[3].exponential/fused/ordered_reg[major_sign]_i_30__2/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    exponentials[3].exponential/fused/ordered_reg[major_sign]_i_30__2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  exponentials[3].exponential/fused/ordered_reg[major_sign]_i_23__2/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    exponentials[3].exponential/fused/ordered_reg[major_sign]_i_23__2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  exponentials[3].exponential/fused/ordered_reg[major_sign]_i_6__2/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    exponentials[3].exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  exponentials[3].exponential/fused/ordered[major_sign]_i_2__2/O
+                         net (fo=130, unplaced)       0.302     1.740    exponentials[3].exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  exponentials[3].exponential/fused/ordered[distance][5]_i_13__2/O
+                         net (fo=1, unplaced)         0.276     2.111    exponentials[3].exponential/fused/ordered[distance][5]_i_13__2_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  exponentials[3].exponential/fused/ordered_reg[distance][5]_i_3__2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    exponentials[3].exponential/fused/ordered_reg[distance][5]_i_3__2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  exponentials[3].exponential/fused/ordered_reg[distance][5]_i_4__2/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    exponentials[3].exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  exponentials[3].exponential/fused/ordered[distance][5]_i_5__2/O
+                         net (fo=1, unplaced)         0.211     2.976    exponentials[3].exponential/fused/ordered[distance][5]_i_5__2_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  exponentials[3].exponential/fused/ordered[distance][5]_i_2__2/O
+                         net (fo=4, unplaced)         0.223     3.257    exponentials[3].exponential/fused/ordered[distance][5]_i_2__2_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  exponentials[3].exponential/fused/ordered[distance][3]_i_2__2/O
+                         net (fo=3, unplaced)         0.217     3.532    exponentials[3].exponential/fused/ordered[distance][3]_i_2__2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     3.590 r  exponentials[3].exponential/fused/ordered[distance][3]_i_1__2/O
+                         net (fo=1, unplaced)         0.067     3.657    exponentials[3].exponential/fused/order_operands[distance]_return[3]
+                         FDRE                                         r  exponentials[3].exponential/fused/ordered_reg[distance][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    exponentials[3].exponential/fused/clk
+                         FDRE                                         r  exponentials[3].exponential/fused/ordered_reg[distance][3]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    exponentials[3].exponential/fused/ordered_reg[distance][3]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.657    
+  -------------------------------------------------------------------
+                         slack                                  0.463    
+
+Slack (MET) :             0.652ns  (required time - arrival time)
+  Source:                 multiply_a_reg[26]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            multiply_split_reg[high_product][29]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.427ns  (logic 2.534ns (73.942%)  route 0.893ns (26.058%))
+  Logic Levels:           9  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT3=1 LUT4=1 LUT5=1)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    clk
+                         FDRE                                         r  multiply_a_reg[26]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  multiply_a_reg[26]/Q
+                         net (fo=6, unplaced)         0.129     0.284    multiply_a_reg_n_0_[26]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.478 f  p_0_out_i_4__3/O
+                         net (fo=2, unplaced)         0.211     0.689    p_0_out_i_4__3_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.058     0.747 f  p_0_out_i_2__3/O
+                         net (fo=4, unplaced)         0.218     0.965    p_0_out/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.223 r  p_0_out/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.223    p_0_out/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.337 r  p_0_out/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.337    p_0_out/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_U[29])
+                                                      0.700     2.037 f  p_0_out/DSP_MULTIPLIER_INST/U[29]
+                         net (fo=1, unplaced)         0.000     2.037    p_0_out/DSP_MULTIPLIER.U<29>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[29]_U_DATA[29])
+                                                      0.067     2.104 r  p_0_out/DSP_M_DATA_INST/U_DATA[29]
+                         net (fo=1, unplaced)         0.000     2.104    p_0_out/DSP_M_DATA.U_DATA<29>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[29]_ALU_OUT[29])
+                                                      0.727     2.831 f  p_0_out/DSP_ALU_INST/ALU_OUT[29]
+                         net (fo=1, unplaced)         0.000     2.831    p_0_out/DSP_ALU.ALU_OUT<29>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[29]_P[29])
+                                                      0.146     2.977 r  p_0_out/DSP_OUTPUT_INST/P[29]
+                         net (fo=1, unplaced)         0.268     3.245    p_0_out_n_76
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.401 r  multiply_split[high_product][29]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.468    fp32_split_mul_partial0[high_product]_return[29]
+                         FDRE                                         r  multiply_split_reg[high_product][29]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    clk
+                         FDRE                                         r  multiply_split_reg[high_product][29]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    multiply_split_reg[high_product][29]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.468    
+  -------------------------------------------------------------------
+                         slack                                  0.652    
+
+Slack (MET) :             0.656ns  (required time - arrival time)
+  Source:                 multiply_a_reg[26]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            multiply_split_reg[low_product][30]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.423ns  (logic 2.534ns (74.029%)  route 0.889ns (25.971%))
+  Logic Levels:           9  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT3=1 LUT4=1 LUT5=1)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    clk
+                         FDRE                                         r  multiply_a_reg[26]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  multiply_a_reg[26]/Q
+                         net (fo=6, unplaced)         0.129     0.284    multiply_a_reg_n_0_[26]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.478 f  p_0_out_i_4__3/O
+                         net (fo=2, unplaced)         0.211     0.689    p_0_out_i_4__3_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.058     0.747 f  p_0_out_i_2__3/O
+                         net (fo=4, unplaced)         0.218     0.965    p_0_out__0/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.223 r  p_0_out__0/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.223    p_0_out__0/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.337 r  p_0_out__0/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.337    p_0_out__0/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_U[30])
+                                                      0.700     2.037 f  p_0_out__0/DSP_MULTIPLIER_INST/U[30]
+                         net (fo=1, unplaced)         0.000     2.037    p_0_out__0/DSP_MULTIPLIER.U<30>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[30]_U_DATA[30])
+                                                      0.067     2.104 r  p_0_out__0/DSP_M_DATA_INST/U_DATA[30]
+                         net (fo=1, unplaced)         0.000     2.104    p_0_out__0/DSP_M_DATA.U_DATA<30>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[30]_ALU_OUT[30])
+                                                      0.727     2.831 f  p_0_out__0/DSP_ALU_INST/ALU_OUT[30]
+                         net (fo=1, unplaced)         0.000     2.831    p_0_out__0/DSP_ALU.ALU_OUT<30>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[30]_P[30])
+                                                      0.146     2.977 r  p_0_out__0/DSP_OUTPUT_INST/P[30]
+                         net (fo=1, unplaced)         0.264     3.241    p_0_out__0_n_75
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.397 r  multiply_split[low_product][30]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.464    fp32_split_mul_partial0[low_product]_return[30]
+                         FDRE                                         r  multiply_split_reg[low_product][30]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    clk
+                         FDRE                                         r  multiply_split_reg[low_product][30]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    multiply_split_reg[low_product][30]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.464    
+  -------------------------------------------------------------------
+                         slack                                  0.656    
+
+Slack (MET) :             0.659ns  (required time - arrival time)
+  Source:                 multiply_a_reg[26]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            multiply_split_reg[low_product][38]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.420ns  (logic 2.534ns (74.094%)  route 0.886ns (25.906%))
+  Logic Levels:           9  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT3=1 LUT4=1 LUT5=1)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    clk
+                         FDRE                                         r  multiply_a_reg[26]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  multiply_a_reg[26]/Q
+                         net (fo=6, unplaced)         0.129     0.284    multiply_a_reg_n_0_[26]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.478 f  p_0_out_i_4__3/O
+                         net (fo=2, unplaced)         0.211     0.689    p_0_out_i_4__3_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.058     0.747 f  p_0_out_i_2__3/O
+                         net (fo=4, unplaced)         0.218     0.965    p_0_out__0/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.223 r  p_0_out__0/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.223    p_0_out__0/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.337 r  p_0_out__0/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.337    p_0_out__0/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_U[38])
+                                                      0.700     2.037 f  p_0_out__0/DSP_MULTIPLIER_INST/U[38]
+                         net (fo=1, unplaced)         0.000     2.037    p_0_out__0/DSP_MULTIPLIER.U<38>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[38]_U_DATA[38])
+                                                      0.067     2.104 r  p_0_out__0/DSP_M_DATA_INST/U_DATA[38]
+                         net (fo=1, unplaced)         0.000     2.104    p_0_out__0/DSP_M_DATA.U_DATA<38>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[38]_ALU_OUT[38])
+                                                      0.727     2.831 f  p_0_out__0/DSP_ALU_INST/ALU_OUT[38]
+                         net (fo=1, unplaced)         0.000     2.831    p_0_out__0/DSP_ALU.ALU_OUT<38>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[38]_P[38])
+                                                      0.146     2.977 r  p_0_out__0/DSP_OUTPUT_INST/P[38]
+                         net (fo=1, unplaced)         0.261     3.238    p_0_out__0_n_67
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.394 r  multiply_split[low_product][38]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.461    fp32_split_mul_partial0[low_product]_return[38]
+                         FDRE                                         r  multiply_split_reg[low_product][38]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    clk
+                         FDRE                                         r  multiply_split_reg[low_product][38]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    multiply_split_reg[low_product][38]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.461    
+  -------------------------------------------------------------------
+                         slack                                  0.659    
+
+Slack (MET) :             0.667ns  (required time - arrival time)
+  Source:                 multiply_a_reg[26]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            multiply_split_reg[high_product][23]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.412ns  (logic 2.526ns (74.033%)  route 0.886ns (25.967%))
+  Logic Levels:           9  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT3=1 LUT4=1 LUT5=1)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    clk
+                         FDRE                                         r  multiply_a_reg[26]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  multiply_a_reg[26]/Q
+                         net (fo=6, unplaced)         0.129     0.284    multiply_a_reg_n_0_[26]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.478 f  p_0_out_i_4__3/O
+                         net (fo=2, unplaced)         0.211     0.689    p_0_out_i_4__3_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.058     0.747 f  p_0_out_i_2__3/O
+                         net (fo=4, unplaced)         0.218     0.965    p_0_out/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.223 r  p_0_out/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.223    p_0_out/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.337 r  p_0_out/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.337    p_0_out/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_V[23])
+                                                      0.699     2.036 f  p_0_out/DSP_MULTIPLIER_INST/V[23]
+                         net (fo=1, unplaced)         0.000     2.036    p_0_out/DSP_MULTIPLIER.V<23>
+                         DSP_M_DATA (Prop_DSP_M_DATA_V[23]_V_DATA[23])
+                                                      0.065     2.101 r  p_0_out/DSP_M_DATA_INST/V_DATA[23]
+                         net (fo=1, unplaced)         0.000     2.101    p_0_out/DSP_M_DATA.V_DATA<23>
+                         DSP_ALU (Prop_DSP_ALU_V_DATA[23]_ALU_OUT[23])
+                                                      0.722     2.823 f  p_0_out/DSP_ALU_INST/ALU_OUT[23]
+                         net (fo=1, unplaced)         0.000     2.823    p_0_out/DSP_ALU.ALU_OUT<23>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[23]_P[23])
+                                                      0.146     2.969 r  p_0_out/DSP_OUTPUT_INST/P[23]
+                         net (fo=1, unplaced)         0.261     3.230    p_0_out_n_82
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.386 r  multiply_split[high_product][23]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.453    fp32_split_mul_partial0[high_product]_return[23]
+                         FDRE                                         r  multiply_split_reg[high_product][23]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    clk
+                         FDRE                                         r  multiply_split_reg[high_product][23]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    multiply_split_reg[high_product][23]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.453    
+  -------------------------------------------------------------------
+                         slack                                  0.667    
+
+Slack (MET) :             0.670ns  (required time - arrival time)
+  Source:                 multiply_a_reg[26]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            multiply_split_reg[low_product][29]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.409ns  (logic 2.516ns (73.805%)  route 0.893ns (26.195%))
+  Logic Levels:           9  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT3=1 LUT4=1 LUT5=1)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    clk
+                         FDRE                                         r  multiply_a_reg[26]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  multiply_a_reg[26]/Q
+                         net (fo=6, unplaced)         0.129     0.284    multiply_a_reg_n_0_[26]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.478 f  p_0_out_i_4__3/O
+                         net (fo=2, unplaced)         0.211     0.689    p_0_out_i_4__3_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.058     0.747 f  p_0_out_i_2__3/O
+                         net (fo=4, unplaced)         0.218     0.965    p_0_out__0/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.223 r  p_0_out__0/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.223    p_0_out__0/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.337 r  p_0_out__0/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.337    p_0_out__0/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_U[29])
+                                                      0.700     2.037 f  p_0_out__0/DSP_MULTIPLIER_INST/U[29]
+                         net (fo=1, unplaced)         0.000     2.037    p_0_out__0/DSP_MULTIPLIER.U<29>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[29]_U_DATA[29])
+                                                      0.067     2.104 r  p_0_out__0/DSP_M_DATA_INST/U_DATA[29]
+                         net (fo=1, unplaced)         0.000     2.104    p_0_out__0/DSP_M_DATA.U_DATA<29>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[29]_ALU_OUT[29])
+                                                      0.727     2.831 f  p_0_out__0/DSP_ALU_INST/ALU_OUT[29]
+                         net (fo=1, unplaced)         0.000     2.831    p_0_out__0/DSP_ALU.ALU_OUT<29>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[29]_P[29])
+                                                      0.146     2.977 r  p_0_out__0/DSP_OUTPUT_INST/P[29]
+                         net (fo=1, unplaced)         0.268     3.245    p_0_out__0_n_76
+                         LUT3 (Prop_LUT3_I2_O)        0.138     3.383 r  multiply_split[low_product][29]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.450    fp32_split_mul_partial0[low_product]_return[29]
+                         FDRE                                         r  multiply_split_reg[low_product][29]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    clk
+                         FDRE                                         r  multiply_split_reg[low_product][29]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    multiply_split_reg[low_product][29]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.450    
+  -------------------------------------------------------------------
+                         slack                                  0.670    
+
+Slack (MET) :             0.671ns  (required time - arrival time)
+  Source:                 multiply_a_reg[26]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            multiply_split_reg[low_product][39]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.408ns  (logic 2.516ns (73.826%)  route 0.892ns (26.174%))
+  Logic Levels:           9  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT3=1 LUT4=1 LUT5=1)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    clk
+                         FDRE                                         r  multiply_a_reg[26]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  multiply_a_reg[26]/Q
+                         net (fo=6, unplaced)         0.129     0.284    multiply_a_reg_n_0_[26]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.478 f  p_0_out_i_4__3/O
+                         net (fo=2, unplaced)         0.211     0.689    p_0_out_i_4__3_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.058     0.747 f  p_0_out_i_2__3/O
+                         net (fo=4, unplaced)         0.218     0.965    p_0_out__0/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.223 r  p_0_out__0/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.223    p_0_out__0/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.337 r  p_0_out__0/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.337    p_0_out__0/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_U[39])
+                                                      0.700     2.037 f  p_0_out__0/DSP_MULTIPLIER_INST/U[39]
+                         net (fo=1, unplaced)         0.000     2.037    p_0_out__0/DSP_MULTIPLIER.U<39>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[39]_U_DATA[39])
+                                                      0.067     2.104 r  p_0_out__0/DSP_M_DATA_INST/U_DATA[39]
+                         net (fo=1, unplaced)         0.000     2.104    p_0_out__0/DSP_M_DATA.U_DATA<39>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[39]_ALU_OUT[39])
+                                                      0.727     2.831 f  p_0_out__0/DSP_ALU_INST/ALU_OUT[39]
+                         net (fo=1, unplaced)         0.000     2.831    p_0_out__0/DSP_ALU.ALU_OUT<39>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[39]_P[39])
+                                                      0.146     2.977 r  p_0_out__0/DSP_OUTPUT_INST/P[39]
+                         net (fo=1, unplaced)         0.267     3.244    p_0_out__0_n_66
+                         LUT3 (Prop_LUT3_I2_O)        0.138     3.382 r  multiply_split[low_product][39]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.449    fp32_split_mul_partial0[low_product]_return[39]
+                         FDRE                                         r  multiply_split_reg[low_product][39]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    clk
+                         FDRE                                         r  multiply_split_reg[low_product][39]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    multiply_split_reg[low_product][39]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.449    
+  -------------------------------------------------------------------
+                         slack                                  0.671    
+
+Slack (MET) :             0.674ns  (required time - arrival time)
+  Source:                 multiply_a_reg[26]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            multiply_split_reg[high_product][30]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.405ns  (logic 2.516ns (73.891%)  route 0.889ns (26.109%))
+  Logic Levels:           9  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT3=1 LUT4=1 LUT5=1)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    clk
+                         FDRE                                         r  multiply_a_reg[26]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  multiply_a_reg[26]/Q
+                         net (fo=6, unplaced)         0.129     0.284    multiply_a_reg_n_0_[26]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.478 f  p_0_out_i_4__3/O
+                         net (fo=2, unplaced)         0.211     0.689    p_0_out_i_4__3_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.058     0.747 f  p_0_out_i_2__3/O
+                         net (fo=4, unplaced)         0.218     0.965    p_0_out/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.223 r  p_0_out/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.223    p_0_out/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.337 r  p_0_out/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.337    p_0_out/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_U[30])
+                                                      0.700     2.037 f  p_0_out/DSP_MULTIPLIER_INST/U[30]
+                         net (fo=1, unplaced)         0.000     2.037    p_0_out/DSP_MULTIPLIER.U<30>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[30]_U_DATA[30])
+                                                      0.067     2.104 r  p_0_out/DSP_M_DATA_INST/U_DATA[30]
+                         net (fo=1, unplaced)         0.000     2.104    p_0_out/DSP_M_DATA.U_DATA<30>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[30]_ALU_OUT[30])
+                                                      0.727     2.831 f  p_0_out/DSP_ALU_INST/ALU_OUT[30]
+                         net (fo=1, unplaced)         0.000     2.831    p_0_out/DSP_ALU.ALU_OUT<30>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[30]_P[30])
+                                                      0.146     2.977 r  p_0_out/DSP_OUTPUT_INST/P[30]
+                         net (fo=1, unplaced)         0.264     3.241    p_0_out_n_75
+                         LUT3 (Prop_LUT3_I2_O)        0.138     3.379 r  multiply_split[high_product][30]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.446    fp32_split_mul_partial0[high_product]_return[30]
+                         FDRE                                         r  multiply_split_reg[high_product][30]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    clk
+                         FDRE                                         r  multiply_split_reg[high_product][30]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    multiply_split_reg[high_product][30]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.446    
+  -------------------------------------------------------------------
+                         slack                                  0.674    
+
+Slack (MET) :             0.676ns  (required time - arrival time)
+  Source:                 multiply_a_reg[26]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Destination:            multiply_split_reg[low_product][37]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.041ns period=4.082ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.082ns  (clk rise@4.082ns - clk rise@0.000ns)
+  Data Path Delay:        3.403ns  (logic 2.516ns (73.935%)  route 0.887ns (26.065%))
+  Logic Levels:           9  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT3=1 LUT4=1 LUT5=1)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.111 - 4.082 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=7442, unset)         0.041     0.041    clk
+                         FDRE                                         r  multiply_a_reg[26]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  multiply_a_reg[26]/Q
+                         net (fo=6, unplaced)         0.129     0.284    multiply_a_reg_n_0_[26]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.478 f  p_0_out_i_4__3/O
+                         net (fo=2, unplaced)         0.211     0.689    p_0_out_i_4__3_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.058     0.747 f  p_0_out_i_2__3/O
+                         net (fo=4, unplaced)         0.218     0.965    p_0_out__0/A[23]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_A[23]_A2_DATA[23])
+                                                      0.258     1.223 r  p_0_out__0/DSP_A_B_DATA_INST/A2_DATA[23]
+                         net (fo=1, unplaced)         0.000     1.223    p_0_out__0/DSP_A_B_DATA.A2_DATA<23>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_A2_DATA[23]_A2A1[23])
+                                                      0.114     1.337 r  p_0_out__0/DSP_PREADD_DATA_INST/A2A1[23]
+                         net (fo=1, unplaced)         0.000     1.337    p_0_out__0/DSP_PREADD_DATA.A2A1<23>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_A2A1[23]_U[37])
+                                                      0.700     2.037 f  p_0_out__0/DSP_MULTIPLIER_INST/U[37]
+                         net (fo=1, unplaced)         0.000     2.037    p_0_out__0/DSP_MULTIPLIER.U<37>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[37]_U_DATA[37])
+                                                      0.067     2.104 r  p_0_out__0/DSP_M_DATA_INST/U_DATA[37]
+                         net (fo=1, unplaced)         0.000     2.104    p_0_out__0/DSP_M_DATA.U_DATA<37>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[37]_ALU_OUT[37])
+                                                      0.727     2.831 f  p_0_out__0/DSP_ALU_INST/ALU_OUT[37]
+                         net (fo=1, unplaced)         0.000     2.831    p_0_out__0/DSP_ALU.ALU_OUT<37>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[37]_P[37])
+                                                      0.146     2.977 r  p_0_out__0/DSP_OUTPUT_INST/P[37]
+                         net (fo=1, unplaced)         0.262     3.239    p_0_out__0_n_68
+                         LUT3 (Prop_LUT3_I2_O)        0.138     3.377 r  multiply_split[low_product][37]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.444    fp32_split_mul_partial0[low_product]_return[37]
+                         FDRE                                         r  multiply_split_reg[low_product][37]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.082     4.082 r  
+                                                      0.000     4.082 r  clk (IN)
+                         net (fo=7442, unset)         0.029     4.111    clk
+                         FDRE                                         r  multiply_split_reg[low_product][37]/C
+                         clock pessimism              0.000     4.111    
+                         clock uncertainty           -0.035     4.076    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.120    multiply_split_reg[low_product][37]
+  -------------------------------------------------------------------
+                         required time                          4.120    
+                         arrival time                          -3.444    
+  -------------------------------------------------------------------
+                         slack                                  0.676    
+
+
+
+

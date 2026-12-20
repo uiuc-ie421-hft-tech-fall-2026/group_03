@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "base_commit": "0386374",
+  "cases": 2101248,
+  "exponent_encodings": 8192,
+  "exhaustive_cases": 2097152,
+  "random_full_records": 4096,
+  "sources": {
+    "rtl/bitnet_fp32_pkg.sv": "25a27e26ac590b627cca44f56858094b1dc8c3961b755098480279373fd21f8f",
+    "tests/fp32_pack_round_tb.sv": "32acad409d4131d29845fa526efb2124e59e0219dda5ade4bbf639c4e585443d",
+    "tools/sim_fp32_pack_round.py": "7f1ad6df712dd861a6a1c614d9d0d1f54df6d572bb3112166649df6135ddb829",
+    "tests/fp32_pack_round_probe.sv": "3ebd17111bae4734c68b9ad14d086bf1882e22f724586ec56f15eaca5bf9399e",
+    "tools/probe_fp32_pack_round.tcl": "06ca45c8d08468f7751bd7d2903657ffc49eb8a7109031c345023353ef3fc543"
+  },
+  "original_package_sha256": "1dbe58f032d55a1ae1ba2913f47221864cf941d3212edbcd9b90e8e894c6e26d",
+  "simulation_log_sha256": "b6fc728e60e8e51552531a9567a48e8ff680d28ce08af2a32e56bac73a243b93",
+  "scope": "Actual original fp32_pack_round compared bit-for-bit with candidate; all exponent encodings crossed with 16 retained edges and all increment/sign/special/subnormal combinations, plus seeded random complete records. No sequence inputs or cycle changes."
+}

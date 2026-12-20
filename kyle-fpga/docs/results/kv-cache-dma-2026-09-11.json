@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "commands": 1219,
+  "scope": "Cache controller through real vector DMA and queued AXI memory; not physical cache",
+  "cache_layout": {
+    "offset": 1179783168,
+    "bytes": 314572800,
+    "shape": [
+      30,
+      2,
+      5,
+      4096,
+      128
+    ],
+    "format": "bf16_le",
+    "axes": [
+      "layer",
+      "key_or_value",
+      "kv_head",
+      "position",
+      "head_element"
+    ]
+  },
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_board_pkg.sv": "7c03997992ef48278679d87d1db3b52f2c1d9c4fc8c076e18b3e89b4a8db6ccd",
+    "rtl/bitnet_model_pkg.sv": "1b494d8d8572d37e4b6645af4c5ebe57b03e280f573b9e98b7c3adcad9dac5a9",
+    "rtl/kv_cache_controller.sv": "66f6978eeb2d7caf94c2b4cba7222e04e0b9a174434dfb773dfccb5747f4136d",
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/fp32_divide.sv": "cf0f4d2e07f7a8dad1f96f7c3e68dccb7abce196beffe0f8f306a0a56b63b066",
+    "rtl/fp32_sqrt.sv": "468b972f0530d5433273f4a08ae235f5ecc43e052d5b4736969dd743861b4a6a",
+    "rtl/bf16_vector_core.sv": "578ca9a64d963fddd4193075db9d9cdcdebcc197d5d6835f0f63c96de1c7c8bf",
+    "rtl/bitnet_rope_pkg.sv": "430c22efa698f1f9df04516e1eb991e930d6f66f39ec4005612b4b194b421159",
+    "rtl/rope_coefficients.sv": "9621c755b479ac1dc489aab4dee1ca8a76e8004dab1db7ed7b1cd926b09259a2",
+    "rtl/bf16_rope_pair.sv": "0a6962e749b99923900d38ac5561c15476dfb4c45cc23e93cf941174a309e432",
+    "rtl/rope_head_engine.sv": "f1e1893210d0e29bc6633bdce7c636d9aa211a24fd01f1d989d49fd08bdf9e5c",
+    "rtl/axi_read_stream.sv": "e493bea58255a0e041446922452634283aee2205c2a322abbd940a29c1f2df7f",
+    "rtl/axi_write_stream.sv": "b6ede746e621aeacb76384a9a270bff160ee1e25d2a2e3d873dd43fc6e9305e3",
+    "rtl/vector_dma.sv": "dbdae33e5d564418c2133c4bcc78f2c8f2fb51336a85ee00ae08b5371829ee3e",
+    "tests/axi_test_memory.sv": "343ddd740ef926f84d6d7e32001bfa235b63cf4596a77a873dff432d083b3d3c",
+    "tests/kv_cache_dma_tb.sv": "f51f86b0e8dbf82213021b06a07f9ae7d3154e4e1919c9d43ad0bd9f5a2a7e6b",
+    "tools/sim_kv_cache.py": "419304add5de361c8f8f6fb28e34cec643e0f07dc7c8ae4b2604cf70c0eeb880",
+    "model/layout.json": "c5bd07ae744612fba3fd1bea39125ff058338d10ddf36eb98f6ffb3c9767a717"
+  }
+}

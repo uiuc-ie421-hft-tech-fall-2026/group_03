@@ -1,0 +1,42 @@
+test_causal_group_mapping (test_attention.AttentionTests.test_causal_group_mapping) ... ok
+test_decode_probabilities_long_and_partial_rows (test_attention.AttentionTests.test_decode_probabilities_long_and_partial_rows) ... ok
+test_lane_reduction_schedule (test_attention.AttentionTests.test_lane_reduction_schedule) ... ok
+test_pinned_upstream_prefill_and_decode (test_attention.AttentionTests.test_pinned_upstream_prefill_and_decode) ... ok
+test_corrupt_or_nonlocal_fixture_never_launches_hardware (test_attention_transport.AttentionTransportTests.test_corrupt_or_nonlocal_fixture_never_launches_hardware) ... ok
+test_verified_completion_records_manifest_and_boot (test_attention_transport.AttentionTransportTests.test_verified_completion_records_manifest_and_boot) ... ok
+test_capability_must_match_traffic (test_board_head.HeadResultTests.test_capability_must_match_traffic) ... ok
+test_decoder_prefix_and_cycles (test_board_head.HeadResultTests.test_decoder_prefix_and_cycles) ... ok
+test_fault_selection_and_capture_are_still_checked (test_board_head.HeadResultTests.test_fault_selection_and_capture_are_still_checked) ... ok
+test_single_and_parallel_traffic (test_board_head.HeadResultTests.test_single_and_parallel_traffic) ... ok
+test_reserved_ddr_guard (test_board_memory.MemoryGuardTest.test_reserved_ddr_guard) ... ok
+test_frontend_with_actual_c_transport (test_chat.ChatTest.test_frontend_with_actual_c_transport) ... ok
+test_modified_asset_rejected (test_chat.ChatTest.test_modified_asset_rejected) ... ok
+test_pinned_template_and_ids (test_chat.ChatTest.test_pinned_template_and_ids) ... ok
+test_artifact_replacement_and_new_rtl (test_control_build.ControlBuildTests.test_artifact_replacement_and_new_rtl) ... ok
+test_changed_sources_during_and_after_build (test_control_build.ControlBuildTests.test_changed_sources_during_and_after_build) ... ok
+test_missing_receipt_and_interrupted_rebuild (test_control_build.ControlBuildTests.test_missing_receipt_and_interrupted_rebuild) ... ok
+test_cancellation_and_zero (test_lm_head_exact.ExactRowsTest.test_cancellation_and_zero) ... ok
+test_reject_unsafe_range (test_lm_head_exact.ExactRowsTest.test_reject_unsafe_range) ... ok
+test_signed_rows_and_limb_boundaries (test_lm_head_exact.ExactRowsTest.test_signed_rows_and_limb_boundaries) ... ok
+test_actual_checkpoint_inventory (test_model.ModelContractTest.test_actual_checkpoint_inventory) ... ok
+test_all_ternary_byte_encodings_and_row_order (test_model.ModelContractTest.test_all_ternary_byte_encodings_and_row_order) ... ok
+test_bad_ternary_code (test_model.ModelContractTest.test_bad_ternary_code) ... ok
+test_layer_addresses_match_every_manifest_tensor (test_model.ModelContractTest.test_layer_addresses_match_every_manifest_tensor) ... ok
+test_layer_layout_rejects_offset_shape_or_format_drift (test_model.ModelContractTest.test_layer_layout_rejects_offset_shape_or_format_drift) ... ok
+test_memory_capacity_and_kv (test_model.ModelContractTest.test_memory_capacity_and_kv) ... ok
+test_image_header_payload_and_tensor_integrity (test_model_image.ModelImageTests.test_image_header_payload_and_tensor_integrity) ... ok
+test_manifest_contract_rejections (test_model_image.ModelImageTests.test_manifest_contract_rejections) ... ok
+test_bf16_boundaries (test_numerical.NumericalTests.test_bf16_boundaries) ... ok
+test_pinned_activation_oracle (test_numerical.NumericalTests.test_pinned_activation_oracle) ... ok
+test_pinned_normalization_and_activation_oracle (test_numerical.NumericalTests.test_pinned_normalization_and_activation_oracle) ... ok
+test_quantization_ties_and_floor (test_numerical.NumericalTests.test_quantization_ties_and_floor) ... ok
+test_relu2_boundaries (test_numerical.NumericalTests.test_relu2_boundaries) ... ok
+test_rms_norm_rejects_mismatched_weight (test_numerical.NumericalTests.test_rms_norm_rejects_mismatched_weight) ... ok
+test_rsqrt_is_square_root_then_reciprocal (test_numerical.NumericalTests.test_rsqrt_is_square_root_then_reciprocal) ... ok
+test_shared_exponent_across_bf16_scales (test_numerical.NumericalTests.test_shared_exponent_across_bf16_scales) ... ok
+test_protocol_and_rejected_inputs (test_token_transport.TokenTransportTest.test_protocol_and_rejected_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 2.676s
+
+OK

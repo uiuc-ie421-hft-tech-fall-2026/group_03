@@ -1,0 +1,147 @@
+{
+  "passed": true,
+  "commands": 17,
+  "scores": 8395,
+  "records": [
+    {
+      "tokens": 1,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 17,
+      "position": 8,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 128,
+      "position": 127,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 4096,
+      "position": 4095,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 4096,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 1,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 2,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 4,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 8,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 2,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 4,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    }
+  ],
+  "reference_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/bf16_attention_score.sv": "4e18226fe6e49f297b934e1434c427cf1198a064a82b436b1be9fa45f69f6306",
+    "rtl/attention_qk_engine.sv": "fb616e6b35daf0ab5c2af42af3021b0a430054cfd328af4ad635f686e59bddb9",
+    "tests/attention_qk_tb.sv": "7180c34e8d4e9b4deb9e1123832c7cc412e8606d4c224b7c1c48a8b085a04e90",
+    "tools/sim_attention_qk.py": "d2ac8ca522c6160d4165b03218d244cce9ed18525909fbb7775e5381fac9466e"
+  },
+  "date": "2026-09-11",
+  "scope": "Q reuse and cached-key streams; no DDR addressing or physical deployment",
+  "synthesis": {
+    "clock_hz": 100000000,
+    "estimated_wns_ns": 2.068,
+    "luts": 4407,
+    "flip_flops": 4486,
+    "dsps": 4,
+    "timing_report_sha256": "023827876c17e9086f1c0051500c12925c19a484e7b63612ddc0c17e32d04203",
+    "log_sha256": "54571c48cad96608860f2828f0b59a9542b6f876ce11385622bcbaee88e75db5"
+  },
+  "simulation_log_sha256": "ddf9adc58ba76f160da28e17d183c9cbc407728c1356e54977e582de76645507"
+}
