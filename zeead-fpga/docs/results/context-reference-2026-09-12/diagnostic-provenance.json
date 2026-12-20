@@ -1,0 +1,25 @@
+{
+  "base_commit": "fd216d436f4f12797b299058f033685458e39fa3",
+  "remote_sha256": {
+    "tools/context_hidden_capture.py": "97603abdfbaa34732cde4b24d859c36738b9a8acd59a3096d5b4ceaeddded79f",
+    "tools/context_reference_audit.py": "002f65e022fdd7346db6f5bdeb161825544b31938eda1892b275e263eef68946",
+    "ps/board_config.h": "9fb6eda66f1bf5f53b7503402d417b863691d748eb644fd5df97e90fb12189aa",
+    "ps/token_transport.c": "08f05b9c2a99a5e2c7b732a205612c0f03529f1ae078df26505eb82a3753b80e",
+    "/lib/firmware/xilinx/bitnet-control/manifest.json": "4bb736e39226d0972b880e233ac97ad2c44a3d123356eb2424c6653bf067fd07"
+  },
+  "before_model_receipt": "docs/results/context-power-2026-09-12/profile-after-model.json",
+  "before_model_receipt_sha256": "19d4d1efc5a3de9fba2ea34fce4d72325d059151b88c9af6ea1409dc40ab5952",
+  "artifacts_sha256": {
+    "context-8.json": "d3d05d56ee9339be823922bf8f5c0c5c275cd489823ca5da466b5b3b1ca1fb41",
+    "hidden.bin": "472f9da1e7f77078f28dc3f29fe8b062e1424e2f107a7bcbdfe2fe6ccf6b9abd",
+    "context-128.json": "35a32bb008ca12ba6b773c9f00f84d7b15711dcab3f31d05c8eb0fec12e32522",
+    "context-32.json": "db0de797ecd87d2f83181b809eb33a3a367871b3e8905b76d619d75b5651eafc",
+    "capture.json": "58f9025c2397a2419a21fbfd49dd1f1aec25c6d54780559e60c9a407b272fbb4",
+    "hidden-comparison.json": "65f185128068525e3f9a8f52e2a64637316162b49abfb62ece00710d6edcad00",
+    "context-divergence-model-after.json": "f9e536c62a0634a31cabef017819fd0b5db484bcb58110797d64551784d03b9b",
+    "reference-results.json": "02d4772928041a50548e3d9327660c40f88d2caf900679385489a639c09070ec",
+    "context-results.json": "92640ff65d9d7d5922cd8f94410ad0a2ae9d132e6c01d53f3a70ea9eceeb790e"
+  },
+  "validation": "Two adapter unit tests pass; physical replay passes; changed capture history is rejected; exact head agrees with PL on captured hidden. Independent CPU generation audit fails at position 133.",
+  "root_cause_resolved": false
+}

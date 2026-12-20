@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "physical_heads": 2,
+  "fixture_commands": 114,
+  "single_commands": 76,
+  "grouped_commands": 38,
+  "extra_dma_commands": 0,
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_board_pkg.sv": "e7a59df7712bba71b20bc81afebac6330e28cfb0a0414832b8040827c887585d",
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/fp32_fma.sv": "3308f155991f81be5727f800129e190a12197f82b682644fd9d6d457e70fe750",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "rtl/fp32_divide.sv": "cf0f4d2e07f7a8dad1f96f7c3e68dccb7abce196beffe0f8f306a0a56b63b066",
+    "rtl/softmax_row_engine.sv": "156284d8e528fc24bee7d5228b255768dac7ea60503eafc7b1472879e57489f9",
+    "rtl/attention_qk_engine.sv": "26dddea0af8f3586d159fd9b4934117886107f00096b67ab6eb918634f97dbc2",
+    "rtl/attention_group_qk.sv": "95917a68d8ff15773ed8750f9e2b4ff7d1d5814c6dcb6e0869e89705bc31a330",
+    "rtl/attention_weighted_v.sv": "a1d925ca61f75cd27013727025f4b5deac2d2ff947ac9ef6ffd26329e2704f84",
+    "rtl/attention_group_v.sv": "a3550d9836a834dbad66c1a82bab6e6c3e6f03e585514513945e9d83fc7fed19",
+    "rtl/attention_group_head.sv": "799b40000a52f9c5c0c9198f2273d1d127fa707de8e25b630d24a2b5041a8610",
+    "tests/attention_group_head_tb.sv": "547758088b1151100b01bb062f4a568e11aa5955260a0203d5daf9be2d733b85",
+    "tools/sim_grouped_modes.py": "cc3e8dcef13d70dd7c8d9cc528ed748043a3dcc7e70431dab2cda9cb930beac1"
+  },
+  "original_fixture_sha256": "1672827611c4f978a6357bf8295bf183ad503606d6e779cf044966264a23c534",
+  "mixed_fixture_sha256": "74938e011b3f9ab4da2e672bf4e55f9b76304193b06e7dc54cd7ea08eb713f76",
+  "scope": "Mixed single/group exact arithmetic and framing; no public control, routing or physical acceptance"
+}

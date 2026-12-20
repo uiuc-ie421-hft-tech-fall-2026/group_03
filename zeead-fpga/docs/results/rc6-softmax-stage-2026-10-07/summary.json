@@ -1,0 +1,147 @@
+{
+  "base_commit": "109afc7",
+  "rtl_files_changed": [
+    "rtl/softmax_row_engine.sv"
+  ],
+  "changes": [
+    "All three addition preparations (SUB through ADD_PART, SUM_PART and TREE_ADD) register fp32_order_add; shared ALIGN_ADD registers fp32_align_add before existing FINISH_ADD.",
+    "Normalization MUL_PART registers existing exact41/31-bit split multiply terms; MUL_SUM registers full48-bit reconstruction before existing round pipeline."
+  ],
+  "exactness_proof": {
+    "addition": "Original fp32_prepare_add(a,b) is exactly fp32_align_add(fp32_order_add(a,b)); only the register boundary changes.",
+    "multiplication": "Existing fp32_split_mul_partial/fp32_finish_split_mul reconstruct the original fp32_mul_partial packed result exactly, preserving NaN/inf/zero/subnormal/sign/exponent fields and all product bits.",
+    "sequence": "round_state still selects SUB_ROUND/SUM_ROUND/TREE_ROUND/MUL_ROUND; 16 lane accumulation and15 half-to-half tree additions stay in original order.",
+    "scope": "FMA, exponential, divider, RAM boundary, BF16 conversion, stream handshake and poison bypass architecture unchanged."
+  },
+  "state_width": "27 named states fit unchanged5-bit state/round_state enum.",
+  "measured_latency": {
+    "finite_row_added_cycles": "3*N+15",
+    "derivation": "N subtract align cuts +N lane-sum align cuts +15 tree align cuts +N normalization product sum cuts.",
+    "examples": {
+      "tokens1_added": 18,
+      "tokens32_added": 111
+    },
+    "poisoned_row_added_cycles": 0,
+    "scope": "Exact no-stall row comparison measured after final input beat; complete elapsed cycles under stalls also depend on ready/valid scheduling."
+  },
+  "tests": {
+    "rows": 23,
+    "probabilities": 297,
+    "max_input_tokens": 32,
+    "baseline": "Actual original RTL109afc7 simulated beside candidate; both match host SLEEF/FP32 normalization BF16 output fixtures and error/last behavior.",
+    "protocol": "Independent short suite covers randomized input/output stalls, nonfinite poison, early/missing marker, invalid descriptors, blocked output and reset recovery."
+  },
+  "commands": [
+    ".venv/bin/python -m tools.sim_softmax_short",
+    ".venv/bin/python -m tools.sim_softmax_stage"
+  ],
+  "ooc": {
+    "status": "Completed successfully, exit 0",
+    "functional_commit": "1fa247ba77f49e8a310b0114b3628c2d8bf07220",
+    "command": "/tools/Xilinx/2025.2/Vivado/bin/vivado -mode batch -source tools/probe_softmax_stage.tcl -log build/softmax_stage_probe/synthesis.log -journal build/softmax_stage_probe/synthesis.jou",
+    "clock_period_ns": 4.0,
+    "threads": 2,
+    "part": "xck26-sfvc784-2LV-c",
+    "candidate_only": true,
+    "setup_wns_ns": -0.297,
+    "setup_tns_ns": -7.845,
+    "setup_failing_endpoints": 32,
+    "setup_total_endpoints": 8627,
+    "hold_whs_ns": -0.124,
+    "resources": {
+      "CLB LUTs*": 3586,
+      "CLB Registers": 2949,
+      "Block RAM Tile": 6.0,
+      "RAMB36/FIFO*": 6,
+      "RAMB18": 0,
+      "DSPs": 4
+    },
+    "worst_path": {
+      "paths_found": true,
+      "slack_ns": -0.297,
+      "source": "exponential/fused/operand_b_reg[30]/C",
+      "destination": "exponential/fused/product_reg[significand][46]/D",
+      "data_path_delay_ns": 4.294,
+      "logic_levels": 11
+    },
+    "targets": {
+      "split_products": {
+        "paths_found": true,
+        "slack_ns": 0.622,
+        "source": "multiply_a_reg[24]/C",
+        "destination": "multiply_split_reg[low_product][29]/D",
+        "data_path_delay_ns": 3.375,
+        "logic_levels": 9
+      },
+      "multiply_sum": {
+        "paths_found": true,
+        "slack_ns": 2.947,
+        "source": "multiply_split_reg[high_product][0]/C",
+        "destination": "partial_reg[significand][27]/D",
+        "data_path_delay_ns": 1.05,
+        "logic_levels": 4
+      },
+      "order": {
+        "paths_found": true,
+        "slack_ns": 1.212,
+        "source": "sum_b_reg[1]/C",
+        "destination": "ordered_reg[distance][0]/D",
+        "data_path_delay_ns": 2.785,
+        "logic_levels": 9
+      },
+      "align": {
+        "paths_found": true,
+        "slack_ns": 2.599,
+        "source": "ordered_reg[minor_significand][26]/C",
+        "destination": "aligned_reg[minor_significand][0]/D",
+        "data_path_delay_ns": 1.398,
+        "logic_levels": 4
+      },
+      "old_multiply": {
+        "paths_found": false
+      },
+      "old_align": {
+        "paths_found": false
+      }
+    },
+    "scope": "Standalone synthesized netlist with unplaced estimated routes; no baseline OOC or full implementation was run. Existing exponential/fused multiply is now the whole-module worst path and was not changed. Negative unplaced hold slack and missing HD.CLK_SRC warning do not establish routed hold results; final integrated routing remains required.",
+    "source_sha256": {
+      "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+      "rtl/bitnet_fp32_pkg.sv": "1dbe58f032d55a1ae1ba2913f47221864cf941d3212edbcd9b90e8e894c6e26d",
+      "rtl/fp32_fma.sv": "b872af336bc0d790d2b9cc8f2dd1d05d23042a1d255e12bd247689b27b455604",
+      "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+      "rtl/fp32_divide.sv": "7dfa2142aee233413ff64787f6efa65f1d41cdef03a63b8041160e3822839a16",
+      "rtl/softmax_row_engine.sv": "5d3f89862e18bc8f9c7e771fb0352d5171ab200f15390a445371455afb132b65",
+      "tools/probe_softmax_stage.tcl": "9a10112f16168e084a21bf342f4ae480386780a107dd81b773d4c1e052f3c91d"
+    }
+  },
+  "excluded": [
+    "FMA/exponential changes",
+    "Other RTL changes",
+    "Approximate rounding",
+    "Long-context simulation",
+    "Full build",
+    "Board operations",
+    "docs/performance-rc6.md edits"
+  ],
+  "artifact_sha256": {
+    "baseline-results.json": "344ae9fe05fef4d64ab3cfff5431671308944caae4dae5944388d4ff4f2a3393",
+    "baseline-simulation.log": "9cea74b0ae20e56d039794c390082912eaba40f3e36832b58e60ce90b8f3be0a",
+    "commands.hex": "d7c106409510af1ac62fb71aa7e1e1863d96106f38fea0d10a4115473486d7f8",
+    "inputs.hex": "d191efc2b5482e78a443f70f6b4bbe402054c684165200cef4f09a0522e0e7c8",
+    "ooc/align-target.rpt": "164fe430548d5b4191544068dd16221cc8691a2542d98324b845f62b42b11fab",
+    "ooc/critical.rpt": "92d90de0121413e283b19b5a6aa6898ba485f3fc2a5a64e8ac1859cefc4b51de",
+    "ooc/multiply-sum-target.rpt": "51d79ad92ab3a749e5681db0f81c82aa4432bb2286d418608402f23a89ee6c5e",
+    "ooc/old-align-target.rpt": "991ba23fce06c645ecd4c09a37c59aef8d93e9e5ccdba3e2c824db2aaf66e07d",
+    "ooc/old-multiply-target.rpt": "f7acfc38d5a55916e3f26f1ea6d8828868bc97037caeb9fdc35c82517a89c695",
+    "ooc/order-target.rpt": "935f696acaaaffdf8a1285ba51c235e0ca46eb5897ba73cd2018b8e119f30ab2",
+    "ooc/split-products-target.rpt": "c68940f6ed8cb01a1a93af50f45cdb9fc0b60a2d7c28fd52be66a8db1ad5470a",
+    "ooc/synthesis.log": "b759776e62b2108ffb723cf34e5ee396624e455e82ecab0d0c5f9b1894a69ac1",
+    "ooc/timing.rpt": "b40b053e785547667c340c5577ad2ff54cd1fa11a6f339f6daca4119a823c267",
+    "ooc/utilization.rpt": "14df3f3d4182baeb1f3a9d47d1560476ed9ef955fdd2f18af76ab38806234bc3",
+    "outputs.hex": "e7ecd3d67e8904d51a02002b36f85acca8992056e1f0b61e4858e0cd3350b2ec",
+    "row-latency.jsonl": "69765d5be1e43cbbb7c7e19c0465a98f13993a669703f275c961fa48b9e670d7",
+    "short-results.json": "286a3137b142e2b4090e1300ed1aaa572d81dc06fd2b7fa5beaf9edbcfef21f5",
+    "short-simulation.log": "eea17c04f02eb3437f635da2e45e0322335ceb379299acd0afa5fee6bdb462fc"
+  }
+}

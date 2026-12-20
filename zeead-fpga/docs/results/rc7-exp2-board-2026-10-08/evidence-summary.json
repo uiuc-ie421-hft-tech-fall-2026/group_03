@@ -1,0 +1,116 @@
+{
+  "date": "2026-10-08",
+  "candidate": "RC7 exp2 exact softmax, two engines",
+  "rtl_commit": "b0d5bb4",
+  "board_clock_hz": 245000000,
+  "deployment": {
+    "export": "passed",
+    "package": "passed",
+    "push": "passed",
+    "deploy": "passed",
+    "smoke": "passed",
+    "firmware_manifest_sha256": "1b5bc98fb0f0505560b7d0b6f5d358539d8e5687d0a09dbded8f63f0260a0a9e",
+    "build_receipt_sha256": "eb7808d810426415cc9960102b2a8700ed55b6594016aff69f32ef59bfdf9b22"
+  },
+  "autonomous_board_check": {
+    "passed": true,
+    "token_segments": 5,
+    "segment_lengths": [
+      8,
+      4,
+      4,
+      3,
+      4
+    ],
+    "errors": 0,
+    "hidden_errors": 0,
+    "hidden_state_bytes_verified_before_and_after": 1076318208,
+    "hidden_captures": 3,
+    "each_capture_bytes": 5120,
+    "capture_sha256": "f619b8f6ed8b17983c7fd6a858a61ccafc4e6db085a14f3d6b640d543bd289c8",
+    "boot_id": "8585327c-e55d-47ba-b5ca-ae77b0dc720b"
+  },
+  "performance_profile": {
+    "raw_files": [
+      "rc7-exp2-profile-contended.json",
+      "rc7-exp2-bandwidth-contended.json",
+      "rc7-exp2-bandwidth-console.log",
+      "rc7-exp2-contention.txt"
+    ],
+    "contexts": [
+      8,
+      32
+    ],
+    "repeats_per_context": 2,
+    "decode_tokens_per_case": 8,
+    "collector_passed": true,
+    "valid_for_performance_comparison": false,
+    "contamination": "Unattended OS upgrades were active during collection; PIDs 74136 and 85207 are recorded in the contention log.",
+    "clean_matched_rc6_comparison": "available; see clean-comparison.json",
+    "speedup_or_promotion_claim": "means show +2.06% at context 8 and +5.61% at context 32; 14.25 GB/s and 13.265 tok/s targets remain unmet; no promotion claim",
+    "valid_clean_comparison_available": true
+  },
+  "archived_file_sha256": {
+    "autonomous-results.json": "3e7f9394a7b01712190a5b95e1c7ef58f7ba2b290d94222f658d1d12a5ad968b",
+    "firmware-manifest.json": "1b5bc98fb0f0505560b7d0b6f5d358539d8e5687d0a09dbded8f63f0260a0a9e",
+    "build-receipt.json": "eb7808d810426415cc9960102b2a8700ed55b6594016aff69f32ef59bfdf9b22"
+  },
+  "clean_profile": {
+    "raw_files": [
+      "rc7-exp2-profile-clean.json",
+      "rc7-exp2-bandwidth-clean.json",
+      "rc6-recheck-profile.json",
+      "rc6-recheck-bandwidth.json",
+      "rc7-exp2-head-bandwidth.json",
+      "rc7-exp2-clean-before.txt",
+      "rc7-exp2-clean-after.txt",
+      "rc7-exp2-model-verify-after-profile.json",
+      "rc6-recheck-firmware-manifest.json"
+    ],
+    "comparison_summary_file": "clean-comparison.json",
+    "contexts": [
+      8,
+      32
+    ],
+    "repeats_per_context": 2,
+    "decode_tokens_per_case": 8,
+    "mean_tok_s": {
+      "context8": {
+        "rc6": 9.286931603749636,
+        "exp2": 9.478510915737129,
+        "gain_percent": 2.062891385031218
+      },
+      "context32": {
+        "rc6": 8.022594409653012,
+        "exp2": 8.47245249012476,
+        "gain_percent": 5.607389050236256
+      }
+    },
+    "useful_weight_GB_per_second": {
+      "context8": {
+        "rc6": 9.977049338536867,
+        "exp2": 10.183040761948583
+      },
+      "context32": {
+        "rc6": 8.61884645949348,
+        "exp2": 9.1020088110307
+      }
+    },
+    "target_GB_per_second": 14.25,
+    "target_tokens_per_second": 13.265,
+    "all_repeat_outputs_match": true,
+    "source_and_package_hashes_verified": true,
+    "raw_files_sha256": {
+      "rc7-exp2-profile-clean.json": "4ddf89eb09109f7b3b3146f4aee71b534384e1914e5ea3f0523aeed2733a0f34",
+      "rc7-exp2-bandwidth-clean.json": "cdd07178f0cae8ed75a90e9e2d4044c58c52415bbf72df3eaad05bac58acb161",
+      "rc6-recheck-profile.json": "b788fe6334c647bbbdeaaa41dbb2a5c3787f36dc1442327cdccc25e2c36afeb4",
+      "rc6-recheck-bandwidth.json": "3a099d400b66bdc5422ba17ff1dfd315c18e6a37508577a56f88504e5b0e97a8",
+      "rc7-exp2-head-bandwidth.json": "61484af92e33132a01c8ab5cce8b3356057addc06ef25b9449979a3ff0e1b915",
+      "rc7-exp2-clean-before.txt": "298c001fe25c4794fb7152dbeedcd2ae24018058e4e4c3dcd8e41fc8e126681e",
+      "rc7-exp2-clean-after.txt": "4840f39fff8a3e540d3057325afc6079fb3420e0ffbb4c8d464131a49d67095e",
+      "rc7-exp2-model-verify-after-profile.json": "502a0a9b9ab974aa92987d6df7887006e1700d2c4fc880b1e73d4536478fed59",
+      "rc6-recheck-firmware-manifest.json": "77fffb81c6e8595782cd401338bac36044f295a0d4966838701e731f3e5ae142"
+    },
+    "comparison_summary_sha256": "af55453f174ec447ad5449efb106e9f4c128bc9d45210f969323b8e473787c13"
+  }
+}

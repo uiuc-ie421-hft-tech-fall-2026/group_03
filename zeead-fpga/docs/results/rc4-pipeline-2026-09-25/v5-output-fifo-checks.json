@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "scope": "Bounded functional checks; routed timing and board acceptance pending",
+  "source_sha256": "819dc59f21d8f8280bd6d67a1d7cb709db3f2a8a945cb988160f81367755e25d",
+  "checks": {
+    "baseline_dma": "python -m tools.sim_matvec --dma --quick: 39 commands",
+    "radix3_dma": "python -m tools.sim_radix3_matvec --dma --quick: 39 commands",
+    "parallel_dma": "4 ports, shared quantization, 58 commands, max 25 rows"
+  },
+  "parallel_tb_adjustment": "Temporary copied TB changes invalid descriptor cycles!=1 to cycles<1; existing pipelined descriptor controller takes 5 cycles. Zero AXI beat/error/canary/fault/reset assertions preserved.",
+  "parallel_testbench_sha256": "5166f187785ee7151f98fd3d6cd804055a5721d401204166b211cb3ed8f61819",
+  "parallel_fixture_sha256": "daabff0e2d3311ecb6bba6baf987b4c4a70f6c7a0320000df26bc1a389fd3610"
+}

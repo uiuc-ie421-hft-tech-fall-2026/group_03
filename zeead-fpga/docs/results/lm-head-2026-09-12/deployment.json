@@ -1,0 +1,26 @@
+{
+  "setup_slack_ns": 0.249,
+  "hold_slack_ns": 0.01,
+  "clock_hz": 100000000,
+  "luts": 63178,
+  "registers": 40290,
+  "bram_tiles": 47,
+  "dsps": 48,
+  "smoke": {
+    "mmio_round_trips": 1024,
+    "measured_clock_mhz": 100.004,
+    "irq_count": 1,
+    "packets": 67,
+    "beats": 9425,
+    "seconds": 0.031044
+  },
+  "sources": {
+    "ps/head_bench.c": "c5a3e108419fcc1cf44aca7b7b6ca61c45f9a6ccee6bd008cc1f46fc304817a5",
+    "ps/uio_control.c": "f4d902f0c1029d437ba64c582fd444ac76b3fba45ada394d8e45ec1ad0ed1172",
+    "tools/board_head.py": "179891749888f6e3aa73efd39e78051dfcd8599a6275f74e7d79e51dc2c8c7fd",
+    "tools/head_board_fixtures.py": "5c2d56ab9a4765748272db16af17a5822a22330e8e0f1f2a27d4e72184234e3d",
+    "tools/kria_control.py": "6e2bc0c44dfbe95a08c90dd48d33c9fb0cd4eebbacc6a17c194fbec723618509"
+  },
+  "scope": "Physical decoder and LM head arithmetic with eight generated tokens; PS command scheduling, autonomous PL generation still pending",
+  "generation_verified": true
+}

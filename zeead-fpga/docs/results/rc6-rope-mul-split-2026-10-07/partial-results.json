@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "cases": 1629,
+  "sources": {
+    "rtl/bitnet_fp32_pkg.sv": "1dbe58f032d55a1ae1ba2913f47221864cf941d3212edbcd9b90e8e894c6e26d",
+    "tests/fp32_split_mul_tb.sv": "f106e299bd3bbe8d46392ea1b332a8b60e07f57051b34ece961013c8038732d7",
+    "tools/sim_fp32_split_mul.py": "0cdd56f13a3bd4217d364737944bac3caf6367529f0d3653865518ab91b3cecb",
+    "tools/sim_fp32.py": "874ef3e4d4b63e99c673dbee4fc89bd8b7189e3c4ecb704e5e2aa8e330ec35a4"
+  },
+  "vectors_sha256": "97a14855d2626f6e02faac0a09ad072d157f369b59e376fd8d8996a3287112cf",
+  "log_sha256": "e3c88b30510cc8f885b83c565dd92ab10fea806c6215016a5b9e721bded89ed0",
+  "numpy": "2.4.3",
+  "scope": "Complete packed fp32_partial_t equality to original fp32_mul_partial across edges/random NaN/inf/zero/subnormal/finite inputs and split-boundary carry cases; registered terms, input poisoning and NumPy rounded output equality. Arithmetic unit operands, no sequence tokens."
+}

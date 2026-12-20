@@ -1,0 +1,212 @@
+{
+  "passed": true,
+  "rows": 23,
+  "probabilities": 297,
+  "max_input_tokens": 32,
+  "baseline_ref": "109afc7",
+  "baseline_source_sha256": "25fc38e960bb1ea892df4b95093aa2cbb0c3c877bdac069d1e17229281a1c533",
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "1dbe58f032d55a1ae1ba2913f47221864cf941d3212edbcd9b90e8e894c6e26d",
+    "rtl/fp32_fma.sv": "b872af336bc0d790d2b9cc8f2dd1d05d23042a1d255e12bd247689b27b455604",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "rtl/fp32_divide.sv": "7dfa2142aee233413ff64787f6efa65f1d41cdef03a63b8041160e3822839a16",
+    "rtl/softmax_row_engine.sv": "5d3f89862e18bc8f9c7e771fb0352d5171ab200f15390a445371455afb132b65",
+    "tests/softmax_stage_tb.sv": "7257f5c3859651823ead3c935f5a0c006dd94de26a0fc014a4be4023deba8d94",
+    "tools/sim_softmax_stage.py": "646dfe314670eee57ffcdc06432af70814e9c2e4c66a1e1f44548684da8225b0"
+  },
+  "latency": [
+    {
+      "row": 0,
+      "tokens": 1,
+      "baseline_cycles": 164,
+      "candidate_cycles": 182,
+      "added_cycles": 18,
+      "errors": 0
+    },
+    {
+      "row": 1,
+      "tokens": 2,
+      "baseline_cycles": 189,
+      "candidate_cycles": 210,
+      "added_cycles": 21,
+      "errors": 0
+    },
+    {
+      "row": 2,
+      "tokens": 7,
+      "baseline_cycles": 314,
+      "candidate_cycles": 350,
+      "added_cycles": 36,
+      "errors": 0
+    },
+    {
+      "row": 3,
+      "tokens": 8,
+      "baseline_cycles": 339,
+      "candidate_cycles": 378,
+      "added_cycles": 39,
+      "errors": 0
+    },
+    {
+      "row": 4,
+      "tokens": 15,
+      "baseline_cycles": 514,
+      "candidate_cycles": 574,
+      "added_cycles": 60,
+      "errors": 0
+    },
+    {
+      "row": 5,
+      "tokens": 16,
+      "baseline_cycles": 539,
+      "candidate_cycles": 602,
+      "added_cycles": 63,
+      "errors": 0
+    },
+    {
+      "row": 6,
+      "tokens": 17,
+      "baseline_cycles": 564,
+      "candidate_cycles": 630,
+      "added_cycles": 66,
+      "errors": 0
+    },
+    {
+      "row": 7,
+      "tokens": 31,
+      "baseline_cycles": 914,
+      "candidate_cycles": 1022,
+      "added_cycles": 108,
+      "errors": 0
+    },
+    {
+      "row": 8,
+      "tokens": 32,
+      "baseline_cycles": 939,
+      "candidate_cycles": 1050,
+      "added_cycles": 111,
+      "errors": 0
+    },
+    {
+      "row": 9,
+      "tokens": 3,
+      "baseline_cycles": 502,
+      "candidate_cycles": 526,
+      "added_cycles": 24,
+      "errors": 0
+    },
+    {
+      "row": 10,
+      "tokens": 16,
+      "baseline_cycles": 2699,
+      "candidate_cycles": 2762,
+      "added_cycles": 63,
+      "errors": 0
+    },
+    {
+      "row": 11,
+      "tokens": 17,
+      "baseline_cycles": 2868,
+      "candidate_cycles": 2934,
+      "added_cycles": 66,
+      "errors": 0
+    },
+    {
+      "row": 12,
+      "tokens": 32,
+      "baseline_cycles": 5403,
+      "candidate_cycles": 5514,
+      "added_cycles": 111,
+      "errors": 0
+    },
+    {
+      "row": 13,
+      "tokens": 3,
+      "baseline_cycles": 214,
+      "candidate_cycles": 238,
+      "added_cycles": 24,
+      "errors": 0
+    },
+    {
+      "row": 14,
+      "tokens": 17,
+      "baseline_cycles": 564,
+      "candidate_cycles": 630,
+      "added_cycles": 66,
+      "errors": 0
+    },
+    {
+      "row": 15,
+      "tokens": 17,
+      "baseline_cycles": 564,
+      "candidate_cycles": 630,
+      "added_cycles": 66,
+      "errors": 0
+    },
+    {
+      "row": 16,
+      "tokens": 17,
+      "baseline_cycles": 2868,
+      "candidate_cycles": 2934,
+      "added_cycles": 66,
+      "errors": 0
+    },
+    {
+      "row": 17,
+      "tokens": 17,
+      "baseline_cycles": 2868,
+      "candidate_cycles": 2934,
+      "added_cycles": 66,
+      "errors": 2
+    },
+    {
+      "row": 18,
+      "tokens": 17,
+      "baseline_cycles": 2868,
+      "candidate_cycles": 2934,
+      "added_cycles": 66,
+      "errors": 2
+    },
+    {
+      "row": 19,
+      "tokens": 3,
+      "baseline_cycles": 4,
+      "candidate_cycles": 4,
+      "added_cycles": 0,
+      "errors": 4
+    },
+    {
+      "row": 20,
+      "tokens": 3,
+      "baseline_cycles": 4,
+      "candidate_cycles": 4,
+      "added_cycles": 0,
+      "errors": 4
+    },
+    {
+      "row": 21,
+      "tokens": 3,
+      "baseline_cycles": 4,
+      "candidate_cycles": 4,
+      "added_cycles": 0,
+      "errors": 4
+    },
+    {
+      "row": 22,
+      "tokens": 3,
+      "baseline_cycles": 4,
+      "candidate_cycles": 4,
+      "added_cycles": 0,
+      "errors": 4
+    }
+  ],
+  "latency_sha256": "69765d5be1e43cbbb7c7e19c0465a98f13993a669703f275c961fa48b9e670d7",
+  "log_sha256": "9cea74b0ae20e56d039794c390082912eaba40f3e36832b58e60ce90b8f3be0a",
+  "fixture_sha256": {
+    "commands.hex": "d7c106409510af1ac62fb71aa7e1e1863d96106f38fea0d10a4115473486d7f8",
+    "inputs.hex": "d191efc2b5482e78a443f70f6b4bbe402054c684165200cef4f09a0522e0e7c8",
+    "outputs.hex": "e7ecd3d67e8904d51a02002b36f85acca8992056e1f0b61e4858e0cd3350b2ec"
+  },
+  "scope": "Exact original/candidate BF16 output and host SLEEF/normalization equality for23 rows<=32tokens; no-stall row latency measured after final input beat. Separate short regression covers faults, stalls and reset. No long context or physical closure."
+}

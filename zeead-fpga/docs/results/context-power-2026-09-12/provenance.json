@@ -1,0 +1,20 @@
+{
+  "base_commit": "8bfc106282f7a39f86e7f60dd67c0f9579cf979d",
+  "source_sha256": {
+    "ps/token_transport.c": "08f05b9c2a99a5e2c7b732a205612c0f03529f1ae078df26505eb82a3753b80e",
+    "ps/uio_control.c": "1d329e83229053da894755eaa0d50855a84b05549575a2965cab952c4fed227c",
+    "ps/uio_control.h": "7b037802d9ecea3b0f06ba8fb556107755ff69809b69301169eb2438f96856a8",
+    "tools/chat.py": "1bc06fab7b6db6c80efcbb2ebec8209f083f0f7b3c734069c52df18b20d9ab80",
+    "tools/chat_tokenizer.py": "73e213df2c022b144dff0764e9cbeb7b55d42cf3dc15b241a7a2824c3d9b21f2",
+    "tools/generation_profile.py": "64af63215268120ab92ae994eb5a2e607975be9ccbdbc2980c84166ee19bab94"
+  },
+  "installed_manifest_sha256": "4bb736e39226d0972b880e233ac97ad2c44a3d123356eb2424c6653bf067fd07",
+  "sensor_iio_device": "/sys/devices/platform/axi/ff030000.i2c/i2c-1/1-0040/iio:device1",
+  "tests": "7 passing: tests.test_generation_profile tests.test_token_transport tests.test_chat",
+  "correctness_scope": "Transport invariants and repeat determinism; no new independent CPU comparison",
+  "artifacts_sha256": {
+    "context-power-profile.json": "68dffb371cf53e982fbac02e10610ada9fff7aeae12b92606edb621cab331cfa",
+    "profile-after-model.json": "19d4d1efc5a3de9fba2ea34fce4d72325d059151b88c9af6ea1409dc40ab5952",
+    "profile-before-model.json": "d3e5249e611a66b7bcc96d7a3bf2f2cc73e4f49034d8d7b7c786ef4df65c3aca"
+  }
+}

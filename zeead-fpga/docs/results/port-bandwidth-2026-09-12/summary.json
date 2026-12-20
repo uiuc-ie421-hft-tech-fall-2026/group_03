@@ -1,0 +1,90 @@
+{
+  "groups": {
+    "shared": {
+      "hp0": {
+        "samples": 6,
+        "mean_read_bytes_per_host_second": 1505575698.244269,
+        "min_read_bytes_per_host_second": 1505466281.8499534,
+        "max_read_bytes_per_host_second": 1505632810.8065217,
+        "host_seconds": 0.0047011173333333335,
+        "hp0_cycles": 470044,
+        "hp1_cycles": 0,
+        "hp0_memory_wait": 27675,
+        "hp1_read_wait": 0,
+        "hp1_compute_stalls": 0
+      },
+      "hp1": {
+        "samples": 6,
+        "mean_read_bytes_per_host_second": 1505423502.8536503,
+        "min_read_bytes_per_host_second": 1505383518.1667843,
+        "max_read_bytes_per_host_second": 1505460289.6812603,
+        "host_seconds": 0.004706184,
+        "hp0_cycles": 0,
+        "hp1_cycles": 470558.8333333333,
+        "hp0_memory_wait": 0,
+        "hp1_read_wait": 27727.833333333332,
+        "hp1_compute_stalls": 0
+      },
+      "both": {
+        "samples": 6,
+        "mean_read_bytes_per_host_second": 3009251388.178321,
+        "min_read_bytes_per_host_second": 3008965908.895352,
+        "max_read_bytes_per_host_second": 3009515787.2905664,
+        "host_seconds": 0.0047063825,
+        "hp0_cycles": 470047.5,
+        "hp1_cycles": 470559.8333333333,
+        "hp0_memory_wait": 27678.5,
+        "hp1_read_wait": 27728.833333333332,
+        "hp1_compute_stalls": 0
+      },
+      "concurrent_to_solo_cycle_ratio": {
+        "hp0": 1.000007446111428,
+        "hp1": 1.0000021251327764
+      }
+    },
+    "separate": {
+      "hp0": {
+        "samples": 6,
+        "mean_read_bytes_per_host_second": 1505608790.3734024,
+        "min_read_bytes_per_host_second": 1505571959.416557,
+        "max_read_bytes_per_host_second": 1505648825.147754,
+        "host_seconds": 0.004701014,
+        "hp0_cycles": 470042,
+        "hp1_cycles": 0,
+        "hp0_memory_wait": 27673,
+        "hp1_read_wait": 0,
+        "hp1_compute_stalls": 0
+      },
+      "hp1": {
+        "samples": 6,
+        "mean_read_bytes_per_host_second": 1505421370.048762,
+        "min_read_bytes_per_host_second": 1505393114.1778889,
+        "max_read_bytes_per_host_second": 1505453891.7559783,
+        "host_seconds": 0.004706190666666667,
+        "hp0_cycles": 0,
+        "hp1_cycles": 470561,
+        "hp0_memory_wait": 0,
+        "hp1_read_wait": 27730,
+        "hp1_compute_stalls": 0
+      },
+      "both": {
+        "samples": 6,
+        "mean_read_bytes_per_host_second": 3009235497.2459173,
+        "min_read_bytes_per_host_second": 3009061803.4499483,
+        "max_read_bytes_per_host_second": 3009343129.40758,
+        "host_seconds": 0.004706407333333333,
+        "hp0_cycles": 470043.8333333333,
+        "hp1_cycles": 470561.8333333333,
+        "hp0_memory_wait": 27674.833333333332,
+        "hp1_read_wait": 27730.833333333332,
+        "hp1_compute_stalls": 0
+      },
+      "concurrent_to_solo_cycle_ratio": {
+        "hp0": 1.0000039003606769,
+        "hp1": 1.0000017709358262
+      }
+    }
+  },
+  "scope": "HP0 checksum reader plus HP1 int8 ternary matrix; not dual LM heads. Aggregate read rate uses the entire host launch-to-completion interval; HP1 also writes 16384 bytes. No inference throughput claim.",
+  "input_sha256": "a7c7e69ee42f1595db4e939733cf0f0fcaf05daba77b8cae1467e98d47e4615b"
+}

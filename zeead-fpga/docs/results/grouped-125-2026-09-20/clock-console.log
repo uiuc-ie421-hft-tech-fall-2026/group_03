@@ -1,0 +1,46 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-grouped-125-worktree/build/control/project/bitnet_control.gen/sources_1/bd/system/ip/system_clkgen_0/system_clkgen_0.v" into library work
+INFO: [VRFC 10-311] analyzing module system_clkgen_0
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-grouped-125-worktree/build/control/project/bitnet_control.gen/sources_1/bd/system/ip/system_clkgen_0/system_clkgen_0_clk_wiz.v" into library work
+INFO: [VRFC 10-311] analyzing module system_clkgen_0_clk_wiz
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-grouped-125-worktree/tests/control_clock_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module control_clock_tb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tools/Xilinx/2025.2/data/verilog/src/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab control_clock_tb glbl -L unisims_ver -generic_top TARGET_HZ=125000000 -s clock_sim 
+Multi-threading is on. Using 18 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3532] module 'glbl' does not have a parameter named 'TARGET_HZ' to override [/tools/Xilinx/2025.2/data/verilog/src/glbl.v:6]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module unisims_ver.MMCME4_ADV(CLKFBOUT_MULT_F=48.12...
+Compiling module unisims_ver.BUFG
+Compiling module work.system_clkgen_0_clk_wiz
+Compiling module work.control_clock_tb
+Compiling module work.glbl
+Built simulation snapshot clock_sim
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sun Sep 20 06:05:54 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/clock_sim/xsim_script.tcl
+# xsim {clock_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS: generated 125000000 Hz, 512 checked periods, reset and relock
+$finish called at time : 20613 ns : File "/home/kyle/fpga_transformer/.cache/performance-grouped-125-worktree/tests/control_clock_tb.sv" Line 27
+exit
+INFO: xsimkernel Simulation Memory Usage: 277188 KB (Peak: 338104 KB), Simulation CPU Usage: 1390 ms
+INFO: [Common 17-206] Exiting xsim at Sun Sep 20 06:05:58 2026...

@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "commands": 4295,
+  "scope": "PL multihead/cache control with behavioral engine peers; not DMA arithmetic or physical deployment",
+  "fixtures": null,
+  "verified_output_vectors": null,
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_board_pkg.sv": "7c03997992ef48278679d87d1db3b52f2c1d9c4fc8c076e18b3e89b4a8db6ccd",
+    "rtl/bitnet_model_pkg.sv": "1b494d8d8572d37e4b6645af4c5ebe57b03e280f573b9e98b7c3adcad9dac5a9",
+    "rtl/kv_cache_controller.sv": "66f6978eeb2d7caf94c2b4cba7222e04e0b9a174434dfb773dfccb5747f4136d",
+    "rtl/multihead_attention_controller.sv": "455b9fb59e8c88b2faa073873882be058b27dd8dab76d6b3af33d795399d22a5",
+    "tests/multihead_attention_controller_tb.sv": "421b168a51f82715f9790d3185194221fad39f24d0426e4ec68924157efe0226",
+    "tools/sim_multihead.py": "dfeab281e424a3d888cfd0fac43f95841b6a0559bd208f43c177e9b7c97952b0",
+    "model/layout.json": "c5bd07ae744612fba3fd1bea39125ff058338d10ddf36eb98f6ffb3c9767a717"
+  },
+  "standalone_synthesis": {
+    "clock_hz": 100000000,
+    "estimated_wns_ns": 6.178,
+    "luts": 627,
+    "ffs": 1068,
+    "dsps": 2,
+    "bram_tiles": 0,
+    "scope": "Sequencer plus cache controller; excludes reused arithmetic engines",
+    "log_sha256": "ef704c42302ac479a6da1b52875cf27b03427062e31e19945ae4af6dfaff771f",
+    "timing_sha256": "ad0dd2b7a14bd8af836dc638a03f009e80312475d39c1679a5c15132765611c5",
+    "script_sha256": "ae1465197e0feaf2f50694593b62b3bf46ca27fcf7c15732bb05a626875c702d"
+  }
+}

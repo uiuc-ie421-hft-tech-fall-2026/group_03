@@ -1,0 +1,244 @@
+{
+  "base_commit": "6fb2ba5",
+  "rtl_files_changed": [
+    "rtl/bitnet_fp32_pkg.sv",
+    "rtl/rope_coefficients.sv"
+  ],
+  "changes": [
+    "Add exact split/finish helpers; original fp32_mul_partial remains unchanged.",
+    "Only RoPE calls the split helper: MULTIPLY registers24x17 low/24x7 high terms and metadata; MULTIPLY_SUM registers full48-bit reconstruction."
+  ],
+  "proof": {
+    "identity": "A*B = A*B[16:0] + (A*B[23:17]<<17); A/B are original24-bit raw significands with hidden bit absent for subnormal/zero operands.",
+    "widths": "41-bit low product,31-bit high product; high is zero-extended to48 before shift17; low zero-extended to48 before sum. Maximum full product fits48 bits; output significand is{4zero_bits,product}.",
+    "metadata": "NaN/inf handling and finite sign/exponent/subnormal operand rules copied exactly from unchanged original helper; all98 packed fp32_partial_t bits compared, including special branches.",
+    "scope": "Package helpers are called by rope_coefficients only; no FMA, softmax, vector, or other multiplier call sites changed.",
+    "state_width": "21 named states fit5-bit enum."
+  },
+  "tests": {
+    "partial_cases": 1629,
+    "partial_scope": "Registered complete-partial equality plus independent NumPy rounded FP32 multiplication across special/edge/random/subnormal/overflow/split-boundary carry cases; arithmetic operands, no sequence tokens.",
+    "coefficient_cases": 2049,
+    "sampled_positions": 32,
+    "dimensions": 64,
+    "zero_cases": 65,
+    "nonzero_cases": 1984,
+    "head_commands": 21,
+    "head_beats": 2880,
+    "head_elements": 23040,
+    "max_captured_input_tokens": 5
+  },
+  "measured_latency_after_handshake": {
+    "original": {
+      "zero_angle": 6,
+      "nonzero": 103
+    },
+    "round_only": {
+      "zero_angle": 7,
+      "nonzero": 105
+    },
+    "final": {
+      "zero_angle": 8,
+      "nonzero": 106
+    },
+    "multiply_added_cycles": 1
+  },
+  "coefficient_cache_fill_impact": {
+    "relative_to_original": {
+      "zero_angle_added_cycles": 128,
+      "nonzero_added_cycles": 192
+    },
+    "relative_to_round_only_added_cycles": 64,
+    "cache_hit_added_cycles": 0,
+    "scope": "Mandatory64-coefficient cache fill; whole head command elapsed cycles also depend on input/output stalls."
+  },
+  "commands": [
+    ".venv/bin/python -m tools.sim_fp32_split_mul",
+    ".venv/bin/python -m tools.sim_rope_round_stage",
+    ".venv/bin/python -m tools.sim_rope_head --reference /home/kyle/fpga_transformer/build/reference/layer0_norm"
+  ],
+  "ooc": {
+    "clock_period_ns": 4,
+    "threads": 2,
+    "state": "Synthesized, unplaced",
+    "candidate_runs": 1,
+    "baseline_synthesis_runs": 0,
+    "baseline_evidence": "../rc6-rope-round-2026-10-07/ooc",
+    "baseline_metrics": {
+      "cos-classify-target": {
+        "slack_ns": 2.329,
+        "source": "cos_partial_reg[significand][5]/C",
+        "destination": "cos_leading_reg[leading][0]/D",
+        "delay_ns": 1.666,
+        "logic_levels": 5
+      },
+      "cos-prepare-target": {
+        "slack_ns": 2.294,
+        "source": "cos_leading_reg[leading][5]/C",
+        "destination": "cos_prepared_reg[shift][1]/D",
+        "delay_ns": 1.703,
+        "logic_levels": 5
+      },
+      "critical": {
+        "slack_ns": -0.782,
+        "source": "frequency_reg/CLKBWRCLK",
+        "destination": "product_reg[significand][47]/D",
+        "delay_ns": 4.714,
+        "logic_levels": 11
+      },
+      "product-classify-target": {
+        "slack_ns": 2.286,
+        "source": "product_reg[significand][4]/C",
+        "destination": "product_leading_reg[leading][1]/D",
+        "delay_ns": 1.711,
+        "logic_levels": 5
+      },
+      "product-prepare-target": {
+        "slack_ns": 2.145,
+        "source": "product_leading_reg[partial][exponent][5]/C",
+        "destination": "product_prepared_reg[subnormal]/D",
+        "delay_ns": 1.852,
+        "logic_levels": 6
+      },
+      "sin-classify-target": {
+        "slack_ns": 2.329,
+        "source": "sin_partial_reg[significand][5]/C",
+        "destination": "sin_leading_reg[leading][0]/D",
+        "delay_ns": 1.666,
+        "logic_levels": 5
+      },
+      "sin-prepare-target": {
+        "slack_ns": 2.269,
+        "source": "sin_leading_reg[partial][exponent][6]/C",
+        "destination": "sin_prepared_reg[shift][1]/D",
+        "delay_ns": 1.728,
+        "logic_levels": 5
+      },
+      "wns_ns": -0.782,
+      "tns_ns": -22.814,
+      "setup_failing_endpoints": 31,
+      "whs_ns": -0.08,
+      "resources": {
+        "lut": 2470,
+        "ff": 1193,
+        "dsp": 2,
+        "bram_tiles": 0.5,
+        "ramb18": 1
+      }
+    },
+    "candidate_metrics": {
+      "cos-classify-target": {
+        "slack_ns": 2.329,
+        "source": "cos_partial_reg[significand][5]/C",
+        "destination": "cos_leading_reg[leading][0]/D",
+        "delay_ns": 1.666,
+        "logic_levels": 5
+      },
+      "cos-prepare-target": {
+        "slack_ns": 2.294,
+        "source": "cos_leading_reg[leading][5]/C",
+        "destination": "cos_prepared_reg[shift][1]/D",
+        "delay_ns": 1.703,
+        "logic_levels": 5
+      },
+      "critical": {
+        "slack_ns": 0.2,
+        "source": "frequency_reg/CLKBWRCLK",
+        "destination": "product_split_reg[high_product][29]/D",
+        "delay_ns": 3.732,
+        "logic_levels": 9
+      },
+      "product-classify-target": {
+        "slack_ns": 2.286,
+        "source": "product_reg[significand][4]/C",
+        "destination": "product_leading_reg[leading][1]/D",
+        "delay_ns": 1.711,
+        "logic_levels": 5
+      },
+      "product-prepare-target": {
+        "slack_ns": 2.145,
+        "source": "product_leading_reg[partial][exponent][5]/C",
+        "destination": "product_prepared_reg[subnormal]/D",
+        "delay_ns": 1.852,
+        "logic_levels": 6
+      },
+      "sin-classify-target": {
+        "slack_ns": 2.329,
+        "source": "sin_partial_reg[significand][5]/C",
+        "destination": "sin_leading_reg[leading][0]/D",
+        "delay_ns": 1.666,
+        "logic_levels": 5
+      },
+      "sin-prepare-target": {
+        "slack_ns": 2.269,
+        "source": "sin_leading_reg[partial][exponent][6]/C",
+        "destination": "sin_prepared_reg[shift][1]/D",
+        "delay_ns": 1.728,
+        "logic_levels": 5
+      },
+      "split-product-target": {
+        "slack_ns": 0.2,
+        "source": "frequency_reg/CLKBWRCLK",
+        "destination": "product_split_reg[high_product][29]/D",
+        "delay_ns": 3.732,
+        "logic_levels": 9
+      },
+      "sum-target": {
+        "slack_ns": 2.719,
+        "source": "product_split_reg[high_product][0]/C",
+        "destination": "product_reg[significand][47]/D",
+        "delay_ns": 1.278,
+        "logic_levels": 6
+      },
+      "wns_ns": 0.2,
+      "tns_ns": 0.0,
+      "setup_failing_endpoints": 0,
+      "whs_ns": -0.08,
+      "resources": {
+        "lut": 2511,
+        "ff": 1297,
+        "dsp": 2,
+        "bram_tiles": 0.5,
+        "ramb18": 1
+      }
+    },
+    "resource_delta": {
+      "lut": 41,
+      "ff": 104,
+      "dsp": 0,
+      "bram_tiles": 0,
+      "ramb18": 0
+    },
+    "scope": "Existing rounding-only OOC reused as baseline; one follow-up candidate synthesis after all previous Vivado jobs exited. Setup estimate improves-.782->+.200ns, multiplier4.714->3.732ns followed by1.278ns registered sum. Unplaced hold remains negative under zero I/O delays and missing HD.CLK_SRC. No routed closure claim."
+  },
+  "excluded": [
+    "FMA/softmax multiplier changes",
+    "Approximate rounding",
+    "Other RTL wiring",
+    "Full builds",
+    "Long-context simulation",
+    "Board operations",
+    "docs/performance-rc6.md edits"
+  ],
+  "artifact_sha256": {
+    "coefficients-results.json": "81f364c2a0288ad86cb766de857e07751f862c56f8de02e286946401c482b19b",
+    "coefficients-simulation.log": "ba05feec8b6be764be1cadc485d93fe92e6d29175090c0fdf55f946d26e5c5ea",
+    "head-results.json": "8eedcdb54e4699dbbb092cdef09a44eaa0191ac7c1eef1e05ab6c45187bb0e28",
+    "head-simulation.log": "0e8a9f1faf0956a23371262bdbd6c3cdcc3cc52fef4373eefb05ed59b3916716",
+    "ooc/cos-classify-target.rpt": "4c1868b298e8c3088313e17db881ecb2d1e981d55d73d5a2121bb50c0235f5cf",
+    "ooc/cos-prepare-target.rpt": "3250823c9479b27ba804cba54e82ad8cc281438e84e54c0e052e12ca2716debb",
+    "ooc/critical.rpt": "be41dc365c0845e2cbfbdba11d899801f67377685226bbb3db0aaa6fa42804dd",
+    "ooc/product-classify-target.rpt": "879e42dbe551a6e394d810cfc2e0502f7d2c680a44f004f1750b21c4d156336b",
+    "ooc/product-prepare-target.rpt": "c1f17771bda39f2fe2c60d97bbf23811300e9f8909721a81b3d0c46ea235bd11",
+    "ooc/sin-classify-target.rpt": "b421e41c25c1794b45f59bd8c39254439380937ad7124e039478c85bce343bde",
+    "ooc/sin-prepare-target.rpt": "73a14ac127e820c63d04b2247bf30157460f7feeb230aca1c62f454140815532",
+    "ooc/split-product-target.rpt": "1e233117adf1fca92bc45e91c06a9aa899f759215a29ed105c03a997f3751166",
+    "ooc/sum-target.rpt": "1cd952f82568b672ba709d601e511b2ba1e505fc180b52ca320535e2ff57a3b9",
+    "ooc/synthesis.log": "844a0fdd13e3d1b777ca422057a95b13858db45e94fb682ae53ffc4f06a8e716",
+    "ooc/timing.rpt": "bbc2d7b39a3fb78c8a847764397d5e2c99a5f539ff5eb87aaf9f44c1135622e6",
+    "ooc/utilization.rpt": "d3d023e3eeb6d7c956a2fed510a69a63c9b6c6d5b142f0e4b35970c63667599b",
+    "partial-results.json": "6f0acfd7577197c4c34dbae0a9d21f02f84be8db97963a1a3db242595f0bfceb",
+    "partial-simulation.log": "e3c88b30510cc8f885b83c565dd92ab10fea806c6215016a5b9e721bded89ed0",
+    "partial-vectors.hex": "97a14855d2626f6e02faac0a09ad072d157f369b59e376fd8d8996a3287112cf"
+  }
+}

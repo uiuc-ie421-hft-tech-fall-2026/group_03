@@ -1,0 +1,6 @@
+Applied after opening the routed checkpoint, for report recalculation only:
+set head_inputs [get_ports -filter {DIRECTION == IN && NAME != clk}]
+set_input_delay -clock head_clk -min 0.000 $head_inputs
+set_input_delay -clock head_clk -max 0.000 $head_inputs
+The 3.333 ns clock and zero output-delay assumptions are preserved from the original XDC.
+No placement, routing, or checkpoint was modified by this report script.

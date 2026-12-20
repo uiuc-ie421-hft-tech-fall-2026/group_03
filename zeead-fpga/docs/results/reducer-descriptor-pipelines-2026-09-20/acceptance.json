@@ -1,0 +1,22 @@
+{
+  "scope": "RTL simulation only; no new full-layer, routed or physical acceptance",
+  "routed_source": "a23d8e7",
+  "routed_checkpoint_stage": "route_design before separate post-route phys_opt",
+  "changes": [
+    "Register RMSNorm reduction operands before FP32 addition; one extra cycle per reduction add, unchanged ordering",
+    "Capture dual-matvec descriptor before validating and partitioning; one extra command-setup cycle"
+  ],
+  "tests": {
+    "cascade_cases": 1021,
+    "partition_cases": 302,
+    "vector_commands": 356,
+    "vector_result_beats": 28081,
+    "control_packets": 39,
+    "control_checkpoint_rows": 0
+  },
+  "sources": {
+    "rtl/fp32_cascade_sum.sv": "f7cf7d293db631ca6d3f43b337d1e398aa1b6ee8f1c067e5aca4b966cdd50b08",
+    "rtl/matvec_partition_controller.sv": "4db58fddfbeb6388f5c6ed3a9c7149ef26602188c1bc8237a02a838b8ce6b10f",
+    "tests/matvec_partition_controller_tb.sv": "e779dc414890d0cb8eb28dbfd0ecf63d852b9bafa580c4067817b9cd0e0d7374"
+  }
+}

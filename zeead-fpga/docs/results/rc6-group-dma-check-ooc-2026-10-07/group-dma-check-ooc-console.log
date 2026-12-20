@@ -1,0 +1,745 @@
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Oct  7 17:45:21 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source tools/probe_group_dma_check.tcl
+# set root [file normalize [file join [file dirname [info script]] ..]]
+# set output [file join $root build group_dma_check_probe candidate]
+# file mkdir $output
+# set_param general.maxThreads 2
+# set_param synth.maxThreads 2
+# foreach name {
+#     bitnet_float_pkg.sv bitnet_board_pkg.sv bitnet_fp32_pkg.sv
+#     fp32_fma.sv fp32_exp_negative.sv fp32_divide.sv softmax_row_engine.sv
+#     attention_qk_engine.sv attention_group_qk.sv attention_weighted_v.sv
+#     attention_group_v.sv attention_group_head.sv
+#     axi_read_stream.sv axi_write_stream.sv attention_group_dma.sv
+# } {
+#     read_verilog -sv [file join $root rtl $name]
+# }
+# synth_design -top attention_group_dma -generic {HEADS=2} \
+#     -part xck26-sfvc784-2LV-c -mode out_of_context
+Command: synth_design -top attention_group_dma -generic HEADS=2 -part xck26-sfvc784-2LV-c -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1374354
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2045.184 ; gain = 472.621 ; free physical = 9776 ; free virtual = 28456
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-11495] assignment pattern cannot be used in static casting [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/fp32_fma.sv:202]
+INFO: [Synth 8-6157] synthesizing module 'attention_group_dma' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_group_dma.sv:5]
+	Parameter HEADS bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'attention_group_head' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_group_head.sv:4]
+	Parameter HEADS bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'attention_group_qk' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_group_qk.sv:4]
+	Parameter HEADS bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'attention_qk_engine' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_qk_engine.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'attention_qk_engine' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_qk_engine.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'attention_group_qk' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_group_qk.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'softmax_row_engine' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/softmax_row_engine.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'fp32_exp_negative' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/fp32_exp_negative.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'fp32_fma' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/fp32_fma.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'fp32_fma' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/fp32_fma.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'fp32_exp_negative' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/fp32_exp_negative.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'fp32_divide' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/fp32_divide.sv:6]
+INFO: [Synth 8-226] default block is never used [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/fp32_divide.sv:51]
+INFO: [Synth 8-6155] done synthesizing module 'fp32_divide' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/fp32_divide.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'softmax_exponential_buffer' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/softmax_row_engine.sv:165]
+INFO: [Synth 8-6155] done synthesizing module 'softmax_exponential_buffer' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/softmax_row_engine.sv:165]
+INFO: [Synth 8-6155] done synthesizing module 'softmax_row_engine' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/softmax_row_engine.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'attention_group_v' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_group_v.sv:4]
+	Parameter HEADS bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'attention_weighted_v' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_weighted_v.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'attention_weighted_v' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_weighted_v.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'attention_group_v' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_group_v.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'attention_group_head' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_group_head.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'axi_read_stream' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/axi_read_stream.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'axi_read_stream' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/axi_read_stream.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'axi_write_stream' [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/axi_write_stream.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'axi_write_stream' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/axi_write_stream.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'attention_group_dma' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/rtl/attention_group_dma.sv:5]
+WARNING: [Synth 8-7129] Port m_axi_bresp[0] in module axi_write_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port m_axi_rresp[0] in module axi_read_stream is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2270.723 ; gain = 698.160 ; free physical = 9560 ; free virtual = 28243
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2273.691 ; gain = 701.129 ; free physical = 9567 ; free virtual = 28250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2273.691 ; gain = 701.129 ; free physical = 9568 ; free virtual = 28250
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'attention_qk_engine'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'fp32_fma'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'fp32_exp_negative'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'fp32_divide'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'attention_group_dma'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                             0100 |                             0000
+                  LOAD_Q |                             1001 |                             0001
+                  LOAD_K |                             0101 |                             0010
+                   ISSUE |                             0000 |                             0011
+                   DRAIN |                             0001 |                             0100
+                     DOT |                             0010 |                             0101
+                   SCALE |                             1101 |                             0110
+           SCALE_COMBINE |                             1010 |                             0111
+           PREPARE_SCORE |                             1011 |                             1000
+    FINISH_PREPARE_SCORE |                             1100 |                             1001
+             SHIFT_SCORE |                             1000 |                             1010
+             ROUND_SCORE |                             0111 |                             1011
+              PACK_SCORE |                             0110 |                             1100
+                    EMIT |                             0011 |                             1101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'attention_qk_engine'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                     000000000001 |                             0000
+                MULTIPLY |                     000000000010 |                             0001
+            MULTIPLY_SUM |                     000000000100 |                             0010
+        NORMALIZE_DETECT |                     000000001000 |                             0011
+         NORMALIZE_SHIFT |                     000000010000 |                             0100
+             ALIGN_ORDER |                     000000100000 |                             0101
+             ALIGN_SHIFT |                     000001000000 |                             0110
+                     ADD |                     000010000000 |                             0111
+           ROUND_PREPARE |                     000100000000 |                             1000
+          ROUND_EXPONENT |                     001000000000 |                             1001
+            ROUND_FINISH |                     010000000000 |                             1010
+                    EMIT |                     100000000000 |                             1011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'fp32_fma'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+                   ISSUE |                              011 |                              001
+                WAIT_FMA |                              100 |                              010
+                   RANGE |                              010 |                              011
+                    EMIT |                              001 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'fp32_exp_negative'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+               NORMALIZE |                              001 |                              001
+              INITIALIZE |                              010 |                              010
+                 ITERATE |                              011 |                              011
+          ROUND_CLASSIFY |                              100 |                              100
+           ROUND_PREPARE |                              101 |                              101
+             ROUND_SHIFT |                              110 |                              110
+              ROUND_PACK |                              111 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'fp32_divide'
+INFO: [Synth 8-6904] The RAM "axi_read_stream:/burst_lengths_reg" of size (depth=8 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "axi_write_stream:/burst_lengths_reg" of size (depth=8 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                             0010 |                             0000
+*
+                 PREPARE |                             0100 |                             0001
+                VALIDATE |                             0101 |                             0010
+                   CHECK |                             0000 |                             0011
+                   START |                             0001 |                             0100
+                  Q_READ |                             0011 |                             0101
+                 K_START |                             1010 |                             0110
+                  K_READ |                             0111 |                             0111
+                 V_START |                             1000 |                             1000
+                  V_READ |                             1001 |                             1001
+                   DRAIN |                             0110 |                             1010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'attention_group_dma'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:18 ; elapsed = 00:00:16 . Memory (MB): peak = 3114.051 ; gain = 1541.488 ; free physical = 8734 ; free virtual = 27427
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   52 Bit       Adders := 1     
+	   2 Input   48 Bit       Adders := 2     
+	   2 Input   41 Bit       Adders := 6     
+	   2 Input   40 Bit       Adders := 2     
+	   2 Input   32 Bit       Adders := 25    
+	   3 Input   32 Bit       Adders := 13    
+	   3 Input   28 Bit       Adders := 15    
+	   2 Input   28 Bit       Adders := 2     
+	   3 Input   24 Bit       Adders := 2     
+	   3 Input   15 Bit       Adders := 2     
+	   2 Input   14 Bit       Adders := 2     
+	   2 Input   13 Bit       Adders := 59    
+	   3 Input   13 Bit       Adders := 3     
+	   3 Input   12 Bit       Adders := 12    
+	   2 Input   12 Bit       Adders := 15    
+	   5 Input   12 Bit       Adders := 1     
+	   3 Input    9 Bit       Adders := 13    
+	   2 Input    9 Bit       Adders := 3     
+	   2 Input    8 Bit       Adders := 33    
+	   2 Input    7 Bit       Adders := 54    
+	   2 Input    6 Bit       Adders := 4     
+	   2 Input    5 Bit       Adders := 107   
+	   3 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 36    
+	   2 Input    3 Bit       Adders := 12    
+	   3 Input    3 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 6     
++---XORs : 
+	   2 Input      1 Bit         XORs := 39    
++---Registers : 
+	              128 Bit    Registers := 6     
+	               52 Bit    Registers := 69    
+	               48 Bit    Registers := 1     
+	               41 Bit    Registers := 6     
+	               40 Bit    Registers := 6     
+	               32 Bit    Registers := 231   
+	               31 Bit    Registers := 2     
+	               28 Bit    Registers := 4     
+	               27 Bit    Registers := 45    
+	               25 Bit    Registers := 24    
+	               24 Bit    Registers := 4     
+	               17 Bit    Registers := 2     
+	               16 Bit    Registers := 27    
+	               13 Bit    Registers := 99    
+	               12 Bit    Registers := 63    
+	               11 Bit    Registers := 2     
+	                9 Bit    Registers := 4     
+	                8 Bit    Registers := 3     
+	                7 Bit    Registers := 3     
+	                6 Bit    Registers := 11    
+	                5 Bit    Registers := 32    
+	                4 Bit    Registers := 9     
+	                3 Bit    Registers := 40    
+	                2 Bit    Registers := 5     
+	                1 Bit    Registers := 415   
++---RAMs : 
+	             128K Bit	(4096 X 32 bit)          RAMs := 1     
+	              64K Bit	(4096 X 16 bit)          RAMs := 5     
+	             1024 Bit	(32 X 32 bit)          RAMs := 16    
+	               64 Bit	(8 X 8 bit)          RAMs := 2     
++---Muxes : 
+	   2 Input 2048 Bit        Muxes := 4     
+	  20 Input  128 Bit        Muxes := 4     
+	   2 Input  128 Bit        Muxes := 1     
+	   2 Input   66 Bit        Muxes := 162   
+	   6 Input   52 Bit        Muxes := 4     
+	   4 Input   52 Bit        Muxes := 11    
+	   2 Input   52 Bit        Muxes := 16    
+	   6 Input   48 Bit        Muxes := 1     
+	   2 Input   41 Bit        Muxes := 6     
+	   2 Input   40 Bit        Muxes := 4     
+	   3 Input   40 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 341   
+	   5 Input   32 Bit        Muxes := 11    
+	  14 Input   32 Bit        Muxes := 2     
+	   4 Input   32 Bit        Muxes := 1     
+	   8 Input   32 Bit        Muxes := 1     
+	  28 Input   32 Bit        Muxes := 1     
+	   3 Input   32 Bit        Muxes := 1     
+	  11 Input   32 Bit        Muxes := 3     
+	   2 Input   31 Bit        Muxes := 67    
+	   6 Input   31 Bit        Muxes := 10    
+	   5 Input   31 Bit        Muxes := 8     
+	   2 Input   28 Bit        Muxes := 24    
+	   6 Input   27 Bit        Muxes := 10    
+	   2 Input   27 Bit        Muxes := 71    
+	   5 Input   27 Bit        Muxes := 4     
+	   8 Input   27 Bit        Muxes := 1     
+	   2 Input   25 Bit        Muxes := 24    
+	   6 Input   24 Bit        Muxes := 1     
+	   2 Input   24 Bit        Muxes := 4     
+	   8 Input   24 Bit        Muxes := 1     
+	   2 Input   23 Bit        Muxes := 34    
+	   8 Input   16 Bit        Muxes := 2     
+	   2 Input   16 Bit        Muxes := 67    
+	  28 Input   16 Bit        Muxes := 2     
+	   2 Input   15 Bit        Muxes := 16    
+	   2 Input   13 Bit        Muxes := 36    
+	  14 Input   13 Bit        Muxes := 2     
+	  20 Input   13 Bit        Muxes := 2     
+	   6 Input   13 Bit        Muxes := 2     
+	  12 Input   13 Bit        Muxes := 4     
+	   2 Input   12 Bit        Muxes := 17    
+	   6 Input   12 Bit        Muxes := 1     
+	   5 Input   12 Bit        Muxes := 2     
+	   2 Input   10 Bit        Muxes := 1     
+	   2 Input    9 Bit        Muxes := 4     
+	   2 Input    8 Bit        Muxes := 34    
+	  14 Input    7 Bit        Muxes := 2     
+	   6 Input    6 Bit        Muxes := 2     
+	   2 Input    6 Bit        Muxes := 7     
+	  11 Input    6 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 5     
+	  20 Input    5 Bit        Muxes := 2     
+	   5 Input    5 Bit        Muxes := 2     
+	   8 Input    5 Bit        Muxes := 1     
+	  28 Input    5 Bit        Muxes := 1     
+	   6 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 45    
+	  14 Input    4 Bit        Muxes := 4     
+	  20 Input    4 Bit        Muxes := 3     
+	   5 Input    4 Bit        Muxes := 1     
+	  28 Input    4 Bit        Muxes := 2     
+	   3 Input    4 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 44    
+	  14 Input    3 Bit        Muxes := 12    
+	   3 Input    3 Bit        Muxes := 4     
+	  20 Input    3 Bit        Muxes := 2     
+	   5 Input    3 Bit        Muxes := 2     
+	   8 Input    3 Bit        Muxes := 1     
+	  28 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 32    
+	   3 Input    2 Bit        Muxes := 5     
+	  12 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 464   
+	  14 Input    1 Bit        Muxes := 64    
+	  20 Input    1 Bit        Muxes := 20    
+	  12 Input    1 Bit        Muxes := 12    
+	   6 Input    1 Bit        Muxes := 1     
+	   5 Input    1 Bit        Muxes := 15    
+	   8 Input    1 Bit        Muxes := 14    
+	  28 Input    1 Bit        Muxes := 25    
+	   3 Input    1 Bit        Muxes := 4     
+	  11 Input    1 Bit        Muxes := 8     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP scale_product_reg, operation Mode is: ((A:0xb504f3)*B)'.
+DSP Report: register scale_product_reg is absorbed into DSP scale_product_reg.
+DSP Report: operator scale_product0 is absorbed into DSP scale_product_reg.
+DSP Report: Generating DSP p_0_out, operation Mode is: A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP p_0_out, operation Mode is: A*B2.
+DSP Report: register B is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP p_0_out, operation Mode is: A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP p_0_out, operation Mode is: A*B2.
+DSP Report: register B is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+INFO: [Synth 8-6904] The RAM "reader/burst_lengths_reg" of size (depth=8 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "writer/burst_lengths_reg" of size (depth=8 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "reader/burst_lengths_reg" of size (depth=8 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "writer/burst_lengths_reg" of size (depth=8 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:26 ; elapsed = 00:01:24 . Memory (MB): peak = 3465.988 ; gain = 1893.426 ; free physical = 8368 ; free virtual = 27067
+---------------------------------------------------------------------------------
+ Sort Area is attention_qk_engine scale_product_reg_0 : 0 0 : 549 549 : Used 2 time 100
+ Sort Area is attention_group_head__GC0 p_0_out_2 : 0 0 : 2898 2898 : Used 1 time 0
+ Sort Area is attention_group_head__GC0 p_0_out_6 : 0 0 : 2898 2898 : Used 1 time 0
+ Sort Area is attention_group_head__GC0 p_0_out_4 : 0 0 : 1032 1032 : Used 1 time 0
+ Sort Area is attention_group_head__GC0 p_0_out_7 : 0 0 : 1032 1032 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++----------------------+---------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name           | RTL Object                | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++----------------------+---------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|attention_weighted_v: | bank[0].totals_reg        | 32 x 32(READ_FIRST)    | W | R |                        |   |   | Port A           | 1      | 0      |                 | 
+|attention_weighted_v: | bank[0].accumulators_reg  | 32 x 32(READ_FIRST)    | W |   | 32 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      |                 | 
+|attention_weighted_v: | bank[1].totals_reg        | 32 x 32(READ_FIRST)    | W | R |                        |   |   | Port A           | 1      | 0      |                 | 
+|attention_weighted_v: | bank[1].accumulators_reg  | 32 x 32(READ_FIRST)    | W |   | 32 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      |                 | 
+|attention_weighted_v: | bank[2].totals_reg        | 32 x 32(READ_FIRST)    | W | R |                        |   |   | Port A           | 1      | 0      |                 | 
+|attention_weighted_v: | bank[2].accumulators_reg  | 32 x 32(READ_FIRST)    | W |   | 32 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      |                 | 
+|attention_weighted_v: | bank[3].totals_reg        | 32 x 32(READ_FIRST)    | W | R |                        |   |   | Port A           | 1      | 0      |                 | 
+|attention_weighted_v: | bank[3].accumulators_reg  | 32 x 32(READ_FIRST)    | W |   | 32 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      |                 | 
+|softmax/exp_buffer    | memory_reg                | 4 K x 32(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 4      | 2,1,1           | 
+|softmax               | scores_reg                | 4 K x 16(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 2      | 1,1             | 
+|attention_group_dma   | bank[1].scores_reg        | 4 K x 16(READ_FIRST)   | W |   | 4 K x 16(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 1,1             | 
+|attention_group_dma   | bank[0].scores_reg        | 4 K x 16(READ_FIRST)   | W |   | 4 K x 16(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 1,1             | 
+|attention_group_dma   | bank[1].probabilities_reg | 4 K x 16(READ_FIRST)   | W |   | 4 K x 16(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 1,1             | 
+|attention_group_dma   | bank[0].probabilities_reg | 4 K x 16(READ_FIRST)   | W |   | 4 K x 16(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 1,1             | 
++----------------------+---------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++----------------------+-------------------+----------------+----------------------+-----------------+
+|Module Name           | RTL Object        | Inference      | Size (Depth x Width) | Primitives      | 
++----------------------+-------------------+----------------+----------------------+-----------------+
+|attention_qk_engine:  | key_words_reg     | User Attribute | 128 x 128            | RAM64M8 x 38    | 
+|attention_weighted_v: | saved_words_reg   | User Attribute | 16 x 128             | RAM16X1S x 128  | 
+|reader                | burst_lengths_reg | Implied        | 8 x 8                | RAM32M16 x 1    | 
+|writer                | burst_lengths_reg | Implied        | 8 x 8                | RAM32M16 x 1    | 
++----------------------+-------------------+----------------+----------------------+-----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++--------------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name         | DSP Mapping       | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++--------------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|attention_qk_engine | ((A:0xb504f3)*B)' | 24     | 8      | -      | -      | 32     | 0    | 0    | -    | -    | -     | 1    | 0    | 
+|fp32_fma            | A*B               | 24     | 7      | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_fma            | A*B2              | 24     | 17     | -      | -      | 41     | 0    | 1    | -    | -    | -     | 0    | 0    | 
+|softmax_row_engine  | A*B               | 24     | 7      | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|softmax_row_engine  | A*B2              | 24     | 17     | -      | -      | 41     | 0    | 1    | -    | -    | -     | 0    | 0    | 
++--------------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:26 ; elapsed = 00:01:24 . Memory (MB): peak = 3465.988 ; gain = 1893.426 ; free physical = 8372 ; free virtual = 27071
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++----------------------+---------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name           | RTL Object                | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++----------------------+---------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|attention_weighted_v: | bank[0].totals_reg        | 32 x 32(READ_FIRST)    | W | R |                        |   |   | Port A           | 1      | 0      |                 | 
+|attention_weighted_v: | bank[0].accumulators_reg  | 32 x 32(READ_FIRST)    | W |   | 32 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      |                 | 
+|attention_weighted_v: | bank[1].totals_reg        | 32 x 32(READ_FIRST)    | W | R |                        |   |   | Port A           | 1      | 0      |                 | 
+|attention_weighted_v: | bank[1].accumulators_reg  | 32 x 32(READ_FIRST)    | W |   | 32 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      |                 | 
+|attention_weighted_v: | bank[2].totals_reg        | 32 x 32(READ_FIRST)    | W | R |                        |   |   | Port A           | 1      | 0      |                 | 
+|attention_weighted_v: | bank[2].accumulators_reg  | 32 x 32(READ_FIRST)    | W |   | 32 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      |                 | 
+|attention_weighted_v: | bank[3].totals_reg        | 32 x 32(READ_FIRST)    | W | R |                        |   |   | Port A           | 1      | 0      |                 | 
+|attention_weighted_v: | bank[3].accumulators_reg  | 32 x 32(READ_FIRST)    | W |   | 32 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      |                 | 
+|softmax/exp_buffer    | memory_reg                | 4 K x 32(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 4      | 2,1,1           | 
+|softmax               | scores_reg                | 4 K x 16(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 2      | 1,1             | 
+|attention_group_dma   | bank[1].scores_reg        | 4 K x 16(READ_FIRST)   | W |   | 4 K x 16(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 1,1             | 
+|attention_group_dma   | bank[0].scores_reg        | 4 K x 16(READ_FIRST)   | W |   | 4 K x 16(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 1,1             | 
+|attention_group_dma   | bank[1].probabilities_reg | 4 K x 16(READ_FIRST)   | W |   | 4 K x 16(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 1,1             | 
+|attention_group_dma   | bank[0].probabilities_reg | 4 K x 16(READ_FIRST)   | W |   | 4 K x 16(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 1,1             | 
++----------------------+---------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+
+Distributed RAM: Final Mapping Report
++----------------------+-------------------+----------------+----------------------+-----------------+
+|Module Name           | RTL Object        | Inference      | Size (Depth x Width) | Primitives      | 
++----------------------+-------------------+----------------+----------------------+-----------------+
+|attention_qk_engine:  | key_words_reg     | User Attribute | 128 x 128            | RAM64M8 x 38    | 
+|attention_weighted_v: | saved_words_reg   | User Attribute | 16 x 128             | RAM16X1S x 128  | 
+|reader                | burst_lengths_reg | Implied        | 8 x 8                | RAM32M16 x 1    | 
+|writer                | burst_lengths_reg | Implied        | 8 x 8                | RAM32M16 x 1    | 
++----------------------+-------------------+----------------+----------------------+-----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance core/softmax/exp_buffer/memory_reg_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/softmax/exp_buffer/memory_reg_bram_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/softmax/exp_buffer/memory_reg_bram_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[0].values/bank[0].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[0].values/bank[0].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[0].values/bank[0].accumulators_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[0].values/bank[1].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[0].values/bank[1].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[0].values/bank[1].accumulators_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[0].values/bank[2].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[0].values/bank[2].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[0].values/bank[2].accumulators_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[0].values/bank[3].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[0].values/bank[3].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[0].values/bank[3].accumulators_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[1].values/bank[0].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[1].values/bank[0].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[1].values/bank[0].accumulators_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[1].values/bank[1].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[1].values/bank[1].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[1].values/bank[1].accumulators_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[1].values/bank[2].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[1].values/bank[2].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[1].values/bank[2].accumulators_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[1].values/bank[3].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[1].values/bank[3].totals_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/values/head[1].values/bank[3].accumulators_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/softmax/scores_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/softmax/scores_reg_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/bank[1].scores_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/bank[1].scores_reg_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/bank[0].scores_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/bank[0].scores_reg_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/bank[1].probabilities_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/bank[1].probabilities_reg_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/bank[0].probabilities_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance core/bank[0].probabilities_reg_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:32 ; elapsed = 00:01:30 . Memory (MB): peak = 3465.988 ; gain = 1893.426 ; free physical = 8372 ; free virtual = 27071
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:36 ; elapsed = 00:01:34 . Memory (MB): peak = 3465.988 ; gain = 1893.426 ; free physical = 8382 ; free virtual = 27082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:36 ; elapsed = 00:01:34 . Memory (MB): peak = 3465.988 ; gain = 1893.426 ; free physical = 8383 ; free virtual = 27083
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:37 ; elapsed = 00:01:35 . Memory (MB): peak = 3465.988 ; gain = 1893.426 ; free physical = 8382 ; free virtual = 27082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:38 ; elapsed = 00:01:36 . Memory (MB): peak = 3465.988 ; gain = 1893.426 ; free physical = 8382 ; free virtual = 27082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:38 ; elapsed = 00:01:36 . Memory (MB): peak = 3465.988 ; gain = 1893.426 ; free physical = 8387 ; free virtual = 27087
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:38 ; elapsed = 00:01:36 . Memory (MB): peak = 3465.988 ; gain = 1893.426 ; free physical = 8387 ; free virtual = 27087
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++--------------------+------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name         | RTL Name                           | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++--------------------+------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|attention_group_dma | core/qk/head[0].qk/lane_reg[5][2]  | 6      | 6     | YES          | NO                 | YES               | 6      | 0       | 
+|attention_group_dma | core/qk/head[0].qk/lane_reg[10][2] | 5      | 6     | YES          | NO                 | YES               | 6      | 0       | 
++--------------------+------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++--------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name         | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++--------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|attention_qk_engine | ((A*B)')'   | 24     | 8      | -      | -      | 32     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|attention_qk_engine | ((A*B)')'   | 24     | 8      | -      | -      | 32     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|softmax_row_engine  | A*B         | 24     | 7      | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|softmax_row_engine  | A*B''       | 24     | 17     | -      | -      | 41     | 0    | 2    | -    | -    | -     | 0    | 0    | 
+|fp32_fma            | A*B         | 24     | 7      | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_fma            | A*B'        | 24     | 17     | -      | -      | 41     | 0    | 1    | -    | -    | -     | 0    | 0    | 
++--------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |CARRY8          |   548|
+|2     |DSP48E2         |     3|
+|3     |DSP_ALU         |     3|
+|4     |DSP_A_B_DATA    |     3|
+|5     |DSP_C_DATA      |     3|
+|6     |DSP_MULTIPLIER  |     3|
+|7     |DSP_M_DATA      |     3|
+|8     |DSP_OUTPUT      |     3|
+|9     |DSP_PREADD      |     3|
+|10    |DSP_PREADD_DATA |     3|
+|11    |LUT1            |   558|
+|12    |LUT2            |  2774|
+|13    |LUT3            |  3064|
+|14    |LUT4            |  5940|
+|15    |LUT5            |  3985|
+|16    |LUT6            |  8095|
+|17    |MUXF7           |   646|
+|18    |MUXF8           |   293|
+|19    |RAM16X1S        |   256|
+|20    |RAM32M16        |     2|
+|21    |RAM64M          |     4|
+|22    |RAM64M8         |    72|
+|23    |RAMB18E2        |    16|
+|24    |RAMB36E2        |    14|
+|25    |SRL16E          |    12|
+|26    |FDRE            | 17192|
+|27    |FDSE            |   145|
++------+----------------+------+
+
+Report Instance Areas: 
++------+--------------------------+-------------------------------------------------+------+
+|      |Instance                  |Module                                           |Cells |
++------+--------------------------+-------------------------------------------------+------+
+|1     |top                       |                                                 | 43643|
+|2     |  core                    |attention_group_head                             | 41335|
+|3     |    qk                    |attention_group_qk                               | 15289|
+|4     |      \head[0].qk         |attention_qk_engine                              |  7563|
+|5     |        scale_product_reg |\core/qk/head[1].qk/scale_product_reg_funnel__1  |     8|
+|6     |      \head[1].qk         |attention_qk_engine_1                            |  7601|
+|7     |        scale_product_reg |\core/qk/head[1].qk/scale_product_reg_funnel     |     8|
+|8     |    softmax               |softmax_row_engine                               |  8065|
+|9     |      exp_buffer          |softmax_exponential_buffer                       |     7|
+|10    |      p_0_out__0          |\core/softmax/p_0_out__0_funnel                  |     8|
+|11    |      divider             |fp32_divide                                      |  1006|
+|12    |      exponential         |fp32_exp_negative                                |  3821|
+|13    |        fused             |fp32_fma                                         |  3529|
+|14    |    values                |attention_group_v                                | 17781|
+|15    |      \head[0].values     |attention_weighted_v                             |  8753|
+|16    |      \head[1].values     |attention_weighted_v_0                           |  8920|
+|17    |  reader                  |axi_read_stream                                  |   771|
+|18    |  writer                  |axi_write_stream                                 |   584|
++------+--------------------------+-------------------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:38 ; elapsed = 00:01:36 . Memory (MB): peak = 3465.988 ; gain = 1893.426 ; free physical = 8387 ; free virtual = 27086
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 3 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:38 ; elapsed = 00:01:36 . Memory (MB): peak = 3465.988 ; gain = 1893.426 ; free physical = 8387 ; free virtual = 27086
+Synthesis Optimization Complete : Time (s): cpu = 00:01:38 ; elapsed = 00:01:36 . Memory (MB): peak = 3465.996 ; gain = 1893.426 ; free physical = 8387 ; free virtual = 27086
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.21 ; elapsed = 00:00:00.2 . Memory (MB): peak = 3465.996 ; gain = 0.000 ; free physical = 8557 ; free virtual = 27256
+INFO: [Netlist 29-17] Analyzing 1827 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell core/values/head[0].values/bank[0].totals_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell core/values/head[0].values/bank[1].totals_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell core/values/head[0].values/bank[2].totals_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell core/values/head[0].values/bank[3].totals_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell core/values/head[1].values/bank[0].totals_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell core/values/head[1].values/bank[1].totals_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell core/values/head[1].values/bank[2].totals_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell core/values/head[1].values/bank[3].totals_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3522.055 ; gain = 0.000 ; free physical = 8524 ; free virtual = 27223
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 340 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 6 instances
+  RAM16X1S => RAM32X1S (RAMS32): 256 instances
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 2 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 4 instances
+  RAM64M8 => RAM64M8 (RAMD64E(x8)): 72 instances
+
+Synth Design complete | Checksum: 85e36cb3
+INFO: [Common 17-83] Releasing license: Synthesis
+101 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:45 ; elapsed = 00:01:41 . Memory (MB): peak = 3522.090 ; gain = 1949.562 ; free physical = 8524 ; free virtual = 27224
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3111.387; main = 2987.392; forked = 341.055
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4460.223; main = 3522.059; forked = 994.230
+# create_clock -name clk -period 4.000 [get_ports clk]
+# set_input_delay 0 -clock clk [get_ports -filter {DIRECTION == IN && NAME != clk}]
+# set_output_delay 0 -clock clk [get_ports -filter {DIRECTION == OUT}]
+# report_utilization -file [file join $output utilization.rpt]
+# report_timing_summary -file [file join $output timing.rpt]
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:19 ; elapsed = 00:00:17 . Memory (MB): peak = 4517.586 ; gain = 995.496 ; free physical = 7713 ; free virtual = 26414
+# report_timing -max_paths 20 -file [file join $output critical.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 20 -nworst 1 -delay_type max -sort_by slack.
+# set addresses [get_cells -quiet -filter {
+#     NAME =~ q_addr_reg* || NAME =~ k_addr_reg* || NAME =~ v_addr_reg* || NAME =~ y_addr_reg*
+# }]
+# set endpoints [get_cells -quiet -filter {
+#     NAME =~ q_end_reg* || NAME =~ k_end_reg* || NAME =~ v_end_reg* || NAME =~ y_end_reg*
+# }]
+# set predicates [get_cells -quiet -filter {NAME =~ *_ok_reg*}]
+# set decision [get_cells -quiet -filter {
+#     NAME =~ state_reg* || NAME =~ FSM_sequential_state_reg* || NAME =~ errors_reg* || NAME =~ busy_reg*
+# }]
+# set live_address [get_ports -quiet {
+#     cmd_q_addr[*] cmd_k_addr[*] cmd_v_addr[*] cmd_y_addr[*]
+# }]
+# proc report_family {output label sources targets} {
+#     set filename [file join $output ${label}.rpt]
+#     if {![llength $sources] || ![llength $targets]} {
+#         set f [open $filename w]
+#         puts $f "NO_OBJECTS: sources=[llength $sources] targets=[llength $targets]"
+#         close $f
+#         return
+#     }
+#     set paths [get_timing_paths -quiet -setup -from $sources -to $targets -max_paths 1]
+#     if {![llength $paths]} {
+#         set f [open $filename w]
+#         puts $f "NO_PATH: sources=[llength $sources] targets=[llength $targets]"
+#         close $f
+#         return
+#     }
+#     report_timing -from $sources -to $targets -max_paths 10 -file $filename
+# }
+# report_family $output captured-address-to-endpoints $addresses $endpoints
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+# report_family $output endpoints-to-predicates $endpoints $predicates
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+# report_family $output captured-address-to-predicates $addresses $predicates
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+# report_family $output predicates-to-decision $predicates $decision
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+# report_family $output direct-address-to-decision $addresses $decision
+# report_family $output live-address-to-decision $live_address $decision
+# set f [open [file join $output collections.txt] w]
+# foreach {name collection} [list addresses $addresses endpoints $endpoints \
+#                               predicates $predicates decision $decision live_address $live_address] {
+#     puts $f "$name [llength $collection]"
+# }
+# close $f
+# puts "GROUP_DMA_CHECK_OOC output=$output"
+GROUP_DMA_CHECK_OOC output=/home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/build/group_dma_check_probe/candidate
+INFO: [Common 17-206] Exiting Vivado at Wed Oct  7 17:47:28 2026...

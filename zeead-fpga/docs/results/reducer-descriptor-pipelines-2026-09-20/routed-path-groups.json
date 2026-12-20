@@ -1,0 +1,74 @@
+{
+  "vec/core/reducer": {
+    "reported_paths": 34,
+    "worst_slack_ns": -0.437,
+    "worst_path": {
+      "slack_ns": -0.437,
+      "source": "system_i/control/inst/u_core/vec/core/reducer/count_reg[15]/C",
+      "destination": "system_i/control/inst/u_core/vec/core/reducer/partial_reg[sign]/D"
+    }
+  },
+  "mvm/controller": {
+    "reported_paths": 14,
+    "worst_slack_ns": -0.366,
+    "worst_path": {
+      "slack_ns": -0.366,
+      "source": "system_i/control/inst/u_core/layer/layer/FSM_sequential_state_reg[2]/C",
+      "destination": "system_i/control/inst/u_core/mvm/controller/done_reg/D"
+    }
+  },
+  "attention/core/probabilities/softmax": {
+    "reported_paths": 2,
+    "worst_slack_ns": -0.298,
+    "worst_path": {
+      "slack_ns": -0.298,
+      "source": "system_i/control/inst/u_core/attention/core/probabilities/softmax/lanes_reg[13][5]/C",
+      "destination": "system_i/control/inst/u_core/attention/core/probabilities/softmax/partial_reg[sign]/D"
+    }
+  },
+  "mvm/lane[1].dma/radix3_path.core/dot": {
+    "reported_paths": 14,
+    "worst_slack_ns": -0.298,
+    "worst_path": {
+      "slack_ns": -0.298,
+      "source": "system_i/control/inst/u_core/mvm/lane[1].dma/radix3_path.core/decoder/rom_bank[5].a_reg/CLKARDCLK",
+      "destination": "system_i/control/inst/u_core/mvm/lane[1].dma/radix3_path.core/dot/beat_sum_reg[22]/D"
+    }
+  },
+  "attention/core/probabilities/softmax/exponential/fused": {
+    "reported_paths": 20,
+    "worst_slack_ns": -0.275,
+    "worst_path": {
+      "slack_ns": -0.275,
+      "source": "system_i/control/inst/u_core/attention/core/probabilities/softmax/exponential/fused/product_reg[significand][30]/C",
+      "destination": "system_i/control/inst/u_core/attention/core/probabilities/softmax/exponential/fused/sum_reg[sign]/D"
+    }
+  },
+  "mvm/lane[0].dma": {
+    "reported_paths": 6,
+    "worst_slack_ns": -0.129,
+    "worst_path": {
+      "slack_ns": -0.129,
+      "source": "system_i/control/inst/u_core/mvm/controller/child_cols_reg[7]/C",
+      "destination": "system_i/control/inst/u_core/mvm/lane[0].dma/state_reg[0]/CE"
+    }
+  },
+  "vec/core/p_3_out": {
+    "reported_paths": 2,
+    "worst_slack_ns": -0.053,
+    "worst_path": {
+      "slack_ns": -0.053,
+      "source": "system_i/control/inst/u_core/vec/core/first_partial_q_reg[significand][6]/C",
+      "destination": "system_i/control/inst/u_core/vec/core/p_3_out/DSP_A_B_DATA_INST/RSTB"
+    }
+  },
+  "vec/rotation/rotation": {
+    "reported_paths": 8,
+    "worst_slack_ns": -0.048,
+    "worst_path": {
+      "slack_ns": -0.048,
+      "source": "system_i/control/inst/u_core/vec/rotation/rotation/products_reg[1][significand][12]/C",
+      "destination": "system_i/control/inst/u_core/vec/rotation/rotation/rounded_reg[1][10]/S"
+    }
+  }
+}

@@ -1,0 +1,271 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/ternary_dot.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_dot
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/ternary_matvec.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_matvec
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/radix3_decode.sv" into library work
+INFO: [VRFC 10-311] analyzing module radix3_decode
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/radix3_matvec.sv" into library work
+INFO: [VRFC 10-311] analyzing module radix3_matvec
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/bitnet_float_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/bf16_quant_params.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quant_params
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/bf16_quant_element.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quant_element
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/bf16_quantizer.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quantizer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/bf16_mul.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_mul
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/bf16_projection_scale.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_projection_scale
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/bitnet_board_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/bitnet_model_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/axi_read_stream.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_read_stream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/axi_write_stream.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_write_stream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/matvec_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/tests/axi_test_memory.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_test_memory
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/matvec_partition_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_partition_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/rtl/matvec_parallel_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_parallel_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/tests/matvec_parallel_dma_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_parallel_dma_tb
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab matvec_parallel_dma_tb -generic_top RADIX3=1 -generic_top PORTS=4 -s radix3_matvec_sim 
+Multi-threading is on. Using 18 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.bitnet_board_pkg
+Compiling package work.bitnet_model_pkg
+Compiling package work.bitnet_float_pkg
+Compiling module work.matvec_partition_controller(PORT...
+Compiling module work.bf16_mul
+Compiling module work.bf16_projection_scale
+Compiling module work.bf16_quant_params
+Compiling module work.bf16_quant_element
+Compiling module work.bf16_quantizer_default
+Compiling module work.radix3_decode
+Compiling module work.ternary_dot(LANES=128,ACT_W=16)
+Compiling module work.radix3_matvec_default
+Compiling module work.axi_read_stream_default
+Compiling module work.axi_write_stream_default
+Compiling module work.matvec_dma(RADIX3=1)
+Compiling module work.matvec_parallel_dma(PORTS=4)
+Compiling module work.axi_test_memory_default
+Compiling module work.matvec_parallel_dma_tb(PORTS=4)
+Built simulation snapshot radix3_matvec_sim
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sun Sep 20 06:17:59 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/radix3_matvec_sim/xsim_script.tcl
+# xsim {radix3_matvec_sim} -testplusarg CASES=103 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PROFILE command=0 rows=1 cols=64 cycles=28 reads=5 writes=1 errors=0
+PROFILE command=1 rows=9 cols=64 cycles=40 reads=21 writes=3 errors=0
+PROFILE command=2 rows=5 cols=2560 cycles=494 reads=480 writes=2 errors=0
+PROFILE command=3 rows=7 cols=6912 cycles=1197 reads=1473 writes=2 errors=0
+PROFILE command=4 rows=3 cols=6912 cycles=1004 reads=693 writes=1 errors=0
+PROFILE command=5 rows=3 cols=6912 cycles=1023 reads=693 writes=1 errors=0
+PROFILE command=6 rows=3 cols=6912 cycles=969 reads=693 writes=1 errors=0
+PROFILE command=7 rows=3 cols=6912 cycles=1025 reads=693 writes=1 errors=40
+PROFILE command=8 rows=3 cols=2560 cycles=408 reads=256 writes=1 errors=0
+PROFILE command=9 rows=3 cols=2560 cycles=420 reads=256 writes=1 errors=0
+PROFILE command=10 rows=1 cols=64 cycles=34 reads=9 writes=1 errors=0
+PROFILE command=11 rows=9 cols=64 cycles=47 reads=33 writes=3 errors=0
+PROFILE command=12 rows=5 cols=2560 cycles=642 reads=800 writes=2 errors=0
+PROFILE command=13 rows=7 cols=6912 cycles=1734 reads=2337 writes=2 errors=0
+PROFILE command=14 rows=3 cols=6912 cycles=1742 reads=1125 writes=1 errors=0
+PROFILE command=15 rows=3 cols=6912 cycles=1690 reads=1125 writes=1 errors=0
+PROFILE command=16 rows=3 cols=6912 cycles=1649 reads=1125 writes=1 errors=0
+PROFILE command=17 rows=3 cols=6912 cycles=1652 reads=1125 writes=1 errors=40
+PROFILE command=18 rows=3 cols=2560 cycles=620 reads=416 writes=1 errors=0
+PROFILE command=19 rows=3 cols=2560 cycles=638 reads=416 writes=1 errors=0
+PROFILE command=20 rows=1 cols=2560 cycles=603 reads=352 writes=1 errors=0
+PROFILE command=21 rows=1 cols=2560 cycles=527 reads=353 writes=1 errors=0
+PROFILE command=22 rows=4 cols=2560 cycles=648 reads=448 writes=1 errors=0
+PROFILE command=23 rows=4 cols=2560 cycles=673 reads=449 writes=1 errors=0
+PROFILE command=24 rows=5 cols=2560 cycles=786 reads=480 writes=1 errors=0
+PROFILE command=25 rows=5 cols=2560 cycles=735 reads=481 writes=1 errors=0
+PROFILE command=26 rows=8 cols=2560 cycles=865 reads=576 writes=1 errors=0
+PROFILE command=27 rows=8 cols=2560 cycles=901 reads=577 writes=1 errors=0
+PROFILE command=28 rows=9 cols=2560 cycles=868 reads=928 writes=2 errors=0
+PROFILE command=29 rows=9 cols=2560 cycles=855 reads=930 writes=2 errors=0
+PROFILE command=30 rows=17 cols=2560 cycles=844 reads=1504 writes=3 errors=0
+PROFILE command=31 rows=17 cols=2560 cycles=899 reads=1507 writes=3 errors=0
+PROFILE command=32 rows=5 cols=64 cycles=53 reads=13 writes=1 errors=80
+PROFILE command=33 rows=5 cols=64 cycles=55 reads=14 writes=1 errors=80
+PROFILE command=34 rows=9 cols=64 cycles=48 reads=25 writes=2 errors=80
+PROFILE command=35 rows=9 cols=64 cycles=72 reads=27 writes=2 errors=80
+PROFILE command=36 rows=5 cols=64 cycles=41 reads=13 writes=1 errors=c0
+PROFILE command=37 rows=5 cols=64 cycles=46 reads=14 writes=1 errors=c0
+PROFILE command=38 rows=5 cols=6912 cycles=1185 reads=1299 writes=2 errors=0
+PROFILE command=39 rows=5 cols=6912 cycles=1764 reads=2163 writes=2 errors=0
+PROFILE command=40 rows=5 cols=6912 cycles=8792 reads=1299 writes=1 errors=0
+PROFILE command=41 rows=5 cols=6912 cycles=8888 reads=1300 writes=1 errors=0
+PROFILE command=42 rows=5 cols=2560 cycles=433 reads=480 writes=2 errors=0
+PROFILE command=43 rows=5 cols=2560 cycles=652 reads=800 writes=2 errors=0
+PROFILE command=44 rows=5 cols=2560 cycles=3330 reads=480 writes=1 errors=0
+PROFILE command=45 rows=5 cols=2560 cycles=3269 reads=481 writes=1 errors=0
+PROFILE command=46 rows=5 cols=2560 cycles=428 reads=480 writes=2 errors=0
+PROFILE command=47 rows=5 cols=2560 cycles=691 reads=800 writes=2 errors=0
+PROFILE command=48 rows=5 cols=2560 cycles=3344 reads=480 writes=1 errors=0
+PROFILE command=49 rows=5 cols=2560 cycles=3315 reads=481 writes=1 errors=0
+PROFILE command=50 rows=5 cols=2560 cycles=444 reads=480 writes=2 errors=0
+PROFILE command=51 rows=5 cols=2560 cycles=676 reads=800 writes=2 errors=0
+PROFILE command=52 rows=5 cols=2560 cycles=3305 reads=480 writes=1 errors=0
+PROFILE command=53 rows=5 cols=2560 cycles=3290 reads=481 writes=1 errors=0
+PROFILE command=54 rows=5 cols=2560 cycles=417 reads=480 writes=2 errors=0
+PROFILE command=55 rows=5 cols=2560 cycles=681 reads=800 writes=2 errors=0
+PROFILE command=56 rows=5 cols=2560 cycles=3276 reads=480 writes=1 errors=0
+PROFILE command=57 rows=5 cols=2560 cycles=3271 reads=481 writes=1 errors=0
+PROFILE command=58 rows=5 cols=2560 cycles=481 reads=480 writes=2 errors=0
+PROFILE command=59 rows=5 cols=2560 cycles=623 reads=800 writes=2 errors=0
+PROFILE command=60 rows=5 cols=2560 cycles=3311 reads=480 writes=1 errors=0
+PROFILE command=61 rows=5 cols=2560 cycles=3278 reads=481 writes=1 errors=0
+PROFILE command=62 rows=5 cols=2560 cycles=469 reads=480 writes=2 errors=0
+PROFILE command=63 rows=5 cols=2560 cycles=707 reads=800 writes=2 errors=0
+PROFILE command=64 rows=5 cols=2560 cycles=3361 reads=480 writes=1 errors=0
+PROFILE command=65 rows=5 cols=2560 cycles=3291 reads=481 writes=1 errors=0
+PROFILE command=66 rows=1 cols=64 cycles=113 reads=9 writes=1 errors=0
+PROFILE command=67 rows=1 cols=64 cycles=131 reads=10 writes=1 errors=0
+PROFILE command=68 rows=5 cols=2560 cycles=3374 reads=480 writes=1 errors=0
+PROFILE command=69 rows=5 cols=2560 cycles=3313 reads=481 writes=1 errors=0
+PROFILE command=70 rows=9 cols=6912 cycles=9202 reads=2511 writes=2 errors=0
+PROFILE command=71 rows=9 cols=6912 cycles=9260 reads=2513 writes=2 errors=0
+PROFILE command=72 rows=5 cols=64 cycles=125 reads=13 writes=1 errors=0
+PROFILE command=73 rows=5 cols=64 cycles=115 reads=14 writes=1 errors=0
+PROFILE command=74 rows=5 cols=64 cycles=128 reads=13 writes=1 errors=0
+PROFILE command=75 rows=5 cols=64 cycles=121 reads=14 writes=1 errors=0
+PROFILE command=76 rows=5 cols=64 cycles=122 reads=13 writes=1 errors=0
+PROFILE command=77 rows=5 cols=64 cycles=130 reads=14 writes=1 errors=0
+PROFILE command=78 rows=5 cols=64 cycles=114 reads=13 writes=1 errors=100
+PROFILE command=79 rows=5 cols=64 cycles=124 reads=14 writes=1 errors=100
+PROFILE command=80 rows=5 cols=2560 cycles=3256 reads=800 writes=2 errors=0
+PROFILE command=81 rows=5 cols=2560 cycles=3258 reads=480 writes=1 errors=0
+PROFILE command=82 rows=5 cols=2560 cycles=3297 reads=481 writes=1 errors=0
+PROFILE command=83 rows=17 cols=6912 cycles=1674 reads=2775 writes=5 errors=0
+PROFILE command=84 rows=128 cols=6912 cycles=4785 reads=12864 writes=32 errors=0
+PROFILE command=85 rows=17 cols=6912 cycles=2252 reads=4071 writes=5 errors=0
+PROFILE command=86 rows=128 cols=6912 cycles=5348 reads=14592 writes=32 errors=0
+PROFILE command=87 rows=17 cols=6912 cycles=9312 reads=4071 writes=3 errors=0
+PROFILE command=88 rows=17 cols=6912 cycles=9271 reads=4074 writes=3 errors=0
+PROFILE command=89 rows=128 cols=6912 cycles=12232 reads=14592 writes=16 errors=0
+PROFILE command=90 rows=128 cols=6912 cycles=12287 reads=14596 writes=16 errors=0
+PROFILE command=91 rows=17 cols=2560 cycles=660 reads=1024 writes=5 errors=0
+PROFILE command=92 rows=128 cols=2560 cycles=1782 reads=4736 writes=32 errors=0
+PROFILE command=93 rows=17 cols=2560 cycles=891 reads=1504 writes=5 errors=0
+PROFILE command=94 rows=128 cols=2560 cycles=1997 reads=5376 writes=32 errors=0
+PROFILE command=95 rows=17 cols=2560 cycles=3480 reads=1504 writes=3 errors=0
+PROFILE command=96 rows=17 cols=2560 cycles=3447 reads=1507 writes=3 errors=0
+PROFILE command=97 rows=128 cols=2560 cycles=4613 reads=5376 writes=16 errors=0
+PROFILE command=98 rows=128 cols=2560 cycles=4585 reads=5380 writes=16 errors=0
+PROFILE command=99 rows=17 cols=2560 cycles=637 reads=1024 writes=5 errors=0
+PROFILE command=100 rows=128 cols=2560 cycles=1786 reads=4736 writes=32 errors=0
+PROFILE command=101 rows=17 cols=2560 cycles=871 reads=1504 writes=5 errors=0
+PROFILE command=102 rows=128 cols=2560 cycles=2036 reads=5376 writes=32 errors=0
+PROFILE command=103 rows=17 cols=2560 cycles=3444 reads=1504 writes=3 errors=0
+PROFILE command=104 rows=17 cols=2560 cycles=3460 reads=1507 writes=3 errors=0
+PROFILE command=105 rows=128 cols=2560 cycles=4603 reads=5376 writes=16 errors=0
+PROFILE command=106 rows=128 cols=2560 cycles=4622 reads=5380 writes=16 errors=0
+PROFILE command=107 rows=17 cols=2560 cycles=648 reads=1024 writes=5 errors=0
+PROFILE command=108 rows=128 cols=2560 cycles=1721 reads=4736 writes=32 errors=0
+PROFILE command=109 rows=17 cols=2560 cycles=875 reads=1504 writes=5 errors=0
+PROFILE command=110 rows=128 cols=2560 cycles=2025 reads=5376 writes=32 errors=0
+PROFILE command=111 rows=17 cols=2560 cycles=3457 reads=1504 writes=3 errors=0
+PROFILE command=112 rows=17 cols=2560 cycles=3539 reads=1507 writes=3 errors=0
+PROFILE command=113 rows=128 cols=2560 cycles=4595 reads=5376 writes=16 errors=0
+PROFILE command=114 rows=128 cols=2560 cycles=4559 reads=5380 writes=16 errors=0
+PROFILE command=115 rows=17 cols=2560 cycles=608 reads=1024 writes=5 errors=0
+PROFILE command=116 rows=128 cols=2560 cycles=1827 reads=4736 writes=32 errors=0
+PROFILE command=117 rows=17 cols=2560 cycles=855 reads=1504 writes=5 errors=0
+PROFILE command=118 rows=128 cols=2560 cycles=2041 reads=5376 writes=32 errors=0
+PROFILE command=119 rows=17 cols=2560 cycles=3411 reads=1504 writes=3 errors=0
+PROFILE command=120 rows=17 cols=2560 cycles=3416 reads=1507 writes=3 errors=0
+PROFILE command=121 rows=128 cols=2560 cycles=4646 reads=5376 writes=16 errors=0
+PROFILE command=122 rows=128 cols=2560 cycles=4588 reads=5380 writes=16 errors=0
+PROFILE command=123 rows=17 cols=2560 cycles=647 reads=1024 writes=5 errors=0
+PROFILE command=124 rows=128 cols=2560 cycles=1783 reads=4736 writes=32 errors=0
+PROFILE command=125 rows=17 cols=2560 cycles=851 reads=1504 writes=5 errors=0
+PROFILE command=126 rows=128 cols=2560 cycles=2003 reads=5376 writes=32 errors=0
+PROFILE command=127 rows=17 cols=2560 cycles=3434 reads=1504 writes=3 errors=0
+PROFILE command=128 rows=17 cols=2560 cycles=3426 reads=1507 writes=3 errors=0
+PROFILE command=129 rows=128 cols=2560 cycles=4662 reads=5376 writes=16 errors=0
+PROFILE command=130 rows=128 cols=2560 cycles=4562 reads=5380 writes=16 errors=0
+PROFILE command=131 rows=17 cols=2560 cycles=629 reads=1024 writes=5 errors=0
+PROFILE command=132 rows=128 cols=2560 cycles=1744 reads=4736 writes=32 errors=0
+PROFILE command=133 rows=17 cols=2560 cycles=873 reads=1504 writes=5 errors=0
+PROFILE command=134 rows=128 cols=2560 cycles=2070 reads=5376 writes=32 errors=0
+PROFILE command=135 rows=17 cols=2560 cycles=3442 reads=1504 writes=3 errors=0
+PROFILE command=136 rows=17 cols=2560 cycles=3430 reads=1507 writes=3 errors=0
+PROFILE command=137 rows=128 cols=2560 cycles=4636 reads=5376 writes=16 errors=0
+PROFILE command=138 rows=128 cols=2560 cycles=4590 reads=5380 writes=16 errors=0
+PROFILE command=139 rows=17 cols=2560 cycles=3463 reads=1504 writes=3 errors=0
+PROFILE command=140 rows=17 cols=2560 cycles=3453 reads=1507 writes=3 errors=0
+PROFILE command=141 rows=128 cols=2560 cycles=4601 reads=5376 writes=16 errors=0
+PROFILE command=142 rows=128 cols=2560 cycles=4600 reads=5380 writes=16 errors=0
+PROFILE command=144 rows=128 cols=2560 cycles=4605 reads=5380 writes=16 errors=0
+PROFILE command=146 rows=128 cols=2560 cycles=4540 reads=5380 writes=16 errors=0
+PROFILE command=148 rows=128 cols=2560 cycles=4573 reads=5380 writes=16 errors=0
+PROFILE command=150 rows=128 cols=2560 cycles=4529 reads=5380 writes=16 errors=0
+PROFILE command=152 rows=128 cols=2560 cycles=4598 reads=5380 writes=16 errors=0
+PROFILE command=154 rows=128 cols=2560 cycles=4596 reads=5380 writes=16 errors=0
+PROFILE command=155 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=156 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=157 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=158 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=159 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=160 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=161 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=162 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=163 rows=128 cols=2560 cycles=4565 reads=5380 writes=16 errors=0
+PROFILE command=164 rows=128 cols=2560 cycles=4634 reads=5380 writes=16 errors=0
+PROFILE command=165 rows=128 cols=2560 cycles=4617 reads=5380 writes=16 errors=0
+PROFILE command=166 rows=128 cols=2560 cycles=4572 reads=5376 writes=16 errors=0
+PROFILE command=167 rows=128 cols=2560 cycles=4573 reads=5376 writes=16 errors=2
+PROFILE command=168 rows=128 cols=2560 cycles=4619 reads=5376 writes=16 errors=4
+PROFILE command=169 rows=128 cols=2560 cycles=4575 reads=5376 writes=16 errors=2
+PROFILE command=170 rows=128 cols=2560 cycles=4589 reads=5376 writes=16 errors=4
+PROFILE command=171 rows=128 cols=2560 cycles=4608 reads=5376 writes=16 errors=2
+PROFILE command=172 rows=128 cols=2560 cycles=4599 reads=5376 writes=16 errors=4
+PROFILE command=173 rows=128 cols=2560 cycles=4625 reads=5376 writes=16 errors=2
+PROFILE command=174 rows=128 cols=2560 cycles=4628 reads=5376 writes=16 errors=4
+PROFILE command=175 rows=128 cols=2560 cycles=4564 reads=5376 writes=16 errors=2
+PROFILE command=176 rows=128 cols=2560 cycles=4605 reads=5376 writes=16 errors=4
+PROFILE command=177 rows=128 cols=2560 cycles=4586 reads=5376 writes=16 errors=6
+PROFILE command=178 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=179 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=180 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=181 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=182 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=183 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=184 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=185 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=186 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=187 rows=128 cols=2560 cycles=1 reads=0 writes=0 errors=1
+PROFILE command=188 rows=128 cols=2560 cycles=4616 reads=5376 writes=16 errors=0
+PROFILE command=189 rows=128 cols=2560 cycles=4609 reads=5376 writes=16 errors=0
+Concurrent read cycles: 24946
+PASS: 190 multiport DMA commands, CPU-reference row sums, padding, canaries, bounds, errors and reset
+$finish called at time : 4575451 ns : File "/home/kyle/fpga_transformer/.cache/performance-matvec-four-worktree/tests/matvec_parallel_dma_tb.sv" Line 390
+run: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:29 . Memory (MB): peak = 1428.707 ; gain = 0.000 ; free physical = 4818 ; free virtual = 7445
+exit
+INFO: xsimkernel Simulation Memory Usage: 281988 KB (Peak: 343164 KB), Simulation CPU Usage: 29650 ms
+INFO: [Common 17-206] Exiting xsim at Sun Sep 20 06:18:30 2026...

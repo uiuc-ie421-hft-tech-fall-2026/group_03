@@ -1,0 +1,166 @@
+{
+  "passed": true,
+  "heads": 4,
+  "fixture_commands": 15,
+  "extra_completed_commands": 37,
+  "profiles": [
+    {
+      "case": 0,
+      "heads": 4,
+      "tokens": 1,
+      "cycles": 2590,
+      "read_beats": 96,
+      "write_beats": 64,
+      "read_wait": 57
+    },
+    {
+      "case": 1,
+      "heads": 4,
+      "tokens": 2,
+      "cycles": 3434,
+      "read_beats": 128,
+      "write_beats": 64,
+      "read_wait": 64
+    },
+    {
+      "case": 2,
+      "heads": 4,
+      "tokens": 3,
+      "cycles": 4230,
+      "read_beats": 160,
+      "write_beats": 64,
+      "read_wait": 79
+    },
+    {
+      "case": 3,
+      "heads": 4,
+      "tokens": 5,
+      "cycles": 5862,
+      "read_beats": 224,
+      "write_beats": 64,
+      "read_wait": 140
+    },
+    {
+      "case": 4,
+      "heads": 4,
+      "tokens": 17,
+      "cycles": 17057,
+      "read_beats": 608,
+      "write_beats": 64,
+      "read_wait": 291
+    },
+    {
+      "case": 5,
+      "heads": 4,
+      "tokens": 17,
+      "cycles": 7860,
+      "read_beats": 608,
+      "write_beats": 64,
+      "read_wait": 283
+    },
+    {
+      "case": 6,
+      "heads": 4,
+      "tokens": 31,
+      "cycles": 30678,
+      "read_beats": 1056,
+      "write_beats": 64,
+      "read_wait": 500
+    },
+    {
+      "case": 7,
+      "heads": 4,
+      "tokens": 32,
+      "cycles": 31540,
+      "read_beats": 1088,
+      "write_beats": 64,
+      "read_wait": 567
+    },
+    {
+      "case": 8,
+      "heads": 4,
+      "tokens": 32,
+      "cycles": 13708,
+      "read_beats": 1088,
+      "write_beats": 64,
+      "read_wait": 601
+    },
+    {
+      "case": 9,
+      "heads": 4,
+      "tokens": 5,
+      "cycles": 3549,
+      "read_beats": 224,
+      "write_beats": 64,
+      "read_wait": 128
+    },
+    {
+      "case": 10,
+      "heads": 4,
+      "tokens": 5,
+      "cycles": 3505,
+      "read_beats": 224,
+      "write_beats": 64,
+      "read_wait": 93
+    },
+    {
+      "case": 11,
+      "heads": 4,
+      "tokens": 5,
+      "cycles": 3528,
+      "read_beats": 224,
+      "write_beats": 64,
+      "read_wait": 105
+    },
+    {
+      "case": 12,
+      "heads": 4,
+      "tokens": 2,
+      "cycles": 2663,
+      "read_beats": 128,
+      "write_beats": 64,
+      "read_wait": 71
+    },
+    {
+      "case": 13,
+      "heads": 4,
+      "tokens": 2,
+      "cycles": 2858,
+      "read_beats": 128,
+      "write_beats": 64,
+      "read_wait": 56
+    },
+    {
+      "case": 14,
+      "heads": 4,
+      "tokens": 2,
+      "cycles": 2891,
+      "read_beats": 128,
+      "write_beats": 64,
+      "read_wait": 80
+    }
+  ],
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_board_pkg.sv": "a2bfcd378b7dbfb66e34e39e96ea34c73e088e0203f2f8a0d77f4a5e8357f0ab",
+    "rtl/bitnet_fp32_pkg.sv": "25a27e26ac590b627cca44f56858094b1dc8c3961b755098480279373fd21f8f",
+    "rtl/fp32_fma.sv": "b872af336bc0d790d2b9cc8f2dd1d05d23042a1d255e12bd247689b27b455604",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "rtl/fp32_divide.sv": "7dfa2142aee233413ff64787f6efa65f1d41cdef03a63b8041160e3822839a16",
+    "rtl/softmax_row_engine.sv": "5d3f89862e18bc8f9c7e771fb0352d5171ab200f15390a445371455afb132b65",
+    "rtl/attention_qk_engine.sv": "41e2428bb8f24fe4dd0c291792e80e239d79a7b823ae19eab9dee6cbe6abae36",
+    "rtl/attention_group_qk.sv": "95917a68d8ff15773ed8750f9e2b4ff7d1d5814c6dcb6e0869e89705bc31a330",
+    "rtl/attention_weighted_v.sv": "3d45108feb44f37ee95eddc4d7413b3c546019df91a33a725be7fe74c034def9",
+    "rtl/attention_group_v.sv": "a3550d9836a834dbad66c1a82bab6e6c3e6f03e585514513945e9d83fc7fed19",
+    "rtl/attention_group_head.sv": "799b40000a52f9c5c0c9198f2273d1d127fa707de8e25b630d24a2b5041a8610",
+    "rtl/axi_read_stream.sv": "c4dcc36f2f0c86c94d970fc3d1aa1e6b3fe6309e74a30d5a1bbacf9f3f2b0a01",
+    "rtl/axi_write_stream.sv": "691e5f51f2bc56408e983757b77a4081554fa42732b17033db028aaaf950ac70",
+    "rtl/attention_group_dma.sv": "eae88a025675272042706f8e5b7e1a81f3e7844aff87de15b8d5a1c7c89d3abc",
+    "tests/axi_test_memory.sv": "343ddd740ef926f84d6d7e32001bfa235b63cf4596a77a873dff432d083b3d3c",
+    "tests/attention_group_dma_tb.sv": "7b4f563080d8f5a8777de6ad2375c13fba0897f357d80c52d12ba62cd8e20bc6",
+    "tools/sim_grouped_attention_dma.py": "c3cd5d681bb8f530406729fc5bbfcd10cb2cc86dbc506a452ee90d1dd5322c89"
+  },
+  "fixture_sha256": "40f28723c53c2a927234342b6557593a514d15b9ac0298cd56eb1ebba5a71f33",
+  "arithmetic_receipt_sha256": "8e5ae53e26b2d0839da68e230605c2236a9469672a4849683ab9a7adddeacf1e",
+  "scope": "Grouped AXI DMA with exact BF16 output, one K/V read per group, queued stalls, faults, aliases, boundaries and system reset; no layer integration, routing or physical performance acceptance."
+}

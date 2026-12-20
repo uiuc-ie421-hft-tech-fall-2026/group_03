@@ -1,0 +1,41 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Sun Sep 20 05:00:16 2026
+| Host         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command      : report_utilization -hierarchical -file /home/kyle/fpga_transformer/.cache/performance-grouped-qk-worktree/build/grouped-attention-synth-2/utilization.rpt
+| Design       : attention_group_head
+| Device       : xck26-sfvc784-2LV-c
+| Speed File   : -2LV
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------+------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+|         Instance         |         Module         | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++--------------------------+------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+| attention_group_head     |                  (top) |      31032 |      30776 |     256 |    0 | 17262 |     14 |     16 |    0 |         28 |
+|   (attention_group_head) |                  (top) |         40 |         40 |       0 |    0 |    88 |      8 |      0 |    0 |          0 |
+|   qk                     |     attention_group_qk |      10753 |      10753 |       0 |    0 | 13125 |      0 |      0 |    0 |          8 |
+|     head[1].qk           |  attention_qk_engine_1 |       5368 |       5368 |       0 |    0 |  6548 |      0 |      0 |    0 |          4 |
+|     head[0].qk           |    attention_qk_engine |       5346 |       5346 |       0 |    0 |  6538 |      0 |      0 |    0 |          4 |
+|   softmax                |     softmax_row_engine |       5199 |       5199 |       0 |    0 |  1503 |      6 |      0 |    0 |          4 |
+|     (softmax)            |     softmax_row_engine |       1876 |       1876 |       0 |    0 |   811 |      2 |      0 |    0 |          2 |
+|     divider              |            fp32_divide |        707 |        707 |       0 |    0 |   129 |      0 |      0 |    0 |          0 |
+|     exponential          |      fp32_exp_negative |       2614 |       2614 |       0 |    0 |   563 |      0 |      0 |    0 |          2 |
+|       (exponential)      |      fp32_exp_negative |         87 |         87 |       0 |    0 |   189 |      0 |      0 |    0 |          0 |
+|       fused              |               fp32_fma |       2527 |       2527 |       0 |    0 |   374 |      0 |      0 |    0 |          2 |
+|   values                 |      attention_group_v |      15040 |      14784 |     256 |    0 |  2546 |      0 |     16 |    0 |         16 |
+|     head[1].values       | attention_weighted_v_0 |       7550 |       7422 |     128 |    0 |  1256 |      0 |      8 |    0 |          8 |
+|     head[0].values       |   attention_weighted_v |       7462 |       7334 |     128 |    0 |  1256 |      0 |      8 |    0 |          8 |
++--------------------------+------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+
+

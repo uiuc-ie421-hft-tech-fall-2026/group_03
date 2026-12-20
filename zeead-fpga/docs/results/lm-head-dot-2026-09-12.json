@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "commands": 564,
+  "model_cases": 414,
+  "full_row_cycles": 331,
+  "sources": {
+    "rtl/lm_head_round.sv": "257a5454e28d99f518118ba658a81e721dfc20a498700c71252fea76575b0c11",
+    "rtl/lm_head_dot.sv": "5d423ad913173cad79430372aa0904bd43fc6702f2e29ac8621a053ea3fb41d9",
+    "tests/lm_head_dot_tb.sv": "d31c7b69967d27e8440986677037a1c861a9372258b684453f6393ca4bbda828",
+    "tools/sim_lm_head_dot.py": "8963a209c82915aca9c8f8547a6525afa57dd0bb1d05c4f0a51e89294b30b95c",
+    "tools/lm_head_audit.py": "fb4a2f153904543bac366776adb31e6a851a9bda721bec84aa5138e8fb7c7c68"
+  },
+  "provenance": {
+    "build/reference/full_model/model_vectors.npz": "f506208fd64062a1c688db4994f92814081124ed45ebb2d6362a21f504041b3e",
+    "build/lm_head_decode_audit/vectors.npz": "1d73b4d0767d97b316dfc2826584841a84ebc1d6299e7991ceab2593ec9bb5b2",
+    "checkpoint_sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b"
+  },
+  "vectors_sha256": "d0da86c738df835983e3a48ddb4661cb517732f822afe883c05b348f5da5c0a1",
+  "scope": "Eight-lane exact dot arithmetic and command/stream/reset checks; sampled model rows and finite-range synthetic inputs. No DDR, whole-vocabulary sequencing or deployment."
+}

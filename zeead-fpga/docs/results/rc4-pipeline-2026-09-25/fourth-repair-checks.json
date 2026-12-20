@@ -1,0 +1,39 @@
+{
+  "scope": "Staged fourth repair; not included in running v3 implementation; no timing acceptance",
+  "staged_commit": "2b4b71e",
+  "checks": {
+    "rope": {
+      "pass_lines": [
+        "PASS: all 2048 position/dimension coefficients, backpressure and reset"
+      ],
+      "log_sha256": "a719417fe4237a542f62668aaff248d0cfa7e58d0b548a83602689d346c950dc",
+      "source_log": "/home/kyle/fpga_transformer/.cache/rc4-next-worktree/build/rope_coefficients_sim_32/xsim.log"
+    },
+    "fma": {
+      "pass_lines": [
+        "PASS: 48859 fused operations, output stalls and reset in all stages"
+      ],
+      "log_sha256": "0cb2ee21a6d69e8bc4a7eebc0887d2ea87a1b30fec1b8ab01988f1e2b92455bf",
+      "source_log": "/home/kyle/fpga_transformer/.cache/rc4-next-worktree/build/fp32_fma_input_reg_sim/xsim.log"
+    },
+    "exp": {
+      "pass_lines": [
+        "PASS: 109 exponentials, stalls, exceptional values and reset"
+      ],
+      "log_sha256": "138141e07d5ec27671a4044e7a442891ad60ecb5d77219ed1b33813b44d8eb01",
+      "source_log": "/home/kyle/fpga_transformer/.cache/rc4-next-worktree/build/exp_negative_input_reg_short/xsim.log"
+    },
+    "quantizer": {
+      "pass_lines": [
+        "PASS: 3200 quantizer cases, params=0, backpressure, tags and full-pipeline reset"
+      ],
+      "source_log": "/tmp/rc4_quant_quick/xsim.log",
+      "log_sha256": "992892e819b6cd86e91cb55a77ef65b151f4cd90b6e343aed6b153a715259ad6"
+    }
+  },
+  "sources": {
+    "rtl/rope_coefficients.sv": "fe1963c09f3581960f1087d9226544519a2f4d6f2393e82e994bb805fb58a5c3",
+    "rtl/fp32_fma.sv": "08aade3bf6dc9abe303108a7e1724c318633f296ce2916d6d37ce09fb44913db",
+    "rtl/bf16_quant_element.sv": "997a76a19da6fd62a5055ed6f9d4a74679da04adc350ae7d20392b2225e85b86"
+  }
+}

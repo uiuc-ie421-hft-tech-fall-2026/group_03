@@ -1,0 +1,36 @@
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Oct  7 13:44:12 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/bitnet_control_tb_base_sim/xsim_script.tcl
+# xsim {bitnet_control_tb_base_sim} -testplusarg BEATS=3857 -testplusarg PACKETS=39 -testplusarg DDR_ONLY -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+DDR_CADENCE op=2 beats=512 cycles=1011
+DDR_CADENCE op=1 beats=512 cycles=769
+DDR_CADENCE op=1 beats=512 cycles=709
+DDR_CADENCE op=3 beats=512 cycles=750
+DDR_CADENCE op=3 beats=512 cycles=698
+DDR_CADENCE op=2 beats=512 cycles=893
+DDR_CADENCE op=2 beats=1 cycles=11
+DDR_CADENCE op=1 beats=1 cycles=6
+DDR_CADENCE op=2 beats=2 cycles=14
+DDR_CADENCE op=1 beats=2 cycles=8
+DDR_CADENCE op=2 beats=0 cycles=0
+DDR_CADENCE op=2 beats=0 cycles=0
+DDR_CADENCE op=2 beats=0 cycles=0
+DDR_CADENCE op=2 beats=0 cycles=0
+DDR_CADENCE op=2 beats=0 cycles=0
+DDR_CADENCE op=2 beats=0 cycles=0
+DDR_CADENCE op=0 beats=0 cycles=0
+DDR_CADENCE op=2 beats=1 cycles=7
+PASS: DDR diagnostic register/IRQ, stalled bursts, wrap, mismatch and invalid commands
+$finish called at time : 61340 ns : File "/home/kyle/fpga_transformer/.cache/rc6-ddr-pattern-worktree/tests/bitnet_control_tb.sv" Line 876
+exit
+INFO: xsimkernel Simulation Memory Usage: 287316 KB (Peak: 348576 KB), Simulation CPU Usage: 790 ms
+INFO: [Common 17-206] Exiting xsim at Wed Oct  7 13:44:14 2026...

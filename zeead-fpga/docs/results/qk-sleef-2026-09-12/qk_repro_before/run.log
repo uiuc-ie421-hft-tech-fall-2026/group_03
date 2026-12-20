@@ -1,0 +1,46 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bitnet_float_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bitnet_fp32_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/bf16_attention_score.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_attention_score
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/attention_qk_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_qk_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/tests/attention_qk_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_qk_tb
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab attention_qk_tb -s qk_repro 
+Multi-threading is on. Using 18 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.bitnet_fp32_pkg
+Compiling package work.bitnet_float_pkg
+Compiling module work.bf16_attention_score
+Compiling module work.attention_qk_engine
+Compiling module work.attention_qk_tb
+Built simulation snapshot qk_repro
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sat Sep 12 08:26:10 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/qk_repro/xsim_script.tcl
+# xsim {qk_repro} -testplusarg CASES=22 -testplusarg TOKENS=1783 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Fatal: QK mismatch command 0 score 13 got=3a03 expected=3a04 last=0
+Time: 40045 ns  Iteration: 0  Process: /attention_qk_tb/Always47_4  Scope: attention_qk_tb  File: /home/kyle/fpga_transformer/tests/attention_qk_tb.sv Line: 61
+$finish called at time : 40045 ns
+exit
+INFO: xsimkernel Simulation Memory Usage: 283992 KB (Peak: 336456 KB), Simulation CPU Usage: 700 ms
+INFO: [Common 17-206] Exiting xsim at Sat Sep 12 08:26:12 2026...

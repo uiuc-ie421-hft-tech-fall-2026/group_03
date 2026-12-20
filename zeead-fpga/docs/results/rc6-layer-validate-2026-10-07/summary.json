@@ -1,0 +1,200 @@
+{
+  "base_commit": "88650f5",
+  "rtl_files_changed": [
+    "rtl/layer_controller.sv"
+  ],
+  "motivation": "Final postroute physopt worst path: parent decoder FSM -> layer FSM CE through live descriptor lookup/validation, -0.695 ns setup, 4.539 ns data delay, nine levels, 67% estimated routing share.",
+  "changes": [
+    "IDLE captures ordinary descriptor and enters VALIDATE; clear bypasses validation and faulted rejects immediately.",
+    "VALIDATE computes exact captured buffer/range validity, captures range-guarded valid_tokens[layer] and calculates layer_base from captured layer.",
+    "CHECK tests registered descriptor_valid, then captured position against expected_position, before PREPARE."
+  ],
+  "exactness_proof": {
+    "range_guard": "layer<N_LAYERS (30) guards the array read; invalid layer captures expected_position=0 and errors1 wins over order comparison.",
+    "buffer_checks": "The existing 41-bit end calculations, scratch bounds, alignment, overlap and in-place x=y policy use captured addresses unchanged.",
+    "descriptor_capture": "Valid descriptors are poisoned with invalid live fields; five invalid descriptors are replaced with a valid live descriptor after acceptance.",
+    "execution": "The 18-stage descriptor oracle, tensor addresses, child issue/wait/ACK order, commit ordering and sticky status handling are unchanged.",
+    "state_width": "Seven named states fit the unchanged 3-bit enum.",
+    "side_effects": "Tests assert no child command or ACK during acceptance and VALIDATE; invalid CHECK returns directly to IDLE without child dispatch."
+  },
+  "latency_cycles": {
+    "ordinary_valid_added": 2,
+    "ordinary_invalid_after_acceptance": 2,
+    "faulted_after_acceptance": 0,
+    "clear_added": 0,
+    "measured": "Layer test observes no command/ACK for first two cycles and checks ordinary rejection cycles==2 and immediate faulted rejection cycles==0."
+  },
+  "test_changes": {
+    "layer": [
+      "Check captured descriptors against hostile live ports, two-cycle validation, immediate faulted rejection, and reset inside VALIDATE/CHECK.",
+      "Added five invalid-to-valid poison cases; existing all-boundary, order, clear, ownership, fault and stage-reset tests retained."
+    ],
+    "decoder": [
+      "Added --bounded and BOUNDED plusarg to skip the legacy 4096-token controller sweep; default sweep remains unchanged.",
+      "Required decoder tests initially failed on first valid embedding because oracle addresses predated current packed layout. Only test literals refreshed: scratch 0x859121000 ->0x852e75000, cache0x846521000->0x840275000, final norm offset1179774976->1076310016. No decoder RTL changed."
+    ]
+  },
+  "simulation": {
+    "group1": {
+      "commands": 397,
+      "max_valid_context_tokens": 3,
+      "scope": "Complete layer command sequencing with behavioral engine peers; not DMA arithmetic, complete-layer numerical validation or deployment"
+    },
+    "group2": {
+      "commands": 347,
+      "max_valid_context_tokens": 3,
+      "scope": "Complete layer command sequencing with behavioral engine peers; not DMA arithmetic, complete-layer numerical validation or deployment"
+    },
+    "group4": {
+      "commands": 322,
+      "max_valid_context_tokens": 3,
+      "scope": "Complete layer command sequencing with behavioral engine peers; not DMA arithmetic, complete-layer numerical validation or deployment"
+    },
+    "decoder": {
+      "commands": 188,
+      "max_valid_context_tokens": 2,
+      "scope": "Token embedding/all-layer/final-norm sequencing with behavioral child peers; not arithmetic/DMA integration, full-model numerical verification or deployment"
+    },
+    "decoder-engine": {
+      "commands": 140,
+      "max_valid_context_tokens": 5,
+      "scope": "Actual embedding/layer/cache controllers with shared engine arbitration and behavioral arithmetic peers; not arithmetic/DMA integration, full-model numerical verification or deployment"
+    }
+  },
+  "commands": [
+    ".venv/bin/python -m tools.sim_layer --bounded --group-heads 1",
+    ".venv/bin/python -m tools.sim_layer --bounded --group-heads 2",
+    ".venv/bin/python -m tools.sim_layer --bounded --group-heads 4",
+    ".venv/bin/python -m tools.sim_decoder --bounded",
+    ".venv/bin/python -m tools.sim_decoder --engine --bounded"
+  ],
+  "ooc": {
+    "clock_period_ns": 4,
+    "threads": 2,
+    "part": "xck26-sfvc784-2LV-c",
+    "state": "Synthesized, unplaced",
+    "runs_serial": true,
+    "metrics": {
+      "baseline": {
+        "critical": {
+          "slack_ns": 0.829,
+          "source": "cmd_y_addr[10]",
+          "destination": "FSM_sequential_state_reg[0]/CE",
+          "delay_ns": 3.086,
+          "levels": 12,
+          "no_timing_paths_found": false
+        },
+        "live-descriptor-to-state": {
+          "slack_ns": 0.829,
+          "source": "cmd_y_addr[10]",
+          "destination": "FSM_sequential_state_reg[0]/CE",
+          "delay_ns": 3.086,
+          "levels": 12,
+          "no_timing_paths_found": false
+        },
+        "wns_ns": 0.829,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0,
+        "whs_ns": -0.124,
+        "resources": {
+          "lut": 1603,
+          "ff": 1508,
+          "dsp": 1,
+          "bram_tiles": 0
+        }
+      },
+      "candidate": {
+        "check-target": {
+          "slack_ns": 2.298,
+          "source": "expected_position_reg[3]/C",
+          "destination": "FSM_sequential_state_reg[0]/D",
+          "delay_ns": 1.699,
+          "levels": 5,
+          "no_timing_paths_found": false
+        },
+        "critical": {
+          "slack_ns": 0.867,
+          "source": "attention/k_addr_reg[10]/C",
+          "destination": "attention/errors_reg[0]/CE",
+          "delay_ns": 3.007,
+          "levels": 12,
+          "no_timing_paths_found": false
+        },
+        "descriptor-target": {
+          "slack_ns": 0.987,
+          "source": "workspace_reg[13]/C",
+          "destination": "descriptor_valid_reg/D",
+          "delay_ns": 3.01,
+          "levels": 10,
+          "no_timing_paths_found": false
+        },
+        "live-descriptor-to-state": {
+          "slack_ns": null,
+          "source": null,
+          "destination": null,
+          "delay_ns": null,
+          "levels": null,
+          "no_timing_paths_found": true
+        },
+        "lookup-target": {
+          "slack_ns": 2.61,
+          "source": "valid_tokens_reg[27][2]/C",
+          "destination": "expected_position_reg[2]/D",
+          "delay_ns": 1.387,
+          "levels": 4,
+          "no_timing_paths_found": false
+        },
+        "wns_ns": 0.867,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0,
+        "whs_ns": -0.124,
+        "resources": {
+          "lut": 1614,
+          "ff": 1522,
+          "dsp": 1,
+          "bram_tiles": 0
+        }
+      }
+    },
+    "resource_delta": {
+      "lut": 11,
+      "ff": 14,
+      "dsp": 0,
+      "bram_tiles": 0
+    },
+    "limitation": "Standalone setup estimates only. Negative unplaced hold slack under zero I/O delays and missing HD.CLK_SRC is not timing closure evidence. No full build or board run.",
+    "target_scope": "Baseline live descriptor -> layer FSM CE worst3.086ns/12levels; candidate has no such paths. Separate descriptor flag/lookup/check registers isolate upstream sequencer descriptor selection."
+  },
+  "excluded": [
+    "Long-context simulation",
+    "DMA arithmetic or full-model numerical validation",
+    "Other RTL changes",
+    "Full build or board operations",
+    "docs/performance-rc6.md edits"
+  ],
+  "artifact_sha256": {
+    "decoder-engine-results.json": "ebf55afccc84120662dc52201f27962dff00b77439d51176b1bd963d15359861",
+    "decoder-engine-simulation.log": "9b42e7b7f8e82a4dcad119ab5a3cd8aa51784ee3bb5747b7ab23d2f2e6dea49b",
+    "decoder-results.json": "ef91ae277c44c32fecfdf1a6d0e783e001eefb0439cbae24788ede7182cf8e67",
+    "decoder-simulation.log": "f4eb5f19a7677b05f63cdf89dbe5068672e9cd0568b87e1904e82d044564a910",
+    "group1-results.json": "c18813a321abd41092046376069c722b6bfe6af959ebbdc3e30405280a741dba",
+    "group1-simulation.log": "251952ffd81a2d85876de7974819cda00f9fce839eaf45a1c28b46ee49a9ff2a",
+    "group2-results.json": "3b672889ff0036389a8b863e5fcc3d6c90b531b4e836174accd942cd4acbfc80",
+    "group2-simulation.log": "36e7c44097290f0d30bdce6fb63a2c4ee8185d8a2fd7c7dcd407ca2987782cc0",
+    "group4-results.json": "4d99e002702be439c49a0c1955aca2803163be08ae8c5722787030fc24727b8c",
+    "group4-simulation.log": "72cbab56c7f61bf4c70fdf0b7b7f3f1a265086d077ea071458f7c9b8ea2795b3",
+    "ooc/baseline-critical.rpt": "9b0e1d9fd505f1f5c997d0745b9c82e20b7092b10eb7fe78401310ede614b75e",
+    "ooc/baseline-live-descriptor-to-state.rpt": "c8be4fd00c31d10392b487592d281626aa5f779189a214c9ab324165239c0483",
+    "ooc/baseline-synthesis.log": "d35afae504de08c2c58a5d7591b2c2c3bc1e58c1a5dba8661a22c40653e12597",
+    "ooc/baseline-timing.rpt": "445ea8217990f3efac75cef3a48c595c5c49dac9d70e3492adba792c1911dbf1",
+    "ooc/baseline-utilization.rpt": "5e612d4cb92b7503b11ada32559701340a19c40776c854e469e037c9eb63825e",
+    "ooc/candidate-check-target.rpt": "c3de0b7b55281d82ac4a9b7f5845bec7d1e2b5fe9a30c5f016b55e9e1325f231",
+    "ooc/candidate-critical.rpt": "20f8a4767359098089e316497f4794df7767e240eb97ad6b71a001025dfbc972",
+    "ooc/candidate-descriptor-target.rpt": "2dca14296b7f46213cbf3159d8b9f8d16243172b32f570f88b0c8b7211c0c33e",
+    "ooc/candidate-live-descriptor-to-state.rpt": "81c9a9fc29ce511b247cdb95cc02a774a92b2ab09053cf2475ad7a1884e959cd",
+    "ooc/candidate-lookup-target.rpt": "46aefce75198be35922f6d29e1a053152da2a7e249032c729bc2f4bd4a8ee6bc",
+    "ooc/candidate-synthesis.log": "e102bef72a46023e81c6c9819ade6f21fa7593b931f9cbd593b8a0ec0905ecab",
+    "ooc/candidate-timing.rpt": "a32a64dabc4288d314aab24f18dc451600074d17c7e8283b7ee0407a00316fb8",
+    "ooc/candidate-utilization.rpt": "e19b21cf585413018b3d71fa1fd98e4762dea982e9c7624026fae55b8c43c18b"
+  }
+}

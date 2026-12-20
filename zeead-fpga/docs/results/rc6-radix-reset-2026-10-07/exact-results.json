@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "base_commit": "0c4b128",
+  "exhaustive_bytes": 256,
+  "positions": 16,
+  "random_cycles": 1024,
+  "accepted": 698,
+  "retired": 692,
+  "reset_flushed": 6,
+  "reset_clocks": 18,
+  "invalid_payload_difference_cycles": 7,
+  "latency_cycles": 1,
+  "initiation_interval_cycles": 1,
+  "sources": {
+    "rtl/radix3_decode.sv": "c57c1a9dd02950e7df87ec262fde1954825e752b5e57d01a1f177fdb4ce4f84e",
+    "tests/radix3_reset_tb.sv": "d419c74224094af3cd82a7df96215514873d1ad79163b52149ea16a6606c5636",
+    "tools/sim_radix3_reset.py": "bff87547f102421d5d6d90eccb45ec6f7fe2e50822d63626cbb3c419d2c10ef8"
+  },
+  "baseline_source_sha256": "59c82639e76a327f213de5d93e24876e4ec4093c5e76c0c028c2dc03db8e4742",
+  "log_sha256": "009e53026f6f331936514a3d929d074c82eb998cfebddf02177d32da7be04f14",
+  "scope": "Actual original/candidate ready/valid equality and valid-qualified data/error/last equality plus independent scalar decode scoreboard. Exhaustive bytes in all16 positions, continuous II1, random stalls/reset, blocked and empty reset, immediate deassert with inputvalid high and back-to-back traffic. Payload differs only when invalid; no sequence inputs."
+}

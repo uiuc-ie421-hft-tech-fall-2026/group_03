@@ -1,0 +1,3414 @@
+{
+  "passed": true,
+  "fixture_commands": 373,
+  "extra_completed_commands": 32,
+  "fixture_manifest": {
+    "captured_sources": {
+      "docs/results/qk-sleef-2026-09-12/attention_trace_qk_final/failures/layer9-position51.npz": "eeb935d97bb9edfd14c25f860e128119a9c31bfda8569ba898e3099ce795c5d5",
+      "docs/results/qk-sleef-2026-09-12/attention_trace_qk_final/failures/layer13-position88.npz": "be409d0309ad6c705b856c3f22a3f2195c0b91d08de667a428c0ad01524f9cd3",
+      "docs/results/qk-sleef-2026-09-12/attention_trace_qk_final/failures/layer14-position120.npz": "11bc38285b3046b237ff22b92eeddf7ef0489ab10e81463bec77d0f76fcbb154",
+      "docs/results/qk-sleef-2026-09-12/attention_trace_qk_final/failures/layer18-position48.npz": "ad476cbc0b051e5d3abde9b887b65475e434bf46428d5a011fc9261c0fe8b1bd",
+      "docs/results/qk-sleef-2026-09-12/attention_trace_qk_final/failures/layer29-position111.npz": "fbb1b3fafead8f0aae835f62050dc621e1b195c7ec1522940a21ef48482fc566"
+    },
+    "commands": 373,
+    "probabilities": 21106,
+    "records": [
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "synthetic",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": 0
+      },
+      {
+        "tokens": 17,
+        "position": 8,
+        "kind": "synthetic",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": 0
+      },
+      {
+        "tokens": 4096,
+        "position": 4095,
+        "kind": "synthetic",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": 0
+      },
+      {
+        "tokens": 4096,
+        "position": 0,
+        "kind": "synthetic",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": 0
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "synthetic",
+        "marker_fault": 1,
+        "expected_errors": 2,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": 0
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "synthetic",
+        "marker_fault": 2,
+        "expected_errors": 2,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": 0
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "synthetic",
+        "marker_fault": 4,
+        "expected_errors": 2,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": 0
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "synthetic",
+        "marker_fault": 8,
+        "expected_errors": 2,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": 0
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "synthetic",
+        "marker_fault": 16,
+        "expected_errors": 2,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": 0
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "synthetic",
+        "marker_fault": 32,
+        "expected_errors": 2,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": 0
+      },
+      {
+        "tokens": 2,
+        "position": 0,
+        "kind": "nonfinite",
+        "marker_fault": 0,
+        "expected_errors": 4,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 0,
+        "kind": "nonfinite",
+        "marker_fault": 0,
+        "expected_errors": 4,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 0,
+        "kind": "nonfinite",
+        "marker_fault": 0,
+        "expected_errors": 4,
+        "checkpoint_mismatches": null,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 0,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 1,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 2,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 3,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 1,
+        "position": 0,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 2,
+        "position": 1,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 3,
+        "position": 2,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 4,
+        "position": 3,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 5,
+        "position": 4,
+        "kind": "checkpoint_prefix",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 16,
+        "position": 15,
+        "kind": "checkpoint_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 30,
+        "position": 29,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 134,
+        "position": 133,
+        "kind": "checkpoint_softmax_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 52,
+        "position": 51,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 89,
+        "position": 88,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 121,
+        "position": 120,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 49,
+        "position": 48,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      },
+      {
+        "tokens": 112,
+        "position": 111,
+        "kind": "checkpoint_sleef_regression",
+        "marker_fault": 0,
+        "expected_errors": 0,
+        "checkpoint_mismatches": 0,
+        "synthetic_cpu_output_mismatches": null
+      }
+    ],
+    "reference_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+    "checkpoint_mismatches": 0,
+    "files": {
+      "commands.hex": "f8e918cfde65eb9282f47cfcdeb894bdd634c44549cf40ef5cc4a7fa91fd7ef5",
+      "q.hex": "29c6d97e7b085420e56cc62041ba8379319bf3163b993fdbc04f717225d67752",
+      "k.hex": "db7b3bd0bb3bc46af75f07af084f0717bfced93a9884194b3a31388feec66076",
+      "v.hex": "d6fed887884fc84f0bfd94e262c1a2f3c3f94e67eb68434e367a1705b19b08b3",
+      "probabilities.hex": "8ff5590ac48fde9ea5433f662ecf0efe894baf77167e2e69359f72fff1226785",
+      "outputs.hex": "110766cc32208c57d081956097af11d20416fb56770df56b38ac05a45f5d8dd6"
+    }
+  },
+  "scope": "Queued AXI simulation, not physical deployment",
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_board_pkg.sv": "7c03997992ef48278679d87d1db3b52f2c1d9c4fc8c076e18b3e89b4a8db6ccd",
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/fp32_fma.sv": "f34ea16d97d17e048d9ad91c7e6e976cd7d114a36039595f5da5a835ec3e456d",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "rtl/fp32_divide.sv": "cf0f4d2e07f7a8dad1f96f7c3e68dccb7abce196beffe0f8f306a0a56b63b066",
+    "rtl/bf16_attention_score.sv": "4e18226fe6e49f297b934e1434c427cf1198a064a82b436b1be9fa45f69f6306",
+    "rtl/attention_qk_engine.sv": "26dddea0af8f3586d159fd9b4934117886107f00096b67ab6eb918634f97dbc2",
+    "rtl/softmax_row_engine.sv": "c2b2604958a1ced0448f08a2655aa5abbcc6757d9533f650150ba10c878c9f5b",
+    "rtl/attention_probability_engine.sv": "038f7ade032a63edf30ba1330d08048db228c08a9cab884da0168bd4d0c73517",
+    "rtl/attention_weighted_v.sv": "a409eaa808b7b42c94c6766999000321a905a3def587876f577c859976b212b3",
+    "rtl/attention_head_engine.sv": "e51dd95d554a9c78da950eb927459598169196fdd319ca0dbecc0c7747919abb",
+    "rtl/axi_read_stream.sv": "e493bea58255a0e041446922452634283aee2205c2a322abbd940a29c1f2df7f",
+    "rtl/axi_write_stream.sv": "b6ede746e621aeacb76384a9a270bff160ee1e25d2a2e3d873dd43fc6e9305e3",
+    "rtl/attention_dma.sv": "0247a23f181d5b3a0e2d779df47560aeb1046821afe4cb1959df09d7ed39518a",
+    "tests/axi_test_memory.sv": "343ddd740ef926f84d6d7e32001bfa235b63cf4596a77a873dff432d083b3d3c",
+    "tests/attention_dma_tb.sv": "6b62faed6b4bb059ba40ccf4f928cd5965e5c4019e8ac1a9860c17673b4d54c7",
+    "tools/sim_attention_dma.py": "4b708240314cc12c1ad263b1228181c7f4a8fd1ce118be99cc53fd2d016478da",
+    "tools/sim_attention_head.py": "08c714759952a5069b24f8f5686fc50310be8bcecc6f1b190646e5cc6f27bca2",
+    "tools/attention_reference.py": "62007af1ac6b7da414fec1d99e1d37689a143a748c1159eb419b77a3e14f9b5e",
+    "tools/weighted_v_contract.py": "8b6307c3b558490f8802521ec1a9431d389eb3332d89e055621348d20a8bd6f6",
+    "tools/softmax_contract.py": "4ac102aeb370ebff07f23876ef21cdb66f86a2cc755f1c46f524433a2d746d0e",
+    "tools/exp_approximation.py": "abf3aef488255578cc92e4848b7b0da9517cbce44693d2ab363d70df5245eac0",
+    "tools/sleef_exp_contract.py": "fd43bbb5f704e8ffcbe93ffd05f66cd248cffb475fafbe1e6e574957d611cf0b",
+    "tools/sim_exp_negative.py": "c4a511087e65dd05778619662570daa0e803800d756c8fed8b796d17628607a1",
+    "tools/numerical.py": "258403ce6881811f11ee61046bcca411b79fee042ee24ab963d99240b764579e"
+  }
+}

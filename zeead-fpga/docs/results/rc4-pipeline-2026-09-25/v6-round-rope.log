@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Fri Sep 25 14:55:23 2026
+# Process ID         : 563383
+# Current directory  : /tmp/rc4_round_v5/rope
+# Command line       : xsim -mode tcl -source {xsim.dir/rope_v5/xsim_script.tcl}
+# Log file           : /tmp/rc4_round_v5/rope/xsim.log
+# Journal file       : /tmp/rc4_round_v5/rope/xsim.jou
+# Running On         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen AI 9 365 w/ Radeon 880M
+# CPU Frequency      : 3466.149 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 16349 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 33529 MB
+# Available Virtual  : 31084 MB
+#-----------------------------------------------------------
+source xsim.dir/rope_v5/xsim_script.tcl
+# xsim {rope_v5} -testplusarg CASES=104 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS: 104 RoPE pairs, stalls, last markers and reset
+$finish called at time : 2131 ns : File "/home/kyle/fpga_transformer/.cache/rc4-next-worktree/tests/bf16_rope_tb.sv" Line 63
+exit
+INFO: xsimkernel Simulation Memory Usage: 275904 KB (Peak: 341180 KB), Simulation CPU Usage: 910 ms
+INFO: [Common 17-206] Exiting xsim at Fri Sep 25 14:55:25 2026...

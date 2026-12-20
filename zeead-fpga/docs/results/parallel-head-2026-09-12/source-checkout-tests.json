@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "source_commit": "58a056db53887a9d3bad8976c2dccf826f3e073a",
+  "source_tree": "0e06e8ff65f384360109a5460e56a2a1a54a619a",
+  "tracked_files_verified": 456,
+  "tests": 37,
+  "skipped": 0,
+  "upstream_reference_sha256": {
+    "bitnet.py": "a8b3170f1824f010701f4e033fbc33d199bc2ea344ddbf2554594b66fada8b1c",
+    "modeling_bitnet.py": "e3965a8a9768519fdd22f376d216e665fe5f6d74a0a40c87da097b119c5d6e38",
+    "configuration_bitnet.py": "1c2564e98d95f7881a148d0241c6136656d0612c3d458e2a1ab8df008717c6e7",
+    "activations.py": "284dc2ef1515e1c6aef4ceb35c9cf9c29d43ae97f77d802533783cfede009fef",
+    "modeling_rope_utils.py": "3a0bcdd0d4223c7645fc4bdcc53ff43d16689ead85e0751ed604dd173dba4358"
+  },
+  "environment": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "packages": {
+      "numpy": "2.4.3",
+      "torch": "2.8.0+cpu",
+      "tokenizers": "0.21.4",
+      "Jinja2": "3.1.6"
+    }
+  },
+  "test_log_sha256": "7eca61080d4c410ce2f33b04ac926cedc02ffad6a1897a3c2d12d2185958dc0d",
+  "command": "BITNET_TOKENIZER_ASSETS=/home/kyle/fpga_transformer/.cache/model /home/kyle/fpga_transformer/.venv/bin/python -m unittest discover -s tests -v",
+  "resolved_prerequisite": "Initial run had four errors because pinned upstream sources were absent; tools.fetch_reference downloaded and hash-verified them before the passing run.",
+  "scope": "Git-exported source tree verified byte-for-byte; existing shared Python environment and existing tokenizer assets. Not fresh dependency installation, full model repacking, FPGA deployment or complete clean-checkout acceptance."
+}

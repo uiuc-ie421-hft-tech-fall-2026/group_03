@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "partition_commands": {
+    "2": 96,
+    "3": 45,
+    "4": 45
+  },
+  "weighted_v_commands": 9,
+  "weighted_v_tokens": 1560,
+  "weighted_v_outputs": 1152,
+  "sources_sha256": {
+    "rtl/attention_weighted_v.sv": "359b5769b4ca998e933c69a823a31f3a4430cf221855bca488bf54fe9b7e75db",
+    "rtl/bitnet_board_pkg.sv": "9e22a5a5fa997e024b27f405c14d8d19d252261b17ff248243a9341f41368e6f",
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "3349f0dcea62e3e69eff81febeb1ff08db26b62db0745b86b954582e3dc29ae4",
+    "rtl/bitnet_model_pkg.sv": "6253356929cbd74fa429f0501817bee022df0159580612c330c05e73a9146ed1",
+    "rtl/lm_head_partition_controller.sv": "6c561763ff406ab041788416a28f79d4d288ee4a9a663e4409a284ad8facf8b9",
+    "tests/lm_head_partition_controller_tb.sv": "c2deeb5e02d67d93b7c186990ac59b1a76426b2a02c08e60426f2a0eff8febae",
+    "tests/lm_head_partition_multiport_tb.sv": "585d08a68100964dbfa80b700304768c4860e987a96ba2f41fa718f52d65f6ec",
+    "tests/weighted_v_tb.sv": "49fac9de92d5a5b7bd18fc30fb115f318a6f751d977b3baf2471bd71077e4e05",
+    "tools/numerical.py": "258403ce6881811f11ee61046bcca411b79fee042ee24ab963d99240b764579e",
+    "tools/sim_lm_head_partition.py": "4b949e80f745c4709cd40f1b418a031047ceb13efe094bade57abc218bd62303",
+    "tools/sim_timing_repairs_quick.py": "666aef4b71e028f325d3927c3724af6392520bfd70dc1c255b7546a742b43a3c",
+    "tools/weighted_v_contract.py": "8b6307c3b558490f8802521ec1a9431d389eb3332d89e055621348d20a8bd6f6"
+  },
+  "fixtures_sha256": {
+    "commands.hex": "91d024bc6bbdfec87a6197eba0bdefe60231738cb9a19d1d3e7df826adf6155e",
+    "p.hex": "fbf5d05bc835410b7cb4303d9cc2f29f3786a5919c02a2fc5ede087979503eb6",
+    "v.hex": "99982c2d02e1b44c5dfd604bec9c91e29406312751fb100b965b2be044de1656",
+    "outputs.hex": "24eb34379b4f1a3a7e9f163027e619ca21ab4947660e3d9318f630f498a8254b"
+  },
+  "logs_sha256": {
+    "partition-2": "b9c317100c29197e5c2b581395022124c79c9aa58f5ea347fe6efa370a901615",
+    "partition-3": "d660ed7ab059cc92cdef8ae56373b9cee474e0ef9c2925c40600559c0e43713d",
+    "partition-4": "eebfb731aac4634b20cac826dfccc58696efc3cb5c622a03bd0736d102df583a",
+    "weighted-v": "dfc84805694a6c33a05b56129750206f0597342e2ebea037dea87c97785582f7"
+  }
+}

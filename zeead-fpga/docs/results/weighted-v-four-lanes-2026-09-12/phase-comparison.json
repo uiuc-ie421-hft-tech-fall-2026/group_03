@@ -1,0 +1,3047 @@
+{
+  "scope": "Same data fixtures with randomized driver stalls; simulation, not physical inference performance",
+  "baseline_sha256": "ef197f1f41fa6dc6c5426256ad8734271d6c0b76dbbd415fff6304aa68bad88c",
+  "current_sha256": "5a1ff10b92014d230d7848c0c546fd7208e81aea7c8402555ecb68e9843fb058",
+  "records": [
+    {
+      "case": 0,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1194,
+      "four_lane_cycles": 616,
+      "cycle_reduction_fraction": 0.48408710217755446
+    },
+    {
+      "case": 1,
+      "tokens": 17,
+      "position": 8,
+      "qk_only_cycles": 6714,
+      "four_lane_cycles": 4644,
+      "cycle_reduction_fraction": 0.30831099195710454
+    },
+    {
+      "case": 2,
+      "tokens": 4096,
+      "position": 4095,
+      "qk_only_cycles": 1530239,
+      "four_lane_cycles": 1137868,
+      "cycle_reduction_fraction": 0.2564115801518586
+    },
+    {
+      "case": 3,
+      "tokens": 4096,
+      "position": 0,
+      "qk_only_cycles": 1313725,
+      "four_lane_cycles": 921039,
+      "cycle_reduction_fraction": 0.29891035033968294
+    },
+    {
+      "case": 4,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2683,
+      "four_lane_cycles": 1722,
+      "cycle_reduction_fraction": 0.35818114051434957
+    },
+    {
+      "case": 5,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2685,
+      "four_lane_cycles": 1713,
+      "cycle_reduction_fraction": 0.3620111731843575
+    },
+    {
+      "case": 6,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2681,
+      "four_lane_cycles": 1740,
+      "cycle_reduction_fraction": 0.350988437150317
+    },
+    {
+      "case": 7,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2694,
+      "four_lane_cycles": 1718,
+      "cycle_reduction_fraction": 0.362286562731997
+    },
+    {
+      "case": 8,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2702,
+      "four_lane_cycles": 1719,
+      "cycle_reduction_fraction": 0.36380458919319025
+    },
+    {
+      "case": 9,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2676,
+      "four_lane_cycles": 1719,
+      "cycle_reduction_fraction": 0.3576233183856502
+    },
+    {
+      "case": 10,
+      "tokens": 2,
+      "position": 0,
+      "qk_only_cycles": 1308,
+      "four_lane_cycles": 654,
+      "cycle_reduction_fraction": 0.5
+    },
+    {
+      "case": 11,
+      "tokens": 2,
+      "position": 0,
+      "qk_only_cycles": 1399,
+      "four_lane_cycles": 714,
+      "cycle_reduction_fraction": 0.4896354538956398
+    },
+    {
+      "case": 12,
+      "tokens": 2,
+      "position": 0,
+      "qk_only_cycles": 1392,
+      "four_lane_cycles": 716,
+      "cycle_reduction_fraction": 0.48563218390804597
+    },
+    {
+      "case": 13,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2477,
+      "four_lane_cycles": 1517,
+      "cycle_reduction_fraction": 0.38756560355268466
+    },
+    {
+      "case": 14,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2507,
+      "four_lane_cycles": 1572,
+      "cycle_reduction_fraction": 0.3729557239728759
+    },
+    {
+      "case": 15,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2587,
+      "four_lane_cycles": 1618,
+      "cycle_reduction_fraction": 0.37456513335910324
+    },
+    {
+      "case": 16,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2646,
+      "four_lane_cycles": 1675,
+      "cycle_reduction_fraction": 0.36696900982615266
+    },
+    {
+      "case": 17,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2674,
+      "four_lane_cycles": 1707,
+      "cycle_reduction_fraction": 0.3616305160807779
+    },
+    {
+      "case": 18,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2462,
+      "four_lane_cycles": 1506,
+      "cycle_reduction_fraction": 0.38830219333874894
+    },
+    {
+      "case": 19,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2539,
+      "four_lane_cycles": 1578,
+      "cycle_reduction_fraction": 0.37849547065773925
+    },
+    {
+      "case": 20,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2573,
+      "four_lane_cycles": 1608,
+      "cycle_reduction_fraction": 0.375048581422464
+    },
+    {
+      "case": 21,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2633,
+      "four_lane_cycles": 1668,
+      "cycle_reduction_fraction": 0.3665020888720091
+    },
+    {
+      "case": 22,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2668,
+      "four_lane_cycles": 1732,
+      "cycle_reduction_fraction": 0.3508245877061469
+    },
+    {
+      "case": 23,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2507,
+      "four_lane_cycles": 1515,
+      "cycle_reduction_fraction": 0.3956920622257678
+    },
+    {
+      "case": 24,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2511,
+      "four_lane_cycles": 1573,
+      "cycle_reduction_fraction": 0.3735563520509757
+    },
+    {
+      "case": 25,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2561,
+      "four_lane_cycles": 1600,
+      "cycle_reduction_fraction": 0.3752440452948067
+    },
+    {
+      "case": 26,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2625,
+      "four_lane_cycles": 1666,
+      "cycle_reduction_fraction": 0.3653333333333333
+    },
+    {
+      "case": 27,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2685,
+      "four_lane_cycles": 1726,
+      "cycle_reduction_fraction": 0.35716945996275606
+    },
+    {
+      "case": 28,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2474,
+      "four_lane_cycles": 1512,
+      "cycle_reduction_fraction": 0.38884397736459175
+    },
+    {
+      "case": 29,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2519,
+      "four_lane_cycles": 1574,
+      "cycle_reduction_fraction": 0.37514886859865026
+    },
+    {
+      "case": 30,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2567,
+      "four_lane_cycles": 1617,
+      "cycle_reduction_fraction": 0.3700818075574601
+    },
+    {
+      "case": 31,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2646,
+      "four_lane_cycles": 1684,
+      "cycle_reduction_fraction": 0.36356764928193497
+    },
+    {
+      "case": 32,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2685,
+      "four_lane_cycles": 1727,
+      "cycle_reduction_fraction": 0.3567970204841713
+    },
+    {
+      "case": 33,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2467,
+      "four_lane_cycles": 1501,
+      "cycle_reduction_fraction": 0.3915687069314957
+    },
+    {
+      "case": 34,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2525,
+      "four_lane_cycles": 1555,
+      "cycle_reduction_fraction": 0.38415841584158417
+    },
+    {
+      "case": 35,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2595,
+      "four_lane_cycles": 1636,
+      "cycle_reduction_fraction": 0.36955684007707124
+    },
+    {
+      "case": 36,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2644,
+      "four_lane_cycles": 1689,
+      "cycle_reduction_fraction": 0.3611951588502269
+    },
+    {
+      "case": 37,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2687,
+      "four_lane_cycles": 1724,
+      "cycle_reduction_fraction": 0.3583922590249349
+    },
+    {
+      "case": 38,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2468,
+      "four_lane_cycles": 1519,
+      "cycle_reduction_fraction": 0.3845218800648298
+    },
+    {
+      "case": 39,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2540,
+      "four_lane_cycles": 1570,
+      "cycle_reduction_fraction": 0.38188976377952755
+    },
+    {
+      "case": 40,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2590,
+      "four_lane_cycles": 1628,
+      "cycle_reduction_fraction": 0.37142857142857144
+    },
+    {
+      "case": 41,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2646,
+      "four_lane_cycles": 1671,
+      "cycle_reduction_fraction": 0.3684807256235828
+    },
+    {
+      "case": 42,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2675,
+      "four_lane_cycles": 1722,
+      "cycle_reduction_fraction": 0.3562616822429907
+    },
+    {
+      "case": 43,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2475,
+      "four_lane_cycles": 1523,
+      "cycle_reduction_fraction": 0.3846464646464647
+    },
+    {
+      "case": 44,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2522,
+      "four_lane_cycles": 1567,
+      "cycle_reduction_fraction": 0.37866772402854876
+    },
+    {
+      "case": 45,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2566,
+      "four_lane_cycles": 1636,
+      "cycle_reduction_fraction": 0.3624318004676539
+    },
+    {
+      "case": 46,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2632,
+      "four_lane_cycles": 1682,
+      "cycle_reduction_fraction": 0.3609422492401215
+    },
+    {
+      "case": 47,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2689,
+      "four_lane_cycles": 1713,
+      "cycle_reduction_fraction": 0.3629602082558572
+    },
+    {
+      "case": 48,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2475,
+      "four_lane_cycles": 1522,
+      "cycle_reduction_fraction": 0.3850505050505051
+    },
+    {
+      "case": 49,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2531,
+      "four_lane_cycles": 1564,
+      "cycle_reduction_fraction": 0.3820624259186093
+    },
+    {
+      "case": 50,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2584,
+      "four_lane_cycles": 1606,
+      "cycle_reduction_fraction": 0.37848297213622295
+    },
+    {
+      "case": 51,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2620,
+      "four_lane_cycles": 1683,
+      "cycle_reduction_fraction": 0.35763358778625953
+    },
+    {
+      "case": 52,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2625,
+      "four_lane_cycles": 1676,
+      "cycle_reduction_fraction": 0.36152380952380947
+    },
+    {
+      "case": 53,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2464,
+      "four_lane_cycles": 1511,
+      "cycle_reduction_fraction": 0.38676948051948057
+    },
+    {
+      "case": 54,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2509,
+      "four_lane_cycles": 1565,
+      "cycle_reduction_fraction": 0.37624551614188917
+    },
+    {
+      "case": 55,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2579,
+      "four_lane_cycles": 1608,
+      "cycle_reduction_fraction": 0.3765025203567274
+    },
+    {
+      "case": 56,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2629,
+      "four_lane_cycles": 1682,
+      "cycle_reduction_fraction": 0.36021300874857365
+    },
+    {
+      "case": 57,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2704,
+      "four_lane_cycles": 1709,
+      "cycle_reduction_fraction": 0.3679733727810651
+    },
+    {
+      "case": 58,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2472,
+      "four_lane_cycles": 1508,
+      "cycle_reduction_fraction": 0.38996763754045305
+    },
+    {
+      "case": 59,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2538,
+      "four_lane_cycles": 1566,
+      "cycle_reduction_fraction": 0.3829787234042553
+    },
+    {
+      "case": 60,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2573,
+      "four_lane_cycles": 1614,
+      "cycle_reduction_fraction": 0.37271667314418966
+    },
+    {
+      "case": 61,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2646,
+      "four_lane_cycles": 1686,
+      "cycle_reduction_fraction": 0.36281179138321995
+    },
+    {
+      "case": 62,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2694,
+      "four_lane_cycles": 1728,
+      "cycle_reduction_fraction": 0.3585746102449888
+    },
+    {
+      "case": 63,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2501,
+      "four_lane_cycles": 1520,
+      "cycle_reduction_fraction": 0.3922431027588964
+    },
+    {
+      "case": 64,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2520,
+      "four_lane_cycles": 1565,
+      "cycle_reduction_fraction": 0.37896825396825395
+    },
+    {
+      "case": 65,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2593,
+      "four_lane_cycles": 1628,
+      "cycle_reduction_fraction": 0.37215580408792903
+    },
+    {
+      "case": 66,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2622,
+      "four_lane_cycles": 1687,
+      "cycle_reduction_fraction": 0.35659801678108316
+    },
+    {
+      "case": 67,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2676,
+      "four_lane_cycles": 1718,
+      "cycle_reduction_fraction": 0.3579970104633782
+    },
+    {
+      "case": 68,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2478,
+      "four_lane_cycles": 1513,
+      "cycle_reduction_fraction": 0.38942695722356735
+    },
+    {
+      "case": 69,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2523,
+      "four_lane_cycles": 1557,
+      "cycle_reduction_fraction": 0.38287752675386444
+    },
+    {
+      "case": 70,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2568,
+      "four_lane_cycles": 1630,
+      "cycle_reduction_fraction": 0.3652647975077882
+    },
+    {
+      "case": 71,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2641,
+      "four_lane_cycles": 1685,
+      "cycle_reduction_fraction": 0.36198409693297995
+    },
+    {
+      "case": 72,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2703,
+      "four_lane_cycles": 1746,
+      "cycle_reduction_fraction": 0.35405105438401774
+    },
+    {
+      "case": 73,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2477,
+      "four_lane_cycles": 1514,
+      "cycle_reduction_fraction": 0.38877674606378687
+    },
+    {
+      "case": 74,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2505,
+      "four_lane_cycles": 1571,
+      "cycle_reduction_fraction": 0.37285429141716564
+    },
+    {
+      "case": 75,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2598,
+      "four_lane_cycles": 1613,
+      "cycle_reduction_fraction": 0.3791377983063895
+    },
+    {
+      "case": 76,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2618,
+      "four_lane_cycles": 1688,
+      "cycle_reduction_fraction": 0.35523300229182586
+    },
+    {
+      "case": 77,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2671,
+      "four_lane_cycles": 1709,
+      "cycle_reduction_fraction": 0.36016473230999624
+    },
+    {
+      "case": 78,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2467,
+      "four_lane_cycles": 1526,
+      "cycle_reduction_fraction": 0.3814349412241589
+    },
+    {
+      "case": 79,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2530,
+      "four_lane_cycles": 1569,
+      "cycle_reduction_fraction": 0.3798418972332016
+    },
+    {
+      "case": 80,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2555,
+      "four_lane_cycles": 1625,
+      "cycle_reduction_fraction": 0.3639921722113503
+    },
+    {
+      "case": 81,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2633,
+      "four_lane_cycles": 1657,
+      "cycle_reduction_fraction": 0.3706798328902393
+    },
+    {
+      "case": 82,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2686,
+      "four_lane_cycles": 1729,
+      "cycle_reduction_fraction": 0.3562918838421445
+    },
+    {
+      "case": 83,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2466,
+      "four_lane_cycles": 1503,
+      "cycle_reduction_fraction": 0.3905109489051095
+    },
+    {
+      "case": 84,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2533,
+      "four_lane_cycles": 1574,
+      "cycle_reduction_fraction": 0.37860244769048557
+    },
+    {
+      "case": 85,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2582,
+      "four_lane_cycles": 1605,
+      "cycle_reduction_fraction": 0.3783888458559257
+    },
+    {
+      "case": 86,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2647,
+      "four_lane_cycles": 1686,
+      "cycle_reduction_fraction": 0.3630525122780506
+    },
+    {
+      "case": 87,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2677,
+      "four_lane_cycles": 1741,
+      "cycle_reduction_fraction": 0.34964512514008217
+    },
+    {
+      "case": 88,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2467,
+      "four_lane_cycles": 1528,
+      "cycle_reduction_fraction": 0.380624239967572
+    },
+    {
+      "case": 89,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2525,
+      "four_lane_cycles": 1571,
+      "cycle_reduction_fraction": 0.3778217821782178
+    },
+    {
+      "case": 90,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2590,
+      "four_lane_cycles": 1621,
+      "cycle_reduction_fraction": 0.3741312741312741
+    },
+    {
+      "case": 91,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2623,
+      "four_lane_cycles": 1667,
+      "cycle_reduction_fraction": 0.3644681662218834
+    },
+    {
+      "case": 92,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2695,
+      "four_lane_cycles": 1728,
+      "cycle_reduction_fraction": 0.3588126159554731
+    },
+    {
+      "case": 93,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2456,
+      "four_lane_cycles": 1509,
+      "cycle_reduction_fraction": 0.38558631921824105
+    },
+    {
+      "case": 94,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2530,
+      "four_lane_cycles": 1556,
+      "cycle_reduction_fraction": 0.3849802371541502
+    },
+    {
+      "case": 95,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2580,
+      "four_lane_cycles": 1598,
+      "cycle_reduction_fraction": 0.3806201550387597
+    },
+    {
+      "case": 96,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2625,
+      "four_lane_cycles": 1670,
+      "cycle_reduction_fraction": 0.3638095238095238
+    },
+    {
+      "case": 97,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2666,
+      "four_lane_cycles": 1737,
+      "cycle_reduction_fraction": 0.3484621155288822
+    },
+    {
+      "case": 98,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2488,
+      "four_lane_cycles": 1511,
+      "cycle_reduction_fraction": 0.3926848874598071
+    },
+    {
+      "case": 99,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2526,
+      "four_lane_cycles": 1590,
+      "cycle_reduction_fraction": 0.37054631828978624
+    },
+    {
+      "case": 100,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2573,
+      "four_lane_cycles": 1627,
+      "cycle_reduction_fraction": 0.36766420520792853
+    },
+    {
+      "case": 101,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2646,
+      "four_lane_cycles": 1663,
+      "cycle_reduction_fraction": 0.371504157218443
+    },
+    {
+      "case": 102,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2691,
+      "four_lane_cycles": 1726,
+      "cycle_reduction_fraction": 0.35860274990709773
+    },
+    {
+      "case": 103,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2462,
+      "four_lane_cycles": 1521,
+      "cycle_reduction_fraction": 0.3822095857026807
+    },
+    {
+      "case": 104,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2518,
+      "four_lane_cycles": 1572,
+      "cycle_reduction_fraction": 0.37569499602859413
+    },
+    {
+      "case": 105,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2584,
+      "four_lane_cycles": 1622,
+      "cycle_reduction_fraction": 0.3722910216718266
+    },
+    {
+      "case": 106,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2629,
+      "four_lane_cycles": 1677,
+      "cycle_reduction_fraction": 0.36211487257512365
+    },
+    {
+      "case": 107,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2704,
+      "four_lane_cycles": 1755,
+      "cycle_reduction_fraction": 0.35096153846153844
+    },
+    {
+      "case": 108,
+      "tokens": 5,
+      "position": 0,
+      "qk_only_cycles": 2459,
+      "four_lane_cycles": 1520,
+      "cycle_reduction_fraction": 0.381862545750305
+    },
+    {
+      "case": 109,
+      "tokens": 5,
+      "position": 1,
+      "qk_only_cycles": 2526,
+      "four_lane_cycles": 1560,
+      "cycle_reduction_fraction": 0.38242280285035635
+    },
+    {
+      "case": 110,
+      "tokens": 5,
+      "position": 2,
+      "qk_only_cycles": 2564,
+      "four_lane_cycles": 1616,
+      "cycle_reduction_fraction": 0.36973478939157567
+    },
+    {
+      "case": 111,
+      "tokens": 5,
+      "position": 3,
+      "qk_only_cycles": 2639,
+      "four_lane_cycles": 1676,
+      "cycle_reduction_fraction": 0.36491095111784766
+    },
+    {
+      "case": 112,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2682,
+      "four_lane_cycles": 1736,
+      "cycle_reduction_fraction": 0.3527218493661447
+    },
+    {
+      "case": 113,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1188,
+      "four_lane_cycles": 618,
+      "cycle_reduction_fraction": 0.4797979797979798
+    },
+    {
+      "case": 114,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1447,
+      "four_lane_cycles": 764,
+      "cycle_reduction_fraction": 0.47201105736005533
+    },
+    {
+      "case": 115,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1925,
+      "four_lane_cycles": 1166,
+      "cycle_reduction_fraction": 0.39428571428571424
+    },
+    {
+      "case": 116,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2192,
+      "four_lane_cycles": 1318,
+      "cycle_reduction_fraction": 0.39872262773722633
+    },
+    {
+      "case": 117,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2676,
+      "four_lane_cycles": 1729,
+      "cycle_reduction_fraction": 0.3538863976083707
+    },
+    {
+      "case": 118,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1187,
+      "four_lane_cycles": 619,
+      "cycle_reduction_fraction": 0.47851727042965464
+    },
+    {
+      "case": 119,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1437,
+      "four_lane_cycles": 774,
+      "cycle_reduction_fraction": 0.4613778705636743
+    },
+    {
+      "case": 120,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1941,
+      "four_lane_cycles": 1185,
+      "cycle_reduction_fraction": 0.38948995363214833
+    },
+    {
+      "case": 121,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2210,
+      "four_lane_cycles": 1318,
+      "cycle_reduction_fraction": 0.40361990950226245
+    },
+    {
+      "case": 122,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2686,
+      "four_lane_cycles": 1706,
+      "cycle_reduction_fraction": 0.3648548026805659
+    },
+    {
+      "case": 123,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1189,
+      "four_lane_cycles": 619,
+      "cycle_reduction_fraction": 0.479394449116905
+    },
+    {
+      "case": 124,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1457,
+      "four_lane_cycles": 797,
+      "cycle_reduction_fraction": 0.45298558682223744
+    },
+    {
+      "case": 125,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1931,
+      "four_lane_cycles": 1183,
+      "cycle_reduction_fraction": 0.38736406007250135
+    },
+    {
+      "case": 126,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2188,
+      "four_lane_cycles": 1314,
+      "cycle_reduction_fraction": 0.3994515539305301
+    },
+    {
+      "case": 127,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2681,
+      "four_lane_cycles": 1732,
+      "cycle_reduction_fraction": 0.3539723983588213
+    },
+    {
+      "case": 128,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1187,
+      "four_lane_cycles": 610,
+      "cycle_reduction_fraction": 0.48609941027801185
+    },
+    {
+      "case": 129,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1450,
+      "four_lane_cycles": 771,
+      "cycle_reduction_fraction": 0.46827586206896554
+    },
+    {
+      "case": 130,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1929,
+      "four_lane_cycles": 1186,
+      "cycle_reduction_fraction": 0.3851736651114567
+    },
+    {
+      "case": 131,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2205,
+      "four_lane_cycles": 1336,
+      "cycle_reduction_fraction": 0.39410430839002264
+    },
+    {
+      "case": 132,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2692,
+      "four_lane_cycles": 1710,
+      "cycle_reduction_fraction": 0.3647845468053492
+    },
+    {
+      "case": 133,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1187,
+      "four_lane_cycles": 618,
+      "cycle_reduction_fraction": 0.47935973041280544
+    },
+    {
+      "case": 134,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1463,
+      "four_lane_cycles": 770,
+      "cycle_reduction_fraction": 0.4736842105263158
+    },
+    {
+      "case": 135,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1934,
+      "four_lane_cycles": 1180,
+      "cycle_reduction_fraction": 0.389865563598759
+    },
+    {
+      "case": 136,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2200,
+      "four_lane_cycles": 1334,
+      "cycle_reduction_fraction": 0.3936363636363637
+    },
+    {
+      "case": 137,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2685,
+      "four_lane_cycles": 1728,
+      "cycle_reduction_fraction": 0.3564245810055866
+    },
+    {
+      "case": 138,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1204,
+      "four_lane_cycles": 622,
+      "cycle_reduction_fraction": 0.4833887043189369
+    },
+    {
+      "case": 139,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1437,
+      "four_lane_cycles": 774,
+      "cycle_reduction_fraction": 0.4613778705636743
+    },
+    {
+      "case": 140,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1920,
+      "four_lane_cycles": 1174,
+      "cycle_reduction_fraction": 0.3885416666666667
+    },
+    {
+      "case": 141,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2216,
+      "four_lane_cycles": 1376,
+      "cycle_reduction_fraction": 0.3790613718411552
+    },
+    {
+      "case": 142,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2678,
+      "four_lane_cycles": 1722,
+      "cycle_reduction_fraction": 0.3569828230022405
+    },
+    {
+      "case": 143,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1189,
+      "four_lane_cycles": 620,
+      "cycle_reduction_fraction": 0.47855340622371745
+    },
+    {
+      "case": 144,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1453,
+      "four_lane_cycles": 786,
+      "cycle_reduction_fraction": 0.45905024088093604
+    },
+    {
+      "case": 145,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1920,
+      "four_lane_cycles": 1179,
+      "cycle_reduction_fraction": 0.38593750000000004
+    },
+    {
+      "case": 146,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2195,
+      "four_lane_cycles": 1320,
+      "cycle_reduction_fraction": 0.3986332574031891
+    },
+    {
+      "case": 147,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2686,
+      "four_lane_cycles": 1731,
+      "cycle_reduction_fraction": 0.3555472822040209
+    },
+    {
+      "case": 148,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1202,
+      "four_lane_cycles": 617,
+      "cycle_reduction_fraction": 0.48668885191347755
+    },
+    {
+      "case": 149,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1453,
+      "four_lane_cycles": 766,
+      "cycle_reduction_fraction": 0.47281486579490706
+    },
+    {
+      "case": 150,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1937,
+      "four_lane_cycles": 1179,
+      "cycle_reduction_fraction": 0.3913267940113577
+    },
+    {
+      "case": 151,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2200,
+      "four_lane_cycles": 1310,
+      "cycle_reduction_fraction": 0.40454545454545454
+    },
+    {
+      "case": 152,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2627,
+      "four_lane_cycles": 1663,
+      "cycle_reduction_fraction": 0.3669585078035782
+    },
+    {
+      "case": 153,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1194,
+      "four_lane_cycles": 608,
+      "cycle_reduction_fraction": 0.490787269681742
+    },
+    {
+      "case": 154,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1437,
+      "four_lane_cycles": 769,
+      "cycle_reduction_fraction": 0.464857341684064
+    },
+    {
+      "case": 155,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1933,
+      "four_lane_cycles": 1164,
+      "cycle_reduction_fraction": 0.3978272115882049
+    },
+    {
+      "case": 156,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2193,
+      "four_lane_cycles": 1327,
+      "cycle_reduction_fraction": 0.39489284085727316
+    },
+    {
+      "case": 157,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2707,
+      "four_lane_cycles": 1729,
+      "cycle_reduction_fraction": 0.3612855559660141
+    },
+    {
+      "case": 158,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1192,
+      "four_lane_cycles": 623,
+      "cycle_reduction_fraction": 0.4773489932885906
+    },
+    {
+      "case": 159,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1446,
+      "four_lane_cycles": 790,
+      "cycle_reduction_fraction": 0.45366528354080227
+    },
+    {
+      "case": 160,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1942,
+      "four_lane_cycles": 1178,
+      "cycle_reduction_fraction": 0.3934088568486097
+    },
+    {
+      "case": 161,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2183,
+      "four_lane_cycles": 1333,
+      "cycle_reduction_fraction": 0.3893724232707284
+    },
+    {
+      "case": 162,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2697,
+      "four_lane_cycles": 1730,
+      "cycle_reduction_fraction": 0.3585465331850204
+    },
+    {
+      "case": 163,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1187,
+      "four_lane_cycles": 625,
+      "cycle_reduction_fraction": 0.47346251053074984
+    },
+    {
+      "case": 164,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1440,
+      "four_lane_cycles": 764,
+      "cycle_reduction_fraction": 0.46944444444444444
+    },
+    {
+      "case": 165,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1940,
+      "four_lane_cycles": 1172,
+      "cycle_reduction_fraction": 0.39587628865979385
+    },
+    {
+      "case": 166,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2191,
+      "four_lane_cycles": 1349,
+      "cycle_reduction_fraction": 0.38429940666362394
+    },
+    {
+      "case": 167,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2679,
+      "four_lane_cycles": 1751,
+      "cycle_reduction_fraction": 0.3463979096677865
+    },
+    {
+      "case": 168,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1202,
+      "four_lane_cycles": 600,
+      "cycle_reduction_fraction": 0.5008319467554077
+    },
+    {
+      "case": 169,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1439,
+      "four_lane_cycles": 773,
+      "cycle_reduction_fraction": 0.46282140375260594
+    },
+    {
+      "case": 170,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1936,
+      "four_lane_cycles": 1193,
+      "cycle_reduction_fraction": 0.38378099173553715
+    },
+    {
+      "case": 171,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2197,
+      "four_lane_cycles": 1329,
+      "cycle_reduction_fraction": 0.3950842057350933
+    },
+    {
+      "case": 172,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2683,
+      "four_lane_cycles": 1729,
+      "cycle_reduction_fraction": 0.35557212076034295
+    },
+    {
+      "case": 173,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1183,
+      "four_lane_cycles": 615,
+      "cycle_reduction_fraction": 0.4801352493660186
+    },
+    {
+      "case": 174,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1444,
+      "four_lane_cycles": 769,
+      "cycle_reduction_fraction": 0.4674515235457064
+    },
+    {
+      "case": 175,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1944,
+      "four_lane_cycles": 1162,
+      "cycle_reduction_fraction": 0.4022633744855967
+    },
+    {
+      "case": 176,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2189,
+      "four_lane_cycles": 1326,
+      "cycle_reduction_fraction": 0.3942439470077661
+    },
+    {
+      "case": 177,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2689,
+      "four_lane_cycles": 1736,
+      "cycle_reduction_fraction": 0.3544068426924507
+    },
+    {
+      "case": 178,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1195,
+      "four_lane_cycles": 626,
+      "cycle_reduction_fraction": 0.47615062761506277
+    },
+    {
+      "case": 179,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1446,
+      "four_lane_cycles": 793,
+      "cycle_reduction_fraction": 0.45159059474412167
+    },
+    {
+      "case": 180,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1939,
+      "four_lane_cycles": 1174,
+      "cycle_reduction_fraction": 0.39453326456936566
+    },
+    {
+      "case": 181,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2196,
+      "four_lane_cycles": 1337,
+      "cycle_reduction_fraction": 0.39116575591985425
+    },
+    {
+      "case": 182,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2700,
+      "four_lane_cycles": 1710,
+      "cycle_reduction_fraction": 0.3666666666666667
+    },
+    {
+      "case": 183,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1204,
+      "four_lane_cycles": 622,
+      "cycle_reduction_fraction": 0.4833887043189369
+    },
+    {
+      "case": 184,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1455,
+      "four_lane_cycles": 772,
+      "cycle_reduction_fraction": 0.46941580756013745
+    },
+    {
+      "case": 185,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1933,
+      "four_lane_cycles": 1181,
+      "cycle_reduction_fraction": 0.3890325918261769
+    },
+    {
+      "case": 186,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2196,
+      "four_lane_cycles": 1323,
+      "cycle_reduction_fraction": 0.39754098360655743
+    },
+    {
+      "case": 187,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2711,
+      "four_lane_cycles": 1726,
+      "cycle_reduction_fraction": 0.3633345628919218
+    },
+    {
+      "case": 188,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1198,
+      "four_lane_cycles": 622,
+      "cycle_reduction_fraction": 0.4808013355592654
+    },
+    {
+      "case": 189,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1451,
+      "four_lane_cycles": 760,
+      "cycle_reduction_fraction": 0.47622329427980703
+    },
+    {
+      "case": 190,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1935,
+      "four_lane_cycles": 1175,
+      "cycle_reduction_fraction": 0.3927648578811369
+    },
+    {
+      "case": 191,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2199,
+      "four_lane_cycles": 1342,
+      "cycle_reduction_fraction": 0.3897226011823556
+    },
+    {
+      "case": 192,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2680,
+      "four_lane_cycles": 1729,
+      "cycle_reduction_fraction": 0.35485074626865676
+    },
+    {
+      "case": 193,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1191,
+      "four_lane_cycles": 629,
+      "cycle_reduction_fraction": 0.47187237615449207
+    },
+    {
+      "case": 194,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1447,
+      "four_lane_cycles": 777,
+      "cycle_reduction_fraction": 0.4630269523151348
+    },
+    {
+      "case": 195,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1935,
+      "four_lane_cycles": 1167,
+      "cycle_reduction_fraction": 0.39689922480620154
+    },
+    {
+      "case": 196,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2170,
+      "four_lane_cycles": 1324,
+      "cycle_reduction_fraction": 0.3898617511520738
+    },
+    {
+      "case": 197,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2665,
+      "four_lane_cycles": 1749,
+      "cycle_reduction_fraction": 0.34371482176360224
+    },
+    {
+      "case": 198,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1194,
+      "four_lane_cycles": 611,
+      "cycle_reduction_fraction": 0.4882747068676717
+    },
+    {
+      "case": 199,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1456,
+      "four_lane_cycles": 776,
+      "cycle_reduction_fraction": 0.46703296703296704
+    },
+    {
+      "case": 200,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1937,
+      "four_lane_cycles": 1177,
+      "cycle_reduction_fraction": 0.3923593185338152
+    },
+    {
+      "case": 201,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2182,
+      "four_lane_cycles": 1334,
+      "cycle_reduction_fraction": 0.38863428047662696
+    },
+    {
+      "case": 202,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2672,
+      "four_lane_cycles": 1722,
+      "cycle_reduction_fraction": 0.3555389221556886
+    },
+    {
+      "case": 203,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1198,
+      "four_lane_cycles": 625,
+      "cycle_reduction_fraction": 0.4782971619365609
+    },
+    {
+      "case": 204,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1438,
+      "four_lane_cycles": 778,
+      "cycle_reduction_fraction": 0.458970792767733
+    },
+    {
+      "case": 205,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1946,
+      "four_lane_cycles": 1177,
+      "cycle_reduction_fraction": 0.395169578622816
+    },
+    {
+      "case": 206,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2189,
+      "four_lane_cycles": 1319,
+      "cycle_reduction_fraction": 0.39744175422567385
+    },
+    {
+      "case": 207,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2693,
+      "four_lane_cycles": 1742,
+      "cycle_reduction_fraction": 0.3531377645748236
+    },
+    {
+      "case": 208,
+      "tokens": 1,
+      "position": 0,
+      "qk_only_cycles": 1191,
+      "four_lane_cycles": 617,
+      "cycle_reduction_fraction": 0.4819479429051218
+    },
+    {
+      "case": 209,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1461,
+      "four_lane_cycles": 772,
+      "cycle_reduction_fraction": 0.47159479808350446
+    },
+    {
+      "case": 210,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1928,
+      "four_lane_cycles": 1163,
+      "cycle_reduction_fraction": 0.39678423236514526
+    },
+    {
+      "case": 211,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2179,
+      "four_lane_cycles": 1324,
+      "cycle_reduction_fraction": 0.39238182652592934
+    },
+    {
+      "case": 212,
+      "tokens": 5,
+      "position": 4,
+      "qk_only_cycles": 2698,
+      "four_lane_cycles": 1745,
+      "cycle_reduction_fraction": 0.35322461082283174
+    },
+    {
+      "case": 213,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6711,
+      "four_lane_cycles": 4710,
+      "cycle_reduction_fraction": 0.2981671881984801
+    },
+    {
+      "case": 214,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6655,
+      "four_lane_cycles": 4641,
+      "cycle_reduction_fraction": 0.30262960180315557
+    },
+    {
+      "case": 215,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6668,
+      "four_lane_cycles": 4659,
+      "cycle_reduction_fraction": 0.30128974205158965
+    },
+    {
+      "case": 216,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6677,
+      "four_lane_cycles": 4679,
+      "cycle_reduction_fraction": 0.2992361839149319
+    },
+    {
+      "case": 217,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6657,
+      "four_lane_cycles": 4668,
+      "cycle_reduction_fraction": 0.298783235691753
+    },
+    {
+      "case": 218,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6671,
+      "four_lane_cycles": 4668,
+      "cycle_reduction_fraction": 0.30025483435766753
+    },
+    {
+      "case": 219,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6656,
+      "four_lane_cycles": 4677,
+      "cycle_reduction_fraction": 0.29732572115384615
+    },
+    {
+      "case": 220,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6677,
+      "four_lane_cycles": 4667,
+      "cycle_reduction_fraction": 0.3010333982327392
+    },
+    {
+      "case": 221,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6656,
+      "four_lane_cycles": 4648,
+      "cycle_reduction_fraction": 0.3016826923076923
+    },
+    {
+      "case": 222,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6669,
+      "four_lane_cycles": 4669,
+      "cycle_reduction_fraction": 0.299895036737142
+    },
+    {
+      "case": 223,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6655,
+      "four_lane_cycles": 4655,
+      "cycle_reduction_fraction": 0.3005259203606311
+    },
+    {
+      "case": 224,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6657,
+      "four_lane_cycles": 4693,
+      "cycle_reduction_fraction": 0.29502779029592907
+    },
+    {
+      "case": 225,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6673,
+      "four_lane_cycles": 4660,
+      "cycle_reduction_fraction": 0.30166341975123634
+    },
+    {
+      "case": 226,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6663,
+      "four_lane_cycles": 4658,
+      "cycle_reduction_fraction": 0.30091550352693985
+    },
+    {
+      "case": 227,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6667,
+      "four_lane_cycles": 4672,
+      "cycle_reduction_fraction": 0.2992350382480876
+    },
+    {
+      "case": 228,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6667,
+      "four_lane_cycles": 4701,
+      "cycle_reduction_fraction": 0.29488525573721314
+    },
+    {
+      "case": 229,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6659,
+      "four_lane_cycles": 4643,
+      "cycle_reduction_fraction": 0.3027481603844421
+    },
+    {
+      "case": 230,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6664,
+      "four_lane_cycles": 4688,
+      "cycle_reduction_fraction": 0.2965186074429772
+    },
+    {
+      "case": 231,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6675,
+      "four_lane_cycles": 4660,
+      "cycle_reduction_fraction": 0.30187265917603
+    },
+    {
+      "case": 232,
+      "tokens": 16,
+      "position": 15,
+      "qk_only_cycles": 6683,
+      "four_lane_cycles": 4692,
+      "cycle_reduction_fraction": 0.2979200957653748
+    },
+    {
+      "case": 233,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11906,
+      "four_lane_cycles": 8569,
+      "cycle_reduction_fraction": 0.280278850999496
+    },
+    {
+      "case": 234,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11921,
+      "four_lane_cycles": 8582,
+      "cycle_reduction_fraction": 0.280093951849677
+    },
+    {
+      "case": 235,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11923,
+      "four_lane_cycles": 8547,
+      "cycle_reduction_fraction": 0.2831502138723475
+    },
+    {
+      "case": 236,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11900,
+      "four_lane_cycles": 8571,
+      "cycle_reduction_fraction": 0.2797478991596639
+    },
+    {
+      "case": 237,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11898,
+      "four_lane_cycles": 8544,
+      "cycle_reduction_fraction": 0.28189611699445283
+    },
+    {
+      "case": 238,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11831,
+      "four_lane_cycles": 8512,
+      "cycle_reduction_fraction": 0.28053418984025014
+    },
+    {
+      "case": 239,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11870,
+      "four_lane_cycles": 8528,
+      "cycle_reduction_fraction": 0.28155012636899746
+    },
+    {
+      "case": 240,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11854,
+      "four_lane_cycles": 8597,
+      "cycle_reduction_fraction": 0.2747595748270626
+    },
+    {
+      "case": 241,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11906,
+      "four_lane_cycles": 8534,
+      "cycle_reduction_fraction": 0.28321854527129176
+    },
+    {
+      "case": 242,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11879,
+      "four_lane_cycles": 8541,
+      "cycle_reduction_fraction": 0.28100008418217026
+    },
+    {
+      "case": 243,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11800,
+      "four_lane_cycles": 8534,
+      "cycle_reduction_fraction": 0.2767796610169492
+    },
+    {
+      "case": 244,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11899,
+      "four_lane_cycles": 8564,
+      "cycle_reduction_fraction": 0.2802756534162535
+    },
+    {
+      "case": 245,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11896,
+      "four_lane_cycles": 8558,
+      "cycle_reduction_fraction": 0.28059852051109613
+    },
+    {
+      "case": 246,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11834,
+      "four_lane_cycles": 8567,
+      "cycle_reduction_fraction": 0.27606895386175423
+    },
+    {
+      "case": 247,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11903,
+      "four_lane_cycles": 8546,
+      "cycle_reduction_fraction": 0.28202974040157947
+    },
+    {
+      "case": 248,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11846,
+      "four_lane_cycles": 8536,
+      "cycle_reduction_fraction": 0.2794192132365355
+    },
+    {
+      "case": 249,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11920,
+      "four_lane_cycles": 8569,
+      "cycle_reduction_fraction": 0.28112416107382554
+    },
+    {
+      "case": 250,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11861,
+      "four_lane_cycles": 8565,
+      "cycle_reduction_fraction": 0.27788550712418847
+    },
+    {
+      "case": 251,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11851,
+      "four_lane_cycles": 8492,
+      "cycle_reduction_fraction": 0.2834359969622816
+    },
+    {
+      "case": 252,
+      "tokens": 30,
+      "position": 29,
+      "qk_only_cycles": 11911,
+      "four_lane_cycles": 8584,
+      "cycle_reduction_fraction": 0.27932163546301736
+    },
+    {
+      "case": 253,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50664,
+      "four_lane_cycles": 37440,
+      "cycle_reduction_fraction": 0.261013737565135
+    },
+    {
+      "case": 254,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50591,
+      "four_lane_cycles": 37357,
+      "cycle_reduction_fraction": 0.26158802949141147
+    },
+    {
+      "case": 255,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50680,
+      "four_lane_cycles": 37473,
+      "cycle_reduction_fraction": 0.26059589581689024
+    },
+    {
+      "case": 256,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50649,
+      "four_lane_cycles": 37434,
+      "cycle_reduction_fraction": 0.26091334478469463
+    },
+    {
+      "case": 257,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50600,
+      "four_lane_cycles": 37390,
+      "cycle_reduction_fraction": 0.2610671936758894
+    },
+    {
+      "case": 258,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50569,
+      "four_lane_cycles": 37389,
+      "cycle_reduction_fraction": 0.2606339852478792
+    },
+    {
+      "case": 259,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50592,
+      "four_lane_cycles": 37470,
+      "cycle_reduction_fraction": 0.2593690702087287
+    },
+    {
+      "case": 260,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50659,
+      "four_lane_cycles": 37478,
+      "cycle_reduction_fraction": 0.26019068674865276
+    },
+    {
+      "case": 261,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50629,
+      "four_lane_cycles": 37446,
+      "cycle_reduction_fraction": 0.2603843646921725
+    },
+    {
+      "case": 262,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50666,
+      "four_lane_cycles": 37405,
+      "cycle_reduction_fraction": 0.2617337070224608
+    },
+    {
+      "case": 263,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50679,
+      "four_lane_cycles": 37465,
+      "cycle_reduction_fraction": 0.2607391621776278
+    },
+    {
+      "case": 264,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50683,
+      "four_lane_cycles": 37394,
+      "cycle_reduction_fraction": 0.26219837026221815
+    },
+    {
+      "case": 265,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50688,
+      "four_lane_cycles": 37355,
+      "cycle_reduction_fraction": 0.26304056186868685
+    },
+    {
+      "case": 266,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50715,
+      "four_lane_cycles": 37408,
+      "cycle_reduction_fraction": 0.2623878536922015
+    },
+    {
+      "case": 267,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50720,
+      "four_lane_cycles": 37486,
+      "cycle_reduction_fraction": 0.2609227129337539
+    },
+    {
+      "case": 268,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50610,
+      "four_lane_cycles": 37373,
+      "cycle_reduction_fraction": 0.26154910096818806
+    },
+    {
+      "case": 269,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50669,
+      "four_lane_cycles": 37420,
+      "cycle_reduction_fraction": 0.26148137914701297
+    },
+    {
+      "case": 270,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50651,
+      "four_lane_cycles": 37411,
+      "cycle_reduction_fraction": 0.26139661605891296
+    },
+    {
+      "case": 271,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50746,
+      "four_lane_cycles": 37436,
+      "cycle_reduction_fraction": 0.2622866826942025
+    },
+    {
+      "case": 272,
+      "tokens": 134,
+      "position": 133,
+      "qk_only_cycles": 50713,
+      "four_lane_cycles": 37408,
+      "cycle_reduction_fraction": 0.26235876402500347
+    },
+    {
+      "case": 273,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20088,
+      "four_lane_cycles": 14600,
+      "cycle_reduction_fraction": 0.27319792911190766
+    },
+    {
+      "case": 274,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20122,
+      "four_lane_cycles": 14687,
+      "cycle_reduction_fraction": 0.27010237550939276
+    },
+    {
+      "case": 275,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20098,
+      "four_lane_cycles": 14683,
+      "cycle_reduction_fraction": 0.2694297940093542
+    },
+    {
+      "case": 276,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20070,
+      "four_lane_cycles": 14677,
+      "cycle_reduction_fraction": 0.2687095166915795
+    },
+    {
+      "case": 277,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20088,
+      "four_lane_cycles": 14617,
+      "cycle_reduction_fraction": 0.2723516527279968
+    },
+    {
+      "case": 278,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20104,
+      "four_lane_cycles": 14635,
+      "cycle_reduction_fraction": 0.27203541583764423
+    },
+    {
+      "case": 279,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20047,
+      "four_lane_cycles": 14643,
+      "cycle_reduction_fraction": 0.2695665186810994
+    },
+    {
+      "case": 280,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20038,
+      "four_lane_cycles": 14639,
+      "cycle_reduction_fraction": 0.2694380676714243
+    },
+    {
+      "case": 281,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20114,
+      "four_lane_cycles": 14699,
+      "cycle_reduction_fraction": 0.2692154718106792
+    },
+    {
+      "case": 282,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20098,
+      "four_lane_cycles": 14656,
+      "cycle_reduction_fraction": 0.27077321126480247
+    },
+    {
+      "case": 283,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20045,
+      "four_lane_cycles": 14641,
+      "cycle_reduction_fraction": 0.26959341481666255
+    },
+    {
+      "case": 284,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20147,
+      "four_lane_cycles": 14696,
+      "cycle_reduction_fraction": 0.27056137390182156
+    },
+    {
+      "case": 285,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20017,
+      "four_lane_cycles": 14666,
+      "cycle_reduction_fraction": 0.2673227756407054
+    },
+    {
+      "case": 286,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 19924,
+      "four_lane_cycles": 14575,
+      "cycle_reduction_fraction": 0.2684701867094961
+    },
+    {
+      "case": 287,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20048,
+      "four_lane_cycles": 14590,
+      "cycle_reduction_fraction": 0.27224660814046286
+    },
+    {
+      "case": 288,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20103,
+      "four_lane_cycles": 14656,
+      "cycle_reduction_fraction": 0.27095458389295135
+    },
+    {
+      "case": 289,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20099,
+      "four_lane_cycles": 14694,
+      "cycle_reduction_fraction": 0.2689188516841634
+    },
+    {
+      "case": 290,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20071,
+      "four_lane_cycles": 14640,
+      "cycle_reduction_fraction": 0.2705894076030093
+    },
+    {
+      "case": 291,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20108,
+      "four_lane_cycles": 14652,
+      "cycle_reduction_fraction": 0.2713347921225383
+    },
+    {
+      "case": 292,
+      "tokens": 52,
+      "position": 51,
+      "qk_only_cycles": 20105,
+      "four_lane_cycles": 14730,
+      "cycle_reduction_fraction": 0.267346431236011
+    },
+    {
+      "case": 293,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 33789,
+      "four_lane_cycles": 24856,
+      "cycle_reduction_fraction": 0.2643759803486342
+    },
+    {
+      "case": 294,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 33998,
+      "four_lane_cycles": 25019,
+      "cycle_reduction_fraction": 0.26410377081004766
+    },
+    {
+      "case": 295,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 33853,
+      "four_lane_cycles": 24929,
+      "cycle_reduction_fraction": 0.26361031518624645
+    },
+    {
+      "case": 296,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 34018,
+      "four_lane_cycles": 25041,
+      "cycle_reduction_fraction": 0.26388970545005586
+    },
+    {
+      "case": 297,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 34051,
+      "four_lane_cycles": 25017,
+      "cycle_reduction_fraction": 0.26530792047223284
+    },
+    {
+      "case": 298,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 34029,
+      "four_lane_cycles": 25036,
+      "cycle_reduction_fraction": 0.26427458932087333
+    },
+    {
+      "case": 299,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 33976,
+      "four_lane_cycles": 25084,
+      "cycle_reduction_fraction": 0.26171415116552865
+    },
+    {
+      "case": 300,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 34046,
+      "four_lane_cycles": 25065,
+      "cycle_reduction_fraction": 0.26379016624566765
+    },
+    {
+      "case": 301,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 34028,
+      "four_lane_cycles": 24979,
+      "cycle_reduction_fraction": 0.26592805924532736
+    },
+    {
+      "case": 302,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 34014,
+      "four_lane_cycles": 25062,
+      "cycle_reduction_fraction": 0.26318574704533426
+    },
+    {
+      "case": 303,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 33995,
+      "four_lane_cycles": 25029,
+      "cycle_reduction_fraction": 0.26374466833357846
+    },
+    {
+      "case": 304,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 34001,
+      "four_lane_cycles": 25040,
+      "cycle_reduction_fraction": 0.26355107202729333
+    },
+    {
+      "case": 305,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 33977,
+      "four_lane_cycles": 25072,
+      "cycle_reduction_fraction": 0.2620890602466375
+    },
+    {
+      "case": 306,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 34028,
+      "four_lane_cycles": 25015,
+      "cycle_reduction_fraction": 0.26487010697073
+    },
+    {
+      "case": 307,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 34041,
+      "four_lane_cycles": 25120,
+      "cycle_reduction_fraction": 0.2620663317763873
+    },
+    {
+      "case": 308,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 34028,
+      "four_lane_cycles": 25070,
+      "cycle_reduction_fraction": 0.2632537909956506
+    },
+    {
+      "case": 309,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 34059,
+      "four_lane_cycles": 25037,
+      "cycle_reduction_fraction": 0.26489327343727065
+    },
+    {
+      "case": 310,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 34014,
+      "four_lane_cycles": 25083,
+      "cycle_reduction_fraction": 0.26256835420709124
+    },
+    {
+      "case": 311,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 33953,
+      "four_lane_cycles": 24961,
+      "cycle_reduction_fraction": 0.2648366860071275
+    },
+    {
+      "case": 312,
+      "tokens": 89,
+      "position": 88,
+      "qk_only_cycles": 33993,
+      "four_lane_cycles": 25039,
+      "cycle_reduction_fraction": 0.2634071720648369
+    },
+    {
+      "case": 313,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45320,
+      "four_lane_cycles": 33339,
+      "cycle_reduction_fraction": 0.2643645189761694
+    },
+    {
+      "case": 314,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45332,
+      "four_lane_cycles": 33397,
+      "cycle_reduction_fraction": 0.2632798023471279
+    },
+    {
+      "case": 315,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45885,
+      "four_lane_cycles": 33916,
+      "cycle_reduction_fraction": 0.2608477716029204
+    },
+    {
+      "case": 316,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45767,
+      "four_lane_cycles": 33755,
+      "cycle_reduction_fraction": 0.26245985098433366
+    },
+    {
+      "case": 317,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45921,
+      "four_lane_cycles": 33927,
+      "cycle_reduction_fraction": 0.26118769190566404
+    },
+    {
+      "case": 318,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45959,
+      "four_lane_cycles": 33971,
+      "cycle_reduction_fraction": 0.26084118453404126
+    },
+    {
+      "case": 319,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45957,
+      "four_lane_cycles": 33921,
+      "cycle_reduction_fraction": 0.261896990665187
+    },
+    {
+      "case": 320,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 46010,
+      "four_lane_cycles": 33869,
+      "cycle_reduction_fraction": 0.263877417952619
+    },
+    {
+      "case": 321,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45071,
+      "four_lane_cycles": 33153,
+      "cycle_reduction_fraction": 0.26442723702602555
+    },
+    {
+      "case": 322,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45571,
+      "four_lane_cycles": 33582,
+      "cycle_reduction_fraction": 0.26308397884619605
+    },
+    {
+      "case": 323,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45973,
+      "four_lane_cycles": 33955,
+      "cycle_reduction_fraction": 0.26141430839840774
+    },
+    {
+      "case": 324,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45930,
+      "four_lane_cycles": 33940,
+      "cycle_reduction_fraction": 0.2610494230350533
+    },
+    {
+      "case": 325,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45903,
+      "four_lane_cycles": 33881,
+      "cycle_reduction_fraction": 0.2619000936757946
+    },
+    {
+      "case": 326,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45821,
+      "four_lane_cycles": 33933,
+      "cycle_reduction_fraction": 0.2594443595731215
+    },
+    {
+      "case": 327,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45978,
+      "four_lane_cycles": 33922,
+      "cycle_reduction_fraction": 0.26221236243420765
+    },
+    {
+      "case": 328,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45966,
+      "four_lane_cycles": 33941,
+      "cycle_reduction_fraction": 0.2616064047339338
+    },
+    {
+      "case": 329,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45906,
+      "four_lane_cycles": 33927,
+      "cycle_reduction_fraction": 0.26094628153182586
+    },
+    {
+      "case": 330,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45956,
+      "four_lane_cycles": 33877,
+      "cycle_reduction_fraction": 0.26283836713378017
+    },
+    {
+      "case": 331,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45973,
+      "four_lane_cycles": 33974,
+      "cycle_reduction_fraction": 0.2610010223391991
+    },
+    {
+      "case": 332,
+      "tokens": 121,
+      "position": 120,
+      "qk_only_cycles": 45692,
+      "four_lane_cycles": 33829,
+      "cycle_reduction_fraction": 0.2596296944760571
+    },
+    {
+      "case": 333,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19073,
+      "four_lane_cycles": 13979,
+      "cycle_reduction_fraction": 0.26707911707649556
+    },
+    {
+      "case": 334,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19079,
+      "four_lane_cycles": 13924,
+      "cycle_reduction_fraction": 0.2701923580900466
+    },
+    {
+      "case": 335,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19109,
+      "four_lane_cycles": 13946,
+      "cycle_reduction_fraction": 0.27018682296300167
+    },
+    {
+      "case": 336,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19089,
+      "four_lane_cycles": 13934,
+      "cycle_reduction_fraction": 0.27005081460527003
+    },
+    {
+      "case": 337,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19088,
+      "four_lane_cycles": 13965,
+      "cycle_reduction_fraction": 0.2683885163453479
+    },
+    {
+      "case": 338,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19089,
+      "four_lane_cycles": 13923,
+      "cycle_reduction_fraction": 0.2706270627062707
+    },
+    {
+      "case": 339,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19075,
+      "four_lane_cycles": 13936,
+      "cycle_reduction_fraction": 0.26941022280471827
+    },
+    {
+      "case": 340,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 18750,
+      "four_lane_cycles": 13571,
+      "cycle_reduction_fraction": 0.2762133333333333
+    },
+    {
+      "case": 341,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19075,
+      "four_lane_cycles": 13917,
+      "cycle_reduction_fraction": 0.2704062909567496
+    },
+    {
+      "case": 342,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 18812,
+      "four_lane_cycles": 13644,
+      "cycle_reduction_fraction": 0.274718264937274
+    },
+    {
+      "case": 343,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19083,
+      "four_lane_cycles": 13924,
+      "cycle_reduction_fraction": 0.270345333542944
+    },
+    {
+      "case": 344,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19066,
+      "four_lane_cycles": 13971,
+      "cycle_reduction_fraction": 0.26722962341340606
+    },
+    {
+      "case": 345,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19090,
+      "four_lane_cycles": 14022,
+      "cycle_reduction_fraction": 0.2654793085385019
+    },
+    {
+      "case": 346,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19098,
+      "four_lane_cycles": 13951,
+      "cycle_reduction_fraction": 0.2695046601738402
+    },
+    {
+      "case": 347,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 18916,
+      "four_lane_cycles": 13842,
+      "cycle_reduction_fraction": 0.2682385282300698
+    },
+    {
+      "case": 348,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19123,
+      "four_lane_cycles": 13950,
+      "cycle_reduction_fraction": 0.27051194896198294
+    },
+    {
+      "case": 349,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19155,
+      "four_lane_cycles": 13934,
+      "cycle_reduction_fraction": 0.2725659096841556
+    },
+    {
+      "case": 350,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19092,
+      "four_lane_cycles": 13970,
+      "cycle_reduction_fraction": 0.2682799078147915
+    },
+    {
+      "case": 351,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19083,
+      "four_lane_cycles": 13960,
+      "cycle_reduction_fraction": 0.2684588377089556
+    },
+    {
+      "case": 352,
+      "tokens": 49,
+      "position": 48,
+      "qk_only_cycles": 19093,
+      "four_lane_cycles": 13929,
+      "cycle_reduction_fraction": 0.2704656156706646
+    },
+    {
+      "case": 353,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42443,
+      "four_lane_cycles": 31327,
+      "cycle_reduction_fraction": 0.2619042009283038
+    },
+    {
+      "case": 354,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42325,
+      "four_lane_cycles": 31365,
+      "cycle_reduction_fraction": 0.25894861193148255
+    },
+    {
+      "case": 355,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42484,
+      "four_lane_cycles": 31299,
+      "cycle_reduction_fraction": 0.2632755861030035
+    },
+    {
+      "case": 356,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42423,
+      "four_lane_cycles": 31269,
+      "cycle_reduction_fraction": 0.2629234141857012
+    },
+    {
+      "case": 357,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42464,
+      "four_lane_cycles": 31342,
+      "cycle_reduction_fraction": 0.2619159758854559
+    },
+    {
+      "case": 358,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42474,
+      "four_lane_cycles": 31183,
+      "cycle_reduction_fraction": 0.2658332156142581
+    },
+    {
+      "case": 359,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42418,
+      "four_lane_cycles": 31318,
+      "cycle_reduction_fraction": 0.2616813616860767
+    },
+    {
+      "case": 360,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42172,
+      "four_lane_cycles": 31083,
+      "cycle_reduction_fraction": 0.2629469790382244
+    },
+    {
+      "case": 361,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42491,
+      "four_lane_cycles": 31431,
+      "cycle_reduction_fraction": 0.2602904144407051
+    },
+    {
+      "case": 362,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42492,
+      "four_lane_cycles": 31287,
+      "cycle_reduction_fraction": 0.2636966958486303
+    },
+    {
+      "case": 363,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42416,
+      "four_lane_cycles": 31263,
+      "cycle_reduction_fraction": 0.26294322897019995
+    },
+    {
+      "case": 364,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42450,
+      "four_lane_cycles": 31336,
+      "cycle_reduction_fraction": 0.2618138987043581
+    },
+    {
+      "case": 365,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42524,
+      "four_lane_cycles": 31286,
+      "cycle_reduction_fraction": 0.2642742921644248
+    },
+    {
+      "case": 366,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42500,
+      "four_lane_cycles": 31281,
+      "cycle_reduction_fraction": 0.26397647058823526
+    },
+    {
+      "case": 367,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42448,
+      "four_lane_cycles": 31306,
+      "cycle_reduction_fraction": 0.2624858650584244
+    },
+    {
+      "case": 368,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42481,
+      "four_lane_cycles": 31363,
+      "cycle_reduction_fraction": 0.2617170028954121
+    },
+    {
+      "case": 369,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42383,
+      "four_lane_cycles": 31306,
+      "cycle_reduction_fraction": 0.26135478847651183
+    },
+    {
+      "case": 370,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42567,
+      "four_lane_cycles": 31379,
+      "cycle_reduction_fraction": 0.2628327107853502
+    },
+    {
+      "case": 371,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42427,
+      "four_lane_cycles": 31307,
+      "cycle_reduction_fraction": 0.2620972493930752
+    },
+    {
+      "case": 372,
+      "tokens": 112,
+      "position": 111,
+      "qk_only_cycles": 42569,
+      "four_lane_cycles": 31343,
+      "cycle_reduction_fraction": 0.26371303060912876
+    },
+    {
+      "case": 373,
+      "tokens": 2,
+      "position": 1,
+      "qk_only_cycles": 1454,
+      "four_lane_cycles": 790,
+      "cycle_reduction_fraction": 0.4566712517193948
+    },
+    {
+      "case": 374,
+      "tokens": 3,
+      "position": 2,
+      "qk_only_cycles": 1926,
+      "four_lane_cycles": 1188,
+      "cycle_reduction_fraction": 0.383177570093458
+    },
+    {
+      "case": 375,
+      "tokens": 4,
+      "position": 3,
+      "qk_only_cycles": 2201,
+      "four_lane_cycles": 1347,
+      "cycle_reduction_fraction": 0.38800545206724213
+    },
+    {
+      "case": 376,
+      "tokens": 7,
+      "position": 6,
+      "qk_only_cycles": 3441,
+      "four_lane_cycles": 2292,
+      "cycle_reduction_fraction": 0.33391455972101136
+    },
+    {
+      "case": 377,
+      "tokens": 511,
+      "position": 510,
+      "qk_only_cycles": 191388,
+      "four_lane_cycles": 142225,
+      "cycle_reduction_fraction": 0.2568760841850064
+    },
+    {
+      "case": 378,
+      "tokens": 512,
+      "position": 511,
+      "qk_only_cycles": 191581,
+      "four_lane_cycles": 142353,
+      "cycle_reduction_fraction": 0.2569565875530454
+    },
+    {
+      "case": 379,
+      "tokens": 513,
+      "position": 512,
+      "qk_only_cycles": 192574,
+      "four_lane_cycles": 142605,
+      "cycle_reduction_fraction": 0.25947947282603057
+    }
+  ]
+}

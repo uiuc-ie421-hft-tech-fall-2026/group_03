@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "commands": 33,
+  "operand_beats": 4333,
+  "expected_beats": 7248,
+  "elements": 57984,
+  "reference_elements": {},
+  "rejected": 2,
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "58ef52ec7e8f5e73dcc66b37695f3eece003af719df33864dde89a5a099826f5",
+    "rtl/fp32_divide.sv": "cf0f4d2e07f7a8dad1f96f7c3e68dccb7abce196beffe0f8f306a0a56b63b066",
+    "rtl/fp32_sqrt.sv": "468b972f0530d5433273f4a08ae235f5ecc43e052d5b4736969dd743861b4a6a",
+    "rtl/fp32_cascade_sum.sv": "71edcf198a6cbc39077be1ae3714d597abd71fa0e86c95bec7bef0ba336b492d",
+    "rtl/bf16_vector_core.sv": "b1b091dd5688afeeb7a1d43662998a01108c0432751bd87ca6176579daf3206b",
+    "tests/bf16_vector_tb.sv": "6a44952c0f79153dc9d6fb6a916b93e0bb7a57bcd879a62ff5db090573ea05a7",
+    "tools/sim_vector.py": "f037e507261cc5a91b806861a3d3acd0673097f4c2c45d5ad2f1a33d305c0776",
+    "tools/numerical.py": "258403ce6881811f11ee61046bcca411b79fee042ee24ab963d99240b764579e"
+  },
+  "layer": 0,
+  "reference_sha256": null,
+  "scope": "Vector core arithmetic and stream protocol; synthetic cases and independent CPU layer vectors. No DMA or deployment."
+}

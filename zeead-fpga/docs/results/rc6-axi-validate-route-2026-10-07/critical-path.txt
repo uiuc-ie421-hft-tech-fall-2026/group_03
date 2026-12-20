@@ -1,0 +1,58 @@
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (VIOLATED) :        -0.829ns  (required time - arrival time)
+  Source:                 system_i/control/inst/u_core/grouped_attention.attention/FSM_sequential_state_reg[0]/C
+                            (rising edge-triggered cell FDSE clocked by clk_out1_system_clkgen_0  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            system_i/control/inst/u_core/grouped_attention.attention/core/qk/head[0].qk/query_reg[305]/CE
+                            (rising edge-triggered cell FDRE clocked by clk_out1_system_clkgen_0  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk_out1_system_clkgen_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk_out1_system_clkgen_0 rise@4.000ns - clk_out1_system_clkgen_0 rise@0.000ns)
+  Data Path Delay:        4.418ns  (logic 0.539ns (12.201%)  route 3.879ns (87.799%))
+  Logic Levels:           4  (LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.271ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.959ns = ( 9.959 - 4.000 )
+    Source Clock Delay      (SCD):    5.805ns
+    Clock Pessimism Removal (CPR):    -0.426ns
+  Clock Uncertainty:      0.061ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.098ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      2.485ns (routing 0.826ns, distribution 1.659ns)
+  Clock Net Delay (Destination): 2.148ns (routing 0.761ns, distribution 1.387ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_out1_system_clkgen_0 rise edge)
+                                                      0.000     0.000 r
+    PS8_X0Y0             PS8                          0.000     0.000 r  system_i/ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    system_i/ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y86        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  system_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                         net (fo=1, routed)           2.764     3.031    system_i/clkgen/inst/clk_in1
+    MMCM_X0Y0            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -0.103     2.928 r  system_i/clkgen/inst/mmcme4_adv_inst/CLKOUT0
+                         net (fo=1, routed)           0.348     3.276    system_i/clkgen/inst/clk_out1_system_clkgen_0
+    BUFGCE_X0Y13         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.044     3.320 r  system_i/clkgen/inst/clkout1_buf/O
+    X1Y1 (CLOCK_ROOT)    net (fo=95534, routed)       2.485     5.805    system_i/control/inst/u_core/grouped_attention.attention/clk
+    SLICE_X21Y138        FDSE                                         r  system_i/control/inst/u_core/grouped_attention.attention/FSM_sequential_state_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X21Y138        FDSE (Prop_CFF_SLICEM_C_Q)
+                                                      0.116     5.921 r  system_i/control/inst/u_core/grouped_attention.attention/FSM_sequential_state_reg[0]/Q
+                         net (fo=69, routed)          0.971     6.891    system_i/control/inst/u_core/grouped_attention.attention/reader/FSM_sequential_state_reg[1]_1[0]
+    SLICE_X23Y107        LUT6 (Prop_E6LUT_SLICEL_I2_O)
+                                                      0.187     7.078 r  system_i/control/inst/u_core/grouped_attention.attention/reader/i___392_i_6/O
+                         net (fo=1, routed)           0.752     7.830    system_i/control/inst/u_core/grouped_attention.attention/core/qk/head[1].qk/q_valid0
+    SLICE_X17Y91         LUT5 (Prop_E5LUT_SLICEM_I0_O)
+                                                      0.095     7.925 r  system_i/control/inst/u_core/grouped_attention.attention/core/qk/head[1].qk/i___392_i_4/O
+                         net (fo=4, routed)           0.449     8.375    system_i/control/inst/u_core/grouped_attention.attention/core/qk/head[0].qk/q_valid0_1
+    SLICE_X17Y75         LUT6 (Prop_H6LUT_SLICEM_I2_O)
+                                                      0.084     8.459 r  system_i/control/inst/u_core/grouped_attention.attention/core/qk/head[0].qk/i___392_i_2__0/O
+                         net (fo=20, routed)          0.967     9.425    system_i/control/inst/u_core/grouped_attention.attention/core/qk/head[0].qk/q_valid032_out
+    SLICE_X10Y25         LUT5 (Prop_G6LUT_SLICEM_I3_O)
+                                                      0.057     9.482 r  system_i/control/inst/u_core/grouped_attention.attention/core/qk/head[0].qk/query[383]_i_1/O
+                         net (fo=128, routed)         0.740    10.222    system_i/control/inst/u_core/grouped_attention.attention/core/qk/head[0].qk/query[383]_i_1_n_0
+    SLICE_X9Y10          FDRE                                         r  system_i/control/inst/u_core/grouped_attention.attention/core/qk/head[0].qk/query_reg[305]/CE
+  -------------------------------------------------------------------    -------------------

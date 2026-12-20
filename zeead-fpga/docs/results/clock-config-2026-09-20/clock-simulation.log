@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Sep 20 03:09:01 2026
+# Process ID         : 404409
+# Current directory  : /home/kyle/fpga_transformer/.cache/performance-clock-worktree/build/control-clock-sim
+# Command line       : xsim -mode tcl -source {xsim.dir/clock_sim/xsim_script.tcl}
+# Log file           : /home/kyle/fpga_transformer/.cache/performance-clock-worktree/build/control-clock-sim/xsim.log
+# Journal file       : /home/kyle/fpga_transformer/.cache/performance-clock-worktree/build/control-clock-sim/xsim.jou
+# Running On         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen AI 9 365 w/ Radeon 880M
+# CPU Frequency      : 3866.565 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 16349 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20644 MB
+# Available Virtual  : 11828 MB
+#-----------------------------------------------------------
+source xsim.dir/clock_sim/xsim_script.tcl
+# xsim {clock_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS: generated 125000000 Hz, 512 checked periods, reset and relock
+$finish called at time : 20613 ns : File "/home/kyle/fpga_transformer/.cache/performance-clock-worktree/tests/control_clock_tb.sv" Line 27
+exit
+INFO: xsimkernel Simulation Memory Usage: 277188 KB (Peak: 338104 KB), Simulation CPU Usage: 780 ms
+INFO: [Common 17-206] Exiting xsim at Sun Sep 20 03:09:04 2026...

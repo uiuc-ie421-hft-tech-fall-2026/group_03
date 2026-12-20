@@ -1,0 +1,460 @@
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Oct  7 07:16:54 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source docs/results/rc6-head-merged-2026-10-07/probe.tcl
+# set_param general.maxThreads 2
+# read_verilog -sv rtl/lm_head_round.sv
+# read_verilog -sv rtl/lm_head_stream_dot.sv
+# synth_design -top lm_head_stream_dot -part xck26-sfvc784-2LV-c -mode out_of_context
+Command: synth_design -top lm_head_stream_dot -part xck26-sfvc784-2LV-c -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 419986
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2045.117 ; gain = 465.652 ; free physical = 5031 ; free virtual = 19440
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'lm_head_stream_dot' [/home/kyle/fpga_transformer/.cache/rc6-head-merged-worktree/rtl/lm_head_stream_dot.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'lm_head_round' [/home/kyle/fpga_transformer/.cache/rc6-head-merged-worktree/rtl/lm_head_round.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'lm_head_round' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-head-merged-worktree/rtl/lm_head_round.sv:6]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/kyle/fpga_transformer/.cache/rc6-head-merged-worktree/rtl/lm_head_stream_dot.sv:209]
+INFO: [Synth 8-6155] done synthesizing module 'lm_head_stream_dot' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-head-merged-worktree/rtl/lm_head_stream_dot.sv:5]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2192.086 ; gain = 612.621 ; free physical = 4873 ; free virtual = 19284
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2203.961 ; gain = 624.496 ; free physical = 4888 ; free virtual = 19298
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2212.867 ; gain = 633.402 ; free physical = 4888 ; free virtual = 19298
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'fin_state_reg' in module 'lm_head_stream_dot'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                FIN_IDLE |                         00000001 |                             0000
+                FIN_PAIR |                         00000010 |                             0001
+                FIN_HALF |                         00000100 |                             0010
+              FIN_COLUMN |                         00001000 |                             0011
+                FIN_FOLD |                         00010000 |                             0100
+               FIN_ROUND |                         00100000 |                             0101
+                FIN_WAIT |                         01000000 |                             0110
+              FIN_OUTPUT |                         10000000 |                             0111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'fin_state_reg' using encoding 'one-hot' in module 'lm_head_stream_dot'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:07 . Memory (MB): peak = 2715.914 ; gain = 1136.449 ; free physical = 4418 ; free virtual = 18831
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input  315 Bit       Adders := 1     
+	   2 Input   45 Bit       Adders := 1     
+	   3 Input   42 Bit       Adders := 16    
+	   2 Input   32 Bit       Adders := 1     
+	   2 Input   10 Bit       Adders := 2     
+	   2 Input    9 Bit       Adders := 4     
+	   3 Input    9 Bit       Adders := 8     
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 10    
++---XORs : 
+	   2 Input      1 Bit         XORs := 8     
++---Registers : 
+	              320 Bit    Registers := 1     
+	              315 Bit    Registers := 3     
+	              128 Bit    Registers := 2     
+	               48 Bit    Registers := 8     
+	               45 Bit    Registers := 10    
+	               32 Bit    Registers := 1     
+	               20 Bit    Registers := 1     
+	               16 Bit    Registers := 11    
+	               13 Bit    Registers := 1     
+	               10 Bit    Registers := 3     
+	                9 Bit    Registers := 18    
+	                8 Bit    Registers := 5     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 14    
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 185   
++---Muxes : 
+	   8 Input  320 Bit        Muxes := 1     
+	   2 Input  320 Bit        Muxes := 2     
+	   2 Input  315 Bit        Muxes := 1     
+	   2 Input   42 Bit        Muxes := 88    
+	   2 Input   32 Bit        Muxes := 26    
+	   2 Input   16 Bit        Muxes := 8     
+	   5 Input   15 Bit        Muxes := 1     
+	   2 Input   15 Bit        Muxes := 1     
+	   8 Input   13 Bit        Muxes := 1     
+	   5 Input    9 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 9     
+	   8 Input    8 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 1     
+	   4 Input    6 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 2     
+	   8 Input    4 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 610   
+	   5 Input    1 Bit        Muxes := 32    
+	   8 Input    1 Bit        Muxes := 21    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP product1_reg[0], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[0] is absorbed into DSP product1_reg[0].
+DSP Report: register product_reg[0] is absorbed into DSP product1_reg[0].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[0].
+DSP Report: Generating DSP product1_reg[1], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[1] is absorbed into DSP product1_reg[1].
+DSP Report: register product_reg[1] is absorbed into DSP product1_reg[1].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[1].
+DSP Report: Generating DSP product1_reg[2], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[2] is absorbed into DSP product1_reg[2].
+DSP Report: register product_reg[2] is absorbed into DSP product1_reg[2].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[2].
+DSP Report: Generating DSP product1_reg[3], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[3] is absorbed into DSP product1_reg[3].
+DSP Report: register product_reg[3] is absorbed into DSP product1_reg[3].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[3].
+DSP Report: Generating DSP product1_reg[4], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[4] is absorbed into DSP product1_reg[4].
+DSP Report: register product_reg[4] is absorbed into DSP product1_reg[4].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[4].
+DSP Report: Generating DSP product1_reg[5], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[5] is absorbed into DSP product1_reg[5].
+DSP Report: register product_reg[5] is absorbed into DSP product1_reg[5].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[5].
+DSP Report: Generating DSP product1_reg[6], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[6] is absorbed into DSP product1_reg[6].
+DSP Report: register product_reg[6] is absorbed into DSP product1_reg[6].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[6].
+DSP Report: Generating DSP product1_reg[7], operation Mode is: (A*B)'.
+DSP Report: register product1_reg[7] is absorbed into DSP product1_reg[7].
+DSP Report: register product_reg[7] is absorbed into DSP product1_reg[7].
+DSP Report: operator p_0_out is absorbed into DSP product1_reg[7].
+DSP Report: Generating DSP pairs_reg[0], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[0] is absorbed into DSP pairs_reg[0].
+DSP Report: operator p_9_out is absorbed into DSP pairs_reg[0].
+DSP Report: Generating DSP pairs_reg[1], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[1] is absorbed into DSP pairs_reg[1].
+DSP Report: operator p_6_out is absorbed into DSP pairs_reg[1].
+DSP Report: Generating DSP halves_reg[0], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[0] is absorbed into DSP halves_reg[0].
+DSP Report: operator p_3_out is absorbed into DSP halves_reg[0].
+DSP Report: Generating DSP pairs_reg[2], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[2] is absorbed into DSP pairs_reg[2].
+DSP Report: operator p_3_out is absorbed into DSP pairs_reg[2].
+DSP Report: Generating DSP pairs_reg[3], operation Mode is: (C+A:B)'.
+DSP Report: register pairs_reg[3] is absorbed into DSP pairs_reg[3].
+DSP Report: operator p_0_out is absorbed into DSP pairs_reg[3].
+DSP Report: Generating DSP halves_reg[1], operation Mode is: (C+A:B)'.
+DSP Report: register halves_reg[1] is absorbed into DSP halves_reg[1].
+DSP Report: operator p_0_out is absorbed into DSP halves_reg[1].
+DSP Report: Generating DSP p_1_out, operation Mode is: C+A:B.
+DSP Report: operator p_1_out is absorbed into DSP p_1_out.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:21 . Memory (MB): peak = 2986.914 ; gain = 1407.449 ; free physical = 4128 ; free virtual = 18540
+---------------------------------------------------------------------------------
+ Sort Area is  product1_reg[0]_0 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[1]_2 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[2]_3 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[3]_4 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[4]_5 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[5]_6 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[6]_7 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  product1_reg[7]_8 : 0 0 : 486 486 : Used 1 time 100
+ Sort Area is  halves_reg[0]_10 : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  halves_reg[1]_c : 0 0 : 175 175 : Used 1 time 100
+ Sort Area is  pairs_reg[0]_f : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[1]_e : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[2]_b : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  pairs_reg[3]_9 : 0 0 : 171 171 : Used 1 time 100
+ Sort Area is  p_1_out_11 : 0 0 : 134 134 : Used 1 time 100
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++-------------------+--------------------------+----------------+----------------------+----------------+
+|Module Name        | RTL Object               | Inference      | Size (Depth x Width) | Primitives     | 
++-------------------+--------------------------+----------------+----------------------+----------------+
+|lm_head_stream_dot | operands[0].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[0].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[1].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[1].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[2].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[2].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[3].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[3].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[4].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[4].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[5].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[5].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[6].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[6].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[7].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[7].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
++-------------------+--------------------------+----------------+----------------------+----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name        | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|lm_head_stream_dot | (A*B)'      | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (A*B)'      | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (A*B)'      | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (A*B)'      | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (A*B)'      | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (A*B)'      | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (A*B)'      | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (A*B)'      | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | C+A:B       | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:22 . Memory (MB): peak = 2986.914 ; gain = 1407.449 ; free physical = 4133 ; free virtual = 18545
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++-------------------+--------------------------+----------------+----------------------+----------------+
+|Module Name        | RTL Object               | Inference      | Size (Depth x Width) | Primitives     | 
++-------------------+--------------------------+----------------+----------------------+----------------+
+|lm_head_stream_dot | operands[0].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[0].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[1].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[1].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[2].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[2].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[3].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[3].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[4].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[4].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[5].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[5].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[6].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[6].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[7].even_mem_reg | User Attribute | 16 x 42              | RAM16X1D x 42  | 
+|lm_head_stream_dot | operands[7].odd_mem_reg  | User Attribute | 16 x 42              | RAM16X1D x 42  | 
++-------------------+--------------------------+----------------+----------------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:25 ; elapsed = 00:00:24 . Memory (MB): peak = 2986.914 ; gain = 1407.449 ; free physical = 4134 ; free virtual = 18547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:28 ; elapsed = 00:00:27 . Memory (MB): peak = 3020.727 ; gain = 1441.262 ; free physical = 4141 ; free virtual = 18553
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:28 ; elapsed = 00:00:27 . Memory (MB): peak = 3020.727 ; gain = 1441.262 ; free physical = 4142 ; free virtual = 18555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:28 ; elapsed = 00:00:27 . Memory (MB): peak = 3020.727 ; gain = 1441.262 ; free physical = 4142 ; free virtual = 18555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:28 ; elapsed = 00:00:27 . Memory (MB): peak = 3020.727 ; gain = 1441.262 ; free physical = 4142 ; free virtual = 18555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:28 ; elapsed = 00:00:27 . Memory (MB): peak = 3020.727 ; gain = 1441.262 ; free physical = 4146 ; free virtual = 18558
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:28 ; elapsed = 00:00:27 . Memory (MB): peak = 3020.727 ; gain = 1441.262 ; free physical = 4146 ; free virtual = 18558
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++-------------------+--------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name        | RTL Name           | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++-------------------+--------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|lm_head_stream_dot | last_pipe_reg[3]   | 4      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|lm_head_stream_dot | first_pipe_reg[3]  | 4      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|lm_head_stream_dot | marker_pipe_reg[3] | 4      | 1     | YES          | NO                 | YES               | 1      | 0       | 
++-------------------+--------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name        | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | ((A*B)')'   | 8      | 8      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 25     | 18     | 43     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | (C+A:B)'    | 26     | 18     | 44     | -      | 44     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|lm_head_stream_dot | C+A:B       | 27     | 18     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY8   |   188|
+|2     |DSP48E2  |    15|
+|3     |LUT1     |    51|
+|4     |LUT2     |  1134|
+|5     |LUT3     |   890|
+|6     |LUT4     |   746|
+|7     |LUT5     |  1417|
+|8     |LUT6     |  2099|
+|9     |MUXF7    |    25|
+|10    |RAM16X1D |   672|
+|11    |SRL16E   |     3|
+|12    |FDRE     |  3050|
+|13    |FDSE     |     1|
++------+---------+------+
+
+Report Instance Areas: 
++------+----------+--------------+------+
+|      |Instance  |Module        |Cells |
++------+----------+--------------+------+
+|1     |top       |              | 10291|
+|2     |  rounder |lm_head_round |  3855|
++------+----------+--------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:28 ; elapsed = 00:00:27 . Memory (MB): peak = 3020.727 ; gain = 1441.262 ; free physical = 4146 ; free virtual = 18558
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:28 ; elapsed = 00:00:27 . Memory (MB): peak = 3020.727 ; gain = 1441.262 ; free physical = 4146 ; free virtual = 18558
+Synthesis Optimization Complete : Time (s): cpu = 00:00:28 ; elapsed = 00:00:27 . Memory (MB): peak = 3020.734 ; gain = 1441.262 ; free physical = 4146 ; free virtual = 18558
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3038.570 ; gain = 0.000 ; free physical = 4296 ; free virtual = 18709
+INFO: [Netlist 29-17] Analyzing 900 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3143.980 ; gain = 0.000 ; free physical = 4211 ; free virtual = 18623
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 687 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 15 instances
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 672 instances
+
+Synth Design complete | Checksum: a0aa862a
+INFO: [Common 17-83] Releasing license: Synthesis
+20 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:33 ; elapsed = 00:00:30 . Memory (MB): peak = 3144.016 ; gain = 1564.586 ; free physical = 4212 ; free virtual = 18624
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2339.496; main = 2248.947; forked = 253.213
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3981.145; main = 3143.984; forked = 994.227
+# create_clock -name clk -period 5 [get_ports clk]
+# report_utilization -file build/merged_dot_probe/utilization.rpt
+# report_timing_summary -file build/merged_dot_probe/timing.rpt
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 4173.832 ; gain = 1029.816 ; free physical = 3287 ; free virtual = 17700
+# report_timing -max_paths 20 -file build/merged_dot_probe/paths.rpt
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 20 -nworst 1 -delay_type max -sort_by slack.
+# puts "COMPLETE: merged dot standalone synthesis"
+COMPLETE: merged dot standalone synthesis
+INFO: [Common 17-206] Exiting Vivado at Wed Oct  7 07:17:47 2026...

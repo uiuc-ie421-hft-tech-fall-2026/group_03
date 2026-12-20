@@ -1,0 +1,62 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Wed Oct  7 22:54:58 2026
+| Host         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command      : report_methodology -file system_wrapper_methodology_drc_routed.rpt -pb system_wrapper_methodology_drc_routed.pb -rpx system_wrapper_methodology_drc_routed.rpx
+| Design       : system_wrapper
+| Device       : xck26-sfvc784-2LV-c
+| Speed File   : -2LV
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 4
++----------+----------+--------------------------------------------------------+--------+
+| Rule     | Severity | Description                                            | Checks |
++----------+----------+--------------------------------------------------------+--------+
+| ULMTCS-1 | Warning  | Control Sets use limits recommend reduction            | 1      |
+| XDCC-1   | Warning  | Scoped Clock constraint overwritten with the same name | 1      |
+| XDCC-7   | Warning  | Scoped Clock constraint overwritten on the same source | 1      |
+| CLKC-56  | Advisory | MMCME4 with global clock driver has no LOC             | 1      |
++----------+----------+--------------------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+ULMTCS-1#1 Warning
+Control Sets use limits recommend reduction  
+This design uses 2552 control sets (vs. available limit of 29280, determined by 1 control set per CLB). This exceeds the control set use guideline of 7.5 percent. This is at a level where reduction is RECOMMENDED (see UG949). Use report_control_sets to get more details.
+Related violations: <none>
+
+XDCC-1#1 Warning
+Scoped Clock constraint overwritten with the same name  
+A new clock constraint create_clock overrides a previous scoped clock constraint with the same name. It is not recommended to override a scoped (typically an IP) clock constraint and could result in unexpected behaviors.
+New: create_clock -period 10.000 -name clk_pl_0 [get_pins -hierarchical -filter {REF_PIN_NAME == PLCLK[0]}] (Source: /home/kyle/fpga_transformer/.cache/rc7-exp4-worktree/boards/kv260/pl_clock.xdc (Line: 7))
+Previous: create_clock -period 10.000 -name clk_pl_0 [get_pins {PS8_i/PLCLK[0]}] (Source: /home/kyle/fpga_transformer/.cache/rc7-exp4-worktree/build/control/project/bitnet_control.gen/sources_1/bd/system/ip/system_ps_0/system_ps_0.xdc (Line: 21))
+Related violations: <none>
+
+XDCC-7#1 Warning
+Scoped Clock constraint overwritten on the same source  
+A new clock constraint create_clock overrides a previous scoped clock constraint defined on the same source. It is not recommended to override a scoped (typically an IP) clock constraint and could result in unexpected behaviors.
+New: create_clock -period 10.000 -name clk_pl_0 [get_pins -hierarchical -filter {REF_PIN_NAME == PLCLK[0]}] (Source: /home/kyle/fpga_transformer/.cache/rc7-exp4-worktree/boards/kv260/pl_clock.xdc (Line: 7))
+Previous: create_clock -period 10.000 -name clk_pl_0 [get_pins {PS8_i/PLCLK[0]}] (Source: /home/kyle/fpga_transformer/.cache/rc7-exp4-worktree/build/control/project/bitnet_control.gen/sources_1/bd/system/ip/system_ps_0/system_ps_0.xdc (Line: 21))
+Related violations: <none>
+
+CLKC-56#1 Advisory
+MMCME4 with global clock driver has no LOC  
+The MMCME4_ADV cell system_i/clkgen/inst/mmcme4_adv_inst CLKIN1 or CLKIN2 pin is driven by global Clock buffer(s) system_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG and does not have a LOC constraint. It is recommended to LOC the MMCM and use the CLOCK_DEDICATED_ROUTE constraint on the net(s) driven by the global Clock buffer(s).
+Related violations: <none>
+
+

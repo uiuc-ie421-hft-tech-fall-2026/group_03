@@ -1,0 +1,193 @@
+{
+  "torch": "2.8.0+cpu",
+  "tokens": [
+    128000,
+    9906,
+    11,
+    1917,
+    0
+  ],
+  "layers": [
+    {
+      "layer": 0,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 1,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 2,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 3,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 4,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 5,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 6,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 7,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 8,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 9,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 10,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 11,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 12,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 13,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 14,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 15,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 16,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 17,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 18,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 19,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 20,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 21,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 22,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 23,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 24,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 25,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 26,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 27,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 28,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    },
+    {
+      "layer": 29,
+      "elements": 12800,
+      "batch_stream_mismatches": 0
+    }
+  ],
+  "checkpoint_sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b",
+  "reference_revision": "096f25ae1f501a084d8ff2dcaf25fbc2bd60eba4",
+  "sources": {
+    "tools/model_reference.py": "ba8cfcc9aa46a4048c977e901bd3ffa12cbb8e40d050f48d0bc4b6369398fc4c",
+    "tools/layer_reference.py": "4d1cc4f5637617293d9773bae9e1cc13e4c8036bc693a72a29522c62e4fcc9a3",
+    "tools/reference_oracle.py": "0307e32c6e5415ecc34d8a490e9e66778b6de26d6de710bca9dac7487702f30b",
+    "tools/model_spec.py": "32c6aa9a63da35166286dc296234a836f0cd10e5b78e82590e34c6692b6bd460",
+    "tools/pack_model.py": "0d5ab5049e9a16c0757e28cac2d1bb644ea737d9c0ccbc98c37536dd7576afd1",
+    "model/source.lock.json": "47c63a75b527d57e0439a8746039f09292de450410d065d08e6898f6d2e6e3b5",
+    "model/config.json": "2b43e80788972e6d53967b01ac3609d7df23cf0aabb0c866e51be694a59c1149"
+  },
+  "vectors_sha256": "f506208fd64062a1c688db4994f92814081124ed45ebb2d6362a21f504041b3e",
+  "layer0_baseline_mismatches": 0,
+  "final_norm_mismatches": 0,
+  "logit_mismatches": 0,
+  "batch_next_token_ids": [
+    11,
+    11,
+    358,
+    2268,
+    1115
+  ],
+  "streamed_next_token_ids": [
+    11,
+    11,
+    358,
+    2268,
+    1115
+  ],
+  "scope": "Host CPU reference for fixed teacher-forced tokens through all 30 layers, final norm and tied BF16 LM head; not hardware inference or autoregressive generation",
+  "passed": true
+}

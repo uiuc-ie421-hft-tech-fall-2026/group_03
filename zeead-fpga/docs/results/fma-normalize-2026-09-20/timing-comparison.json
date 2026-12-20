@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "clock_mhz": 125,
+  "baseline": {
+    "source_commit": "2a2c46b",
+    "rtl_sha256": "3308f155991f81be5727f800129e190a12197f82b682644fd9d6d457e70fe750",
+    "setup_slack_ns": 0.307,
+    "hold_slack_ns": 0.105,
+    "luts": 2232,
+    "registers": 374,
+    "dsps": 2
+  },
+  "candidate": {
+    "source_commit": "1a5a0a2",
+    "rtl_sha256": "a563452724fcb490148f41480ea9dc3e94f5b04e178ee6808584bd32e11727c0",
+    "setup_slack_ns": 1.339,
+    "hold_slack_ns": 0.055,
+    "luts": 2262,
+    "registers": 532,
+    "dsps": 2
+  },
+  "sources": {
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "scripts/route_fma_frequency.tcl": "42a343d9c5e5ba20fa9244d26a1ae8f01b3d0137dc2b373d8b8da3736521e032"
+  },
+  "checkpoints": {
+    "baseline": "76dd15f7310d1005316e5c22f85d697b00a77ff7f5e9df6b890a2f598614fa13",
+    "candidate": "2ca4e665f2ee843354a9f3582fa70a081ff42ed7eac2ef4e99410207fa16b13d"
+  },
+  "scope": "Isolated out-of-context FMA placement/routing at an 8 ns clock; not full-accelerator timing or a throughput measurement"
+}

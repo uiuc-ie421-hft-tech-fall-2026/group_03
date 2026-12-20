@@ -1,0 +1,1588 @@
+{
+  "passed": true,
+  "base_commit": "3c07e90",
+  "fma_cases": 2957,
+  "exp_cases": 222,
+  "sources": {
+    "rtl/bitnet_fp32_pkg.sv": "25a27e26ac590b627cca44f56858094b1dc8c3961b755098480279373fd21f8f",
+    "rtl/fp32_fma.sv": "6b8ca64be58bb16a1f1f3f2360cefae083d6980d354e056dbf1a740998b82f82",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "tests/fp32_fma_stage_tb.sv": "6fea4b585309b5d1577f569b8bf299642ea1601f723127f898046168dd33a1da",
+    "tools/sim_fp32_fma_stage.py": "2fc856343dcb31af47b9e8e801cca41c936e11812562c0f2e0349db2bdf94467",
+    "tools/sleef_exp_contract.py": "fd43bbb5f704e8ffcbe93ffd05f66cd248cffb475fafbe1e6e574957d611cf0b",
+    "tools/exp_approximation.py": "abf3aef488255578cc92e4848b7b0da9517cbce44693d2ab363d70df5245eac0"
+  },
+  "baseline_source_sha256": {
+    "fp32_fma": "b872af336bc0d790d2b9cc8f2dd1d05d23042a1d255e12bd247689b27b455604",
+    "fp32_exp_negative": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16"
+  },
+  "latency": [
+    {
+      "kind": "fma",
+      "baseline_cycles": 9,
+      "candidate_cycles": 10,
+      "added_cycles": 1
+    },
+    {
+      "kind": "exp",
+      "case": 0,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 1,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 2,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 3,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 4,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 5,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 6,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 7,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 8,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 9,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 10,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 11,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 12,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 13,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 14,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 15,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 16,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 17,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 18,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 19,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 20,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 21,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 22,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 23,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 24,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 25,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 26,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 27,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 28,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 29,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 30,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 31,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 32,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 33,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 34,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 35,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 36,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 37,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 38,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 39,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 40,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 41,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 42,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 43,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 44,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 45,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 46,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 47,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 48,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 49,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 50,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 51,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 52,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 53,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 54,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 55,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 56,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 57,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 58,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 59,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 60,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 61,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 62,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 63,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 64,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 65,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 66,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 67,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 68,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 69,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 70,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 71,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 72,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 73,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 74,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 75,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 76,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 77,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 78,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 79,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 80,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 81,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 82,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 83,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 84,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 85,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 86,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 87,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 88,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 89,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 90,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 91,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 92,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 93,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 94,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 95,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 96,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 97,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 98,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 99,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 100,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 101,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 102,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 103,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 104,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 105,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 106,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 107,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 108,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 109,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 110,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 111,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 112,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 113,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 114,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 115,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 116,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 117,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 118,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 119,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 120,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 121,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 122,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 123,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 124,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 125,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 126,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 127,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 128,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 129,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 130,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 131,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 132,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 133,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 134,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 135,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 136,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 137,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 138,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 139,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 140,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 141,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 142,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 143,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 144,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 145,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 146,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 147,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 148,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 149,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 150,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 151,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 152,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 153,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 154,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 155,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 156,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 157,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 158,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 159,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 160,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 161,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 162,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 163,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 164,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 165,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 166,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 167,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 168,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 169,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 170,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 171,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 172,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 173,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 174,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 175,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 176,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 177,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 178,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 179,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 180,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 181,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 182,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 183,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 184,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 185,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 186,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 187,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 188,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 189,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 190,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 191,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 192,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 193,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 194,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 195,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 196,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 197,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 198,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 199,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 200,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 201,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 202,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 203,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 204,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 205,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 206,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 207,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 208,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 209,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 210,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 211,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 212,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 213,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 214,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 215,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 216,
+      "baseline_cycles": 144,
+      "candidate_cycles": 157,
+      "added_cycles": 13
+    },
+    {
+      "kind": "exp",
+      "case": 217,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 218,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 219,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 220,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    },
+    {
+      "kind": "exp",
+      "case": 221,
+      "baseline_cycles": 0,
+      "candidate_cycles": 0,
+      "added_cycles": 0
+    }
+  ],
+  "artifact_sha256": {
+    "fma-vectors.hex": "3d28799efa89a0820603439b5174bc3c162ce9d2f629ff630f774e5c13d8376d",
+    "exp-vectors.hex": "bdfb43ab777f023b69270986ecc41de628bc05287a3c94e9a1e115aa79a01ed0",
+    "latency.jsonl": "975a92b11b8782891baadd9b5b30714dfb93b271109bb39885837338cbcd2c2f",
+    "simulation.log": "a29bb59e583d680556e83cb07820a047c290956816a9b961dc616a78657ad187"
+  },
+  "scope": "Standalone bounded fused arithmetic and exponential comparison to actual original RTL plus native fmaf/SLEEF host contract. Special/subnormal/cancellation/random inputs, poisoned live operands after handshake, output stalls and active reset. Arithmetic records are not sequence tokens."
+}

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "shared_quant": false,
+  "mvm_ports": 2,
+  "group_heads": 4,
+  "bounded": true,
+  "commands": 309,
+  "scope": "Complete layer command sequencing with behavioral engine peers; not DMA arithmetic, complete-layer numerical validation or deployment",
+  "fixtures": null,
+  "verified_stages": null,
+  "verified_elements": null,
+  "measurements": [],
+  "sources": {
+    "rtl/bitnet_board_pkg.sv": "a2bfcd378b7dbfb66e34e39e96ea34c73e088e0203f2f8a0d77f4a5e8357f0ab",
+    "rtl/bitnet_model_pkg.sv": "6253356929cbd74fa429f0501817bee022df0159580612c330c05e73a9146ed1",
+    "rtl/bitnet_layer_pkg.sv": "b246a0f901f33bf4839d3a5ad263c997d111a4ba6a15a3d0971d7e3564e3e0d1",
+    "rtl/kv_cache_controller.sv": "66f6978eeb2d7caf94c2b4cba7222e04e0b9a174434dfb773dfccb5747f4136d",
+    "rtl/multihead_attention_controller.sv": "87f9d3c9f50ab85fc0f21216185aeeb8135fd5b9e7de652a2a27dcc4dba77657",
+    "rtl/layer_controller.sv": "78c1943782b5e4c02850881a73a365b74ccb11fd089d07c4385c20c95c84af0a",
+    "tests/layer_controller_tb.sv": "666ebcae73ec7be2e012ed5cb325aed993f5a47af21c1d44089056885aa14e61",
+    "tests/layer_descriptor_oracle.svh": "010ec28f44c1a0a8d7283e048cd1d0bf72dffd58896d97b11efcc49d6aa2cc9d",
+    "tools/sim_layer.py": "fa9a8d1992862f230714aeefdece62a9df8fc077d5056957b61525c149625e57"
+  }
+}

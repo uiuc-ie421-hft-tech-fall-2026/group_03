@@ -1,0 +1,23 @@
+{
+  "date": "2026-09-12",
+  "boot_id": "fbe16a3c-05d1-484e-bddb-3183a73c37be",
+  "firmware_source_commit": "412640d",
+  "board_binary_sha256": "d8d2ac7ceec29fe518b89273c943cb7a0fd1564909028bf0c83c783c9bd81999",
+  "sources": {
+    "ps/port_bandwidth_bench.c": "b62f6b0397e810426c8835d2e2a9b11bc8371859a8e0bada01ded82a867e3b42",
+    "ps/uio_control.c": "1d329e83229053da894755eaa0d50855a84b05549575a2965cab952c4fed227c",
+    "ps/uio_control.h": "7b037802d9ecea3b0f06ba8fb556107755ff69809b69301169eb2438f96856a8",
+    "ps/reserved_memory.c": "1de967057c5d497e1d2aad13ed26564f817da8b9d4c57eaf7c3a06a23591f1d6",
+    "ps/reserved_memory.h": "fdff8a515010f516b10cf675b4c7234158285d66f69e9da33cc8411bff7375af",
+    "ps/board_config.h": "9fb6eda66f1bf5f53b7503402d417b863691d748eb644fd5df97e90fb12189aa",
+    "ps/Makefile": "b01f065abf7a8898956e62930f99c6a53d1318279f3a473c314490f024d1a506",
+    "tools/port_bandwidth_report.py": "5577830ba3375b95c20bbb1253656a672321a11411b162c831e86affa1774dbc",
+    "docs/results/autonomous-2026-09-12/deployed-manifest.json": "19c17eda08a5c5ea6c6b3a7a4d98d06c21785f35f98bb6e4549ee28228af110b"
+  },
+  "artifacts": {
+    "measurements.json": "a7c7e69ee42f1595db4e939733cf0f0fcaf05daba77b8cae1467e98d47e4615b",
+    "post-model-verify.json": "c436bab03e5d0ad3f87a9e053fd4f543f527a210851a8d7d1683f5367a11e9f4",
+    "summary.json": "b058d95e9c67f446bc213d11e74d1092a11c06d3d381f7d4e89bbda3ddacf0d3"
+  },
+  "verification": "36 physical trials pass exact matrix outputs, checksum, full scratch input readback and canaries; post-test full resident model verification passes. Prior model verification is archived with autonomous deployment."
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "cases": 3920,
+  "add": 980,
+  "multiply": 980,
+  "divide": 980,
+  "square_root": 980,
+  "sources": {
+    "rtl/bitnet_fp32_pkg.sv": "02a841db99acab3a3adc184a4cc254838428fdfcbf4e303b37121060aa5d09fe",
+    "rtl/fp32_divide.sv": "baf635855372cc4f12935bc34abe106bc72404eabba97d9f974fca685f294b47",
+    "rtl/fp32_sqrt.sv": "8b50db4ffd9e578bc1dad2332c1e89a3bcf3503268ee98dbd24f20f4b292e791",
+    "tests/fp32_ops_tb.sv": "a5cb0d6c68bcbce47a7c89eed7415244859df34ee69ace80bfc7f4155dac7f82",
+    "tools/sim_fp32.py": "874ef3e4d4b63e99c673dbee4fc89bd8b7189e3c4ecb704e5e2aa8e330ec35a4"
+  },
+  "vectors_sha256": "c930d64d4bb92de97d2fdff0e18e54cc8b1b36a1c018a89d7f6a3de65ba3e881",
+  "log_sha256": "be285ea8994813e381252f98044183ae51ad3ce7e4be06454cee9dcfede3c00e",
+  "scope": "NumPy FP32 references; staged and original add/multiply rounding, division and square root"
+}

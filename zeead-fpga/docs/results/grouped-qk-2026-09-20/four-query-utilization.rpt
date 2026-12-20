@@ -1,0 +1,33 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Sun Sep 20 04:47:59 2026
+| Host         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command      : report_utilization -hierarchical -file /home/kyle/fpga_transformer/.cache/performance-grouped-qk-worktree/build/grouped-qk-synth-4/utilization.rpt
+| Design       : attention_group_qk
+| Device       : xck26-sfvc784-2LV-c
+| Speed File   : -2LV
+| Design State : Synthesized
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------+-----------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+|        Instance        |         Module        | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++------------------------+-----------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+| attention_group_qk     |                 (top) |      20746 |      20746 |       0 |    0 | 26094 |      0 |      0 |    0 |         16 |
+|   (attention_group_qk) |                 (top) |         10 |         10 |       0 |    0 |    41 |      0 |      0 |    0 |          0 |
+|   head[0].qk           |   attention_qk_engine |       5187 |       5187 |       0 |    0 |  6514 |      0 |      0 |    0 |          4 |
+|   head[1].qk           | attention_qk_engine_0 |       5177 |       5177 |       0 |    0 |  6513 |      0 |      0 |    0 |          4 |
+|   head[2].qk           | attention_qk_engine_1 |       5179 |       5179 |       0 |    0 |  6514 |      0 |      0 |    0 |          4 |
+|   head[3].qk           | attention_qk_engine_2 |       5193 |       5193 |       0 |    0 |  6512 |      0 |      0 |    0 |          4 |
++------------------------+-----------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+
+

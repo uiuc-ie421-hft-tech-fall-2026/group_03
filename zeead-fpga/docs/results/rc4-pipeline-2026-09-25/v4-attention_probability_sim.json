@@ -1,0 +1,168 @@
+{
+  "passed": true,
+  "commands": 20,
+  "scores": 125,
+  "records": [
+    {
+      "tokens": 1,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 17,
+      "position": 8,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 1,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 2,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 4,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 8,
+      "expected_errors": 2,
+      "checkpoint": false
+    },
+    {
+      "tokens": 32,
+      "position": 31,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 2,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 4,
+      "checkpoint": false
+    },
+    {
+      "tokens": 2,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 4,
+      "checkpoint": false
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 0,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 5,
+      "position": 4,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": true
+    },
+    {
+      "tokens": 2,
+      "position": 1,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 3,
+      "position": 2,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 4,
+      "position": 3,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    },
+    {
+      "tokens": 7,
+      "position": 6,
+      "marker_faults": 0,
+      "expected_errors": 0,
+      "checkpoint": false
+    }
+  ],
+  "output_kind": "probabilities",
+  "reference_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "58ef52ec7e8f5e73dcc66b37695f3eece003af719df33864dde89a5a099826f5",
+    "rtl/fp32_fma.sv": "08aade3bf6dc9abe303108a7e1724c318633f296ce2916d6d37ce09fb44913db",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "rtl/fp32_divide.sv": "baf635855372cc4f12935bc34abe106bc72404eabba97d9f974fca685f294b47",
+    "rtl/softmax_row_engine.sv": "94397b1594979eb2c6cd69882db70ed2b4c5266793833c0fc8d43d6cbc15f00c",
+    "rtl/attention_probability_engine.sv": "038f7ade032a63edf30ba1330d08048db228c08a9cab884da0168bd4d0c73517",
+    "rtl/bf16_attention_score.sv": "4e18226fe6e49f297b934e1434c427cf1198a064a82b436b1be9fa45f69f6306",
+    "rtl/attention_qk_engine.sv": "d73b9e1af5ec9c293d94820c301eb923650e0f5a4cc7d9b542fdeb1510844f93",
+    "tests/attention_qk_tb.sv": "6ea7bbf24fc9d3004ebe7384f62805ea0f610e514dea10c2b73544c9a3f81248",
+    "tools/sim_attention_qk.py": "476c9c1e6023c9186ef89c200dc17581673cdc46afc298df846aded35b6a8e1d",
+    "tools/qk_contract.py": "3a2c1a5085ca612b48826d04a1566552026a64436d3c27cefcdf4517f29cecf2",
+    "tools/sim_exp_negative.py": "c4a511087e65dd05778619662570daa0e803800d756c8fed8b796d17628607a1",
+    "tools/exp_approximation.py": "abf3aef488255578cc92e4848b7b0da9517cbce44693d2ab363d70df5245eac0",
+    "tools/sleef_exp_contract.py": "fd43bbb5f704e8ffcbe93ffd05f66cd248cffb475fafbe1e6e574957d611cf0b",
+    "tools/softmax_contract.py": "4ac102aeb370ebff07f23876ef21cdb66f86a2cc755f1c46f524433a2d746d0e",
+    "tools/numerical.py": "258403ce6881811f11ee61046bcca411b79fee042ee24ab963d99240b764579e"
+  }
+}

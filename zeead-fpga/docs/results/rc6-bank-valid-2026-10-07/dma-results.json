@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "commands": 42,
+  "model_cases": 5,
+  "sources": {
+    "rtl/bitnet_board_pkg.sv": "5f9ac25ef3da851b81185ca23240aba4841740d21b179b1e2a81ebee358e1ff5",
+    "rtl/bitnet_model_pkg.sv": "6253356929cbd74fa429f0501817bee022df0159580612c330c05e73a9146ed1",
+    "rtl/bitnet_layer_pkg.sv": "b246a0f901f33bf4839d3a5ad263c997d111a4ba6a15a3d0971d7e3564e3e0d1",
+    "rtl/axi_read_stream.sv": "e493bea58255a0e041446922452634283aee2205c2a322abbd940a29c1f2df7f",
+    "rtl/axi_write_stream.sv": "b6ede746e621aeacb76384a9a270bff160ee1e25d2a2e3d873dd43fc6e9305e3",
+    "rtl/lm_head_round.sv": "a9019b6cd3a4d73dc44cd423a3082442b4f29d6ec27db348b2feaa9b1884f6c6",
+    "rtl/lm_head_dot.sv": "cc304bf740e370a5ffdcb3f2e97a38c945559e77e28a7a5afe7f0269a4d1db3c",
+    "rtl/lm_head_stream_dot.sv": "d5b5ddc4200e788efffcd150dc9d258a409a9a8626e0534ef761376e6b408176",
+    "rtl/lm_head_engine.sv": "b7df406311431eab09b3c4515615b95b4d56f04d58d7053da3c391bddb4698b0",
+    "rtl/lm_head_dma.sv": "93c0b99344626c97d0631527aecfb8dab0b7a600a4d56dbde65e2846ce9d8208",
+    "tests/axi_test_memory.sv": "343ddd740ef926f84d6d7e32001bfa235b63cf4596a77a873dff432d083b3d3c",
+    "tests/lm_head_dma_tb.sv": "5fb1ed920127fc7fc09161040177569cff9ada2bbee7e50c94c7810662accbd5",
+    "tools/sim_lm_head_dma.py": "3da98817d289a3bb8ffdaf39cad344780009a7a357fc9064c3056b2602e63572",
+    "tools/lm_head_audit.py": "fb4a2f153904543bac366776adb31e6a851a9bda721bec84aa5138e8fb7c7c68"
+  },
+  "provenance": {
+    "reference_sha256": "f506208fd64062a1c688db4994f92814081124ed45ebb2d6362a21f504041b3e",
+    "checkpoint_sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b"
+  },
+  "vectors_sha256": "389fd3dd064d9a9a9321bb777e9e05848003e330441ccfa3320b48a4e1750c3e",
+  "scope": "Actual LM-head arithmetic, cache and AXI reader/writer; sampled model rows, optional/in-place/partial-beat capture, bounds/canaries/model integrity, AXI response and last faults, phase-specific errors, hostile busy commands and joint reset. No full-vocabulary hardware run or deployment."
+}

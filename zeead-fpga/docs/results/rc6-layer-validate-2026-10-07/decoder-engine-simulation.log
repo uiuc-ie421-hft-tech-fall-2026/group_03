@@ -1,0 +1,59 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/bitnet_board_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/bitnet_model_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/bitnet_layer_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/decoder_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module decoder_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/embedding_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module embedding_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/kv_cache_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module kv_cache_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/multihead_attention_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module multihead_attention_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/layer_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module layer_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/rtl/decoder_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module decoder_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/tests/decoder_engine_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module decoder_engine_tb
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab decoder_engine_tb -s decoder_sim --timescale 1ns/1ps 
+Multi-threading is on. Using 18 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.bitnet_board_pkg
+Compiling package work.bitnet_model_pkg
+Compiling package work.bitnet_layer_pkg
+Compiling module work.decoder_controller_default
+Compiling module work.embedding_controller_default
+Compiling module work.kv_cache_controller_default
+Compiling module work.multihead_attention_controller_d...
+Compiling module work.layer_controller
+Compiling module work.decoder_engine
+Compiling module work.decoder_engine_tb
+Built simulation snapshot decoder_sim
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Oct  7 14:02:29 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/decoder_sim/xsim_script.tcl
+# xsim {decoder_sim} -testplusarg BOUNDED -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS: 140 decoder commands
+$finish called at time : 10174681 ns : File "/home/kyle/fpga_transformer/.cache/rc6-layer-validate-worktree/tests/decoder_engine_tb.sv" Line 288
+exit
+INFO: xsimkernel Simulation Memory Usage: 271252 KB (Peak: 336528 KB), Simulation CPU Usage: 1640 ms
+INFO: [Common 17-206] Exiting xsim at Wed Oct  7 14:02:32 2026...

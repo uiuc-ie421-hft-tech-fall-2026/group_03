@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Fri Sep 25 14:55:24 2026
+# Process ID         : 563489
+# Current directory  : /tmp/rc4_round_v5/softmax
+# Command line       : xsim -mode tcl -source {xsim.dir/softmax_v5/xsim_script.tcl}
+# Log file           : /tmp/rc4_round_v5/softmax/xsim.log
+# Journal file       : /tmp/rc4_round_v5/softmax/xsim.jou
+# Running On         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen AI 9 365 w/ Radeon 880M
+# CPU Frequency      : 3558.484 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 16349 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 33529 MB
+# Available Virtual  : 30971 MB
+#-----------------------------------------------------------
+source xsim.dir/softmax_v5/xsim_script.tcl
+# xsim {softmax_v5} -testplusarg CASES=14 -testplusarg ELEMENTS=199 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS: 14 softmax rows, 199 probabilities, invalid descriptors, stalls and reset
+$finish called at time : 213291 ns : File "/home/kyle/fpga_transformer/.cache/rc4-next-worktree/tests/softmax_row_tb.sv" Line 104
+exit
+INFO: xsimkernel Simulation Memory Usage: 277368 KB (Peak: 338544 KB), Simulation CPU Usage: 760 ms
+INFO: [Common 17-206] Exiting xsim at Fri Sep 25 14:55:26 2026...

@@ -1,0 +1,1466 @@
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sun Sep 20 01:34:16 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source scripts/synth_matvec_parallel.tcl
+# set root [file normalize [file join [file dirname [info script]] ..]]
+# set output [file join $root build matvec-parallel-synth]
+# file mkdir $output
+# cd $output
+# set_param general.maxThreads 8
+# create_project -in_memory -part xck26-sfvc784-2LV-c
+# foreach source {bitnet_float_pkg bitnet_board_pkg bitnet_model_pkg ternary_dot ternary_matvec radix3_decode radix3_matvec bf16_quant_params bf16_quant_element bf16_quantizer bf16_mul bf16_projection_scale axi_read_stream axi_write_stream matvec_dma matvec_partition_controller matvec_parallel_dma} {
+#     read_verilog -sv [file join $root rtl $source.sv]
+# }
+# foreach rom {quant_scale.mem quant_coeff.mem} {
+#     file copy -force [file join $root rtl $rom] $rom
+# }
+# read_verilog -sv [file join $root tests matvec_parallel_dma_timing.sv]
+# synth_design -top matvec_parallel_dma_timing -mode out_of_context -part xck26-sfvc784-2LV-c
+Command: synth_design -top matvec_parallel_dma_timing -mode out_of_context -part xck26-sfvc784-2LV-c
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 126051
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2062.441 ; gain = 441.891 ; free physical = 4037 ; free virtual = 15253
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'matvec_parallel_dma_timing' [/home/kyle/fpga_transformer/tests/matvec_parallel_dma_timing.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'matvec_parallel_dma' [/home/kyle/fpga_transformer/rtl/matvec_parallel_dma.sv:3]
+	Parameter RADIX3 bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'matvec_dma' [/home/kyle/fpga_transformer/rtl/matvec_dma.sv:6]
+	Parameter RADIX3 bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'radix3_matvec' [/home/kyle/fpga_transformer/rtl/radix3_matvec.sv:5]
+	Parameter MAX_COLS bound to: 6912 - type: integer 
+	Parameter MAX_ROWS bound to: 6912 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'radix3_decode' [/home/kyle/fpga_transformer/rtl/radix3_decode.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'radix3_decode' (0#1) [/home/kyle/fpga_transformer/rtl/radix3_decode.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'ternary_dot' [/home/kyle/fpga_transformer/rtl/ternary_dot.sv:10]
+	Parameter LANES bound to: 128 - type: integer 
+	Parameter ACT_W bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ternary_dot' (0#1) [/home/kyle/fpga_transformer/rtl/ternary_dot.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'radix3_matvec' (0#1) [/home/kyle/fpga_transformer/rtl/radix3_matvec.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'bf16_projection_scale' [/home/kyle/fpga_transformer/rtl/bf16_projection_scale.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'bf16_mul' [/home/kyle/fpga_transformer/rtl/bf16_mul.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'bf16_mul' (0#1) [/home/kyle/fpga_transformer/rtl/bf16_mul.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'bf16_projection_scale' (0#1) [/home/kyle/fpga_transformer/rtl/bf16_projection_scale.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'bf16_quantizer' [/home/kyle/fpga_transformer/rtl/bf16_quantizer.sv:6]
+	Parameter MAX_COLS bound to: 6912 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bf16_quant_params' [/home/kyle/fpga_transformer/rtl/bf16_quant_params.sv:5]
+INFO: [Synth 8-3876] $readmem data file 'quant_scale.mem' is read successfully [/home/kyle/fpga_transformer/rtl/bf16_quant_params.sv:18]
+INFO: [Synth 8-6155] done synthesizing module 'bf16_quant_params' (0#1) [/home/kyle/fpga_transformer/rtl/bf16_quant_params.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'bf16_quant_element' [/home/kyle/fpga_transformer/rtl/bf16_quant_element.sv:7]
+INFO: [Synth 8-3876] $readmem data file 'quant_coeff.mem' is read successfully [/home/kyle/fpga_transformer/rtl/bf16_quant_element.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'bf16_quant_element' (0#1) [/home/kyle/fpga_transformer/rtl/bf16_quant_element.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'bf16_quantizer' (0#1) [/home/kyle/fpga_transformer/rtl/bf16_quantizer.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'axi_read_stream' [/home/kyle/fpga_transformer/rtl/axi_read_stream.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'axi_read_stream' (0#1) [/home/kyle/fpga_transformer/rtl/axi_read_stream.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'axi_write_stream' [/home/kyle/fpga_transformer/rtl/axi_write_stream.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'axi_write_stream' (0#1) [/home/kyle/fpga_transformer/rtl/axi_write_stream.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'matvec_dma' (0#1) [/home/kyle/fpga_transformer/rtl/matvec_dma.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'matvec_partition_controller' [/home/kyle/fpga_transformer/rtl/matvec_partition_controller.sv:4]
+	Parameter RADIX3 bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'matvec_partition_controller' (0#1) [/home/kyle/fpga_transformer/rtl/matvec_partition_controller.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'matvec_parallel_dma' (0#1) [/home/kyle/fpga_transformer/rtl/matvec_parallel_dma.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'matvec_parallel_dma_timing' (0#1) [/home/kyle/fpga_transformer/tests/matvec_parallel_dma_timing.sv:3]
+WARNING: [Synth 8-7129] Port m_axi_bresp[0] in module axi_write_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port m_axi_rresp[0] in module axi_read_stream is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2221.410 ; gain = 600.859 ; free physical = 3415 ; free virtual = 14632
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2221.410 ; gain = 600.859 ; free physical = 3495 ; free virtual = 14712
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2221.410 ; gain = 600.859 ; free physical = 3495 ; free virtual = 14712
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6904] The RAM "axi_read_stream:/burst_lengths_reg" of size (depth=8 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "axi_write_stream:/burst_lengths_reg" of size (depth=8 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:10 . Memory (MB): peak = 2845.691 ; gain = 1225.141 ; free physical = 2986 ; free virtual = 14207
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   41 Bit       Adders := 13    
+	   2 Input   40 Bit       Adders := 6     
+	   2 Input   32 Bit       Adders := 80    
+	   3 Input   32 Bit       Adders := 12    
+	   3 Input   28 Bit       Adders := 4     
+	   2 Input   28 Bit       Adders := 4     
+	 256 Input   24 Bit       Adders := 2     
+	   2 Input   24 Bit       Adders := 2     
+	   3 Input   18 Bit       Adders := 2     
+	   2 Input   17 Bit       Adders := 6     
+	   2 Input   16 Bit       Adders := 12    
+	   3 Input   16 Bit       Adders := 1     
+	   2 Input   13 Bit       Adders := 3     
+	   2 Input   11 Bit       Adders := 2     
+	   3 Input   10 Bit       Adders := 4     
+	   2 Input   10 Bit       Adders := 2     
+	   2 Input    9 Bit       Adders := 6     
+	   3 Input    9 Bit       Adders := 2     
+	   3 Input    8 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 12    
+	   2 Input    7 Bit       Adders := 6     
+	   2 Input    4 Bit       Adders := 9     
+	   2 Input    3 Bit       Adders := 12    
++---XORs : 
+	   2 Input      1 Bit         XORs := 2     
++---Registers : 
+	             1280 Bit    Registers := 2     
+	              128 Bit    Registers := 32    
+	               40 Bit    Registers := 26    
+	               32 Bit    Registers := 47    
+	               29 Bit    Registers := 2     
+	               28 Bit    Registers := 8     
+	               24 Bit    Registers := 2     
+	               16 Bit    Registers := 45    
+	               15 Bit    Registers := 6     
+	               11 Bit    Registers := 32    
+	               10 Bit    Registers := 4     
+	                9 Bit    Registers := 16    
+	                8 Bit    Registers := 20    
+	                7 Bit    Registers := 8     
+	                6 Bit    Registers := 8     
+	                4 Bit    Registers := 20    
+	                3 Bit    Registers := 16    
+	                2 Bit    Registers := 13    
+	                1 Bit    Registers := 178   
++---Multipliers : 
+	              15x32  Multipliers := 1     
++---RAMs : 
+	             108K Bit	(87 X 1280 bit)          RAMs := 2     
+	             108K Bit	(864 X 128 bit)          RAMs := 2     
+	               64 Bit	(8 X 8 bit)          RAMs := 4     
++---ROMs : 
+	                    ROMs := 36    
++---Muxes : 
+	   2 Input  128 Bit        Muxes := 66    
+	   4 Input  128 Bit        Muxes := 2     
+	   6 Input  128 Bit        Muxes := 2     
+	   2 Input   40 Bit        Muxes := 10    
+	   3 Input   40 Bit        Muxes := 2     
+	   2 Input   35 Bit        Muxes := 1     
+	   5 Input   32 Bit        Muxes := 2     
+	   2 Input   32 Bit        Muxes := 82    
+	   3 Input   32 Bit        Muxes := 6     
+	   9 Input   32 Bit        Muxes := 4     
+	   2 Input   28 Bit        Muxes := 16    
+	   4 Input   24 Bit        Muxes := 256   
+	   2 Input   24 Bit        Muxes := 4     
+	   2 Input   23 Bit        Muxes := 2     
+	   2 Input   17 Bit        Muxes := 2     
+	   2 Input   16 Bit        Muxes := 28    
+	   3 Input   16 Bit        Muxes := 2     
+	   6 Input   16 Bit        Muxes := 4     
+	   5 Input   16 Bit        Muxes := 2     
+	   9 Input   16 Bit        Muxes := 2     
+	   2 Input   15 Bit        Muxes := 22    
+	   4 Input   15 Bit        Muxes := 2     
+	   2 Input   10 Bit        Muxes := 2     
+	   2 Input    9 Bit        Muxes := 29    
+	   3 Input    9 Bit        Muxes := 2     
+	   4 Input    9 Bit        Muxes := 2     
+	   6 Input    9 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 20    
+	   6 Input    8 Bit        Muxes := 2     
+	   2 Input    7 Bit        Muxes := 8     
+	   2 Input    6 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 19    
+	   3 Input    4 Bit        Muxes := 6     
+	   2 Input    3 Bit        Muxes := 44    
+	   3 Input    3 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 32    
+	   3 Input    2 Bit        Muxes := 12    
+	   4 Input    2 Bit        Muxes := 3     
+	   4 Input    1 Bit        Muxes := 512   
+	   2 Input    1 Bit        Muxes := 301   
+	   6 Input    1 Bit        Muxes := 10    
+	   3 Input    1 Bit        Muxes := 6     
+	   9 Input    1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP product_q_reg, operation Mode is: (A*B)'.
+DSP Report: register product_q_reg is absorbed into DSP product_q_reg.
+DSP Report: operator product_q0 is absorbed into DSP product_q_reg.
+DSP Report: Generating DSP new_weight_bytes, operation Mode is: A*B.
+DSP Report: operator new_weight_bytes is absorbed into DSP new_weight_bytes.
+INFO: [Synth 8-6904] The RAM "matvec_dma__GBM2:/writer/burst_lengths_reg" of size (depth=8 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "matvec_dma__GBM2:/reader/burst_lengths_reg" of size (depth=8 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+DSP Report: Generating DSP weight_end, operation Mode is: C+A*B.
+DSP Report: operator weight_end is absorbed into DSP weight_end.
+DSP Report: operator new_weight_bytes is absorbed into DSP weight_end.
+DSP Report: Generating DSP we, operation Mode is: C+A*B.
+DSP Report: operator we is absorbed into DSP we.
+DSP Report: operator weight_bytes is absorbed into DSP we.
+DSP Report: Generating DSP p_0_out, operation Mode is: A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP p_0_out, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+INFO: [Synth 8-6904] The RAM "matvec_dma__GBM2:/writer/burst_lengths_reg" of size (depth=8 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "matvec_dma__GBM2:/reader/burst_lengths_reg" of size (depth=8 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:10 ; elapsed = 00:01:08 . Memory (MB): peak = 3341.801 ; gain = 1721.250 ; free physical = 3088 ; free virtual = 14304
+---------------------------------------------------------------------------------
+ Sort Area is matvec_partition_controller p_0_out_7 : 0 0 : 2759 5418 : Used 1 time 0
+ Sort Area is matvec_partition_controller p_0_out_7 : 0 1 : 2659 5418 : Used 1 time 0
+ Sort Area is matvec_partition_controller we_6 : 0 0 : 1875 1875 : Used 1 time 0
+ Sort Area is matvec_dma__GBM2 weight_end_4 : 0 0 : 1875 1875 : Used 2 time 0
+ Sort Area is matvec_dma__GBM1 new_weight_bytes_2 : 0 0 : 1753 1753 : Used 2 time 0
+ Sort Area is matvec_dma__GBM1 product_q_reg_0 : 0 0 : 1334 1334 : Used 2 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++-------------------+---------------------------+---------------+----------------+
+|Module Name        | RTL Object                | Depth x Width | Implemented As | 
++-------------------+---------------------------+---------------+----------------+
+|radix3_matvec      | decoder/rom_bank[0].a_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[0].b_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[1].a_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[1].b_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[2].a_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[2].b_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[3].a_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[3].b_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[4].a_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[4].b_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[5].a_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[5].b_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[6].a_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[6].b_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[7].a_reg | 256x11        | Block RAM      | 
+|radix3_matvec      | decoder/rom_bank[7].b_reg | 256x11        | Block RAM      | 
+|bf16_quant_params  | scale_q_reg               | 512x29        | Block RAM      | 
+|bf16_quant_element | coefficient_q_reg         | 32768x15      | Block RAM      | 
++-------------------+---------------------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++-------------------------------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name                          | RTL Object            | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++-------------------------------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|matvec_dma__GBM0:/\radix3_path.core  | activation_memory_reg | 87 x 1280(READ_FIRST)  | W |   | 87 x 1280(WRITE_FIRST) |   | R | Port A and B     | 0      | 18     |                 | 
+|matvec_dma__GBM1:/quantizer          | memory_reg            | 864 x 128(READ_FIRST)  | W |   | 864 x 128(WRITE_FIRST) |   | R | Port A and B     | 0      | 4      | 1,1,1,1         | 
++-------------------------------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++-------------------------+-------------------+-----------+----------------------+---------------+
+|Module Name              | RTL Object        | Inference | Size (Depth x Width) | Primitives    | 
++-------------------------+-------------------+-----------+----------------------+---------------+
+|matvec_dma__GBM2:/writer | burst_lengths_reg | Implied   | 8 x 8                | RAM32M16 x 1  | 
+|matvec_dma__GBM2:/reader | burst_lengths_reg | Implied   | 8 x 8                | RAM32M16 x 1  | 
++-------------------------+-------------------+-----------+----------------------+---------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++----------------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name                 | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++----------------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|bf16_quant_element          | (A*B)'         | 24     | 8      | -      | -      | 32     | 0    | 0    | -    | -    | -     | 1    | 0    | 
+|matvec_dma                  | A*B            | 16     | 15     | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|matvec_dma                  | C+A*B          | 16     | 15     | 40     | -      | 41     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|matvec_partition_controller | C+A*B          | 16     | 15     | 40     | -      | 41     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|matvec_partition_controller | A*B            | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|matvec_partition_controller | (PCIN>>17)+A*B | 16     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++----------------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:10 ; elapsed = 00:01:08 . Memory (MB): peak = 3341.801 ; gain = 1721.250 ; free physical = 3088 ; free virtual = 14304
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++-------------------------------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name                          | RTL Object            | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++-------------------------------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|matvec_dma__GBM0:/\radix3_path.core  | activation_memory_reg | 87 x 1280(READ_FIRST)  | W |   | 87 x 1280(WRITE_FIRST) |   | R | Port A and B     | 0      | 18     |                 | 
+|matvec_dma__GBM1:/quantizer          | memory_reg            | 864 x 128(READ_FIRST)  | W |   | 864 x 128(WRITE_FIRST) |   | R | Port A and B     | 0      | 4      | 1,1,1,1         | 
++-------------------------------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+
+Distributed RAM: Final Mapping Report
++-------------------------+-------------------+-----------+----------------------+---------------+
+|Module Name              | RTL Object        | Inference | Size (Depth x Width) | Primitives    | 
++-------------------------+-------------------+-----------+----------------------+---------------+
+|matvec_dma__GBM2:/writer | burst_lengths_reg | Implied   | 8 x 8                | RAM32M16 x 1  | 
+|matvec_dma__GBM2:/reader | burst_lengths_reg | Implied   | 8 x 8                | RAM32M16 x 1  | 
++-------------------------+-------------------+-----------+----------------------+---------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[0].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[0].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[1].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[1].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[2].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[2].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[3].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[3].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[4].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[4].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[5].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[5].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[6].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[6].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[7].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/decoder/rom_bank[7].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_12 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_13 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_14 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_15 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_16 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/radix3_path.core/activation_memory_reg_17 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/params/scale_q_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_12 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_13 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[0].dma/quantizer/element/coefficient_q_reg_0_14 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[0].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[0].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[1].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[1].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[2].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[2].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[3].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[3].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[4].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[4].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[5].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[5].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[6].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[6].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[7].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/decoder/rom_bank[7].a_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_12 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_13 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_14 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_15 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_16 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/radix3_path.core/activation_memory_reg_17 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/params/scale_q_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_12 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_13 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance dut/lane[1].dma/quantizer/element/coefficient_q_reg_0_14 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Common 17-14] Message 'Synth 8-7052' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:15 ; elapsed = 00:01:13 . Memory (MB): peak = 3341.801 ; gain = 1721.250 ; free physical = 2789 ; free virtual = 14005
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:20 ; elapsed = 00:01:18 . Memory (MB): peak = 3341.801 ; gain = 1721.250 ; free physical = 3079 ; free virtual = 14295
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:20 ; elapsed = 00:01:18 . Memory (MB): peak = 3341.801 ; gain = 1721.250 ; free physical = 3079 ; free virtual = 14295
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:21 ; elapsed = 00:01:19 . Memory (MB): peak = 3341.801 ; gain = 1721.250 ; free physical = 3087 ; free virtual = 14303
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:21 ; elapsed = 00:01:19 . Memory (MB): peak = 3341.801 ; gain = 1721.250 ; free physical = 3087 ; free virtual = 14303
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:21 ; elapsed = 00:01:19 . Memory (MB): peak = 3341.801 ; gain = 1721.250 ; free physical = 3087 ; free virtual = 14303
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:21 ; elapsed = 00:01:19 . Memory (MB): peak = 3341.801 ; gain = 1721.250 ; free physical = 3087 ; free virtual = 14303
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++----------------------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name                 | DSP Mapping  | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++----------------------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|matvec_partition_controller | C'+A'*B      | 16     | 14     | 40     | -      | 41     | 1    | 0    | 1    | -    | -     | 0    | 0    | 
+|matvec_partition_controller | A*B          | 17     | 14     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|matvec_partition_controller | PCIN>>17+A*B | 15     | 14     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|matvec_dma                  | C'+A'*B      | 16     | 14     | 40     | -      | 41     | 1    | 0    | 1    | -    | -     | 0    | 0    | 
+|matvec_dma                  | (A'*B)'      | 16     | 14     | -      | -      | 31     | 1    | 0    | -    | -    | -     | 0    | 1    | 
+|bf16_quant_element          | (A*B)'       | 24     | 8      | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|matvec_dma                  | C'+A'*B      | 16     | 14     | 40     | -      | 41     | 1    | 0    | 1    | -    | -     | 0    | 0    | 
+|matvec_dma                  | (A'*B)'      | 16     | 14     | -      | -      | 31     | 1    | 0    | -    | -    | -     | 0    | 1    | 
+|bf16_quant_element          | (A*B)'       | 24     | 8      | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 1    | 
++----------------------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |CARRY8          |  1069|
+|2     |DSP_ALU         |     9|
+|3     |DSP_A_B_DATA    |     9|
+|4     |DSP_C_DATA      |     9|
+|5     |DSP_MULTIPLIER  |     9|
+|6     |DSP_M_DATA      |     9|
+|7     |DSP_OUTPUT      |     9|
+|8     |DSP_PREADD      |     9|
+|9     |DSP_PREADD_DATA |     9|
+|10    |LUT1            |   538|
+|11    |LUT2            |  2876|
+|12    |LUT3            |  4275|
+|13    |LUT4            |  5812|
+|14    |LUT5            |  1820|
+|15    |LUT6            |  5943|
+|16    |MUXF7           |    28|
+|17    |RAM32M16        |     4|
+|18    |RAMB18E2        |    18|
+|19    |RAMB36E2        |    74|
+|20    |FDRE            |  7435|
++------+----------------+------+
+
+Report Instance Areas: 
++------+-------------------------+------------------------------------------------------------+------+
+|      |Instance                 |Module                                                      |Cells |
++------+-------------------------+------------------------------------------------------------+------+
+|1     |top                      |                                                            | 29964|
+|2     |  dut                    |matvec_parallel_dma                                         | 26894|
+|3     |    controller           |matvec_partition_controller                                 |  2228|
+|4     |      we                 |\dut/controller/we_funnel                                   |     8|
+|5     |      p_0_out            |\dut/controller/p_0_out__0_funnel__1                        |     8|
+|6     |      p_0_out__0         |\dut/controller/p_0_out__0_funnel                           |     8|
+|7     |    \lane[0].dma         |matvec_dma                                                  | 12332|
+|8     |      weight_end         |\dut/controller/we_funnel__2                                |     8|
+|9     |      new_weight_bytes   |\dut/lane[1].dma/new_weight_bytes_funnel__1                 |     8|
+|10    |      quantizer          |bf16_quantizer_1                                            |  2514|
+|11    |        element          |bf16_quant_element_9                                        |  1301|
+|12    |          product_q_reg  |\dut/lane[1].dma/quantizer/element/product_q_reg_funnel__1  |     8|
+|13    |        params           |bf16_quant_params_10                                        |   130|
+|14    |      \radix3_path.core  |radix3_matvec_2                                             |  6267|
+|15    |        decoder          |radix3_decode_7                                             |  1121|
+|16    |        dot              |ternary_dot_8                                               |  1959|
+|17    |      reader             |axi_read_stream_3                                           |   812|
+|18    |      scaler             |bf16_projection_scale_4                                     |  1597|
+|19    |        multiply         |bf16_mul_6                                                  |   923|
+|20    |      writer             |axi_write_stream_5                                          |   542|
+|21    |    \lane[1].dma         |matvec_dma_0                                                | 12334|
+|22    |      weight_end         |\dut/controller/we_funnel__1                                |     8|
+|23    |      new_weight_bytes   |\dut/lane[1].dma/new_weight_bytes_funnel                    |     8|
+|24    |      quantizer          |bf16_quantizer                                              |  2515|
+|25    |        element          |bf16_quant_element                                          |  1301|
+|26    |          product_q_reg  |\dut/lane[1].dma/quantizer/element/product_q_reg_funnel     |     8|
+|27    |        params           |bf16_quant_params                                           |   131|
+|28    |      \radix3_path.core  |radix3_matvec                                               |  6267|
+|29    |        decoder          |radix3_decode                                               |  1121|
+|30    |        dot              |ternary_dot                                                 |  1959|
+|31    |      reader             |axi_read_stream                                             |   812|
+|32    |      scaler             |bf16_projection_scale                                       |  1597|
+|33    |        multiply         |bf16_mul                                                    |   923|
+|34    |      writer             |axi_write_stream                                            |   542|
++------+-------------------------+------------------------------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:21 ; elapsed = 00:01:19 . Memory (MB): peak = 3341.801 ; gain = 1721.250 ; free physical = 3087 ; free virtual = 14303
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 2 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:21 ; elapsed = 00:01:19 . Memory (MB): peak = 3341.801 ; gain = 1721.250 ; free physical = 3087 ; free virtual = 14303
+Synthesis Optimization Complete : Time (s): cpu = 00:01:21 ; elapsed = 00:01:19 . Memory (MB): peak = 3341.809 ; gain = 1721.250 ; free physical = 3087 ; free virtual = 14303
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.16 ; elapsed = 00:00:00.15 . Memory (MB): peak = 3341.809 ; gain = 0.000 ; free physical = 3267 ; free virtual = 14483
+INFO: [Netlist 29-17] Analyzing 1110 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[0].dma/quantizer/params/scale_q_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[0].dma/radix3_path.core/decoder/rom_bank[0].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[0].dma/radix3_path.core/decoder/rom_bank[1].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[0].dma/radix3_path.core/decoder/rom_bank[2].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[0].dma/radix3_path.core/decoder/rom_bank[3].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[0].dma/radix3_path.core/decoder/rom_bank[4].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[0].dma/radix3_path.core/decoder/rom_bank[5].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[0].dma/radix3_path.core/decoder/rom_bank[6].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[0].dma/radix3_path.core/decoder/rom_bank[7].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[1].dma/quantizer/params/scale_q_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[1].dma/radix3_path.core/decoder/rom_bank[0].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[1].dma/radix3_path.core/decoder/rom_bank[1].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[1].dma/radix3_path.core/decoder/rom_bank[2].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[1].dma/radix3_path.core/decoder/rom_bank[3].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[1].dma/radix3_path.core/decoder/rom_bank[4].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[1].dma/radix3_path.core/decoder/rom_bank[5].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[1].dma/radix3_path.core/decoder/rom_bank[6].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell dut/lane[1].dma/radix3_path.core/decoder/rom_bank[7].a_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3381.820 ; gain = 0.000 ; free physical = 3289 ; free virtual = 14505
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 13 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 9 instances
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 4 instances
+
+Synth Design complete | Checksum: 4dda7610
+INFO: [Common 17-83] Releasing license: Synthesis
+168 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:29 ; elapsed = 00:01:24 . Memory (MB): peak = 3381.855 ; gain = 1761.305 ; free physical = 3293 ; free virtual = 14509
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2962.610; main = 2822.521; forked = 340.475
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4336.031; main = 3381.824; forked = 994.227
+# create_clock -period 10.000 [get_ports clk]
+# set_property HD.CLK_SRC BUFGCE_X0Y0 [get_ports clk]
+INFO: [Vivado 12-4761] HD.CLK_SRC property is set on port clk. The net connecting to the port drives either clock PIN or hierarchical black box. Use the create_clock constraint to create a clock on this port prior to setting HD.CLK_SRC. 
+# set_false_path -from [get_ports -filter {DIRECTION == IN && NAME != clk}]
+# set_false_path -to [all_outputs]
+# report_utilization -hierarchical -file utilization_synth.rpt
+# opt_design
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xck26'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 8 threads
+WARNING: [DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.42 . Memory (MB): peak = 3445.852 ; gain = 63.996 ; free physical = 3320 ; free virtual = 14536
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 126a243b3
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 3519.539 ; gain = 73.688 ; free physical = 3328 ; free virtual = 14544
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: 126a243b3
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3847.445 ; gain = 0.000 ; free physical = 3018 ; free virtual = 14234
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 126a243b3
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3847.445 ; gain = 0.000 ; free physical = 3018 ; free virtual = 14234
+Phase 1 Initialization | Checksum: 126a243b3
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3847.445 ; gain = 0.000 ; free physical = 3018 ; free virtual = 14234
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Detect if minReqCache needed
+Phase 2.1 Detect if minReqCache needed | Checksum: 126a243b3
+
+Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.1 . Memory (MB): peak = 3847.445 ; gain = 0.000 ; free physical = 3018 ; free virtual = 14234
+
+Phase 2.2 Timer Update
+Phase 2.2 Timer Update | Checksum: 126a243b3
+
+Time (s): cpu = 00:00:00.15 ; elapsed = 00:00:00.16 . Memory (MB): peak = 3847.445 ; gain = 0.000 ; free physical = 3018 ; free virtual = 14234
+Phase 2 Timer Update And Timing Data Collection | Checksum: 126a243b3
+
+Time (s): cpu = 00:00:00.16 ; elapsed = 00:00:00.16 . Memory (MB): peak = 3847.445 ; gain = 0.000 ; free physical = 3018 ; free virtual = 14234
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-1566] Pulled 13 inverters resulting in an inversion of 171 pins
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 2730 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 164df53b4
+
+Time (s): cpu = 00:00:00.65 ; elapsed = 00:00:00.6 . Memory (MB): peak = 3847.445 ; gain = 0.000 ; free physical = 3019 ; free virtual = 14235
+Retarget | Checksum: 164df53b4
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 18 cells
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 4 Constant propagation | Checksum: 19eababe6
+
+Time (s): cpu = 00:00:00.83 ; elapsed = 00:00:00.78 . Memory (MB): peak = 3847.445 ; gain = 0.000 ; free physical = 3019 ; free virtual = 14235
+Constant propagation | Checksum: 19eababe6
+INFO: [Opt 31-389] Phase Constant propagation created 0 cells and removed 0 cells
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3847.445 ; gain = 0.000 ; free physical = 3020 ; free virtual = 14236
+Phase 5 Sweep | Checksum: 2324cbdf9
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 3847.445 ; gain = 0.000 ; free physical = 3020 ; free virtual = 14236
+Sweep | Checksum: 2324cbdf9
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 0 cells
+
+Phase 6 BUFG optimization
+INFO: [Opt 31-1077] Phase BUFG optimization inserted 0 global clock buffer(s) for CLOCK_LOW_FANOUT.
+Phase 6 BUFG optimization | Checksum: 2324cbdf9
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 3879.461 ; gain = 32.016 ; free physical = 3020 ; free virtual = 14236
+BUFG optimization | Checksum: 2324cbdf9
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 2324cbdf9
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 3879.461 ; gain = 32.016 ; free physical = 3020 ; free virtual = 14236
+Shift Register Optimization | Checksum: 2324cbdf9
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 2324cbdf9
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 3879.461 ; gain = 32.016 ; free physical = 3021 ; free virtual = 14237
+Post Processing Netlist | Checksum: 2324cbdf9
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 1b4dc6465
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3879.461 ; gain = 32.016 ; free physical = 3021 ; free virtual = 14237
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3879.461 ; gain = 0.000 ; free physical = 3021 ; free virtual = 14237
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 1b4dc6465
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3879.461 ; gain = 32.016 ; free physical = 3021 ; free virtual = 14237
+Phase 9 Finalization | Checksum: 1b4dc6465
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3879.461 ; gain = 32.016 ; free physical = 3021 ; free virtual = 14237
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               0  |              18  |                                              0  |
+|  Constant propagation         |               0  |               0  |                                              0  |
+|  Sweep                        |               0  |               0  |                                              0  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 1b4dc6465
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3879.461 ; gain = 32.016 ; free physical = 3021 ; free virtual = 14237
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 92 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 0 WE to EN ports
+Number of BRAM Ports augmented: 2 newly gated: 0 Total Ports: 184
+Ending PowerOpt Patch Enables Task | Checksum: 16006c2fa
+
+Time (s): cpu = 00:00:00.35 ; elapsed = 00:00:00.32 . Memory (MB): peak = 4087.551 ; gain = 0.000 ; free physical = 2889 ; free virtual = 14105
+Ending Power Optimization Task | Checksum: 16006c2fa
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:04 . Memory (MB): peak = 4087.551 ; gain = 208.090 ; free physical = 2889 ; free virtual = 14105
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 16006c2fa
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4087.551 ; gain = 0.000 ; free physical = 2889 ; free virtual = 14105
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 4087.551 ; gain = 0.000 ; free physical = 2889 ; free virtual = 14105
+INFO: [Common 17-83] Releasing license: Implementation
+27 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:15 . Memory (MB): peak = 4087.551 ; gain = 705.695 ; free physical = 2889 ; free virtual = 14105
+# place_design
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xck26'
+INFO: [Common 17-83] Releasing license: Implementation
+INFO: [DRC 23-27] Running DRC with 8 threads
+WARNING: [DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 8 threads
+WARNING: [DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 8 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 4087.551 ; gain = 0.000 ; free physical = 2887 ; free virtual = 14103
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 12f4c2375
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 4087.551 ; gain = 0.000 ; free physical = 2887 ; free virtual = 14103
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 4087.551 ; gain = 0.000 ; free physical = 2887 ; free virtual = 14103
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 1b52a49f2
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:08 . Memory (MB): peak = 4378.090 ; gain = 290.539 ; free physical = 2573 ; free virtual = 13789
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 1f9617e91
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:11 . Memory (MB): peak = 4410.105 ; gain = 322.555 ; free physical = 2576 ; free virtual = 13792
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 1f9617e91
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:11 . Memory (MB): peak = 4410.105 ; gain = 322.555 ; free physical = 2576 ; free virtual = 13792
+Phase 1 Placer Initialization | Checksum: 1f9617e91
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:12 . Memory (MB): peak = 4410.105 ; gain = 322.555 ; free physical = 2576 ; free virtual = 13792
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+
+Phase 2.1.1 Partition Driven Placement
+
+Phase 2.1.1.1 PBP: Partition Driven Placement
+Phase 2.1.1.1 PBP: Partition Driven Placement | Checksum: 2832082cf
+
+Time (s): cpu = 00:00:33 ; elapsed = 00:00:17 . Memory (MB): peak = 4410.105 ; gain = 322.555 ; free physical = 2583 ; free virtual = 13799
+
+Phase 2.1.1.2 PBP: Clock Region Placement
+INFO: [Place 30-3162] Check ILP status : ILP-based clock placer completed successfully.
+Phase 2.1.1.2 PBP: Clock Region Placement | Checksum: 2832082cf
+
+Time (s): cpu = 00:00:33 ; elapsed = 00:00:17 . Memory (MB): peak = 4410.105 ; gain = 322.555 ; free physical = 2583 ; free virtual = 13799
+
+Phase 2.1.1.3 PBP: Compute Congestion
+Phase 2.1.1.3 PBP: Compute Congestion | Checksum: 2832082cf
+
+Time (s): cpu = 00:00:43 ; elapsed = 00:00:20 . Memory (MB): peak = 4666.090 ; gain = 578.539 ; free physical = 2250 ; free virtual = 13466
+
+Phase 2.1.1.4 PBP: UpdateTiming
+Phase 2.1.1.4 PBP: UpdateTiming | Checksum: 1bda643c6
+
+Time (s): cpu = 00:00:45 ; elapsed = 00:00:20 . Memory (MB): peak = 4698.105 ; gain = 610.555 ; free physical = 2250 ; free virtual = 13466
+
+Phase 2.1.1.5 PBP: Add part constraints
+Phase 2.1.1.5 PBP: Add part constraints | Checksum: 1bda643c6
+
+Time (s): cpu = 00:00:45 ; elapsed = 00:00:20 . Memory (MB): peak = 4698.105 ; gain = 610.555 ; free physical = 2250 ; free virtual = 13466
+Phase 2.1.1 Partition Driven Placement | Checksum: 1bda643c6
+
+Time (s): cpu = 00:00:45 ; elapsed = 00:00:20 . Memory (MB): peak = 4698.105 ; gain = 610.555 ; free physical = 2250 ; free virtual = 13466
+Phase 2.1 Floorplanning | Checksum: 26e326e73
+
+Time (s): cpu = 00:00:45 ; elapsed = 00:00:20 . Memory (MB): peak = 4698.105 ; gain = 610.555 ; free physical = 2250 ; free virtual = 13466
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 26e326e73
+
+Time (s): cpu = 00:00:45 ; elapsed = 00:00:20 . Memory (MB): peak = 4698.105 ; gain = 610.555 ; free physical = 2250 ; free virtual = 13466
+
+Phase 2.3 Post-Processing in Floorplanning
+Phase 2.3 Post-Processing in Floorplanning | Checksum: 26e326e73
+
+Time (s): cpu = 00:00:45 ; elapsed = 00:00:20 . Memory (MB): peak = 4698.105 ; gain = 610.555 ; free physical = 2250 ; free virtual = 13466
+
+Phase 2.4 Global Place Phase1
+Phase 2.4 Global Place Phase1 | Checksum: 301a0222f
+
+Time (s): cpu = 00:01:28 ; elapsed = 00:00:35 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2157 ; free virtual = 13374
+
+Phase 2.5 Global Place Phase2
+
+Phase 2.5.1 UpdateTiming Before Physical Synthesis
+Phase 2.5.1 UpdateTiming Before Physical Synthesis | Checksum: 34c2761f4
+
+Time (s): cpu = 00:01:32 ; elapsed = 00:00:36 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2157 ; free virtual = 13374
+
+Phase 2.5.2 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 78 LUTNM shape to break, 1483 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 41, two critical 37, total 78, new lutff created 1
+INFO: [Physopt 32-1138] End 1 Pass. Optimized 748 nets or LUTs. Breaked 78 LUTs, combined 670 existing LUTs and moved 0 existing LUT
+INFO: [Physopt 32-1030] Pass 1. Identified 7 candidate driver sets for equivalent driver rewiring.
+INFO: [Physopt 32-661] Optimized 7 nets.  Re-placed 43 instances.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 7 nets or cells. Created 0 new cell, deleted 9 existing cells and moved 43 existing cells
+Netlist sorting complete. Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.06 . Memory (MB): peak = 4765.109 ; gain = 0.000 ; free physical = 2158 ; free virtual = 13375
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-457] Pass 1. Identified 2 candidate cells for DSP register optimization.
+INFO: [Physopt 32-665] Processed cell dut/lane[0].dma/quantizer/element/product_q_reg. 32 registers were pushed out.
+INFO: [Physopt 32-665] Processed cell dut/lane[1].dma/quantizer/element/product_q_reg. 32 registers were pushed out.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 2 nets or cells. Created 64 new cells, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.06 . Memory (MB): peak = 4765.109 ; gain = 0.000 ; free physical = 2156 ; free virtual = 13372
+INFO: [Physopt 32-1123] No candidate cells found for Shift Register to Pipeline optimization
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1401] No candidate cells found for Shift Register optimization.
+INFO: [Physopt 32-677] No candidate cells for Shift Register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-526] No candidate cells for BRAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 4765.109 ; gain = 0.000 ; free physical = 2155 ; free virtual = 13372
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |           78  |            670  |                   748  |           0  |           1  |  00:00:01  |
+|  Retime                                           |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Equivalent Driver Rewiring                       |            0  |              9  |                     7  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  DSP Register                                     |           64  |              0  |                     2  |           0  |           1  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register                                   |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |          142  |            679  |                   757  |           0  |          10  |  00:00:01  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.5.2 Physical Synthesis In Placer | Checksum: 264f43a5c
+
+Time (s): cpu = 00:01:37 ; elapsed = 00:00:38 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2156 ; free virtual = 13373
+Phase 2.5 Global Place Phase2 | Checksum: 1deb0e7c5
+
+Time (s): cpu = 00:01:49 ; elapsed = 00:00:42 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2168 ; free virtual = 13385
+Phase 2 Global Placement | Checksum: 1deb0e7c5
+
+Time (s): cpu = 00:01:49 ; elapsed = 00:00:42 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2168 ; free virtual = 13385
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 237e16a7c
+
+Time (s): cpu = 00:02:01 ; elapsed = 00:00:45 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2172 ; free virtual = 13388
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 2c924a50c
+
+Time (s): cpu = 00:02:06 ; elapsed = 00:00:47 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2176 ; free virtual = 13392
+
+Phase 3.3 Small Shape DP
+
+Phase 3.3.1 Small Shape Clustering
+Phase 3.3.1 Small Shape Clustering | Checksum: 306731928
+
+Time (s): cpu = 00:02:23 ; elapsed = 00:00:52 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2175 ; free virtual = 13391
+
+Phase 3.3.2 Slice Area Swap
+
+Phase 3.3.2.1 Slice Area Swap Initial
+Phase 3.3.2.1 Slice Area Swap Initial | Checksum: 2a2ce25bc
+
+Time (s): cpu = 00:02:25 ; elapsed = 00:00:53 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2175 ; free virtual = 13391
+Phase 3.3.2 Slice Area Swap | Checksum: 2a2ce25bc
+
+Time (s): cpu = 00:02:25 ; elapsed = 00:00:53 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2175 ; free virtual = 13391
+Phase 3.3 Small Shape DP | Checksum: 24bdfcf08
+
+Time (s): cpu = 00:02:29 ; elapsed = 00:00:54 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2175 ; free virtual = 13392
+
+Phase 3.4 Re-assign LUT pins
+Phase 3.4 Re-assign LUT pins | Checksum: 28bdae956
+
+Time (s): cpu = 00:02:30 ; elapsed = 00:00:55 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2175 ; free virtual = 13392
+
+Phase 3.5 Pipeline Register Optimization
+Phase 3.5 Pipeline Register Optimization | Checksum: 2729bfa9a
+
+Time (s): cpu = 00:02:30 ; elapsed = 00:00:55 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2175 ; free virtual = 13392
+Phase 3 Detail Placement | Checksum: 2729bfa9a
+
+Time (s): cpu = 00:02:30 ; elapsed = 00:00:55 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2175 ; free virtual = 13392
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 265bde15b
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 8 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=0.155 | TNS=0.000 |
+Phase 1 Physical Synthesis Initialization | Checksum: 1e2112994
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.25 . Memory (MB): peak = 4765.109 ; gain = 0.000 ; free physical = 2176 ; free virtual = 13392
+INFO: [Place 46-35] Processed net resetn_q, inserted BUFG to drive 2726 loads.
+INFO: [Place 46-45] Replicated bufg driver resetn_q_reg_replica
+INFO: [Place 46-56] BUFG insertion identified 1 candidate nets. Inserted BUFG: 1, Replicated BUFG Driver: 1, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
+Ending Physical Synthesis Task | Checksum: 237c303e8
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 4765.109 ; gain = 0.000 ; free physical = 2177 ; free virtual = 13394
+Phase 4.1.1.1 BUFG Insertion | Checksum: 1e3b34042
+
+Time (s): cpu = 00:02:53 ; elapsed = 00:01:02 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2177 ; free virtual = 13394
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=0.665. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: 2568cad4d
+
+Time (s): cpu = 00:02:55 ; elapsed = 00:01:03 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2178 ; free virtual = 13395
+
+Time (s): cpu = 00:02:55 ; elapsed = 00:01:03 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2178 ; free virtual = 13395
+Phase 4.1 Post Commit Optimization | Checksum: 2568cad4d
+
+Time (s): cpu = 00:02:55 ; elapsed = 00:01:03 . Memory (MB): peak = 4765.109 ; gain = 677.559 ; free physical = 2178 ; free virtual = 13395
+Netlist sorting complete. Time (s): cpu = 00:00:00.12 ; elapsed = 00:00:00.13 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2111 ; free virtual = 13327
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 1a734312c
+
+Time (s): cpu = 00:03:06 ; elapsed = 00:01:07 . Memory (MB): peak = 4779.090 ; gain = 691.539 ; free physical = 2111 ; free virtual = 13327
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ________________________________________________________________________
+|           | Global Congestion | Long Congestion   | Short Congestion  |
+| Direction | Region Size       | Region Size       | Region Size       |
+|___________|___________________|___________________|___________________|
+|      North|                1x1|                1x1|                2x2|
+|___________|___________________|___________________|___________________|
+|      South|                1x1|                1x1|                4x4|
+|___________|___________________|___________________|___________________|
+|       East|                1x1|                1x1|                4x4|
+|___________|___________________|___________________|___________________|
+|       West|                1x1|                1x1|                4x4|
+|___________|___________________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: 1a734312c
+
+Time (s): cpu = 00:03:07 ; elapsed = 00:01:07 . Memory (MB): peak = 4779.090 ; gain = 691.539 ; free physical = 2111 ; free virtual = 13327
+Phase 4.3 Placer Reporting | Checksum: 1a734312c
+
+Time (s): cpu = 00:03:07 ; elapsed = 00:01:08 . Memory (MB): peak = 4779.090 ; gain = 691.539 ; free physical = 2111 ; free virtual = 13327
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2111 ; free virtual = 13327
+
+Time (s): cpu = 00:03:07 ; elapsed = 00:01:08 . Memory (MB): peak = 4779.090 ; gain = 691.539 ; free physical = 2111 ; free virtual = 13327
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 11e5487e3
+
+Time (s): cpu = 00:03:07 ; elapsed = 00:01:08 . Memory (MB): peak = 4779.090 ; gain = 691.539 ; free physical = 2111 ; free virtual = 13328
+Ending Placer Task | Checksum: f142b1c5
+
+Time (s): cpu = 00:03:07 ; elapsed = 00:01:08 . Memory (MB): peak = 4779.090 ; gain = 691.539 ; free physical = 2111 ; free virtual = 13328
+45 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:03:15 ; elapsed = 00:01:10 . Memory (MB): peak = 4779.090 ; gain = 691.539 ; free physical = 2111 ; free virtual = 13328
+# phys_opt_design
+Command: phys_opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xck26'
+
+Starting Initial Update Timing Task
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:03 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2113 ; free virtual = 13330
+INFO: [Vivado_Tcl 4-2279] Estimated Timing Summary | WNS= 0.670 | TNS= 0.000 | 
+INFO: [Vivado_Tcl 4-383] Design worst setup slack (WNS) is greater than or equal to 0.000 ns. All physical synthesis setup optimizations will be skipped.
+INFO: [Vivado_Tcl 4-232] No setup violation found. The netlist was not modified.
+INFO: [Common 17-83] Releasing license: Implementation
+5 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+# route_design
+Command: route_design
+Attempting to get a license for feature 'Implementation' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xck26'
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 8 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: 973eb6f9 ConstDB: 0 ShapeSum: 4344f0a1 RouteDB: 16bf0a2b
+Nodegraph reading from file.  Time (s): cpu = 00:00:00.37 ; elapsed = 00:00:00.37 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2113 ; free virtual = 13329
+WARNING: [Route 35-198] Port "m_axi_rdata[1][103]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][103]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][47]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][47]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][95]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][95]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][63]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][63]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][55]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][55]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][45]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][45]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][43]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][43]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][117]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][117]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "resetn" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "resetn". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][83]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][83]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][19]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][19]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][11]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][11]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][85]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][85]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][21]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][21]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][41]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][41]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][113]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][113]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][13]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][13]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][115]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][115]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][81]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][81]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][22]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][22]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][17]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][17]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][14]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][14]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][86]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][86]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][46]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][46]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][72]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][72]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][16]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][16]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][106]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][106]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][10]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][10]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][116]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][116]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][114]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][114]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][101]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][101]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][84]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][84]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][67]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][67]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][12]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][12]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][82]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][82]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][77]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][77]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][59]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][59]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][57]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][57]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][62]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][62]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][61]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][61]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][58]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][58]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][118]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][118]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][18]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][18]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][37]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][37]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][35]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][35]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][32]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][32]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][127]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][127]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][119]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][119]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][112]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][112]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][109]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][109]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][87]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][87]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][80]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][80]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][51]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][51]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][44]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][44]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][42]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][42]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][40]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][40]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][39]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][39]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][27]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][27]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][15]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][15]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][33]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][33]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][30]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][30]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][5]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][5]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][1]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][1]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][29]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][29]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][25]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][25]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][9]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][9]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][8]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][8]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][6]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][6]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][108]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][108]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][20]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][20]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][26]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][26]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][3]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][3]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][65]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][65]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][54]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][54]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][105]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][105]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][123]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][123]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][111]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][111]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][89]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][89]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][79]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][79]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][75]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][75]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][74]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][74]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][73]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][73]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][71]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][71]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][49]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][49]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][31]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][31]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][23]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][23]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][7]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][7]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][94]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][94]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][78]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][78]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][76]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][76]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][99]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][99]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][96]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][96]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][66]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][66]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][52]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][52]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][126]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][126]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][102]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][102]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][97]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][97]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][98]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][98]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][93]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][93]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "m_axi_rdata[1][69]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "m_axi_rdata[1][69]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+INFO: [Common 17-14] Message 'Route 35-198' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+Post Restoration Checksum: NetGraph: ba1ac74a | NumContArr: c57f8550 | Constraints: 53e0fbd | Timing: c2a8fa9d
+Phase 1 Build RT Design | Checksum: 2478156f4
+
+Time (s): cpu = 00:00:13 ; elapsed = 00:00:03 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2117 ; free virtual = 13334
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 2478156f4
+
+Time (s): cpu = 00:00:13 ; elapsed = 00:00:03 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2117 ; free virtual = 13334
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 2478156f4
+
+Time (s): cpu = 00:00:13 ; elapsed = 00:00:03 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2117 ; free virtual = 13334
+
+Phase 2.3 Global Clock Net Routing
+ Number of Nodes with overlaps = 0
+Phase 2.3 Global Clock Net Routing | Checksum: 2867a0972
+
+Time (s): cpu = 00:00:15 ; elapsed = 00:00:05 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2120 ; free virtual = 13337
+
+Phase 2.4 Update Timing
+Phase 2.4 Update Timing | Checksum: 23b60e20b
+
+Time (s): cpu = 00:00:24 ; elapsed = 00:00:07 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2122 ; free virtual = 13339
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.763  | TNS=0.000  | WHS=-0.071 | THS=-7.348 |
+
+
+Phase 2.5 Soft Constraint Pins - Fast Budgeting
+Phase 2.5 Soft Constraint Pins - Fast Budgeting | Checksum: 147d3522d
+
+Time (s): cpu = 00:00:32 ; elapsed = 00:00:09 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2123 ; free virtual = 13340
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 28103
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 21009
+  Number of Partially Routed Nets     = 7094
+  Number of Node Overlaps             = 0
+
+Phase 2 Router Initialization | Checksum: 205196adf
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:10 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2123 ; free virtual = 13340
+
+Phase 3 Global Routing
+Phase 3 Global Routing | Checksum: 205196adf
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:10 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2123 ; free virtual = 13340
+
+Phase 4 Initial Routing
+
+Phase 4.1 Initial Net Routing Pass
+Phase 4.1 Initial Net Routing Pass | Checksum: 19d038cf0
+
+Time (s): cpu = 00:00:44 ; elapsed = 00:00:13 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2124 ; free virtual = 13340
+Phase 4 Initial Routing | Checksum: 18b41f70d
+
+Time (s): cpu = 00:00:44 ; elapsed = 00:00:13 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2124 ; free virtual = 13340
+
+Phase 5 Rip-up And Reroute
+
+Phase 5.1 Global Iteration 0
+ Number of Nodes with overlaps = 7317
+ Number of Nodes with overlaps = 1480
+ Number of Nodes with overlaps = 483
+ Number of Nodes with overlaps = 212
+ Number of Nodes with overlaps = 116
+ Number of Nodes with overlaps = 66
+ Number of Nodes with overlaps = 30
+ Number of Nodes with overlaps = 15
+ Number of Nodes with overlaps = 5
+ Number of Nodes with overlaps = 3
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+INFO: [Route 35-443] CLB routing congestion detected. Several CLBs have high routing utilization, which can impact timing closure. Congested CLBs and Nets are dumped in: iter_100_CongestedCLBsAndNets.txt
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.062  | TNS=0.000  | WHS=-0.030 | THS=-0.585 |
+
+Phase 5.1 Global Iteration 0 | Checksum: 13cadfbc9
+
+Time (s): cpu = 00:02:31 ; elapsed = 00:00:59 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2124 ; free virtual = 13341
+
+Phase 5.2 Global Iteration 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 5
+ Number of Nodes with overlaps = 4
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.062  | TNS=0.000  | WHS=N/A    | THS=N/A    |
+
+Phase 5.2 Global Iteration 1 | Checksum: 1a2ac97f8
+
+Time (s): cpu = 00:02:38 ; elapsed = 00:01:03 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2127 ; free virtual = 13344
+Phase 5 Rip-up And Reroute | Checksum: 1a2ac97f8
+
+Time (s): cpu = 00:02:38 ; elapsed = 00:01:03 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2127 ; free virtual = 13344
+
+Phase 6 Delay and Skew Optimization
+
+Phase 6.1 Delay CleanUp
+Phase 6.1 Delay CleanUp | Checksum: 1a2ac97f8
+
+Time (s): cpu = 00:02:38 ; elapsed = 00:01:03 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2127 ; free virtual = 13344
+
+Phase 6.2 Clock Skew Optimization
+Phase 6.2 Clock Skew Optimization | Checksum: 1a2ac97f8
+
+Time (s): cpu = 00:02:38 ; elapsed = 00:01:03 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2127 ; free virtual = 13344
+Phase 6 Delay and Skew Optimization | Checksum: 1a2ac97f8
+
+Time (s): cpu = 00:02:39 ; elapsed = 00:01:03 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2127 ; free virtual = 13344
+
+Phase 7 Post Hold Fix
+
+Phase 7.1 Hold Fix Iter
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.062  | TNS=0.000  | WHS=0.010  | THS=0.000  |
+
+Phase 7.1 Hold Fix Iter | Checksum: 218b3edb9
+
+Time (s): cpu = 00:02:45 ; elapsed = 00:01:04 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2127 ; free virtual = 13344
+Phase 7 Post Hold Fix | Checksum: 218b3edb9
+
+Time (s): cpu = 00:02:45 ; elapsed = 00:01:04 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2127 ; free virtual = 13344
+
+Phase 8 Leaf Clock Prog Delay Opt
+Phase 8 Leaf Clock Prog Delay Opt | Checksum: 24c640857
+
+Time (s): cpu = 00:02:49 ; elapsed = 00:01:05 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2131 ; free virtual = 13348
+
+Phase 9 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 3.67217 %
+  Global Horizontal Routing Utilization  = 3.74363 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 9 Route finalize | Checksum: 24c640857
+
+Time (s): cpu = 00:02:50 ; elapsed = 00:01:06 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2131 ; free virtual = 13349
+
+Phase 10 Verifying routed nets
+
+ Verification completed successfully
+Phase 10 Verifying routed nets | Checksum: 24c640857
+
+Time (s): cpu = 00:02:50 ; elapsed = 00:01:06 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2131 ; free virtual = 13348
+
+Phase 11 Depositing Routes
+Phase 11 Depositing Routes | Checksum: 24c640857
+
+Time (s): cpu = 00:02:52 ; elapsed = 00:01:07 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2128 ; free virtual = 13346
+
+Phase 12 Resolve XTalk
+Phase 12 Resolve XTalk | Checksum: 24c640857
+
+Time (s): cpu = 00:02:52 ; elapsed = 00:01:07 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2128 ; free virtual = 13345
+
+Phase 13 Post Process Routing
+Phase 13 Post Process Routing | Checksum: 24c640857
+
+Time (s): cpu = 00:02:53 ; elapsed = 00:01:07 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2128 ; free virtual = 13345
+
+Phase 14 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=0.062  | TNS=0.000  | WHS=0.010  | THS=0.000  |
+
+INFO: [Route 35-327] The final timing numbers are based on the router estimated timing analysis. For a complete and accurate timing signoff, please run report_timing_summary.
+Phase 14 Post Router Timing | Checksum: 24c640857
+
+Time (s): cpu = 00:02:53 ; elapsed = 00:01:07 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2128 ; free virtual = 13345
+Total Elapsed time in route_design: 67.1 secs
+
+Phase 15 Post-Route Event Processing
+Phase 15 Post-Route Event Processing | Checksum: 1546df271
+
+Time (s): cpu = 00:02:53 ; elapsed = 00:01:07 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2128 ; free virtual = 13345
+INFO: [Route 35-16] Router Completed Successfully
+Ending Routing Task | Checksum: 1546df271
+
+Time (s): cpu = 00:02:53 ; elapsed = 00:01:07 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2128 ; free virtual = 13345
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Implementation
+12 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:02:54 ; elapsed = 00:01:07 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2128 ; free virtual = 13345
+# report_utilization -hierarchical -file utilization_route.rpt
+# report_timing_summary -file timing_route.rpt
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+# write_checkpoint -force matvec_parallel.dcp
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.25 ; elapsed = 00:00:00.05 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2122 ; free virtual = 13343
+Wrote PlaceDB: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.79 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2086 ; free virtual = 13331
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2086 ; free virtual = 13331
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.49 ; elapsed = 00:00:00.26 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2072 ; free virtual = 13324
+Wrote Netlist Cache: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2077 ; free virtual = 13332
+Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2069 ; free virtual = 13326
+Write Physdb Complete: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 4779.090 ; gain = 0.000 ; free physical = 2069 ; free virtual = 13326
+INFO: [Common 17-1381] The checkpoint '/home/kyle/fpga_transformer/build/matvec-parallel-synth/matvec_parallel.dcp' has been generated.
+# set setup [get_timing_paths -max_paths 1 -setup]
+# set hold [get_timing_paths -max_paths 1 -hold]
+# if {[llength $setup]==0 || [llength $hold]==0} {error "Missing dual matvec timing paths"}
+# set wns [get_property SLACK $setup]
+# set whs [get_property SLACK $hold]
+# if {$wns<0 || $whs<0} {error "Dual matvec timing failed WNS=$wns WHS=$whs"}
+# puts "PASS: dual matvec routed at 100 MHz WNS=$wns WHS=$whs"
+PASS: dual matvec routed at 100 MHz WNS=0.085 WHS=0.010
+INFO: [Common 17-206] Exiting Vivado at Sun Sep 20 01:38:27 2026...

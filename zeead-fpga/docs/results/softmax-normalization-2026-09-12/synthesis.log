@@ -1,0 +1,708 @@
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sat Sep 12 07:48:44 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source scripts/probe_synth.tcl
+# set root [file normalize [file join [file dirname [info script]] ..]]
+# set top [lindex $argv 0]
+# set sources [lrange $argv 1 end]
+# set_param general.maxThreads [expr {[info exists ::env(PROBE_THREADS)] ? $::env(PROBE_THREADS) : 4}]
+# puts "PROBE THREADS: [get_param general.maxThreads]"
+PROBE THREADS: 4
+# create_project -in_memory -part xck26-sfvc784-2LV-c
+# foreach source $sources { read_verilog -sv [file join $root rtl $source] }
+# set start [clock seconds]
+# synth_design -top $top -mode out_of_context -flatten_hierarchy rebuilt
+Command: synth_design -top softmax_row_engine -mode out_of_context -flatten_hierarchy rebuilt
+Starting synth_design
+Using part: xck26-sfvc784-2LV-c
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 823315
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2061.156 ; gain = 466.652 ; free physical = 7062 ; free virtual = 15672
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'softmax_row_engine' [/home/kyle/fpga_transformer/rtl/softmax_row_engine.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'fp32_exp_negative' [/home/kyle/fpga_transformer/rtl/fp32_exp_negative.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'fp32_exp_negative' (0#1) [/home/kyle/fpga_transformer/rtl/fp32_exp_negative.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'fp32_divide' [/home/kyle/fpga_transformer/rtl/fp32_divide.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'fp32_divide' (0#1) [/home/kyle/fpga_transformer/rtl/fp32_divide.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'softmax_exponential_buffer' [/home/kyle/fpga_transformer/rtl/softmax_row_engine.sv:144]
+INFO: [Synth 8-6155] done synthesizing module 'softmax_exponential_buffer' (0#1) [/home/kyle/fpga_transformer/rtl/softmax_row_engine.sv:144]
+INFO: [Synth 8-6155] done synthesizing module 'softmax_row_engine' (0#1) [/home/kyle/fpga_transformer/rtl/softmax_row_engine.sv:4]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2187.125 ; gain = 592.621 ; free physical = 7283 ; free virtual = 15894
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2199.000 ; gain = 604.496 ; free physical = 7289 ; free virtual = 15901
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2207.906 ; gain = 613.402 ; free physical = 7289 ; free virtual = 15900
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'fp32_exp_negative'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'fp32_divide'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                        000000001 |                             0000
+               RANGE_MUL |                        000000010 |                             0001
+             RANGE_INDEX |                        000000100 |                             0010
+            RANGE_OFFSET |                        000001000 |                             0011
+                RESIDUAL |                        000010000 |                             0100
+                POLY_MUL |                        000100000 |                             0101
+                POLY_ADD |                        001000000 |                             0110
+                   ROUND |                        010000000 |                             0111
+                    EMIT |                        100000000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'fp32_exp_negative'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              001 |                               00
+                 ITERATE |                              010 |                               01
+                   ROUND |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'fp32_divide'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 2751.766 ; gain = 1157.262 ; free physical = 6815 ; free virtual = 15427
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   53 Bit       Adders := 3     
+	   2 Input   52 Bit       Adders := 3     
+	   3 Input   50 Bit       Adders := 1     
+	   2 Input   50 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 4     
+	   3 Input   32 Bit       Adders := 1     
+	   3 Input   28 Bit       Adders := 3     
+	   2 Input   24 Bit       Adders := 3     
+	   3 Input   24 Bit       Adders := 2     
+	   2 Input   13 Bit       Adders := 7     
+	   3 Input   13 Bit       Adders := 5     
+	   2 Input   12 Bit       Adders := 4     
+	   5 Input   12 Bit       Adders := 1     
+	   3 Input   12 Bit       Adders := 1     
+	   3 Input    9 Bit       Adders := 3     
+	   2 Input    8 Bit       Adders := 2     
+	   3 Input    8 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 8     
+	   2 Input    5 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 3     
++---XORs : 
+	   2 Input      1 Bit         XORs := 2     
++---Registers : 
+	              104 Bit    Registers := 1     
+	              100 Bit    Registers := 1     
+	               56 Bit    Registers := 1     
+	               55 Bit    Registers := 1     
+	               52 Bit    Registers := 1     
+	               50 Bit    Registers := 2     
+	               32 Bit    Registers := 23    
+	               27 Bit    Registers := 1     
+	               24 Bit    Registers := 2     
+	               16 Bit    Registers := 3     
+	               13 Bit    Registers := 1     
+	               12 Bit    Registers := 2     
+	                8 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 8     
++---Multipliers : 
+	              49x55  Multipliers := 1     
+	              50x50  Multipliers := 1     
+	               8x48  Multipliers := 1     
++---RAMs : 
+	             128K Bit	(4096 X 32 bit)          RAMs := 1     
+	              64K Bit	(4096 X 16 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   64 Bit        Muxes := 3     
+	   2 Input   55 Bit        Muxes := 2     
+	   9 Input   50 Bit        Muxes := 1     
+	   2 Input   48 Bit        Muxes := 3     
+	   2 Input   32 Bit        Muxes := 24    
+	   9 Input   32 Bit        Muxes := 1     
+	   3 Input   32 Bit        Muxes := 1     
+	  16 Input   32 Bit        Muxes := 1     
+	   2 Input   31 Bit        Muxes := 1     
+	   2 Input   28 Bit        Muxes := 3     
+	   5 Input   28 Bit        Muxes := 3     
+	   3 Input   27 Bit        Muxes := 1     
+	   2 Input   24 Bit        Muxes := 10    
+	   3 Input   24 Bit        Muxes := 1     
+	   2 Input   23 Bit        Muxes := 3     
+	   2 Input   16 Bit        Muxes := 3     
+	  16 Input   16 Bit        Muxes := 2     
+	   2 Input   13 Bit        Muxes := 4     
+	  16 Input   13 Bit        Muxes := 1     
+	   2 Input   12 Bit        Muxes := 5     
+	   5 Input   12 Bit        Muxes := 3     
+	   9 Input    9 Bit        Muxes := 1     
+	   2 Input    9 Bit        Muxes := 4     
+	   2 Input    8 Bit        Muxes := 1     
+	   3 Input    5 Bit        Muxes := 1     
+	   9 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 6     
+	  16 Input    4 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 2     
+	  16 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 76    
+	   9 Input    1 Bit        Muxes := 6     
+	   3 Input    1 Bit        Muxes := 7     
+	  16 Input    1 Bit        Muxes := 16    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP range_product0, operation Mode is: A2*B.
+DSP Report: register range_product0 is absorbed into DSP range_product0.
+DSP Report: operator range_product0 is absorbed into DSP range_product0.
+DSP Report: operator range_product0 is absorbed into DSP range_product0.
+DSP Report: Generating DSP range_product0, operation Mode is: PCIN+A2*B.
+DSP Report: register range_product0 is absorbed into DSP range_product0.
+DSP Report: operator range_product0 is absorbed into DSP range_product0.
+DSP Report: operator range_product0 is absorbed into DSP range_product0.
+DSP Report: Generating DSP range_product_reg, operation Mode is: (PCIN>>17)+A2*B.
+DSP Report: register range_product_reg is absorbed into DSP range_product_reg.
+DSP Report: register range_product_reg is absorbed into DSP range_product_reg.
+DSP Report: operator range_product0 is absorbed into DSP range_product_reg.
+DSP Report: operator range_product0 is absorbed into DSP range_product_reg.
+DSP Report: Generating DSP range_product0, operation Mode is: A2*B.
+DSP Report: register range_product0 is absorbed into DSP range_product0.
+DSP Report: operator range_product0 is absorbed into DSP range_product0.
+DSP Report: operator range_product0 is absorbed into DSP range_product0.
+DSP Report: Generating DSP range_product0, operation Mode is: PCIN+A2*B.
+DSP Report: register range_product0 is absorbed into DSP range_product0.
+DSP Report: operator range_product0 is absorbed into DSP range_product0.
+DSP Report: operator range_product0 is absorbed into DSP range_product0.
+DSP Report: Generating DSP range_product_reg, operation Mode is: PCIN+A2*(B:0xb830).
+DSP Report: register range_product_reg is absorbed into DSP range_product_reg.
+DSP Report: register range_product_reg is absorbed into DSP range_product_reg.
+DSP Report: operator range_product0 is absorbed into DSP range_product_reg.
+DSP Report: operator range_product0 is absorbed into DSP range_product_reg.
+DSP Report: Generating DSP range_product0, operation Mode is: A2*(B:0xb830).
+DSP Report: register range_product0 is absorbed into DSP range_product0.
+DSP Report: operator range_product0 is absorbed into DSP range_product0.
+DSP Report: operator range_product0 is absorbed into DSP range_product0.
+DSP Report: Generating DSP range_product0, operation Mode is: (PCIN>>17)+A2*B.
+DSP Report: register range_product0 is absorbed into DSP range_product0.
+DSP Report: operator range_product0 is absorbed into DSP range_product0.
+DSP Report: operator range_product0 is absorbed into DSP range_product0.
+DSP Report: Generating DSP range_product_reg, operation Mode is: PCIN+A2*(B:0xb830).
+DSP Report: register range_product_reg is absorbed into DSP range_product_reg.
+DSP Report: register range_product_reg is absorbed into DSP range_product_reg.
+DSP Report: operator range_product0 is absorbed into DSP range_product_reg.
+DSP Report: operator range_product0 is absorbed into DSP range_product_reg.
+DSP Report: Generating DSP offset_reg, operation Mode is: (A*B2)'.
+DSP Report: register offset_reg is absorbed into DSP offset_reg.
+DSP Report: register offset_reg is absorbed into DSP offset_reg.
+DSP Report: operator offset0 is absorbed into DSP offset_reg.
+DSP Report: operator offset0 is absorbed into DSP offset_reg.
+DSP Report: Generating DSP offset0, operation Mode is: (A:0x1d1cf)*B2.
+DSP Report: register offset0 is absorbed into DSP offset0.
+DSP Report: operator offset0 is absorbed into DSP offset0.
+DSP Report: operator offset0 is absorbed into DSP offset0.
+DSP Report: Generating DSP offset_reg, operation Mode is: (PCIN>>17)+A*B2.
+DSP Report: register offset_reg is absorbed into DSP offset_reg.
+DSP Report: register offset_reg is absorbed into DSP offset_reg.
+DSP Report: operator offset0 is absorbed into DSP offset_reg.
+DSP Report: operator offset0 is absorbed into DSP offset_reg.
+DSP Report: Generating DSP product0, operation Mode is: A2*B2.
+DSP Report: register product0 is absorbed into DSP product0.
+DSP Report: register product0 is absorbed into DSP product0.
+DSP Report: operator product0 is absorbed into DSP product0.
+DSP Report: operator product0 is absorbed into DSP product0.
+DSP Report: Generating DSP product0, operation Mode is: PCIN+A2*B2.
+DSP Report: register product0 is absorbed into DSP product0.
+DSP Report: register product0 is absorbed into DSP product0.
+DSP Report: operator product0 is absorbed into DSP product0.
+DSP Report: operator product0 is absorbed into DSP product0.
+DSP Report: Generating DSP product_reg, operation Mode is: (PCIN>>17)+A2*B2.
+DSP Report: register product_reg is absorbed into DSP product_reg.
+DSP Report: register product_reg is absorbed into DSP product_reg.
+DSP Report: register product_reg is absorbed into DSP product_reg.
+DSP Report: operator product0 is absorbed into DSP product_reg.
+DSP Report: operator product0 is absorbed into DSP product_reg.
+DSP Report: Generating DSP product0, operation Mode is: A2*B2.
+DSP Report: register product0 is absorbed into DSP product0.
+DSP Report: register product0 is absorbed into DSP product0.
+DSP Report: operator product0 is absorbed into DSP product0.
+DSP Report: operator product0 is absorbed into DSP product0.
+DSP Report: Generating DSP product0, operation Mode is: PCIN+A2*B2.
+DSP Report: register product0 is absorbed into DSP product0.
+DSP Report: register product0 is absorbed into DSP product0.
+DSP Report: operator product0 is absorbed into DSP product0.
+DSP Report: operator product0 is absorbed into DSP product0.
+DSP Report: Generating DSP product_reg, operation Mode is: (PCIN+A2*B2)'.
+DSP Report: register product_reg is absorbed into DSP product_reg.
+DSP Report: register product_reg is absorbed into DSP product_reg.
+DSP Report: register product_reg is absorbed into DSP product_reg.
+DSP Report: operator product0 is absorbed into DSP product_reg.
+DSP Report: operator product0 is absorbed into DSP product_reg.
+DSP Report: Generating DSP product0, operation Mode is: A2*B2.
+DSP Report: register product0 is absorbed into DSP product0.
+DSP Report: register product0 is absorbed into DSP product0.
+DSP Report: operator product0 is absorbed into DSP product0.
+DSP Report: operator product0 is absorbed into DSP product0.
+DSP Report: Generating DSP product0, operation Mode is: (PCIN>>17)+A2*B2.
+DSP Report: register product0 is absorbed into DSP product0.
+DSP Report: register product0 is absorbed into DSP product0.
+DSP Report: operator product0 is absorbed into DSP product0.
+DSP Report: operator product0 is absorbed into DSP product0.
+DSP Report: Generating DSP product_reg, operation Mode is: (PCIN+A2*B2)'.
+DSP Report: register product_reg is absorbed into DSP product_reg.
+DSP Report: register product_reg is absorbed into DSP product_reg.
+DSP Report: register product_reg is absorbed into DSP product_reg.
+DSP Report: operator product0 is absorbed into DSP product_reg.
+DSP Report: operator product0 is absorbed into DSP product_reg.
+DSP Report: Generating DSP p_0_in, operation Mode is: A*B.
+DSP Report: operator p_0_in is absorbed into DSP p_0_in.
+DSP Report: operator p_0_in is absorbed into DSP p_0_in.
+DSP Report: Generating DSP p_0_in, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator p_0_in is absorbed into DSP p_0_in.
+DSP Report: operator p_0_in is absorbed into DSP p_0_in.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[47]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[46]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[45]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[44]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[43]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[42]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[41]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[40]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[39]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[38]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[37]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[36]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[35]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[34]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[33]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[32]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[31]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[30]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[29]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[28]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[27]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[26]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[25]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[24]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[23]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[22]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[21]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[20]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[19]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[18]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[17]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[47]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[46]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[45]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[44]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[43]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[42]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[41]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[40]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[39]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[38]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[37]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[36]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[35]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[34]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[33]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[32]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[31]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[30]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[29]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[28]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[27]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[26]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[25]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[24]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[23]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[22]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[21]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[20]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[19]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[18]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[17]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[16]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[15]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[14]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[13]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[12]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[11]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[10]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[9]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[8]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[7]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[6]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[5]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[4]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[3]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[2]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[1]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (range_product_reg[0]__0) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[47]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[46]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[45]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[44]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[43]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[42]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[41]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[40]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[39]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[38]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[37]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[36]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[35]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[34]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[33]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[32]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[31]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[30]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[29]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[28]) is unused and will be removed from module fp32_exp_negative.
+WARNING: [Synth 8-3332] Sequential element (offset_reg[27]) is unused and will be removed from module fp32_exp_negative.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:48 ; elapsed = 00:00:47 . Memory (MB): peak = 3164.828 ; gain = 1570.324 ; free physical = 6515 ; free virtual = 15128
+---------------------------------------------------------------------------------
+ Sort Area is  product0_10 : 0 0 : 3137 9478 : Used 1 time 0
+ Sort Area is  product0_10 : 0 1 : 3156 9478 : Used 1 time 0
+ Sort Area is  product0_10 : 0 2 : 3185 9478 : Used 1 time 0
+ Sort Area is  range_product0_8 : 0 0 : 2777 9243 : Used 1 time 0
+ Sort Area is  range_product0_8 : 0 1 : 3390 9243 : Used 1 time 0
+ Sort Area is  range_product0_8 : 0 2 : 3076 9243 : Used 1 time 0
+ Sort Area is  product0_14 : 0 0 : 2793 8771 : Used 1 time 0
+ Sort Area is  product0_14 : 0 1 : 3137 8771 : Used 1 time 0
+ Sort Area is  product0_14 : 0 2 : 2841 8771 : Used 1 time 0
+ Sort Area is  product0_18 : 0 0 : 2793 8325 : Used 1 time 0
+ Sort Area is  product0_18 : 0 1 : 2793 8325 : Used 1 time 0
+ Sort Area is  product0_18 : 0 2 : 2739 8325 : Used 1 time 0
+ Sort Area is  range_product0_4 : 0 0 : 2777 7458 : Used 1 time 0
+ Sort Area is  range_product0_4 : 0 1 : 3119 7458 : Used 1 time 0
+ Sort Area is  range_product0_4 : 0 2 : 1562 7458 : Used 1 time 0
+ Sort Area is  range_product0_0 : 0 0 : 1506 6198 : Used 1 time 0
+ Sort Area is  range_product0_0 : 0 1 : 3138 6198 : Used 1 time 0
+ Sort Area is  range_product0_0 : 0 2 : 1554 6198 : Used 1 time 0
+ Sort Area is  p_0_in_1b : 0 0 : 3552 5128 : Used 1 time 0
+ Sort Area is  p_0_in_1b : 0 1 : 1576 5128 : Used 1 time 0
+ Sort Area is  offset0_b : 0 0 : 1072 2771 : Used 1 time 0
+ Sort Area is  offset0_b : 0 1 : 1699 2771 : Used 1 time 0
+ Sort Area is  offset_reg_e : 0 0 : 1581 1581 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++-------------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name        | RTL Object | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++-------------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|exp_buffer         | memory_reg | 4 K x 32(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 4      | 2,1,1           | 
+|softmax_row_engine | scores_reg | 4 K x 16(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 2      | 1,1             | 
++-------------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++-------------------+--------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name        | DSP Mapping        | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------+--------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|fp32_exp_negative  | A2*B               | 18     | 16     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | PCIN+A2*B          | 22     | 18     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN>>17)+A2*B    | 22     | 16     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | A2*B               | 18     | 16     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | PCIN+A2*B          | 18     | 18     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | PCIN+A2*(B:0xb830) | 22     | 17     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | A2*(B:0xb830)      | 18     | 17     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN>>17)+A2*B    | 18     | 18     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | PCIN+A2*(B:0xb830) | 18     | 17     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | (A*B2)'            | 15     | 9      | -      | -      | 48     | 0    | 1    | -    | -    | -     | 1    | 0    | 
+|fp32_exp_negative  | (A:0x1d1cf)*B2     | 18     | 9      | -      | -      | 48     | 0    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN>>17)+A*B2    | 18     | 9      | -      | -      | 48     | 0    | 1    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | A2*B2              | 18     | 16     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | PCIN+A2*B2         | 18     | 16     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN>>17)+A2*B2   | 16     | 16     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | A2*B2              | 18     | 16     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | PCIN+A2*B2         | 18     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN+A2*B2)'      | 18     | 16     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | A2*B2              | 18     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN>>17)+A2*B2   | 18     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN+A2*B2)'      | 18     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 1    | 
+|softmax_row_engine | A*B                | 26     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|softmax_row_engine | (PCIN>>17)+A*B     | 26     | 9      | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++-------------------+--------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:49 ; elapsed = 00:00:48 . Memory (MB): peak = 3164.828 ; gain = 1570.324 ; free physical = 6515 ; free virtual = 15129
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++-------------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name        | RTL Object | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++-------------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|exp_buffer         | memory_reg | 4 K x 32(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 4      | 2,1,1           | 
+|softmax_row_engine | scores_reg | 4 K x 16(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 2      | 1,1             | 
++-------------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance exp_buffer/memory_reg_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance exp_buffer/memory_reg_bram_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance exp_buffer/memory_reg_bram_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance scores_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance scores_reg_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:51 ; elapsed = 00:00:49 . Memory (MB): peak = 3164.828 ; gain = 1570.324 ; free physical = 6516 ; free virtual = 15129
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:54 ; elapsed = 00:00:52 . Memory (MB): peak = 3164.828 ; gain = 1570.324 ; free physical = 6514 ; free virtual = 15127
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:54 ; elapsed = 00:00:52 . Memory (MB): peak = 3164.828 ; gain = 1570.324 ; free physical = 6514 ; free virtual = 15127
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:54 ; elapsed = 00:00:52 . Memory (MB): peak = 3164.828 ; gain = 1570.324 ; free physical = 6514 ; free virtual = 15127
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:54 ; elapsed = 00:00:52 . Memory (MB): peak = 3164.828 ; gain = 1570.324 ; free physical = 6514 ; free virtual = 15127
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:54 ; elapsed = 00:00:52 . Memory (MB): peak = 3164.828 ; gain = 1570.324 ; free physical = 6514 ; free virtual = 15127
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:54 ; elapsed = 00:00:52 . Memory (MB): peak = 3164.828 ; gain = 1570.324 ; free physical = 6514 ; free virtual = 15127
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-------------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name        | DSP Mapping       | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|softmax_row_engine | A*B               | 24     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|softmax_row_engine | PCIN>>17+A*B      | 24     | 7      | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | A'*B              | 17     | 15     | -      | -      | 0      | 1    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | PCIN+A'*B         | 21     | 14     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN>>17+A'*B)'  | 21     | 15     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | A'*B              | 17     | 15     | -      | -      | 0      | 1    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | PCIN+A'*B         | 17     | 14     | -      | -      | 0      | 1    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN+A'*B)'      | 21     | 16     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | A'*B              | 17     | 16     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | PCIN>>17+A'*B     | 17     | 14     | -      | -      | 0      | 1    | 0    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN+A'*B)'      | 17     | 16     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | (A*B')'           | 14     | 8      | -      | -      | 48     | 0    | 1    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | A*B'              | 17     | 8      | -      | -      | 48     | 0    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN>>17+A*B')'  | 17     | 8      | -      | -      | 48     | 0    | 1    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | A'*B'             | 17     | 18     | -      | -      | 0      | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | PCIN+A'*B'        | 17     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN>>17+A'*B')' | 30     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | A'*B'             | 17     | 18     | -      | -      | 0      | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | PCIN+A'*B'        | 17     | 17     | -      | -      | 0      | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN+A'*B')'     | 17     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 1    | 
+|fp32_exp_negative  | A'*B'             | 17     | 17     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | PCIN>>17+A'*B'    | 17     | 17     | -      | -      | 0      | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fp32_exp_negative  | (PCIN+A'*B')'     | 17     | 17     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 1    | 
++-------------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |CARRY8          |   130|
+|2     |DSP48E2         |     9|
+|3     |DSP_ALU         |    14|
+|4     |DSP_A_B_DATA    |    14|
+|5     |DSP_C_DATA      |    14|
+|6     |DSP_MULTIPLIER  |    14|
+|7     |DSP_M_DATA      |    14|
+|8     |DSP_OUTPUT      |    14|
+|9     |DSP_PREADD      |    14|
+|10    |DSP_PREADD_DATA |    14|
+|11    |LUT1            |    51|
+|12    |LUT2            |   618|
+|13    |LUT3            |   560|
+|14    |LUT4            |   825|
+|15    |LUT5            |   817|
+|16    |LUT6            |  2010|
+|17    |MUXF7           |    49|
+|18    |MUXF8           |     9|
+|19    |RAMB36E2        |     6|
+|20    |FDRE            |  1062|
+|21    |FDSE            |    17|
++------+----------------+------+
+
+Report Instance Areas: 
++------+-------------------+---------------------------------------+------+
+|      |Instance           |Module                                 |Cells |
++------+-------------------+---------------------------------------+------+
+|1     |top                |                                       |  6275|
+|2     |  exp_buffer       |softmax_exponential_buffer             |     7|
+|3     |  p_0_in           |p_0_in_funnel                          |     8|
+|4     |  p_0_in__0        |p_0_in_funnel__1                       |     8|
+|5     |  divider          |fp32_divide                            |  1727|
+|6     |  exponential      |fp32_exp_negative                      |  3496|
+|7     |    offset_reg     |\exponential/offset_reg_funnel         |     8|
+|8     |    offset0        |\exponential/offset0_funnel            |     8|
+|9     |    offset_reg__0  |\exponential/offset_reg__0_funnel      |     8|
+|10    |    product0       |\exponential/product0__4_funnel__3     |     8|
+|11    |    product0__0    |\exponential/product0__4_funnel__2     |     8|
+|12    |    product_reg    |\exponential/product_reg__0_funnel__2  |     8|
+|13    |    product0__1    |\exponential/product0__4_funnel__5     |     8|
+|14    |    product0__2    |\exponential/product0__4_funnel__4     |     8|
+|15    |    product_reg__0 |\exponential/product_reg__0_funnel     |     8|
+|16    |    product0__3    |\exponential/product0__4_funnel__1     |     8|
+|17    |    product0__4    |\exponential/product0__4_funnel        |     8|
+|18    |    product_reg__1 |\exponential/product_reg__0_funnel__1  |     8|
++------+-------------------+---------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:54 ; elapsed = 00:00:52 . Memory (MB): peak = 3164.828 ; gain = 1570.324 ; free physical = 6514 ; free virtual = 15127
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 189 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:54 ; elapsed = 00:00:52 . Memory (MB): peak = 3164.828 ; gain = 1570.324 ; free physical = 6514 ; free virtual = 15127
+Synthesis Optimization Complete : Time (s): cpu = 00:00:54 ; elapsed = 00:00:52 . Memory (MB): peak = 3164.836 ; gain = 1570.324 ; free physical = 6514 ; free virtual = 15127
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3164.836 ; gain = 0.000 ; free physical = 6684 ; free virtual = 15298
+INFO: [Netlist 29-17] Analyzing 211 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3172.832 ; gain = 0.000 ; free physical = 6685 ; free virtual = 15298
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 23 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 23 instances
+
+Synth Design complete | Checksum: ab89de59
+INFO: [Common 17-83] Releasing license: Synthesis
+31 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:59 ; elapsed = 00:00:55 . Memory (MB): peak = 3172.867 ; gain = 1578.398 ; free physical = 6685 ; free virtual = 15298
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2613.957; main = 2400.542; forked = 280.810
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4159.059; main = 3172.836; forked = 994.227
+# puts "ELAPSED: [expr {[clock seconds]-$start}] s"
+ELAPSED: 55 s
+# report_utilization -hierarchical
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Sat Sep 12 07:49:43 2026
+| Host         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command      : report_utilization -hierarchical
+| Design       : softmax_row_engine
+| Device       : xck26-sfvc784-2LV-c
+| Speed File   : -2LV
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------+-------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+|        Instance        |       Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | URAM | DSP Blocks |
++------------------------+-------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+| softmax_row_engine     |             (top) |       4036 |       4036 |       0 |    0 | 1079 |      6 |      0 |    0 |         23 |
+|   (softmax_row_engine) |             (top) |        207 |        207 |       0 |    0 |  746 |      2 |      0 |    0 |          2 |
+|   divider              |       fp32_divide |       1274 |       1274 |       0 |    0 |  129 |      0 |      0 |    0 |          0 |
+|   exponential          | fp32_exp_negative |       2553 |       2553 |       0 |    0 |  204 |      0 |      0 |    0 |         21 |
++------------------------+-------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+
+
+# create_clock -period 10.0 -name probe [get_ports clk]
+# report_timing_summary -max_paths 1 -file [file join $root build probe-$top-timing.rpt]
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 4 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:17 ; elapsed = 00:00:15 . Memory (MB): peak = 4192.176 ; gain = 1019.309 ; free physical = 5840 ; free virtual = 14453
+# set slack [get_property SLACK [get_timing_paths -max_paths 1 -setup]]
+# puts "PROBE PASS: $top WNS=$slack"
+PROBE PASS: softmax_row_engine WNS=0.745
+INFO: [Common 17-206] Exiting Vivado at Sat Sep 12 07:50:02 2026...

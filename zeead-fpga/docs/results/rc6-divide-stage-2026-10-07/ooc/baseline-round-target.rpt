@@ -1,0 +1,368 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Wed Oct  7 13:52:31 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing -from [get_cells -hier -filter {NAME =~ quotient_reg* || NAME =~ remainder_reg*}] -to [get_cells -hier -filter {NAME =~ round_input_reg*}] -max_paths 5 -file /home/kyle/fpga_transformer/.cache/rc6-divide-stage-worktree/build/divide_stages_probe/baseline/round-target.rpt
+| Design            : fp32_divide
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Synthesized
+| Temperature Grade : C
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             1.032ns  (required time - arrival time)
+  Source:                 quotient_reg[18]/C
+                            (rising edge-triggered cell FDRE clocked by divider_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            round_input_reg[shift][0]/D
+                            (rising edge-triggered cell FDRE clocked by divider_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             divider_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (divider_clock rise@4.000ns - divider_clock rise@0.000ns)
+  Data Path Delay:        2.965ns  (logic 1.601ns (53.997%)  route 1.364ns (46.003%))
+  Logic Levels:           10  (CARRY8=3 LUT1=1 LUT4=2 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock divider_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=253, unset)          0.041     0.041    clk
+                         FDRE                                         r  quotient_reg[18]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  quotient_reg[18]/Q
+                         net (fo=4, unplaced)         0.119     0.274    fp32_prepare_round[significand]_return[19]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  round_input[shift][12]_i_6/O
+                         net (fo=17, unplaced)        0.198     0.666    round_input[shift][12]_i_6_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.137     0.803 f  round_input[shift][2]_i_15/O
+                         net (fo=1, unplaced)         0.117     0.920    round_input[shift][2]_i_15_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.145 r  round_input[shift][2]_i_4/O
+                         net (fo=5, unplaced)         0.172     1.317    round_input[shift][2]_i_4_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.152     1.469 r  round_input[shift][1]_i_4/O
+                         net (fo=3, unplaced)         0.159     1.628    round_input[shift][1]_i_4_n_0
+                         LUT4 (Prop_LUT4_I1_O)        0.138     1.766 r  round_input[exponent][7]_i_12/O
+                         net (fo=1, unplaced)         0.025     1.791    round_input[exponent][7]_i_12_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.080 f  round_input_reg[exponent][7]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.086    round_input_reg[exponent][7]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[3])
+                                                      0.082     2.168 f  round_input_reg[exponent][12]_i_2/CO[3]
+                         net (fo=3, unplaced)         0.106     2.274    round_input_reg[exponent][12]_i_2_n_4
+                         LUT1 (Prop_LUT1_I0_O)        0.100     2.374 r  round_input[shift][12]_i_10/O
+                         net (fo=1, unplaced)         0.250     2.624    round_input[shift][12]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[5])
+                                                      0.112     2.736 r  round_input_reg[shift][12]_i_5/CO[5]
+                         net (fo=14, unplaced)        0.145     2.881    round_input_reg[shift][12]_i_5_n_2
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.939 r  round_input[shift][0]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.006    fp32_prepare_round[shift]_return[0]
+                         FDRE                                         r  round_input_reg[shift][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock divider_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=253, unset)          0.029     4.029    clk
+                         FDRE                                         r  round_input_reg[shift][0]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    round_input_reg[shift][0]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.006    
+  -------------------------------------------------------------------
+                         slack                                  1.032    
+
+Slack (MET) :             1.032ns  (required time - arrival time)
+  Source:                 quotient_reg[18]/C
+                            (rising edge-triggered cell FDRE clocked by divider_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            round_input_reg[shift][10]/D
+                            (rising edge-triggered cell FDRE clocked by divider_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             divider_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (divider_clock rise@4.000ns - divider_clock rise@0.000ns)
+  Data Path Delay:        2.965ns  (logic 1.601ns (53.997%)  route 1.364ns (46.003%))
+  Logic Levels:           10  (CARRY8=3 LUT1=1 LUT4=2 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock divider_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=253, unset)          0.041     0.041    clk
+                         FDRE                                         r  quotient_reg[18]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  quotient_reg[18]/Q
+                         net (fo=4, unplaced)         0.119     0.274    fp32_prepare_round[significand]_return[19]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  round_input[shift][12]_i_6/O
+                         net (fo=17, unplaced)        0.198     0.666    round_input[shift][12]_i_6_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.137     0.803 f  round_input[shift][2]_i_15/O
+                         net (fo=1, unplaced)         0.117     0.920    round_input[shift][2]_i_15_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.145 r  round_input[shift][2]_i_4/O
+                         net (fo=5, unplaced)         0.172     1.317    round_input[shift][2]_i_4_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.152     1.469 r  round_input[shift][1]_i_4/O
+                         net (fo=3, unplaced)         0.159     1.628    round_input[shift][1]_i_4_n_0
+                         LUT4 (Prop_LUT4_I1_O)        0.138     1.766 r  round_input[exponent][7]_i_12/O
+                         net (fo=1, unplaced)         0.025     1.791    round_input[exponent][7]_i_12_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.080 f  round_input_reg[exponent][7]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.086    round_input_reg[exponent][7]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[3])
+                                                      0.082     2.168 f  round_input_reg[exponent][12]_i_2/CO[3]
+                         net (fo=3, unplaced)         0.106     2.274    round_input_reg[exponent][12]_i_2_n_4
+                         LUT1 (Prop_LUT1_I0_O)        0.100     2.374 r  round_input[shift][12]_i_10/O
+                         net (fo=1, unplaced)         0.250     2.624    round_input[shift][12]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[5])
+                                                      0.112     2.736 r  round_input_reg[shift][12]_i_5/CO[5]
+                         net (fo=14, unplaced)        0.145     2.881    round_input_reg[shift][12]_i_5_n_2
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.939 r  round_input[shift][10]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.006    fp32_prepare_round[shift]_return[10]
+                         FDRE                                         r  round_input_reg[shift][10]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock divider_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=253, unset)          0.029     4.029    clk
+                         FDRE                                         r  round_input_reg[shift][10]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    round_input_reg[shift][10]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.006    
+  -------------------------------------------------------------------
+                         slack                                  1.032    
+
+Slack (MET) :             1.032ns  (required time - arrival time)
+  Source:                 quotient_reg[18]/C
+                            (rising edge-triggered cell FDRE clocked by divider_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            round_input_reg[shift][11]/D
+                            (rising edge-triggered cell FDRE clocked by divider_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             divider_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (divider_clock rise@4.000ns - divider_clock rise@0.000ns)
+  Data Path Delay:        2.965ns  (logic 1.601ns (53.997%)  route 1.364ns (46.003%))
+  Logic Levels:           10  (CARRY8=3 LUT1=1 LUT4=2 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock divider_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=253, unset)          0.041     0.041    clk
+                         FDRE                                         r  quotient_reg[18]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  quotient_reg[18]/Q
+                         net (fo=4, unplaced)         0.119     0.274    fp32_prepare_round[significand]_return[19]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  round_input[shift][12]_i_6/O
+                         net (fo=17, unplaced)        0.198     0.666    round_input[shift][12]_i_6_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.137     0.803 f  round_input[shift][2]_i_15/O
+                         net (fo=1, unplaced)         0.117     0.920    round_input[shift][2]_i_15_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.145 r  round_input[shift][2]_i_4/O
+                         net (fo=5, unplaced)         0.172     1.317    round_input[shift][2]_i_4_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.152     1.469 r  round_input[shift][1]_i_4/O
+                         net (fo=3, unplaced)         0.159     1.628    round_input[shift][1]_i_4_n_0
+                         LUT4 (Prop_LUT4_I1_O)        0.138     1.766 r  round_input[exponent][7]_i_12/O
+                         net (fo=1, unplaced)         0.025     1.791    round_input[exponent][7]_i_12_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.080 f  round_input_reg[exponent][7]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.086    round_input_reg[exponent][7]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[3])
+                                                      0.082     2.168 f  round_input_reg[exponent][12]_i_2/CO[3]
+                         net (fo=3, unplaced)         0.106     2.274    round_input_reg[exponent][12]_i_2_n_4
+                         LUT1 (Prop_LUT1_I0_O)        0.100     2.374 r  round_input[shift][12]_i_10/O
+                         net (fo=1, unplaced)         0.250     2.624    round_input[shift][12]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[5])
+                                                      0.112     2.736 r  round_input_reg[shift][12]_i_5/CO[5]
+                         net (fo=14, unplaced)        0.145     2.881    round_input_reg[shift][12]_i_5_n_2
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.939 r  round_input[shift][11]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.006    fp32_prepare_round[shift]_return[11]
+                         FDRE                                         r  round_input_reg[shift][11]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock divider_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=253, unset)          0.029     4.029    clk
+                         FDRE                                         r  round_input_reg[shift][11]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    round_input_reg[shift][11]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.006    
+  -------------------------------------------------------------------
+                         slack                                  1.032    
+
+Slack (MET) :             1.032ns  (required time - arrival time)
+  Source:                 quotient_reg[18]/C
+                            (rising edge-triggered cell FDRE clocked by divider_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            round_input_reg[shift][12]/D
+                            (rising edge-triggered cell FDRE clocked by divider_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             divider_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (divider_clock rise@4.000ns - divider_clock rise@0.000ns)
+  Data Path Delay:        2.965ns  (logic 1.601ns (53.997%)  route 1.364ns (46.003%))
+  Logic Levels:           10  (CARRY8=3 LUT1=1 LUT4=2 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock divider_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=253, unset)          0.041     0.041    clk
+                         FDRE                                         r  quotient_reg[18]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  quotient_reg[18]/Q
+                         net (fo=4, unplaced)         0.119     0.274    fp32_prepare_round[significand]_return[19]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  round_input[shift][12]_i_6/O
+                         net (fo=17, unplaced)        0.198     0.666    round_input[shift][12]_i_6_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.137     0.803 f  round_input[shift][2]_i_15/O
+                         net (fo=1, unplaced)         0.117     0.920    round_input[shift][2]_i_15_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.145 r  round_input[shift][2]_i_4/O
+                         net (fo=5, unplaced)         0.172     1.317    round_input[shift][2]_i_4_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.152     1.469 r  round_input[shift][1]_i_4/O
+                         net (fo=3, unplaced)         0.159     1.628    round_input[shift][1]_i_4_n_0
+                         LUT4 (Prop_LUT4_I1_O)        0.138     1.766 r  round_input[exponent][7]_i_12/O
+                         net (fo=1, unplaced)         0.025     1.791    round_input[exponent][7]_i_12_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.080 f  round_input_reg[exponent][7]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.086    round_input_reg[exponent][7]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[3])
+                                                      0.082     2.168 f  round_input_reg[exponent][12]_i_2/CO[3]
+                         net (fo=3, unplaced)         0.106     2.274    round_input_reg[exponent][12]_i_2_n_4
+                         LUT1 (Prop_LUT1_I0_O)        0.100     2.374 r  round_input[shift][12]_i_10/O
+                         net (fo=1, unplaced)         0.250     2.624    round_input[shift][12]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[5])
+                                                      0.112     2.736 r  round_input_reg[shift][12]_i_5/CO[5]
+                         net (fo=14, unplaced)        0.145     2.881    round_input_reg[shift][12]_i_5_n_2
+                         LUT6 (Prop_LUT6_I4_O)        0.058     2.939 r  round_input[shift][12]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.006    fp32_prepare_round[shift]_return[12]
+                         FDRE                                         r  round_input_reg[shift][12]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock divider_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=253, unset)          0.029     4.029    clk
+                         FDRE                                         r  round_input_reg[shift][12]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    round_input_reg[shift][12]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.006    
+  -------------------------------------------------------------------
+                         slack                                  1.032    
+
+Slack (MET) :             1.032ns  (required time - arrival time)
+  Source:                 quotient_reg[18]/C
+                            (rising edge-triggered cell FDRE clocked by divider_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            round_input_reg[shift][1]/D
+                            (rising edge-triggered cell FDRE clocked by divider_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             divider_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (divider_clock rise@4.000ns - divider_clock rise@0.000ns)
+  Data Path Delay:        2.965ns  (logic 1.601ns (53.997%)  route 1.364ns (46.003%))
+  Logic Levels:           10  (CARRY8=3 LUT1=1 LUT4=2 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock divider_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=253, unset)          0.041     0.041    clk
+                         FDRE                                         r  quotient_reg[18]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  quotient_reg[18]/Q
+                         net (fo=4, unplaced)         0.119     0.274    fp32_prepare_round[significand]_return[19]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  round_input[shift][12]_i_6/O
+                         net (fo=17, unplaced)        0.198     0.666    round_input[shift][12]_i_6_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.137     0.803 f  round_input[shift][2]_i_15/O
+                         net (fo=1, unplaced)         0.117     0.920    round_input[shift][2]_i_15_n_0
+                         LUT6 (Prop_LUT6_I0_O)        0.225     1.145 r  round_input[shift][2]_i_4/O
+                         net (fo=5, unplaced)         0.172     1.317    round_input[shift][2]_i_4_n_0
+                         LUT5 (Prop_LUT5_I1_O)        0.152     1.469 r  round_input[shift][1]_i_4/O
+                         net (fo=3, unplaced)         0.159     1.628    round_input[shift][1]_i_4_n_0
+                         LUT4 (Prop_LUT4_I1_O)        0.138     1.766 r  round_input[exponent][7]_i_12/O
+                         net (fo=1, unplaced)         0.025     1.791    round_input[exponent][7]_i_12_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.080 f  round_input_reg[exponent][7]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.086    round_input_reg[exponent][7]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[3])
+                                                      0.082     2.168 f  round_input_reg[exponent][12]_i_2/CO[3]
+                         net (fo=3, unplaced)         0.106     2.274    round_input_reg[exponent][12]_i_2_n_4
+                         LUT1 (Prop_LUT1_I0_O)        0.100     2.374 r  round_input[shift][12]_i_10/O
+                         net (fo=1, unplaced)         0.250     2.624    round_input[shift][12]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[5])
+                                                      0.112     2.736 r  round_input_reg[shift][12]_i_5/CO[5]
+                         net (fo=14, unplaced)        0.145     2.881    round_input_reg[shift][12]_i_5_n_2
+                         LUT6 (Prop_LUT6_I3_O)        0.058     2.939 r  round_input[shift][1]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.006    fp32_prepare_round[shift]_return[1]
+                         FDRE                                         r  round_input_reg[shift][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock divider_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=253, unset)          0.029     4.029    clk
+                         FDRE                                         r  round_input_reg[shift][1]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    round_input_reg[shift][1]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.006    
+  -------------------------------------------------------------------
+                         slack                                  1.032    
+
+
+
+

@@ -1,0 +1,75 @@
+# Vivado project inputs stay tracked under rtl/, boards/, and scripts/.
+# The live control design is created under build/control/ by Tcl; that tree is
+# regenerable and ignored.
+
+# Regenerable Vivado project outputs and local hardware state.
+/*.cache/
+/*.gen/
+/*.hw/
+/*.ip_user_files/
+/*.runs/
+/*.sim/
+/*.jou
+/*.log
+/*.str
+/*.zip
+/.Xil/
+/.cache/
+/build/
+/ps/control_smoke
+/ps/ddr_bench
+/ps/matvec_bench
+/ps/model_load
+/ps/vector_bench
+/ps/layer_bench
+/ps/attention_bench
+
+# Vivado session logs, crash dumps, and editor state.
+vivado*.jou
+vivado*.log
+vivado*.str
+vivado*.backup.*
+hs_err_pid*.log
+replay_pid*.log
+*.xpr.lock
+*.xpr.lck
+*.xpr.bak
+
+# Standalone Vivado simulator outputs.
+xsim.dir/
+.Xil/
+xvlog.log
+xvlog.pb
+xvhdl.log
+xvhdl.pb
+xelab.log
+xelab.pb
+xsim.log
+xsim.jou
+*.wdb
+*.vcd
+
+# Python caches and local virtual environments.
+__pycache__/
+ps/decoder_bench
+ps/head_bench
+ps/generation_bench
+ps/token_transport
+ps/layer_probe
+ps/layer_sequence_probe
+ps/generation_backpressure
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor backups and operating-system metadata.
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+/ps/port_bandwidth_bench

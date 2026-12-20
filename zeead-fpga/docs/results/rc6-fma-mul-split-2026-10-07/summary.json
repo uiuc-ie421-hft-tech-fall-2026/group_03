@@ -1,0 +1,125 @@
+{
+  "base_commit": "3c07e90",
+  "rtl_files_changed": [
+    "rtl/fp32_fma.sv"
+  ],
+  "architecture": "MULTIPLY registers the existing exact fp32_split_mul_partial terms (24x17 and24x7). New MULTIPLY_SUM registers fp32_finish_split_mul full48-bit reconstruction into the unchanged product record before NORMALIZE_DETECT.",
+  "exactness": {
+    "product": "41-bit low and31-bit high products are reconstructed with48-bit extension before shift17 and addition; existing helpers preserve every fp32_partial_t field including NaN/inf/sign/exponent/subnormal semantics. Complete packed product equality is checked against actual original FMA on every case.",
+    "fused_arithmetic": "All48 product bits enter the same original normalize/alignment/addition sequence and single final round. No intermediate product rounding and no precision changes.",
+    "protocol": "Input capture, ready/valid output holding and synchronous reset remain in the same states; split-product register resets to zero.12states fit unchanged4-bit enum."
+  },
+  "measured_latency": {
+    "fma_baseline_cycles": 9,
+    "fma_candidate_cycles": 10,
+    "fma_added_cycles": 1,
+    "exp_regular_baseline_cycles": 144,
+    "exp_regular_candidate_cycles": 157,
+    "exp_regular_added_cycles": 13,
+    "exp_bypass_added_cycles": 0,
+    "scope": "Arithmetic latency measured from the first post-handshake falling edge to out_valid, with outputs held until both engines are valid.",
+    "softmax_implication": "13 added cycles per ordinary negative exponential; zero/nonfinite/underflow bypasses unchanged. Finite max-shifted row with N tokens has at least one zero input, so adds at most13*(N-1) cycles (403 atN32). Equal maxima and bypasses reduce this; row elapsed delta was not separately measured."
+  },
+  "tests": {
+    "fma_cases": 2957,
+    "fma_oracles": "Actual original RTL plus independent native fmaf; full packed product and rounded result equality.",
+    "exp_cases": 222,
+    "exp_oracles": "Actual original RTL plus pinned SLEEF host contract; full FP32 value/error equality.",
+    "protocol": "Live operands poisoned after handshake, held output stalls, resets through all FMA states and nested exponential work.",
+    "softmax_rows": 23,
+    "softmax_probabilities": 297,
+    "max_sequence_input_tokens": 32,
+    "softmax_scope": "Golden exact BF16 probability contract with descriptor faults, nonfinite poison, marker faults, randomized stalls, blocked output and reset."
+  },
+  "commands": [
+    ".venv/bin/python -m tools.sim_fp32_fma_stage",
+    ".venv/bin/python -m tools.sim_softmax_short"
+  ],
+  "ooc": {
+    "status": "One candidate-only probe completed successfully, exit0",
+    "clock_period_ns": 4.0,
+    "threads": 2,
+    "part": "xck26-sfvc784-2LV-c",
+    "command": "/tools/Xilinx/2025.2/Vivado/bin/vivado -mode batch -source tools/probe_fp32_fma_stage.tcl -log build/fp32_fma_stage_probe/candidate/synthesis.log -journal build/fp32_fma_stage_probe/candidate/synthesis.jou -tclargs candidate",
+    "setup_wns_ns": 0.344,
+    "setup_tns_ns": 0.0,
+    "setup_failing_endpoints": 0,
+    "setup_total_endpoints": 3718,
+    "hold_whs_ns": -0.124,
+    "resources": {
+      "CLB LUTs*": 1438,
+      "CLB Registers": 1247,
+      "Block RAM Tile": 0.0,
+      "DSPs": 2
+    },
+    "worst_path": {
+      "paths_found": true,
+      "slack_ns": 0.344,
+      "source": "normalized_reg[product_bits][1]/C",
+      "destination": "ordered_reg[distance][1]/D",
+      "data_path_delay_ns": 3.653,
+      "logic_levels": 13
+    },
+    "targets": {
+      "original_operand_to_product": {
+        "paths_found": false
+      },
+      "split_product": {
+        "paths_found": true,
+        "slack_ns": 0.616,
+        "source": "operand_a_reg[30]/C",
+        "destination": "split_product_reg[low_product][29]/D",
+        "data_path_delay_ns": 3.381,
+        "logic_levels": 9
+      },
+      "multiply_sum": {
+        "paths_found": true,
+        "slack_ns": 2.719,
+        "source": "split_product_reg[high_product][0]/C",
+        "destination": "product_reg[significand][47]/D",
+        "data_path_delay_ns": 1.278,
+        "logic_levels": 6
+      }
+    },
+    "scope": "Standalone synthesized unplaced estimated routes; no baseline OOC or integrated full implementation was run. Original operand-to-product query finds no path; current worst is unchanged normalized-product to ordered-distance logic. Unset HD.CLK_SRC and unplaced hold values are not routed hold/clock evidence. Final integrated routing remains required."
+  },
+  "excluded": [
+    "Other RTL/helper changes",
+    "New arithmetic approximation",
+    "Long-context simulation",
+    "Full build",
+    "Board operations",
+    "docs/performance-rc6.md edits"
+  ],
+  "source_sha256": {
+    "rtl/bitnet_fp32_pkg.sv": "25a27e26ac590b627cca44f56858094b1dc8c3961b755098480279373fd21f8f",
+    "rtl/fp32_fma.sv": "6b8ca64be58bb16a1f1f3f2360cefae083d6980d354e056dbf1a740998b82f82",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "rtl/softmax_row_engine.sv": "5d3f89862e18bc8f9c7e771fb0352d5171ab200f15390a445371455afb132b65",
+    "tests/fp32_fma_stage_tb.sv": "6fea4b585309b5d1577f569b8bf299642ea1601f723127f898046168dd33a1da",
+    "tools/sim_fp32_fma_stage.py": "2fc856343dcb31af47b9e8e801cca41c936e11812562c0f2e0349db2bdf94467",
+    "tools/probe_fp32_fma_stage.tcl": "331eff0dd6e61399868a6be329fc572baea3b6eb56b642fffd5ef25079e5fe45"
+  },
+  "artifact_sha256": {
+    "arithmetic-latency.jsonl": "975a92b11b8782891baadd9b5b30714dfb93b271109bb39885837338cbcd2c2f",
+    "arithmetic-results.json": "38bc7a99ea3c263208518b3537bc57c8fd53e5c9dc2f1f8281bdb9fab8decaaa",
+    "arithmetic-simulation.log": "a29bb59e583d680556e83cb07820a047c290956816a9b961dc616a78657ad187",
+    "exp-vectors.hex": "bdfb43ab777f023b69270986ecc41de628bc05287a3c94e9a1e115aa79a01ed0",
+    "fma-vectors.hex": "3d28799efa89a0820603439b5174bc3c162ce9d2f629ff630f774e5c13d8376d",
+    "ooc/console.log": "adce41a6567db9cdf909e39ee42aab7a3fcf35c495f25e24a377d9560ca197b7",
+    "ooc/critical.rpt": "197eb5548c8cb38a120f4d597a98f8c0dc9b11fb37929b666f18d71144ca2819",
+    "ooc/multiply-sum-target.rpt": "d5e4f0a3efbdd0b3251860a5298788c58ee46959644b503f2621162fe25a1b07",
+    "ooc/original-product-target.rpt": "46321e085c3f58af1c57a164973e27020ae620356770d9e87107ec78291c6793",
+    "ooc/split-product-target.rpt": "a3b21ba2a3b9343d1b0ed7834dcdbbb645131ed93b3c1230def53b7af284a70a",
+    "ooc/synthesis.log": "a517406a7fcb0d77fa140d0f26f5cb850c97cc799b1ff8a6fa87d3450c04fe14",
+    "ooc/timing.rpt": "80b7439b2f762fc67468a9a7f8127fbe2ccbf7f6e5fe57493534044d672a0cab",
+    "ooc/utilization.rpt": "e4e4f1003117f624aacf01db38b9dc98184c04acb2680072c3c1c781e4a19502",
+    "original-fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "original-fp32_fma.sv": "b872af336bc0d790d2b9cc8f2dd1d05d23042a1d255e12bd247689b27b455604",
+    "softmax-commands.hex": "d7c106409510af1ac62fb71aa7e1e1863d96106f38fea0d10a4115473486d7f8",
+    "softmax-inputs.hex": "d191efc2b5482e78a443f70f6b4bbe402054c684165200cef4f09a0522e0e7c8",
+    "softmax-outputs.hex": "e7ecd3d67e8904d51a02002b36f85acca8992056e1f0b61e4858e0cd3350b2ec",
+    "softmax-results.json": "a6b2b91beba4c8badf2f72a21cb62f12ad2b330b3bf21a598cfa7b7e3e6fe467",
+    "softmax-simulation.log": "8bb52ed012f5a02ada8cddae749b11392a5e97aecc6d93f9b320c49818d45543"
+  }
+}

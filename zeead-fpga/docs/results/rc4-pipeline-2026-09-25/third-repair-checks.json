@@ -1,0 +1,68 @@
+{
+  "scope": "Short arithmetic and protocol checks only; model contexts at most 32; routed timing and board validation pending",
+  "rc4_commit": "6a9b789",
+  "checks": {
+    "vector": {
+      "pass_lines": [
+        "PASS: 33 commands, 7248 result beats"
+      ],
+      "log_sha256": "145b9cbc1ab91167556f37f7bfef7f5adf93a7afedb71ffef3eb7fb4d4330841",
+      "source_log": "build/vector_sim/xsim.log"
+    },
+    "reduction": {
+      "pass_lines": [
+        "PASS: 14 cascade reductions"
+      ],
+      "log_sha256": "21b0d2fe57deca095977f728029a8d11aefe22b57859515ad8c552064a6f7676",
+      "source_log": "build/cascade_sum_sim/xsim.log"
+    },
+    "softmax": {
+      "pass_lines": [
+        "PASS: 20 QK/softmax commands, 125 probabilities, four invalid descriptors, stalls and reset"
+      ],
+      "log_sha256": "c7d22cf8fcc185997c1458600176a0856df0cacc42266c9c053e60eb1ed424b2",
+      "source_log": "build/attention_probability_sim/xsim.log"
+    },
+    "rope": {
+      "pass_lines": [
+        "PASS: 28000 RoPE pairs, stalls, last markers and reset"
+      ],
+      "log_sha256": "40fc2c9e7d06cff2af334746c75b60d19b959fbae5446a3760bf7fc4d60e8670",
+      "source_log": "build/rope_sim/xsim.log"
+    },
+    "scale": {
+      "pass_lines": [
+        "PASS: 7667 BF16 arithmetic cases, multiply=0, backpressure and reset"
+      ],
+      "log_sha256": "a7c93023a68ec616a049503468ab2caa8457b4204524658da5f38030a14e5e52",
+      "source_log": "build/scale_rc4_short_scale/xsim.log",
+      "vectors_sha256": "de5f9b455189ad4200ccc35d66d46fca3275a30b2ef73febf982553cc6a167c9"
+    },
+    "multiply": {
+      "pass_lines": [
+        "PASS: 10529 BF16 arithmetic cases, multiply=1, backpressure and reset"
+      ],
+      "log_sha256": "2ae2786ab8c48e0404c2a38468b676d39ea698dba066d99ebf9960fa2c8dde15",
+      "source_log": "build/scale_rc4_short_mul/xsim.log",
+      "vectors_sha256": "5289c326364fba9a8502250c72be9b07ef4016a6f6b4d58af444b227fd60989a"
+    },
+    "radix3": {
+      "pass_lines": [
+        "PASS: 39 DMA commands, CPU-reference row sums, padding, canaries, bounds, errors and reset"
+      ],
+      "log_sha256": "7bdbd63f51e3e340519c94bda332818c3d6d1cc6531d469b1d6feaa073018dfd",
+      "source_log": "build/radix3-dma-sim-quick/xsim.log"
+    }
+  },
+  "sources": {
+    "rtl/bf16_mul.sv": "d99bc6b17327d42df542bc988414c62f4b50047760e2c68127934b2472b4beef",
+    "rtl/bf16_projection_scale.sv": "3320562386b60a08c45964790996500300cd75be481b019ed26ffdf64fb06445",
+    "rtl/bf16_quant_element.sv": "370acc2479b53359be40e6ffb6c76231326cd14c0c66a090995b1c92f2bc8815",
+    "rtl/bf16_rope_pair.sv": "6913dcb2f789f23069a9fdd893ad3dce15a6b83edbd532753c6afce9f70106dc",
+    "rtl/bf16_vector_core.sv": "48559a3ef4ac3dbb37c7251bfffa7fabe2f79095f39a4207f30f1290d499f2a6",
+    "rtl/fp32_cascade_sum.sv": "c6862cf0cf6b35c624f4d48ed21443a3363a899c330e49745394ff3f793663da",
+    "rtl/radix3_matvec.sv": "3afef534c7f416fd57c69137a46c2cf142cd1a77fe36e32cd0ed61303e763145",
+    "rtl/softmax_row_engine.sv": "94397b1594979eb2c6cd69882db70ed2b4c5266793833c0fc8d43d6cbc15f00c",
+    "tests/bf16_scale_tb.sv": "4c4e9a6c1ed75f162cc6020100b24194dd8adfb5378443c7654367b149665192"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "tests": 63,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "source_commit": "8d95f9280896d6b3352dc4e4db7647c76bffd6ca",
+  "source_archive_sha256": "419467fb5fa2e934327db8d2b566067934ac9b7cb5d8a1cbe60383623dd6cd7f",
+  "fresh_environment": true,
+  "python": "3.12.3",
+  "dependencies": "Installed from requirement files into a new venv using pip.pyz; pip download cache permitted; exact resolved versions in installed.txt",
+  "assets": "Five reference files and three tokenizer assets copied after verification against source.lock.json; packer independently verifies supplied checkpoint hash",
+  "model_files_sha256": {
+    "model.bin": "3fd994987d8f655792a2092b3dcddd760e6050b075690ec20c74bbb422bb1a67",
+    "manifest.json": "4293f7744c1e120626c9b61ab9e57deaa20e7d8e3c0a38492b51beedc05baa2c",
+    "bitnet_model_pkg.sv": "1b494d8d8572d37e4b6645af4c5ebe57b03e280f573b9e98b7c3adcad9dac5a9",
+    "bitnet_layer_pkg.sv": "1573291cee8d26dd20bffe9ce08c57916776c0fb362f8c8652fc748d6e751562"
+  },
+  "logs_sha256": {
+    "install.log": "336f6a71aa5c21a7257c5d4fbab6a7891d75341c5fed68bf14053da921311e44",
+    "installed.txt": "2134d9d1af395b3da9d0a7df315fa6eef99637a8a5cb6af9ab2a69fa8bb80262",
+    "tests.log": "a21ab6f85c6b286c294cbf78dc7beef55c9be62ac8c576437765b30cae64093c",
+    "pack.log": "680082afb8ac75d2b4ed10f906fe879fe57e128decc55d10aa3565b014f16c23"
+  },
+  "scope": "Fresh tracked source and newly installed host dependencies pass 63 tests without skips; fresh model packing and independent 542-tensor verification reproduce deployed image and generated packages. Does not repeat Vivado or board deployment."
+}

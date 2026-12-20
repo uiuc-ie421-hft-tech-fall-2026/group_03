@@ -1,0 +1,1456 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Wed Oct  7 17:47:27 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing -max_paths 20 -file /home/kyle/fpga_transformer/.cache/rc6-group-dma-check-worktree/build/group_dma_check_probe/candidate/critical.rpt
+| Design            : attention_group_dma
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Synthesized
+| Temperature Grade : C
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.323ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][29]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.674ns  (logic 2.643ns (71.938%)  route 1.031ns (28.062%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[29])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[29]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<29>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[29]_U_DATA[29])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[29]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<29>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[29]_ALU_OUT[29])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[29]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<29>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[29]_P[29])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[29]
+                         net (fo=1, unplaced)         0.268     3.492    core/softmax/p_0_out_n_76
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.648 r  core/softmax/multiply_split[high_product][29]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.715    core/softmax/fp32_split_mul_partial0[high_product]_return[29]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][29]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][29]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][29]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.715    
+  -------------------------------------------------------------------
+                         slack                                  0.323    
+
+Slack (MET) :             0.327ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][21]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.670ns  (logic 2.643ns (72.016%)  route 1.027ns (27.984%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[21])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[21]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<21>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[21]_U_DATA[21])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[21]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<21>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[21]_ALU_OUT[21])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[21]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<21>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[21]_P[21])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[21]
+                         net (fo=1, unplaced)         0.264     3.488    core/softmax/p_0_out_n_84
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.644 r  core/softmax/multiply_split[high_product][21]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.711    core/softmax/fp32_split_mul_partial0[high_product]_return[21]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][21]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][21]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][21]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.711    
+  -------------------------------------------------------------------
+                         slack                                  0.327    
+
+Slack (MET) :             0.328ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][7]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.669ns  (logic 2.643ns (72.036%)  route 1.026ns (27.964%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[7])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[7]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<7>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[7]_U_DATA[7])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[7]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<7>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[7]_ALU_OUT[7])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[7]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<7>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[7]_P[7])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[7]
+                         net (fo=1, unplaced)         0.263     3.487    core/softmax/p_0_out_n_98
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.643 r  core/softmax/multiply_split[high_product][7]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.710    core/softmax/fp32_split_mul_partial0[high_product]_return[7]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][7]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][7]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.710    
+  -------------------------------------------------------------------
+                         slack                                  0.328    
+
+Slack (MET) :             0.330ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][23]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.667ns  (logic 2.643ns (72.075%)  route 1.024ns (27.925%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[23])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[23]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<23>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[23]_U_DATA[23])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[23]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<23>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[23]_ALU_OUT[23])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[23]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<23>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[23]_P[23])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[23]
+                         net (fo=1, unplaced)         0.261     3.485    core/softmax/p_0_out_n_82
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.641 r  core/softmax/multiply_split[high_product][23]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.708    core/softmax/fp32_split_mul_partial0[high_product]_return[23]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][23]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][23]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][23]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.708    
+  -------------------------------------------------------------------
+                         slack                                  0.330    
+
+Slack (MET) :             0.331ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][15]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.666ns  (logic 2.643ns (72.095%)  route 1.023ns (27.905%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[15])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[15]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<15>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[15]_U_DATA[15])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[15]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<15>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[15]_ALU_OUT[15])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[15]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<15>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[15]_P[15])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[15]
+                         net (fo=1, unplaced)         0.260     3.484    core/softmax/p_0_out_n_90
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.640 r  core/softmax/multiply_split[high_product][15]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.707    core/softmax/fp32_split_mul_partial0[high_product]_return[15]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][15]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][15]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][15]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.707    
+  -------------------------------------------------------------------
+                         slack                                  0.331    
+
+Slack (MET) :             0.332ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][13]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.665ns  (logic 2.643ns (72.115%)  route 1.022ns (27.885%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[13])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[13]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<13>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[13]_U_DATA[13])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[13]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<13>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[13]_ALU_OUT[13])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[13]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<13>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[13]_P[13])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[13]
+                         net (fo=1, unplaced)         0.259     3.483    core/softmax/p_0_out_n_92
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.639 r  core/softmax/multiply_split[high_product][13]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.706    core/softmax/fp32_split_mul_partial0[high_product]_return[13]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][13]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][13]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][13]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.706    
+  -------------------------------------------------------------------
+                         slack                                  0.332    
+
+Slack (MET) :             0.344ns  (required time - arrival time)
+  Source:                 core/softmax/exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/exponential/fused/ordered_reg[distance][1]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.653ns  (logic 1.515ns (41.473%)  route 2.138ns (58.527%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/exponential/fused/clk
+                         FDRE                                         r  core/softmax/exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  core/softmax/exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    core/softmax/exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  core/softmax/exponential/fused/ordered[major_sign]_i_71/O
+                         net (fo=1, unplaced)         0.276     0.744    core/softmax/exponential/fused/ordered[major_sign]_i_71_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  core/softmax/exponential/fused/ordered_reg[major_sign]_i_47/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    core/softmax/exponential/fused/ordered_reg[major_sign]_i_47_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  core/softmax/exponential/fused/ordered_reg[major_sign]_i_30/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    core/softmax/exponential/fused/ordered_reg[major_sign]_i_30_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  core/softmax/exponential/fused/ordered_reg[major_sign]_i_23/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    core/softmax/exponential/fused/ordered_reg[major_sign]_i_23_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  core/softmax/exponential/fused/ordered_reg[major_sign]_i_6/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    core/softmax/exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  core/softmax/exponential/fused/ordered[major_sign]_i_2/O
+                         net (fo=130, unplaced)       0.302     1.740    core/softmax/exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  core/softmax/exponential/fused/ordered[distance][5]_i_13/O
+                         net (fo=1, unplaced)         0.276     2.111    core/softmax/exponential/fused/ordered[distance][5]_i_13_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  core/softmax/exponential/fused/ordered_reg[distance][5]_i_3/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    core/softmax/exponential/fused/ordered_reg[distance][5]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  core/softmax/exponential/fused/ordered_reg[distance][5]_i_4/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    core/softmax/exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  core/softmax/exponential/fused/ordered[distance][5]_i_5/O
+                         net (fo=1, unplaced)         0.211     2.976    core/softmax/exponential/fused/ordered[distance][5]_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  core/softmax/exponential/fused/ordered[distance][5]_i_2/O
+                         net (fo=4, unplaced)         0.223     3.257    core/softmax/exponential/fused/ordered[distance][5]_i_2_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  core/softmax/exponential/fused/ordered[distance][3]_i_2/O
+                         net (fo=3, unplaced)         0.217     3.532    core/softmax/exponential/fused/ordered[distance][3]_i_2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     3.627 r  core/softmax/exponential/fused/ordered[distance][1]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.694    core/softmax/exponential/fused/order_operands[distance]_return[1]
+                         FDRE                                         r  core/softmax/exponential/fused/ordered_reg[distance][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/exponential/fused/clk
+                         FDRE                                         r  core/softmax/exponential/fused/ordered_reg[distance][1]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/exponential/fused/ordered_reg[distance][1]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.694    
+  -------------------------------------------------------------------
+                         slack                                  0.344    
+
+Slack (MET) :             0.345ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][30]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.652ns  (logic 2.625ns (71.878%)  route 1.027ns (28.122%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[30])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[30]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<30>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[30]_U_DATA[30])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[30]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<30>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[30]_ALU_OUT[30])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[30]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<30>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[30]_P[30])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[30]
+                         net (fo=1, unplaced)         0.264     3.488    core/softmax/p_0_out_n_75
+                         LUT3 (Prop_LUT3_I2_O)        0.138     3.626 r  core/softmax/multiply_split[high_product][30]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.693    core/softmax/fp32_split_mul_partial0[high_product]_return[30]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][30]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][30]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][30]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.693    
+  -------------------------------------------------------------------
+                         slack                                  0.345    
+
+Slack (MET) :             0.347ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][22]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.650ns  (logic 2.625ns (71.918%)  route 1.025ns (28.082%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[22])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[22]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<22>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[22]_U_DATA[22])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[22]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<22>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[22]_ALU_OUT[22])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[22]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<22>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[22]_P[22])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[22]
+                         net (fo=1, unplaced)         0.262     3.486    core/softmax/p_0_out_n_83
+                         LUT3 (Prop_LUT3_I2_O)        0.138     3.624 r  core/softmax/multiply_split[high_product][22]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.691    core/softmax/fp32_split_mul_partial0[high_product]_return[22]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][22]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][22]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][22]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.691    
+  -------------------------------------------------------------------
+                         slack                                  0.347    
+
+Slack (MET) :             0.352ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][14]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.645ns  (logic 2.625ns (72.016%)  route 1.020ns (27.984%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[14])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[14]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<14>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[14]_U_DATA[14])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[14]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<14>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[14]_ALU_OUT[14])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[14]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<14>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[14]_P[14])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[14]
+                         net (fo=1, unplaced)         0.257     3.481    core/softmax/p_0_out_n_91
+                         LUT3 (Prop_LUT3_I2_O)        0.138     3.619 r  core/softmax/multiply_split[high_product][14]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.686    core/softmax/fp32_split_mul_partial0[high_product]_return[14]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][14]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][14]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][14]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.686    
+  -------------------------------------------------------------------
+                         slack                                  0.352    
+
+Slack (MET) :             0.355ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][6]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.642ns  (logic 2.623ns (72.021%)  route 1.019ns (27.979%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_V[6])
+                                                      0.778     2.289 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/V[6]
+                         net (fo=1, unplaced)         0.000     2.289    core/softmax/p_0_out/DSP_MULTIPLIER.V<6>
+                         DSP_M_DATA (Prop_DSP_M_DATA_V[6]_V_DATA[6])
+                                                      0.065     2.354 r  core/softmax/p_0_out/DSP_M_DATA_INST/V_DATA[6]
+                         net (fo=1, unplaced)         0.000     2.354    core/softmax/p_0_out/DSP_M_DATA.V_DATA<6>
+                         DSP_ALU (Prop_DSP_ALU_V_DATA[6]_ALU_OUT[6])
+                                                      0.722     3.076 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[6]
+                         net (fo=1, unplaced)         0.000     3.076    core/softmax/p_0_out/DSP_ALU.ALU_OUT<6>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[6]_P[6])
+                                                      0.146     3.222 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[6]
+                         net (fo=1, unplaced)         0.256     3.478    core/softmax/p_0_out_n_99
+                         LUT3 (Prop_LUT3_I2_O)        0.138     3.616 r  core/softmax/multiply_split[high_product][6]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.683    core/softmax/fp32_split_mul_partial0[high_product]_return[6]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][6]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][6]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][6]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.683    
+  -------------------------------------------------------------------
+                         slack                                  0.355    
+
+Slack (MET) :             0.381ns  (required time - arrival time)
+  Source:                 core/softmax/exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/exponential/fused/ordered_reg[distance][0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.616ns  (logic 1.478ns (40.874%)  route 2.138ns (59.126%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/exponential/fused/clk
+                         FDRE                                         r  core/softmax/exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  core/softmax/exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    core/softmax/exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  core/softmax/exponential/fused/ordered[major_sign]_i_71/O
+                         net (fo=1, unplaced)         0.276     0.744    core/softmax/exponential/fused/ordered[major_sign]_i_71_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  core/softmax/exponential/fused/ordered_reg[major_sign]_i_47/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    core/softmax/exponential/fused/ordered_reg[major_sign]_i_47_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  core/softmax/exponential/fused/ordered_reg[major_sign]_i_30/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    core/softmax/exponential/fused/ordered_reg[major_sign]_i_30_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  core/softmax/exponential/fused/ordered_reg[major_sign]_i_23/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    core/softmax/exponential/fused/ordered_reg[major_sign]_i_23_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  core/softmax/exponential/fused/ordered_reg[major_sign]_i_6/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    core/softmax/exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  core/softmax/exponential/fused/ordered[major_sign]_i_2/O
+                         net (fo=130, unplaced)       0.302     1.740    core/softmax/exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  core/softmax/exponential/fused/ordered[distance][5]_i_13/O
+                         net (fo=1, unplaced)         0.276     2.111    core/softmax/exponential/fused/ordered[distance][5]_i_13_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  core/softmax/exponential/fused/ordered_reg[distance][5]_i_3/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    core/softmax/exponential/fused/ordered_reg[distance][5]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  core/softmax/exponential/fused/ordered_reg[distance][5]_i_4/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    core/softmax/exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  core/softmax/exponential/fused/ordered[distance][5]_i_5/O
+                         net (fo=1, unplaced)         0.211     2.976    core/softmax/exponential/fused/ordered[distance][5]_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  core/softmax/exponential/fused/ordered[distance][5]_i_2/O
+                         net (fo=4, unplaced)         0.223     3.257    core/softmax/exponential/fused/ordered[distance][5]_i_2_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  core/softmax/exponential/fused/ordered[distance][3]_i_2/O
+                         net (fo=3, unplaced)         0.217     3.532    core/softmax/exponential/fused/ordered[distance][3]_i_2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     3.590 r  core/softmax/exponential/fused/ordered[distance][0]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.657    core/softmax/exponential/fused/order_operands[distance]_return[0]
+                         FDRE                                         r  core/softmax/exponential/fused/ordered_reg[distance][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/exponential/fused/clk
+                         FDRE                                         r  core/softmax/exponential/fused/ordered_reg[distance][0]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/exponential/fused/ordered_reg[distance][0]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.657    
+  -------------------------------------------------------------------
+                         slack                                  0.381    
+
+Slack (MET) :             0.381ns  (required time - arrival time)
+  Source:                 core/softmax/exponential/fused/normalized_reg[product_bits][1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/exponential/fused/ordered_reg[distance][3]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.616ns  (logic 1.478ns (40.874%)  route 2.138ns (59.126%))
+  Logic Levels:           13  (CARRY8=6 LUT2=2 LUT4=3 LUT6=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/exponential/fused/clk
+                         FDRE                                         r  core/softmax/exponential/fused/normalized_reg[product_bits][1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  core/softmax/exponential/fused/normalized_reg[product_bits][1]/Q
+                         net (fo=4, unplaced)         0.119     0.274    core/softmax/exponential/fused/normalized_reg[product_bits][1]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.468 r  core/softmax/exponential/fused/ordered[major_sign]_i_71/O
+                         net (fo=1, unplaced)         0.276     0.744    core/softmax/exponential/fused/ordered[major_sign]_i_71_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     0.948 r  core/softmax/exponential/fused/ordered_reg[major_sign]_i_47/CO[7]
+                         net (fo=1, unplaced)         0.006     0.954    core/softmax/exponential/fused/ordered_reg[major_sign]_i_47_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.027 r  core/softmax/exponential/fused/ordered_reg[major_sign]_i_30/CO[7]
+                         net (fo=1, unplaced)         0.006     1.033    core/softmax/exponential/fused/ordered_reg[major_sign]_i_30_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     1.106 r  core/softmax/exponential/fused/ordered_reg[major_sign]_i_23/CO[7]
+                         net (fo=1, unplaced)         0.006     1.112    core/softmax/exponential/fused/ordered_reg[major_sign]_i_23_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[1])
+                                                      0.059     1.171 r  core/softmax/exponential/fused/ordered_reg[major_sign]_i_6/CO[1]
+                         net (fo=1, unplaced)         0.209     1.380    core/softmax/exponential/fused/p_97_in
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.438 r  core/softmax/exponential/fused/ordered[major_sign]_i_2/O
+                         net (fo=130, unplaced)       0.302     1.740    core/softmax/exponential/fused/p_12_out
+                         LUT2 (Prop_LUT2_I0_O)        0.095     1.835 r  core/softmax/exponential/fused/ordered[distance][5]_i_13/O
+                         net (fo=1, unplaced)         0.276     2.111    core/softmax/exponential/fused/ordered[distance][5]_i_13_n_0
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.204     2.315 r  core/softmax/exponential/fused/ordered_reg[distance][5]_i_3/CO[7]
+                         net (fo=1, unplaced)         0.006     2.321    core/softmax/exponential/fused/ordered_reg[distance][5]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     2.414 f  core/softmax/exponential/fused/ordered_reg[distance][5]_i_4/O[2]
+                         net (fo=1, unplaced)         0.214     2.628    core/softmax/exponential/fused/difference__0[10]
+                         LUT4 (Prop_LUT4_I0_O)        0.137     2.765 f  core/softmax/exponential/fused/ordered[distance][5]_i_5/O
+                         net (fo=1, unplaced)         0.211     2.976    core/softmax/exponential/fused/ordered[distance][5]_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     3.034 f  core/softmax/exponential/fused/ordered[distance][5]_i_2/O
+                         net (fo=4, unplaced)         0.223     3.257    core/softmax/exponential/fused/ordered[distance][5]_i_2_n_0
+                         LUT6 (Prop_LUT6_I5_O)        0.058     3.315 f  core/softmax/exponential/fused/ordered[distance][3]_i_2/O
+                         net (fo=3, unplaced)         0.217     3.532    core/softmax/exponential/fused/ordered[distance][3]_i_2_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     3.590 r  core/softmax/exponential/fused/ordered[distance][3]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.657    core/softmax/exponential/fused/order_operands[distance]_return[3]
+                         FDRE                                         r  core/softmax/exponential/fused/ordered_reg[distance][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/exponential/fused/clk
+                         FDRE                                         r  core/softmax/exponential/fused/ordered_reg[distance][3]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/exponential/fused/ordered_reg[distance][3]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.657    
+  -------------------------------------------------------------------
+                         slack                                  0.381    
+
+Slack (MET) :             0.381ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][25]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.616ns  (logic 2.643ns (73.092%)  route 0.973ns (26.908%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[25])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[25]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<25>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[25]_U_DATA[25])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[25]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<25>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[25]_ALU_OUT[25])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[25]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<25>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[25]_P[25])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[25]
+                         net (fo=1, unplaced)         0.210     3.434    core/softmax/p_0_out_n_80
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.590 r  core/softmax/multiply_split[high_product][25]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.657    core/softmax/fp32_split_mul_partial0[high_product]_return[25]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][25]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][25]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][25]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.657    
+  -------------------------------------------------------------------
+                         slack                                  0.381    
+
+Slack (MET) :             0.382ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][11]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.615ns  (logic 2.643ns (73.112%)  route 0.972ns (26.888%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[11])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[11]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<11>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[11]_U_DATA[11])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[11]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<11>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[11]_ALU_OUT[11])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[11]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<11>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[11]_P[11])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[11]
+                         net (fo=1, unplaced)         0.209     3.433    core/softmax/p_0_out_n_94
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.589 r  core/softmax/multiply_split[high_product][11]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.656    core/softmax/fp32_split_mul_partial0[high_product]_return[11]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][11]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][11]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][11]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.656    
+  -------------------------------------------------------------------
+                         slack                                  0.382    
+
+Slack (MET) :             0.382ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][27]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.615ns  (logic 2.643ns (73.112%)  route 0.972ns (26.888%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[27])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[27]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<27>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[27]_U_DATA[27])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[27]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<27>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[27]_ALU_OUT[27])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[27]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<27>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[27]_P[27])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[27]
+                         net (fo=1, unplaced)         0.209     3.433    core/softmax/p_0_out_n_78
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.589 r  core/softmax/multiply_split[high_product][27]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.656    core/softmax/fp32_split_mul_partial0[high_product]_return[27]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][27]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][27]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][27]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.656    
+  -------------------------------------------------------------------
+                         slack                                  0.382    
+
+Slack (MET) :             0.384ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][17]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.613ns  (logic 2.643ns (73.153%)  route 0.970ns (26.847%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[17])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[17]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<17>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[17]_U_DATA[17])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[17]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<17>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[17]_ALU_OUT[17])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[17]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<17>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[17]_P[17])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[17]
+                         net (fo=1, unplaced)         0.207     3.431    core/softmax/p_0_out_n_88
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.587 r  core/softmax/multiply_split[high_product][17]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.654    core/softmax/fp32_split_mul_partial0[high_product]_return[17]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][17]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][17]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][17]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.654    
+  -------------------------------------------------------------------
+                         slack                                  0.384    
+
+Slack (MET) :             0.385ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][9]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.612ns  (logic 2.643ns (73.173%)  route 0.969ns (26.827%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[9])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[9]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<9>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[9]_U_DATA[9])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[9]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<9>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[9]_ALU_OUT[9])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[9]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<9>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[9]_P[9])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[9]
+                         net (fo=1, unplaced)         0.206     3.430    core/softmax/p_0_out_n_96
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.586 r  core/softmax/multiply_split[high_product][9]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.653    core/softmax/fp32_split_mul_partial0[high_product]_return[9]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][9]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][9]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.653    
+  -------------------------------------------------------------------
+                         slack                                  0.385    
+
+Slack (MET) :             0.387ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][19]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.610ns  (logic 2.643ns (73.213%)  route 0.967ns (26.787%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[19])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[19]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<19>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[19]_U_DATA[19])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[19]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<19>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[19]_ALU_OUT[19])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[19]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<19>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[19]_P[19])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[19]
+                         net (fo=1, unplaced)         0.204     3.428    core/softmax/p_0_out_n_86
+                         LUT3 (Prop_LUT3_I2_O)        0.156     3.584 r  core/softmax/multiply_split[high_product][19]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.651    core/softmax/fp32_split_mul_partial0[high_product]_return[19]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][19]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][19]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][19]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.651    
+  -------------------------------------------------------------------
+                         slack                                  0.387    
+
+Slack (MET) :             0.389ns  (required time - arrival time)
+  Source:                 core/softmax/reciprocal_reg[24]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            core/softmax/multiply_split_reg[high_product][24]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.608ns  (logic 2.625ns (72.755%)  route 0.983ns (27.245%))
+  Logic Levels:           10  (DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1 LUT3=1 LUT4=2)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=18306, unset)        0.041     0.041    core/softmax/clk
+                         FDRE                                         r  core/softmax/reciprocal_reg[24]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  core/softmax/reciprocal_reg[24]/Q
+                         net (fo=5, unplaced)         0.125     0.280    core/softmax/reciprocal[24]
+                         LUT4 (Prop_LUT4_I0_O)        0.194     0.474 f  core/softmax/p_0_out_i_5/O
+                         net (fo=1, unplaced)         0.211     0.685    core/softmax/p_0_out_i_5_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     0.743 f  core/softmax/p_0_out_i_3__0/O
+                         net (fo=3, unplaced)         0.217     0.960    core/softmax/p_0_out_i_3__0_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.095     1.055 f  core/softmax/p_0_out_i_1__0/O
+                         net (fo=1, unplaced)         0.143     1.198    core/softmax/p_0_out/B[6]
+                         DSP_A_B_DATA (Prop_DSP_A_B_DATA_B[6]_B2_DATA[6])
+                                                      0.216     1.414 r  core/softmax/p_0_out/DSP_A_B_DATA_INST/B2_DATA[6]
+                         net (fo=1, unplaced)         0.000     1.414    core/softmax/p_0_out/DSP_A_B_DATA.B2_DATA<6>
+                         DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_B2_DATA[6]_B2B1[6])
+                                                      0.097     1.511 r  core/softmax/p_0_out/DSP_PREADD_DATA_INST/B2B1[6]
+                         net (fo=1, unplaced)         0.000     1.511    core/softmax/p_0_out/DSP_PREADD_DATA.B2B1<6>
+                         DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_B2B1[6]_U[24])
+                                                      0.773     2.284 f  core/softmax/p_0_out/DSP_MULTIPLIER_INST/U[24]
+                         net (fo=1, unplaced)         0.000     2.284    core/softmax/p_0_out/DSP_MULTIPLIER.U<24>
+                         DSP_M_DATA (Prop_DSP_M_DATA_U[24]_U_DATA[24])
+                                                      0.067     2.351 r  core/softmax/p_0_out/DSP_M_DATA_INST/U_DATA[24]
+                         net (fo=1, unplaced)         0.000     2.351    core/softmax/p_0_out/DSP_M_DATA.U_DATA<24>
+                         DSP_ALU (Prop_DSP_ALU_U_DATA[24]_ALU_OUT[24])
+                                                      0.727     3.078 f  core/softmax/p_0_out/DSP_ALU_INST/ALU_OUT[24]
+                         net (fo=1, unplaced)         0.000     3.078    core/softmax/p_0_out/DSP_ALU.ALU_OUT<24>
+                         DSP_OUTPUT (Prop_DSP_OUTPUT_ALU_OUT[24]_P[24])
+                                                      0.146     3.224 r  core/softmax/p_0_out/DSP_OUTPUT_INST/P[24]
+                         net (fo=1, unplaced)         0.220     3.444    core/softmax/p_0_out_n_81
+                         LUT3 (Prop_LUT3_I2_O)        0.138     3.582 r  core/softmax/multiply_split[high_product][24]_i_1/O
+                         net (fo=1, unplaced)         0.067     3.649    core/softmax/fp32_split_mul_partial0[high_product]_return[24]
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][24]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=18306, unset)        0.029     4.029    core/softmax/clk
+                         FDRE                                         r  core/softmax/multiply_split_reg[high_product][24]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    core/softmax/multiply_split_reg[high_product][24]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -3.649    
+  -------------------------------------------------------------------
+                         slack                                  0.389    
+
+
+
+

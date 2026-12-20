@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "commands": 150,
+  "model_cases": 0,
+  "full_row_cycles": 345,
+  "sources": {
+    "rtl/lm_head_round.sv": "a9019b6cd3a4d73dc44cd423a3082442b4f29d6ec27db348b2feaa9b1884f6c6",
+    "rtl/lm_head_dot.sv": "cc304bf740e370a5ffdcb3f2e97a38c945559e77e28a7a5afe7f0269a4d1db3c",
+    "tests/lm_head_dot_tb.sv": "d31c7b69967d27e8440986677037a1c861a9372258b684453f6393ca4bbda828",
+    "tools/sim_lm_head_dot.py": "8963a209c82915aca9c8f8547a6525afa57dd0bb1d05c4f0a51e89294b30b95c",
+    "tools/lm_head_audit.py": "fb4a2f153904543bac366776adb31e6a851a9bda721bec84aa5138e8fb7c7c68"
+  },
+  "provenance": {},
+  "vectors_sha256": "cdcffb460071d156036f1262c5ccee580dff1dc791e07dd20ede5ee84f182104",
+  "scope": "Eight-lane exact dot arithmetic and command/stream/reset checks; sampled model rows and finite-range synthetic inputs. No DDR, whole-vocabulary sequencing or deployment."
+}

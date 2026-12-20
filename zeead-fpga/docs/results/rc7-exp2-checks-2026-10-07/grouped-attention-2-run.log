@@ -1,0 +1,84 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/rtl/bitnet_float_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/rtl/bitnet_fp32_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/rtl/fp32_fma.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_fma
+WARNING: [VRFC 10-9547] assignment pattern cannot be used in static casting [/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/rtl/fp32_fma.sv:200]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/rtl/fp32_exp_negative.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_exp_negative
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/rtl/fp32_divide.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_divide
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/rtl/softmax_row_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module softmax_row_engine
+INFO: [VRFC 10-311] analyzing module softmax_exponential_buffer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/rtl/attention_qk_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_qk_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/rtl/attention_group_qk.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_qk
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/rtl/attention_weighted_v.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_weighted_v
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/rtl/attention_group_v.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_v
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/rtl/attention_group_head.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_head
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/tests/attention_group_head_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_head_tb
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab attention_group_head_tb -generic_top HEADS=2 -s group_sim 
+Multi-threading is on. Using 18 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.bitnet_fp32_pkg
+Compiling package work.bitnet_float_pkg
+Compiling module work.attention_qk_engine
+Compiling module work.attention_group_qk_default
+Compiling module work.fp32_fma
+Compiling module work.fp32_exp_negative
+Compiling module work.fp32_divide
+Compiling module work.softmax_exponential_buffer
+Compiling module work.softmax_row_engine_default
+Compiling module work.attention_weighted_v
+Compiling module work.attention_group_v_default
+Compiling module work.attention_group_head_default
+Compiling module work.attention_group_head_tb
+Built simulation snapshot group_sim
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Oct  7 23:04:36 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/group_sim/xsim_script.tcl
+# xsim {group_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PROFILE case=0 heads=2 tokens=1 cycles=1871 q_beats=32 k_beats=16 v_beats=16 probabilities=2 output_beats=32
+PROFILE case=1 heads=2 tokens=2 cycles=2325 q_beats=32 k_beats=32 v_beats=32 probabilities=4 output_beats=32
+PROFILE case=2 heads=2 tokens=3 cycles=2781 q_beats=32 k_beats=48 v_beats=48 probabilities=6 output_beats=32
+PROFILE case=3 heads=2 tokens=5 cycles=3254 q_beats=32 k_beats=80 v_beats=80 probabilities=10 output_beats=32
+PROFILE case=4 heads=2 tokens=17 cycles=8785 q_beats=32 k_beats=272 v_beats=272 probabilities=34 output_beats=32
+PROFILE case=5 heads=2 tokens=17 cycles=6039 q_beats=32 k_beats=272 v_beats=272 probabilities=34 output_beats=32
+PROFILE case=6 heads=2 tokens=31 cycles=15453 q_beats=32 k_beats=496 v_beats=496 probabilities=62 output_beats=32
+PROFILE case=7 heads=2 tokens=32 cycles=15586 q_beats=32 k_beats=512 v_beats=512 probabilities=64 output_beats=32
+PROFILE case=8 heads=2 tokens=32 cycles=10888 q_beats=32 k_beats=512 v_beats=512 probabilities=64 output_beats=32
+PROFILE case=9 heads=2 tokens=5 cycles=2539 q_beats=32 k_beats=80 v_beats=80 probabilities=10 output_beats=32
+PROFILE case=10 heads=2 tokens=5 cycles=2515 q_beats=32 k_beats=80 v_beats=80 probabilities=10 output_beats=32
+PROFILE case=11 heads=2 tokens=5 cycles=2508 q_beats=32 k_beats=80 v_beats=80 probabilities=10 output_beats=32
+PROFILE case=12 heads=2 tokens=2 cycles=1802 q_beats=32 k_beats=32 v_beats=32 probabilities=4 output_beats=32
+PROFILE case=13 heads=2 tokens=2 cycles=2029 q_beats=32 k_beats=32 v_beats=32 probabilities=4 output_beats=32
+PROFILE case=14 heads=2 tokens=2 cycles=2010 q_beats=32 k_beats=32 v_beats=32 probabilities=4 output_beats=32
+PASS: 15 grouped attention commands at 2 heads
+$finish called at time : 804766 ns : File "/home/kyle/fpga_transformer/.cache/rc7-exp2-worktree/tests/attention_group_head_tb.sv" Line 89
+exit
+INFO: xsimkernel Simulation Memory Usage: 279936 KB (Peak: 341112 KB), Simulation CPU Usage: 1140 ms
+INFO: [Common 17-206] Exiting xsim at Wed Oct  7 23:04:39 2026...

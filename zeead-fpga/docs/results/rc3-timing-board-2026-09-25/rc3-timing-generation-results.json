@@ -1,0 +1,146 @@
+{
+  "capabilities": 32767,
+  "clock_hz": 100000000,
+  "records": [
+    {
+      "scenario": 0,
+      "first_reference_output": 0,
+      "requested": 8,
+      "tokens": [
+        1115,
+        374,
+        264,
+        4382,
+        3187,
+        315,
+        264,
+        13325
+      ],
+      "status": 258,
+      "cycles": 257523381,
+      "host_seconds": 2.575328754,
+      "first_token_seconds": 0.691234967,
+      "interrupts": 8,
+      "append_position": 13,
+      "processing_position": 12,
+      "kv_prefix": 12,
+      "prompt_boundary": 5,
+      "errors": 0
+    },
+    {
+      "scenario": 1,
+      "first_reference_output": 0,
+      "requested": 4,
+      "tokens": [
+        1115,
+        374,
+        264,
+        4382
+      ],
+      "status": 258,
+      "cycles": 149132929,
+      "host_seconds": 1.511478374,
+      "first_token_seconds": 0.691245675,
+      "interrupts": 4,
+      "append_position": 9,
+      "processing_position": 8,
+      "kv_prefix": 8,
+      "prompt_boundary": 5,
+      "errors": 0
+    },
+    {
+      "scenario": 1,
+      "first_reference_output": 4,
+      "requested": 4,
+      "tokens": [
+        3187,
+        315,
+        264,
+        13325
+      ],
+      "status": 258,
+      "cycles": 108392237,
+      "host_seconds": 1.084043484,
+      "first_token_seconds": 0.269438233,
+      "interrupts": 4,
+      "append_position": 13,
+      "processing_position": 12,
+      "kv_prefix": 12,
+      "prompt_boundary": 9,
+      "errors": 0
+    },
+    {
+      "scenario": 2,
+      "first_reference_output": 0,
+      "requested": 3,
+      "tokens": [
+        1115,
+        374,
+        264
+      ],
+      "status": 258,
+      "cycles": 122351636,
+      "host_seconds": 1.223640895,
+      "first_token_seconds": 0.691269464,
+      "interrupts": 3,
+      "append_position": 8,
+      "processing_position": 7,
+      "kv_prefix": 7,
+      "prompt_boundary": 5,
+      "errors": 0
+    },
+    {
+      "scenario": 2,
+      "first_reference_output": 4,
+      "requested": 4,
+      "tokens": [
+        3187,
+        315,
+        264,
+        13325
+      ],
+      "status": 258,
+      "cycles": 119694840,
+      "host_seconds": 1.197021412,
+      "first_token_seconds": 0.382514533,
+      "interrupts": 4,
+      "append_position": 13,
+      "processing_position": 12,
+      "kv_prefix": 12,
+      "prompt_boundary": 9,
+      "errors": 0
+    }
+  ],
+  "errors": 0,
+  "hidden_errors": 0,
+  "model_verified_bytes": 1076318208,
+  "model_before_seconds": 31.246491,
+  "model_after_seconds": 30.754992,
+  "passed": true,
+  "captures": [
+    {
+      "file": "rc3-timing-generation-results.json.scenario0.bin",
+      "sha256": "f619b8f6ed8b17983c7fd6a858a61ccafc4e6db085a14f3d6b640d543bd289c8",
+      "bytes": 5120,
+      "exact_match": true
+    },
+    {
+      "file": "rc3-timing-generation-results.json.scenario1.bin",
+      "sha256": "f619b8f6ed8b17983c7fd6a858a61ccafc4e6db085a14f3d6b640d543bd289c8",
+      "bytes": 5120,
+      "exact_match": true
+    },
+    {
+      "file": "rc3-timing-generation-results.json.scenario2.bin",
+      "sha256": "f619b8f6ed8b17983c7fd6a858a61ccafc4e6db085a14f3d6b640d543bd289c8",
+      "bytes": 5120,
+      "exact_match": true
+    }
+  ],
+  "fixture_manifest_sha256": "db7636b25c69ecfcfb10e4bc3ad002d4afb07f4be4e7429ba96231b24f8151ee",
+  "model_image_sha256": "757310a0169c55a4c42ab3ba96cb7a098cb6be8e4afc6df25d92c39057a6008e",
+  "benchmark_sha256": "ea1fcc800c447c3f4b7b5ff15e1240881378208392c3b0816a6246a19c21564d",
+  "verifier_sha256": "6d31d1bcf33d9c6f93136a770689094599a2b4d92e511c5cee2b4cfa38c8056d",
+  "boot_id": "12d06d1b-7659-4f1c-8344-b146a7b932d2",
+  "scope": "Physical autonomous PL prefill/decode, pause/resume and second prompt; fixed token fixtures, not tokenizer/chatbot"
+}

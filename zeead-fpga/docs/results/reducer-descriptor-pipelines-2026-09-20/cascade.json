@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "cases": 1021,
+  "sources": {
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/fp32_cascade_sum.sv": "f7cf7d293db631ca6d3f43b337d1e398aa1b6ee8f1c067e5aca4b966cdd50b08",
+    "tests/fp32_cascade_sum_tb.sv": "6fceb9efd55a1f96e80c4f9b63bf40367d839b9666d00250d4adeaf6fb807797",
+    "tools/sim_cascade_sum.py": "838b99c063de0b2c563fe7eb1e94c3373f0b115137759755de05691cad33cf07"
+  },
+  "trace_sha256": "f506208fd64062a1c688db4994f92814081124ed45ebb2d6362a21f504041b3e",
+  "vectors_sha256": "3685c92251e40f182ad148c217f88afc3aef8d3f42ac669c482b911cb38e43f7",
+  "scope": "Standalone FP32 square reduction against pinned Torch sum; every aligned length 8..6912, 155 full-model hidden rows, zero/constant rows, input stalls, busy command rejection and active reset. Not vector integration or hardware deployment."
+}

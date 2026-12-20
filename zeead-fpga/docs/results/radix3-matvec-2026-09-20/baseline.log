@@ -1,0 +1,100 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/ternary_dot.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_dot
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/rtl/ternary_matvec.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_matvec
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/kyle/fpga_transformer/tests/ternary_matvec_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_matvec_tb
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab ternary_matvec_tb -s matvec_sim 
+Multi-threading is on. Using 18 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.ternary_dot(LANES=64,ACT_W=16)
+Compiling module work.ternary_matvec_default
+Compiling module work.ternary_matvec_tb
+Built simulation snapshot matvec_sim
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sun Sep 20 01:08:29 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/matvec_sim/xsim_script.tcl
+# xsim {matvec_sim} -testplusarg CASES=59 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PROFILE case=0 radix3=0 cols=64 rows=1 cycles=9 weight_beats=1 weight_window=1 weight_starved=0 weight_blocked=3
+PROFILE case=1 radix3=0 cols=64 rows=9 cycles=17 weight_beats=9 weight_window=9 weight_starved=0 weight_blocked=4
+PROFILE case=2 radix3=0 cols=2560 rows=5 cycles=507 weight_beats=200 weight_window=299 weight_starved=93 weight_blocked=211
+PROFILE case=3 radix3=0 cols=6912 rows=7 cycles=1678 weight_beats=756 weight_window=1091 weight_starved=333 weight_blocked=583
+PROFILE case=4 radix3=0 cols=6912 rows=3 cycles=1059 weight_beats=324 weight_window=449 weight_starved=123 weight_blocked=601
+PROFILE case=5 radix3=0 cols=6912 rows=3 cycles=1066 weight_beats=324 weight_window=498 weight_starved=174 weight_blocked=562
+PROFILE case=6 radix3=0 cols=6912 rows=3 cycles=992 weight_beats=324 weight_window=437 weight_starved=113 weight_blocked=545
+PROFILE case=7 radix3=0 cols=6912 rows=3 cycles=1042 weight_beats=324 weight_window=480 weight_starved=155 weight_blocked=557
+PROFILE case=8 radix3=0 cols=2560 rows=3 cycles=414 weight_beats=120 weight_window=180 weight_starved=60 weight_blocked=229
+PROFILE case=9 radix3=0 cols=2560 rows=3 cycles=380 weight_beats=120 weight_window=164 weight_starved=44 weight_blocked=212
+PROFILE case=10 radix3=0 cols=64 rows=1 cycles=18 weight_beats=1 weight_window=1 weight_starved=0 weight_blocked=8
+PROFILE case=11 radix3=0 cols=64 rows=9 cycles=31 weight_beats=9 weight_window=18 weight_starved=6 weight_blocked=11
+PROFILE case=12 radix3=0 cols=2560 rows=5 cycles=723 weight_beats=200 weight_window=280 weight_starved=80 weight_blocked=441
+PROFILE case=13 radix3=0 cols=6912 rows=7 cycles=2264 weight_beats=756 weight_window=1080 weight_starved=321 weight_blocked=1184
+PROFILE case=14 radix3=0 cols=6912 rows=3 cycles=1605 weight_beats=324 weight_window=473 weight_starved=149 weight_blocked=1126
+PROFILE case=15 radix3=0 cols=6912 rows=3 cycles=1636 weight_beats=324 weight_window=483 weight_starved=159 weight_blocked=1150
+PROFILE case=16 radix3=0 cols=6912 rows=3 cycles=1651 weight_beats=324 weight_window=475 weight_starved=151 weight_blocked=1173
+PROFILE case=17 radix3=0 cols=6912 rows=3 cycles=1631 weight_beats=324 weight_window=497 weight_starved=171 weight_blocked=1134
+PROFILE case=18 radix3=0 cols=2560 rows=3 cycles=613 weight_beats=120 weight_window=189 weight_starved=61 weight_blocked=427
+PROFILE case=19 radix3=0 cols=2560 rows=3 cycles=632 weight_beats=120 weight_window=185 weight_starved=64 weight_blocked=445
+PROFILE case=20 radix3=0 cols=2560 rows=1 cycles=459 weight_beats=40 weight_window=59 weight_starved=19 weight_blocked=396
+PROFILE case=21 radix3=0 cols=2560 rows=4 cycles=648 weight_beats=160 weight_window=210 weight_starved=48 weight_blocked=435
+PROFILE case=22 radix3=0 cols=2560 rows=5 cycles=729 weight_beats=200 weight_window=313 weight_starved=113 weight_blocked=412
+PROFILE case=23 radix3=0 cols=2560 rows=8 cycles=886 weight_beats=320 weight_window=455 weight_starved=132 weight_blocked=431
+PROFILE case=24 radix3=0 cols=2560 rows=9 cycles=1029 weight_beats=360 weight_window=571 weight_starved=208 weight_blocked=461
+PROFILE case=25 radix3=0 cols=2560 rows=17 cycles=1477 weight_beats=680 weight_window=1004 weight_starved=318 weight_blocked=480
+PROFILE case=26 radix3=0 cols=64 rows=5 cycles=27 weight_beats=5 weight_window=12 weight_starved=0 weight_blocked=15
+PROFILE case=27 radix3=0 cols=64 rows=9 cycles=28 weight_beats=9 weight_window=11 weight_starved=2 weight_blocked=8
+PROFILE case=28 radix3=0 cols=64 rows=5 cycles=24 weight_beats=5 weight_window=7 weight_starved=1 weight_blocked=12
+PROFILE case=29 radix3=0 cols=6912 rows=5 cycles=1455 weight_beats=540 weight_window=827 weight_starved=286 weight_blocked=626
+PROFILE case=30 radix3=0 cols=6912 rows=5 cycles=1845 weight_beats=540 weight_window=757 weight_starved=217 weight_blocked=1086
+PROFILE case=31 radix3=0 cols=6912 rows=5 cycles=1901 weight_beats=540 weight_window=749 weight_starved=208 weight_blocked=1149
+PROFILE case=32 radix3=0 cols=2560 rows=5 cycles=484 weight_beats=200 weight_window=285 weight_starved=81 weight_blocked=199
+PROFILE case=33 radix3=0 cols=2560 rows=5 cycles=720 weight_beats=200 weight_window=285 weight_starved=77 weight_blocked=436
+PROFILE case=34 radix3=0 cols=2560 rows=5 cycles=752 weight_beats=200 weight_window=321 weight_starved=121 weight_blocked=425
+PROFILE case=35 radix3=0 cols=2560 rows=5 cycles=514 weight_beats=200 weight_window=310 weight_starved=106 weight_blocked=204
+PROFILE case=36 radix3=0 cols=2560 rows=5 cycles=711 weight_beats=200 weight_window=279 weight_starved=78 weight_blocked=428
+PROFILE case=37 radix3=0 cols=2560 rows=5 cycles=750 weight_beats=200 weight_window=297 weight_starved=93 weight_blocked=454
+PROFILE case=38 radix3=0 cols=2560 rows=5 cycles=527 weight_beats=200 weight_window=292 weight_starved=89 weight_blocked=236
+PROFILE case=39 radix3=0 cols=2560 rows=5 cycles=722 weight_beats=200 weight_window=280 weight_starved=80 weight_blocked=437
+PROFILE case=40 radix3=0 cols=2560 rows=5 cycles=767 weight_beats=200 weight_window=313 weight_starved=110 weight_blocked=453
+PROFILE case=41 radix3=0 cols=2560 rows=5 cycles=530 weight_beats=200 weight_window=285 weight_starved=83 weight_blocked=244
+PROFILE case=42 radix3=0 cols=2560 rows=5 cycles=765 weight_beats=200 weight_window=319 weight_starved=111 weight_blocked=453
+PROFILE case=43 radix3=0 cols=2560 rows=5 cycles=719 weight_beats=200 weight_window=293 weight_starved=91 weight_blocked=424
+PROFILE case=44 radix3=0 cols=2560 rows=5 cycles=526 weight_beats=200 weight_window=302 weight_starved=100 weight_blocked=221
+PROFILE case=45 radix3=0 cols=2560 rows=5 cycles=716 weight_beats=200 weight_window=286 weight_starved=85 weight_blocked=428
+PROFILE case=46 radix3=0 cols=2560 rows=5 cycles=718 weight_beats=200 weight_window=291 weight_starved=90 weight_blocked=424
+PROFILE case=47 radix3=0 cols=2560 rows=5 cycles=517 weight_beats=200 weight_window=281 weight_starved=80 weight_blocked=234
+PROFILE case=48 radix3=0 cols=2560 rows=5 cycles=711 weight_beats=200 weight_window=300 weight_starved=100 weight_blocked=407
+PROFILE case=49 radix3=0 cols=2560 rows=5 cycles=735 weight_beats=200 weight_window=298 weight_starved=96 weight_blocked=435
+PROFILE case=50 radix3=0 cols=64 rows=1 cycles=14 weight_beats=1 weight_window=1 weight_starved=0 weight_blocked=8
+PROFILE case=51 radix3=0 cols=2560 rows=5 cycles=723 weight_beats=200 weight_window=292 weight_starved=90 weight_blocked=428
+PROFILE case=52 radix3=0 cols=6912 rows=9 cycles=2631 weight_beats=972 weight_window=1468 weight_starved=491 weight_blocked=1165
+PROFILE case=53 radix3=0 cols=64 rows=5 cycles=34 weight_beats=5 weight_window=14 weight_starved=9 weight_blocked=17
+PROFILE case=54 radix3=0 cols=64 rows=5 cycles=24 weight_beats=5 weight_window=7 weight_starved=0 weight_blocked=14
+PROFILE case=55 radix3=0 cols=64 rows=5 cycles=26 weight_beats=5 weight_window=7 weight_starved=0 weight_blocked=9
+PROFILE case=56 radix3=0 cols=64 rows=5 cycles=27 weight_beats=5 weight_window=11 weight_starved=6 weight_blocked=9
+PROFILE case=57 radix3=0 cols=2560 rows=5 cycles=762 weight_beats=200 weight_window=319 weight_starved=115 weight_blocked=443
+PROFILE case=58 radix3=0 cols=2560 rows=5 cycles=711 weight_beats=200 weight_window=269 weight_starved=68 weight_blocked=437
+PASS: 59 matrices, 294 row results, invalid dimensions and reset recovery
+$finish called at time : 455221 ns : File "/home/kyle/fpga_transformer/tests/ternary_matvec_tb.sv" Line 126
+exit
+INFO: xsimkernel Simulation Memory Usage: 271340 KB (Peak: 336616 KB), Simulation CPU Usage: 1110 ms
+INFO: [Common 17-206] Exiting xsim at Sun Sep 20 01:08:32 2026...

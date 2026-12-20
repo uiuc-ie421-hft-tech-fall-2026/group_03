@@ -1,0 +1,195 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Wed Oct  7 15:00:14 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing -from [get_cells -hier -filter {NAME =~ cos_leading_reg*}] -to [get_cells -hier -filter {NAME =~ cos_prepared_reg*}] -max_paths 3 -file /home/kyle/fpga_transformer/.cache/rc6-rope-round-worktree/build/rope_round_stage_probe/cos-prepare-target.rpt
+| Design            : rope_coefficients
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Synthesized
+| Temperature Grade : C
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             2.294ns  (required time - arrival time)
+  Source:                 cos_leading_reg[leading][5]/C
+                            (rising edge-triggered cell FDRE clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            cos_prepared_reg[shift][1]/D
+                            (rising edge-triggered cell FDRE clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             rope_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (rope_clock rise@4.000ns - rope_clock rise@0.000ns)
+  Data Path Delay:        1.703ns  (logic 0.653ns (38.344%)  route 1.050ns (61.656%))
+  Logic Levels:           5  (CARRY8=2 LUT1=1 LUT2=1 LUT5=1)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock rope_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1304, unset)         0.041     0.041    clk
+                         FDRE                                         r  cos_leading_reg[leading][5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  cos_leading_reg[leading][5]/Q
+                         net (fo=7, unplaced)         0.179     0.334    cos_leading_reg[leading][5]
+                         LUT2 (Prop_LUT2_I1_O)        0.100     0.434 f  cos_prepared[exponent][12]_i_3/O
+                         net (fo=1, unplaced)         0.250     0.684    cos_prepared[exponent][12]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[6])
+                                                      0.132     0.816 f  cos_prepared_reg[exponent][12]_i_2/CO[6]
+                         net (fo=5, unplaced)         0.169     0.985    cos_prepared_reg[exponent][12]_i_2_n_1
+                         LUT1 (Prop_LUT1_I0_O)        0.100     1.085 r  cos_prepared[shift][7]_i_5/O
+                         net (fo=1, unplaced)         0.250     1.335    cos_prepared[shift][7]_i_5_n_0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[5])
+                                                      0.112     1.447 r  cos_prepared_reg[shift][7]_i_3/CO[5]
+                         net (fo=9, unplaced)         0.135     1.582    p_6_in
+                         LUT5 (Prop_LUT5_I3_O)        0.095     1.677 r  cos_prepared[shift][1]_i_1/O
+                         net (fo=1, unplaced)         0.067     1.744    cos_prepared[shift][1]_i_1_n_0
+                         FDRE                                         r  cos_prepared_reg[shift][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock rope_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1304, unset)         0.029     4.029    clk
+                         FDRE                                         r  cos_prepared_reg[shift][1]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    cos_prepared_reg[shift][1]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -1.744    
+  -------------------------------------------------------------------
+                         slack                                  2.294    
+
+Slack (MET) :             2.294ns  (required time - arrival time)
+  Source:                 cos_leading_reg[leading][5]/C
+                            (rising edge-triggered cell FDRE clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            cos_prepared_reg[shift][2]/D
+                            (rising edge-triggered cell FDRE clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             rope_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (rope_clock rise@4.000ns - rope_clock rise@0.000ns)
+  Data Path Delay:        1.703ns  (logic 0.653ns (38.344%)  route 1.050ns (61.656%))
+  Logic Levels:           5  (CARRY8=2 LUT1=1 LUT2=1 LUT5=1)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock rope_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1304, unset)         0.041     0.041    clk
+                         FDRE                                         r  cos_leading_reg[leading][5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  cos_leading_reg[leading][5]/Q
+                         net (fo=7, unplaced)         0.179     0.334    cos_leading_reg[leading][5]
+                         LUT2 (Prop_LUT2_I1_O)        0.100     0.434 r  cos_prepared[exponent][12]_i_3/O
+                         net (fo=1, unplaced)         0.250     0.684    cos_prepared[exponent][12]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[6])
+                                                      0.132     0.816 r  cos_prepared_reg[exponent][12]_i_2/CO[6]
+                         net (fo=5, unplaced)         0.169     0.985    cos_prepared_reg[exponent][12]_i_2_n_1
+                         LUT1 (Prop_LUT1_I0_O)        0.100     1.085 f  cos_prepared[shift][7]_i_5/O
+                         net (fo=1, unplaced)         0.250     1.335    cos_prepared[shift][7]_i_5_n_0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[5])
+                                                      0.112     1.447 f  cos_prepared_reg[shift][7]_i_3/CO[5]
+                         net (fo=9, unplaced)         0.135     1.582    p_6_in
+                         LUT5 (Prop_LUT5_I3_O)        0.095     1.677 r  cos_prepared[shift][2]_i_1/O
+                         net (fo=1, unplaced)         0.067     1.744    cos_prepared[shift][2]_i_1_n_0
+                         FDRE                                         r  cos_prepared_reg[shift][2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock rope_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1304, unset)         0.029     4.029    clk
+                         FDRE                                         r  cos_prepared_reg[shift][2]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    cos_prepared_reg[shift][2]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -1.744    
+  -------------------------------------------------------------------
+                         slack                                  2.294    
+
+Slack (MET) :             2.294ns  (required time - arrival time)
+  Source:                 cos_leading_reg[leading][5]/C
+                            (rising edge-triggered cell FDRE clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            cos_prepared_reg[shift][6]/D
+                            (rising edge-triggered cell FDRE clocked by rope_clock  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             rope_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (rope_clock rise@4.000ns - rope_clock rise@0.000ns)
+  Data Path Delay:        1.703ns  (logic 0.653ns (38.344%)  route 1.050ns (61.656%))
+  Logic Levels:           5  (CARRY8=2 LUT1=1 LUT2=1 LUT5=1)
+  Clock Path Skew:        -0.012ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.029ns = ( 4.029 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock rope_clock rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1304, unset)         0.041     0.041    clk
+                         FDRE                                         r  cos_leading_reg[leading][5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  cos_leading_reg[leading][5]/Q
+                         net (fo=7, unplaced)         0.179     0.334    cos_leading_reg[leading][5]
+                         LUT2 (Prop_LUT2_I1_O)        0.100     0.434 r  cos_prepared[exponent][12]_i_3/O
+                         net (fo=1, unplaced)         0.250     0.684    cos_prepared[exponent][12]_i_3_n_0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[6])
+                                                      0.132     0.816 r  cos_prepared_reg[exponent][12]_i_2/CO[6]
+                         net (fo=5, unplaced)         0.169     0.985    cos_prepared_reg[exponent][12]_i_2_n_1
+                         LUT1 (Prop_LUT1_I0_O)        0.100     1.085 f  cos_prepared[shift][7]_i_5/O
+                         net (fo=1, unplaced)         0.250     1.335    cos_prepared[shift][7]_i_5_n_0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[5])
+                                                      0.112     1.447 f  cos_prepared_reg[shift][7]_i_3/CO[5]
+                         net (fo=9, unplaced)         0.135     1.582    p_6_in
+                         LUT5 (Prop_LUT5_I1_O)        0.095     1.677 r  cos_prepared[shift][6]_i_1/O
+                         net (fo=1, unplaced)         0.067     1.744    cos_prepared[shift][6]_i_1_n_0
+                         FDRE                                         r  cos_prepared_reg[shift][6]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock rope_clock rise edge)
+                                                      4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1304, unset)         0.029     4.029    clk
+                         FDRE                                         r  cos_prepared_reg[shift][6]/C
+                         clock pessimism              0.000     4.029    
+                         clock uncertainty           -0.035     3.994    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.038    cos_prepared_reg[shift][6]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -1.744    
+  -------------------------------------------------------------------
+                         slack                                  2.294    
+
+
+
+

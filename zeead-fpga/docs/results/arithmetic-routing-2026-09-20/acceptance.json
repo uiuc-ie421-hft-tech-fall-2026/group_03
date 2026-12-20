@@ -1,0 +1,64 @@
+{
+  "source_commit": "6dd836c",
+  "routed_passed": true,
+  "setup_slack_ns": 0.242,
+  "hold_slack_ns": 0.01,
+  "clock_mhz": 100,
+  "luts": 101615,
+  "registers": 59781,
+  "bram_tiles": 103.5,
+  "dsps": 44,
+  "deployed": true,
+  "control_smoke": {
+    "passed": true,
+    "mmio_round_trips": 1024,
+    "observed_clock_mhz": 100.003,
+    "uio": "uio4",
+    "control_abi": 1,
+    "capabilities": "0x00007fff"
+  },
+  "model_load": {
+    "passed": true,
+    "verified_bytes": 1076318208,
+    "tensors_verified": 542,
+    "seconds": 319.27084381500026
+  },
+  "inference_validated": true,
+  "physical_performance_measured": true,
+  "projection_validation": {
+    "passed": true,
+    "fixtures": 128,
+    "output_rows": 364616,
+    "weight_storage": "scratch",
+    "scope": "Physical dual-port projection fixtures, not complete model inference"
+  },
+  "layer_validation": {
+    "passed": true,
+    "tokens": 5,
+    "bf16_comparisons": 294400,
+    "scope": "Resident layer 0 only"
+  },
+  "generation_validation": {
+    "passed": true,
+    "scenarios": 5,
+    "hidden_errors": 0,
+    "scope": "Fixed full-model token fixtures, pause/resume and second prompt; not arbitrary tokenizer/chat input"
+  },
+  "performance_validation": {
+    "passed": true,
+    "contexts": [
+      8,
+      32,
+      128
+    ],
+    "repeats": 2,
+    "matched_baseline_histories": true,
+    "independent_context_cpu_audit": {
+      "passed": true,
+      "compared_outputs": 27,
+      "scope": "Independent CPU transformer plus exact head choices; not physical hidden/logit captures"
+    },
+    "long_context_profiles": "running",
+    "scope": "Physical matched context workloads; performance goal remains incomplete"
+  }
+}

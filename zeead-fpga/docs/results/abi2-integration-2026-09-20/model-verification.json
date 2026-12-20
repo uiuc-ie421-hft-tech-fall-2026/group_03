@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "tensors": 542,
+  "projection_weights": 2084044800,
+  "image_bytes": 1076318208,
+  "baseline_image_bytes": 1179783168,
+  "image_sha256": "757310a0169c55a4c42ab3ba96cb7a098cb6be8e4afc6df25d92c39057a6008e",
+  "source_sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b",
+  "manifest_sha256": "7bfceff7523f62e9e6b0a0e5a6d0c4ecb8de28575127ae3a42f52f01afa197c7",
+  "tools": {
+    "tools/radix3.py": "00182a2565d6acfdbd3359b4797e66301d42229b96d607697d45e5c22b1683eb",
+    "tools/radix3_model.py": "8470837e655d3aa6a1aca0ba98ad9fb8a0481ffde5a9e4a19c38ed6923a16058",
+    "tools/model_spec.py": "6a74b4ca1f40b72404bfcd8674ee18b85c9038b9cec51922b93ac6a47a939cae",
+    "tools/model_image.py": "fb03e5915effdcbf43dcff651bac4ebb4538cadc7807512d205a8c864991f22f",
+    "tools/pack_model.py": "0d5ab5049e9a16c0757e28cac2d1bb644ea737d9c0ccbc98c37536dd7576afd1"
+  },
+  "scope": "Every candidate projection weight and BF16 tensor compared to pinned checkpoint; no hardware deployment"
+}

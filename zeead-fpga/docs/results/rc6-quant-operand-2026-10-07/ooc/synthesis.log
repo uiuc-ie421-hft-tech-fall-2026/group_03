@@ -1,0 +1,416 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Oct  7 16:03:23 2026
+# Process ID         : 1188029
+# Current directory  : /home/kyle/fpga_transformer/.cache/rc6-quant-operand-worktree
+# Command line       : vivado -mode batch -source tools/probe_quant_operand.tcl -log build/quant-operand-ooc.log -journal build/quant-operand-ooc.jou
+# Log file           : /home/kyle/fpga_transformer/.cache/rc6-quant-operand-worktree/build/quant-operand-ooc.log
+# Journal file       : /home/kyle/fpga_transformer/.cache/rc6-quant-operand-worktree/build/quant-operand-ooc.jou
+# Running On         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen AI 9 365 w/ Radeon 880M
+# CPU Frequency      : 5042.427 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 16349 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 33529 MB
+# Available Virtual  : 31015 MB
+#-----------------------------------------------------------
+source tools/probe_quant_operand.tcl
+# set root [file normalize [file join [file dirname [info script]] ..]]
+# set output [file join $root build quant_operand_probe candidate]
+# file mkdir $output
+# cd $output
+# set_param general.maxThreads 2
+# set_param synth.maxThreads 2
+# create_project -in_memory -part xck26-sfvc784-2LV-c
+# foreach name {
+#     bitnet_float_pkg.sv bf16_quant_params.sv bf16_quant_element.sv bf16_quantizer.sv
+# } {
+#     read_verilog -sv [file join $root rtl $name]
+# }
+# foreach rom {quant_scale.mem quant_coeff.mem} {
+#     file copy -force [file join $root rtl $rom] $rom
+# }
+# synth_design -top bf16_quantizer -part xck26-sfvc784-2LV-c -mode out_of_context
+Command: synth_design -top bf16_quantizer -part xck26-sfvc784-2LV-c -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1188052
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2045.148 ; gain = 465.652 ; free physical = 9234 ; free virtual = 28459
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'bf16_quantizer' [/home/kyle/fpga_transformer/.cache/rc6-quant-operand-worktree/rtl/bf16_quantizer.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'bf16_quant_params' [/home/kyle/fpga_transformer/.cache/rc6-quant-operand-worktree/rtl/bf16_quant_params.sv:5]
+INFO: [Synth 8-3876] $readmem data file 'quant_scale.mem' is read successfully [/home/kyle/fpga_transformer/.cache/rc6-quant-operand-worktree/rtl/bf16_quant_params.sv:18]
+INFO: [Synth 8-6155] done synthesizing module 'bf16_quant_params' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-quant-operand-worktree/rtl/bf16_quant_params.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'bf16_quant_element' [/home/kyle/fpga_transformer/.cache/rc6-quant-operand-worktree/rtl/bf16_quant_element.sv:7]
+INFO: [Synth 8-3876] $readmem data file 'quant_coeff.mem' is read successfully [/home/kyle/fpga_transformer/.cache/rc6-quant-operand-worktree/rtl/bf16_quant_element.sv:28]
+INFO: [Synth 8-6155] done synthesizing module 'bf16_quant_element' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-quant-operand-worktree/rtl/bf16_quant_element.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'bf16_quantizer' (0#1) [/home/kyle/fpga_transformer/.cache/rc6-quant-operand-worktree/rtl/bf16_quantizer.sv:6]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2150.117 ; gain = 570.621 ; free physical = 9131 ; free virtual = 28358
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2164.961 ; gain = 585.465 ; free physical = 9131 ; free virtual = 28358
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2173.867 ; gain = 594.371 ; free physical = 9131 ; free virtual = 28358
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 2229.281 ; gain = 649.785 ; free physical = 9065 ; free virtual = 28293
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 4     
+	   3 Input   18 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 3     
+	   3 Input   11 Bit       Adders := 1     
+	   2 Input   11 Bit       Adders := 1     
+	   3 Input   10 Bit       Adders := 1     
+	   2 Input   10 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 1     
+	   3 Input    8 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
++---Registers : 
+	              128 Bit    Registers := 3     
+	               32 Bit    Registers := 4     
+	               29 Bit    Registers := 1     
+	               16 Bit    Registers := 4     
+	               15 Bit    Registers := 9     
+	               14 Bit    Registers := 1     
+	               11 Bit    Registers := 2     
+	               10 Bit    Registers := 2     
+	                9 Bit    Registers := 3     
+	                8 Bit    Registers := 11    
+	                7 Bit    Registers := 3     
+	                6 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                3 Bit    Registers := 2     
+	                1 Bit    Registers := 44    
++---RAMs : 
+	             108K Bit	(864 X 128 bit)          RAMs := 1     
++---ROMs : 
+	                    ROMs := 2     
++---Muxes : 
+	   4 Input  128 Bit        Muxes := 1     
+	   2 Input  128 Bit        Muxes := 3     
+	   2 Input   34 Bit        Muxes := 10    
+	   5 Input   32 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 5     
+	   2 Input   24 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 4     
+	   6 Input   16 Bit        Muxes := 2     
+	   2 Input   15 Bit        Muxes := 10    
+	   2 Input   10 Bit        Muxes := 1     
+	   2 Input    9 Bit        Muxes := 5     
+	   3 Input    9 Bit        Muxes := 1     
+	   4 Input    9 Bit        Muxes := 1     
+	   6 Input    9 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 5     
+	   6 Input    8 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 4     
+	   2 Input    3 Bit        Muxes := 4     
+	   2 Input    2 Bit        Muxes := 5     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 37    
+	   6 Input    1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP product_q_reg, operation Mode is: (A2*B2)'.
+DSP Report: register mantissa_q_reg is absorbed into DSP product_q_reg.
+DSP Report: register scale_mantissa_q_reg is absorbed into DSP product_q_reg.
+DSP Report: register product_q_reg is absorbed into DSP product_q_reg.
+DSP Report: operator product_q0 is absorbed into DSP product_q_reg.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 3003.891 ; gain = 1424.395 ; free physical = 8264 ; free virtual = 27493
+---------------------------------------------------------------------------------
+ Sort Area is  product_q_reg_0 : 0 0 : 1366 1366 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++-------------------+-------------------+---------------+----------------+
+|Module Name        | RTL Object        | Depth x Width | Implemented As | 
++-------------------+-------------------+---------------+----------------+
+|bf16_quant_element | coefficient_floor | 128x15        | LUT            | 
+|bf16_quant_element | p_0_out           | 128x15        | LUT            | 
+|bf16_quant_params  | scale_q_reg       | 512x29        | Block RAM      | 
+|bf16_quant_element | coefficient_main  | 16384x15      | Block RAM      | 
++-------------------+-------------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++---------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name    | RTL Object | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++---------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|bf16_quantizer | memory_reg | 864 x 128(READ_FIRST)  | W |   | 864 x 128(WRITE_FIRST) |   | R | Port A and B     | 0      | 4      | 1,1,1,1         | 
++---------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name        | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|bf16_quant_element | (A2*B2)'    | 24     | 8      | -      | -      | 32     | 1    | 1    | -    | -    | -     | 1    | 0    | 
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 3003.891 ; gain = 1424.395 ; free physical = 8264 ; free virtual = 27493
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++---------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name    | RTL Object | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++---------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|bf16_quantizer | memory_reg | 864 x 128(READ_FIRST)  | W |   | 864 x 128(WRITE_FIRST) |   | R | Port A and B     | 0      | 4      | 1,1,1,1         | 
++---------------+------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance params/scale_q_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_43 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_44 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_45 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_46 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_47 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_48 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_49 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_50 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 3003.891 ; gain = 1424.395 ; free physical = 8268 ; free virtual = 27496
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 3032.703 ; gain = 1453.207 ; free physical = 8267 ; free virtual = 27495
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 3032.703 ; gain = 1453.207 ; free physical = 8267 ; free virtual = 27495
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 3032.703 ; gain = 1453.207 ; free physical = 8269 ; free virtual = 27497
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 3032.703 ; gain = 1453.207 ; free physical = 8269 ; free virtual = 27497
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 3032.703 ; gain = 1453.207 ; free physical = 8269 ; free virtual = 27497
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 3032.703 ; gain = 1453.207 ; free physical = 8269 ; free virtual = 27497
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name        | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|bf16_quant_element | (A'*B')'    | 24     | 8      | -      | -      | 32     | 1    | 1    | -    | -    | -     | 0    | 1    | 
++-------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |CARRY8          |    30|
+|2     |DSP_ALU         |     1|
+|3     |DSP_A_B_DATA    |     1|
+|4     |DSP_C_DATA      |     1|
+|5     |DSP_MULTIPLIER  |     1|
+|6     |DSP_M_DATA      |     1|
+|7     |DSP_OUTPUT      |     1|
+|8     |DSP_PREADD      |     1|
+|9     |DSP_PREADD_DATA |     1|
+|10    |LUT1            |     8|
+|11    |LUT2            |   167|
+|12    |LUT3            |   200|
+|13    |LUT4            |   202|
+|14    |LUT5            |   214|
+|15    |LUT6            |   466|
+|16    |MUXF7           |    17|
+|17    |MUXF8           |     1|
+|18    |RAMB18E2        |     2|
+|19    |RAMB36E2        |    11|
+|20    |FDRE            |   638|
++------+----------------+------+
+
+Report Instance Areas: 
++------+------------------+-------------------------------+------+
+|      |Instance          |Module                         |Cells |
++------+------------------+-------------------------------+------+
+|1     |top               |                               |  1964|
+|2     |  element         |bf16_quant_element             |  1120|
+|3     |    product_q_reg |\element/product_q_reg_funnel  |     8|
+|4     |  params          |bf16_quant_params              |   182|
++------+------------------+-------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 3032.703 ; gain = 1453.207 ; free physical = 8269 ; free virtual = 27497
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 3032.703 ; gain = 1453.207 ; free physical = 8269 ; free virtual = 27497
+Synthesis Optimization Complete : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 3032.711 ; gain = 1453.207 ; free physical = 8269 ; free virtual = 27497
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3047.578 ; gain = 0.000 ; free physical = 8420 ; free virtual = 27648
+INFO: [Netlist 29-17] Analyzing 49 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell params/scale_q_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3141.082 ; gain = 0.000 ; free physical = 8324 ; free virtual = 27552
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 1 instance 
+
+Synth Design complete | Checksum: 4741e5f2
+INFO: [Common 17-83] Releasing license: Synthesis
+31 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:20 ; elapsed = 00:00:18 . Memory (MB): peak = 3141.117 ; gain = 1561.656 ; free physical = 8324 ; free virtual = 27552
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2627.545; main = 2590.399; forked = 341.598
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3998.129; main = 3141.086; forked = 994.234
+# create_clock -name clk -period 4.000 [get_ports clk]
+# set_input_delay 0 -clock clk [get_ports -filter {DIRECTION == IN && NAME != clk}]
+# set_output_delay 0 -clock clk [get_ports -filter {DIRECTION == OUT}]
+# report_utilization -file [file join $output utilization.rpt]
+# report_timing_summary -file [file join $output timing.rpt]
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 4163.840 ; gain = 1022.723 ; free physical = 7525 ; free virtual = 26753
+# report_timing -max_paths 20 -file [file join $output critical.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 20 -nworst 1 -delay_type max -sort_by slack.
+# set source_ram [get_cells -quiet -hier -filter {REF_NAME =~ RAMB*}]
+# set replay [get_cells -quiet -hier -filter {NAME =~ *word_q_reg* || NAME =~ *read_q_reg*}]
+# set operand [get_cells -quiet -hier -filter {
+#     NAME =~ *mantissa_q_reg* || NAME =~ *scale_mantissa_q_reg* ||
+#     NAME =~ *operand_power_reg* || NAME =~ *operand_bank_reg* ||
+#     NAME =~ *operand_sign_reg* || NAME =~ *operand_last_reg* || NAME =~ *operand_error_reg*
+# }]
+# set product [get_cells -quiet -hier -filter {NAME =~ *product_q_reg* && NAME !~ *detect_product_q_reg*}]
+# set live_value [get_ports -quiet {in_data[*]}]
+# proc report_family {output label sources targets} {
+#     set filename [file join $output ${label}.rpt]
+#     if {![llength $sources] || ![llength $targets]} {
+#         set f [open $filename w]
+#         puts $f "NO_OBJECTS: sources=[llength $sources] targets=[llength $targets]"
+#         close $f
+#         return
+#     }
+#     set paths [get_timing_paths -quiet -setup -from $sources -to $targets -max_paths 1]
+#     if {![llength $paths]} {
+#         set f [open $filename w]
+#         puts $f "NO_PATH: sources=[llength $sources] targets=[llength $targets]"
+#         close $f
+#         return
+#     }
+#     report_timing -from $sources -to $targets -max_paths 10 -file $filename
+# }
+# report_family $output ram-to-operand $source_ram $operand
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+# report_family $output replay-to-operand $replay $operand
+# report_family $output operand-to-product $operand $product
+# report_family $output replay-to-product $replay $product
+# report_family $output live-input-to-product $live_value $product
+# set f [open [file join $output collections.txt] w]
+# foreach {name collection} [list ram $source_ram replay $replay operand $operand product $product live_input $live_value] {
+#     puts $f "$name [llength $collection]"
+# }
+# close $f
+# puts "QUANT_OPERAND_OOC output=$output"
+QUANT_OPERAND_OOC output=/home/kyle/fpga_transformer/.cache/rc6-quant-operand-worktree/build/quant_operand_probe/candidate
+INFO: [Common 17-206] Exiting Vivado at Wed Oct  7 16:04:01 2026...

@@ -1,0 +1,824 @@
+{
+  "passed": false,
+  "layer": 17,
+  "position": 0,
+  "stages": [
+    {
+      "stage": 0,
+      "name": "input_layernorm.output",
+      "elements": 2560,
+      "mismatches": 17,
+      "max_abs": 6.103515625e-05,
+      "examples": [
+        {
+          "element": 367,
+          "actual": 47896,
+          "expected": 47897
+        },
+        {
+          "element": 517,
+          "actual": 48015,
+          "expected": 48016
+        },
+        {
+          "element": 660,
+          "actual": 15096,
+          "expected": 15098
+        },
+        {
+          "element": 801,
+          "actual": 47751,
+          "expected": 47752
+        },
+        {
+          "element": 971,
+          "actual": 48000,
+          "expected": 48001
+        },
+        {
+          "element": 1021,
+          "actual": 48211,
+          "expected": 48212
+        },
+        {
+          "element": 1163,
+          "actual": 15237,
+          "expected": 15238
+        },
+        {
+          "element": 1354,
+          "actual": 47971,
+          "expected": 47973
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "self_attn.v_proj.output",
+      "elements": 640,
+      "mismatches": 291,
+      "max_abs": 0.0078125,
+      "examples": [
+        {
+          "element": 3,
+          "actual": 16147,
+          "expected": 16148
+        },
+        {
+          "element": 5,
+          "actual": 49020,
+          "expected": 49018
+        },
+        {
+          "element": 6,
+          "actual": 48914,
+          "expected": 48915
+        },
+        {
+          "element": 8,
+          "actual": 15795,
+          "expected": 15797
+        },
+        {
+          "element": 11,
+          "actual": 48825,
+          "expected": 48826
+        },
+        {
+          "element": 12,
+          "actual": 48648,
+          "expected": 48646
+        },
+        {
+          "element": 13,
+          "actual": 15839,
+          "expected": 15841
+        },
+        {
+          "element": 17,
+          "actual": 15896,
+          "expected": 15894
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "name": "q_rope",
+      "elements": 2560,
+      "mismatches": 466,
+      "max_abs": 0.0078125,
+      "examples": [
+        {
+          "element": 14,
+          "actual": 48556,
+          "expected": 48555
+        },
+        {
+          "element": 21,
+          "actual": 15823,
+          "expected": 15824
+        },
+        {
+          "element": 25,
+          "actual": 15400,
+          "expected": 15410
+        },
+        {
+          "element": 29,
+          "actual": 48824,
+          "expected": 48823
+        },
+        {
+          "element": 32,
+          "actual": 16066,
+          "expected": 16065
+        },
+        {
+          "element": 46,
+          "actual": 48802,
+          "expected": 48803
+        },
+        {
+          "element": 58,
+          "actual": 15951,
+          "expected": 15950
+        },
+        {
+          "element": 61,
+          "actual": 48878,
+          "expected": 48877
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "name": "k_rope",
+      "elements": 640,
+      "mismatches": 106,
+      "max_abs": 0.015625,
+      "examples": [
+        {
+          "element": 17,
+          "actual": 16127,
+          "expected": 16128
+        },
+        {
+          "element": 20,
+          "actual": 48698,
+          "expected": 48699
+        },
+        {
+          "element": 45,
+          "actual": 15613,
+          "expected": 15606
+        },
+        {
+          "element": 48,
+          "actual": 15726,
+          "expected": 15729
+        },
+        {
+          "element": 59,
+          "actual": 16132,
+          "expected": 16131
+        },
+        {
+          "element": 72,
+          "actual": 15631,
+          "expected": 15635
+        },
+        {
+          "element": 87,
+          "actual": 48643,
+          "expected": 48642
+        },
+        {
+          "element": 89,
+          "actual": 16137,
+          "expected": 16138
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "name": "self_attn.attn_sub_norm.input",
+      "elements": 2560,
+      "mismatches": 1164,
+      "max_abs": 0.0078125,
+      "examples": [
+        {
+          "element": 3,
+          "actual": 16147,
+          "expected": 16148
+        },
+        {
+          "element": 5,
+          "actual": 49020,
+          "expected": 49018
+        },
+        {
+          "element": 6,
+          "actual": 48914,
+          "expected": 48915
+        },
+        {
+          "element": 8,
+          "actual": 15795,
+          "expected": 15797
+        },
+        {
+          "element": 11,
+          "actual": 48825,
+          "expected": 48826
+        },
+        {
+          "element": 12,
+          "actual": 48648,
+          "expected": 48646
+        },
+        {
+          "element": 13,
+          "actual": 15839,
+          "expected": 15841
+        },
+        {
+          "element": 17,
+          "actual": 15896,
+          "expected": 15894
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "name": "self_attn.attn_sub_norm.output",
+      "elements": 2560,
+      "mismatches": 1056,
+      "max_abs": 0.01171875,
+      "examples": [
+        {
+          "element": 3,
+          "actual": 16102,
+          "expected": 16104
+        },
+        {
+          "element": 5,
+          "actual": 48973,
+          "expected": 48972
+        },
+        {
+          "element": 6,
+          "actual": 48852,
+          "expected": 48853
+        },
+        {
+          "element": 8,
+          "actual": 15763,
+          "expected": 15764
+        },
+        {
+          "element": 12,
+          "actual": 48612,
+          "expected": 48609
+        },
+        {
+          "element": 13,
+          "actual": 15791,
+          "expected": 15793
+        },
+        {
+          "element": 17,
+          "actual": 15860,
+          "expected": 15858
+        },
+        {
+          "element": 22,
+          "actual": 15748,
+          "expected": 15746
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "name": "self_attn.o_proj.output",
+      "elements": 2560,
+      "mismatches": 1833,
+      "max_abs": 2.0,
+      "examples": [
+        {
+          "element": 1,
+          "actual": 17042,
+          "expected": 17043
+        },
+        {
+          "element": 2,
+          "actual": 17086,
+          "expected": 17087
+        },
+        {
+          "element": 3,
+          "actual": 17059,
+          "expected": 17060
+        },
+        {
+          "element": 4,
+          "actual": 49660,
+          "expected": 49652
+        },
+        {
+          "element": 5,
+          "actual": 17051,
+          "expected": 17049
+        },
+        {
+          "element": 6,
+          "actual": 16900,
+          "expected": 16898
+        },
+        {
+          "element": 8,
+          "actual": 49515,
+          "expected": 49509
+        },
+        {
+          "element": 9,
+          "actual": 17075,
+          "expected": 17076
+        }
+      ]
+    },
+    {
+      "stage": 9,
+      "name": "post_attention_layernorm.input",
+      "elements": 2560,
+      "mismatches": 293,
+      "max_abs": 16.0,
+      "examples": [
+        {
+          "element": 1,
+          "actual": 50029,
+          "expected": 50028
+        },
+        {
+          "element": 5,
+          "actual": 50145,
+          "expected": 50146
+        },
+        {
+          "element": 33,
+          "actual": 50258,
+          "expected": 50259
+        },
+        {
+          "element": 40,
+          "actual": 17040,
+          "expected": 17042
+        },
+        {
+          "element": 60,
+          "actual": 49686,
+          "expected": 49688
+        },
+        {
+          "element": 63,
+          "actual": 50173,
+          "expected": 50172
+        },
+        {
+          "element": 64,
+          "actual": 17450,
+          "expected": 17449
+        },
+        {
+          "element": 71,
+          "actual": 17500,
+          "expected": 17499
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "name": "post_attention_layernorm.output",
+      "elements": 2560,
+      "mismatches": 251,
+      "max_abs": 0.0078125,
+      "examples": [
+        {
+          "element": 5,
+          "actual": 48686,
+          "expected": 48687
+        },
+        {
+          "element": 40,
+          "actual": 15584,
+          "expected": 15587
+        },
+        {
+          "element": 60,
+          "actual": 48255,
+          "expected": 48257
+        },
+        {
+          "element": 64,
+          "actual": 16012,
+          "expected": 16011
+        },
+        {
+          "element": 71,
+          "actual": 16035,
+          "expected": 16034
+        },
+        {
+          "element": 79,
+          "actual": 15672,
+          "expected": 15674
+        },
+        {
+          "element": 86,
+          "actual": 15398,
+          "expected": 15404
+        },
+        {
+          "element": 101,
+          "actual": 15972,
+          "expected": 15973
+        }
+      ]
+    },
+    {
+      "stage": 11,
+      "name": "mlp.gate_proj.output",
+      "elements": 6912,
+      "mismatches": 4791,
+      "max_abs": 1.5,
+      "examples": [
+        {
+          "element": 0,
+          "actual": 49749,
+          "expected": 49747
+        },
+        {
+          "element": 1,
+          "actual": 49494,
+          "expected": 49492
+        },
+        {
+          "element": 2,
+          "actual": 49695,
+          "expected": 49696
+        },
+        {
+          "element": 4,
+          "actual": 49602,
+          "expected": 49605
+        },
+        {
+          "element": 5,
+          "actual": 49665,
+          "expected": 49666
+        },
+        {
+          "element": 6,
+          "actual": 49782,
+          "expected": 49783
+        },
+        {
+          "element": 7,
+          "actual": 16936,
+          "expected": 16934
+        },
+        {
+          "element": 9,
+          "actual": 16410,
+          "expected": 16406
+        }
+      ]
+    },
+    {
+      "stage": 12,
+      "name": "mlp.up_proj.output",
+      "elements": 6912,
+      "mismatches": 4831,
+      "max_abs": 2.0,
+      "examples": [
+        {
+          "element": 0,
+          "actual": 16839,
+          "expected": 16835
+        },
+        {
+          "element": 1,
+          "actual": 49458,
+          "expected": 49461
+        },
+        {
+          "element": 2,
+          "actual": 49496,
+          "expected": 49495
+        },
+        {
+          "element": 4,
+          "actual": 16784,
+          "expected": 16786
+        },
+        {
+          "element": 6,
+          "actual": 49333,
+          "expected": 49331
+        },
+        {
+          "element": 7,
+          "actual": 49022,
+          "expected": 49023
+        },
+        {
+          "element": 9,
+          "actual": 49666,
+          "expected": 49667
+        },
+        {
+          "element": 10,
+          "actual": 49587,
+          "expected": 49589
+        }
+      ]
+    },
+    {
+      "stage": 13,
+      "name": "mlp.act_fn.output",
+      "elements": 6912,
+      "mismatches": 2336,
+      "max_abs": 256.0,
+      "examples": [
+        {
+          "element": 7,
+          "actual": 17628,
+          "expected": 17623
+        },
+        {
+          "element": 9,
+          "actual": 16569,
+          "expected": 16560
+        },
+        {
+          "element": 11,
+          "actual": 17043,
+          "expected": 17051
+        },
+        {
+          "element": 12,
+          "actual": 17375,
+          "expected": 17378
+        },
+        {
+          "element": 13,
+          "actual": 17074,
+          "expected": 17076
+        },
+        {
+          "element": 14,
+          "actual": 17201,
+          "expected": 17200
+        },
+        {
+          "element": 15,
+          "actual": 17769,
+          "expected": 17765
+        },
+        {
+          "element": 16,
+          "actual": 17608,
+          "expected": 17611
+        }
+      ]
+    },
+    {
+      "stage": 14,
+      "name": "mlp.ffn_sub_norm.input",
+      "elements": 6912,
+      "mismatches": 2905,
+      "max_abs": 65536.0,
+      "examples": [
+        {
+          "element": 7,
+          "actual": 50394,
+          "expected": 50390
+        },
+        {
+          "element": 9,
+          "actual": 49980,
+          "expected": 49972
+        },
+        {
+          "element": 11,
+          "actual": 50557,
+          "expected": 50565
+        },
+        {
+          "element": 12,
+          "actual": 17840,
+          "expected": 17846
+        },
+        {
+          "element": 13,
+          "actual": 50566,
+          "expected": 50568
+        },
+        {
+          "element": 14,
+          "actual": 17786,
+          "expected": 17781
+        },
+        {
+          "element": 15,
+          "actual": 50670,
+          "expected": 50658
+        },
+        {
+          "element": 16,
+          "actual": 50290,
+          "expected": 50203
+        }
+      ]
+    },
+    {
+      "stage": 15,
+      "name": "mlp.ffn_sub_norm.output",
+      "elements": 6912,
+      "mismatches": 2932,
+      "max_abs": 0.09375,
+      "examples": [
+        {
+          "element": 3,
+          "actual": 48874,
+          "expected": 48875
+        },
+        {
+          "element": 7,
+          "actual": 48226,
+          "expected": 48222
+        },
+        {
+          "element": 9,
+          "actual": 47802,
+          "expected": 47794
+        },
+        {
+          "element": 11,
+          "actual": 48414,
+          "expected": 48422
+        },
+        {
+          "element": 12,
+          "actual": 15699,
+          "expected": 15706
+        },
+        {
+          "element": 13,
+          "actual": 48403,
+          "expected": 48405
+        },
+        {
+          "element": 14,
+          "actual": 15552,
+          "expected": 15549
+        },
+        {
+          "element": 15,
+          "actual": 48417,
+          "expected": 48409
+        }
+      ]
+    },
+    {
+      "stage": 16,
+      "name": "mlp.down_proj.output",
+      "elements": 2560,
+      "mismatches": 2372,
+      "max_abs": 16.0,
+      "examples": [
+        {
+          "element": 0,
+          "actual": 17103,
+          "expected": 17098
+        },
+        {
+          "element": 2,
+          "actual": 16955,
+          "expected": 16947
+        },
+        {
+          "element": 3,
+          "actual": 49856,
+          "expected": 49859
+        },
+        {
+          "element": 4,
+          "actual": 16652,
+          "expected": 16619
+        },
+        {
+          "element": 5,
+          "actual": 49832,
+          "expected": 49833
+        },
+        {
+          "element": 6,
+          "actual": 49707,
+          "expected": 49712
+        },
+        {
+          "element": 7,
+          "actual": 49619,
+          "expected": 49612
+        },
+        {
+          "element": 8,
+          "actual": 49475,
+          "expected": 49486
+        }
+      ]
+    },
+    {
+      "stage": 17,
+      "name": "layer_output",
+      "elements": 2560,
+      "mismatches": 935,
+      "max_abs": 128.0,
+      "examples": [
+        {
+          "element": 0,
+          "actual": 50146,
+          "expected": 50148
+        },
+        {
+          "element": 1,
+          "actual": 49939,
+          "expected": 49938
+        },
+        {
+          "element": 17,
+          "actual": 50292,
+          "expected": 50291
+        },
+        {
+          "element": 23,
+          "actual": 17507,
+          "expected": 17506
+        },
+        {
+          "element": 24,
+          "actual": 17503,
+          "expected": 17502
+        },
+        {
+          "element": 27,
+          "actual": 17429,
+          "expected": 17428
+        },
+        {
+          "element": 28,
+          "actual": 50261,
+          "expected": 50262
+        },
+        {
+          "element": 29,
+          "actual": 50261,
+          "expected": 50262
+        }
+      ]
+    }
+  ],
+  "execution": {
+    "layer": 17,
+    "position": 0,
+    "status": 2,
+    "cycles": 1271995,
+    "stages": 4625,
+    "detail": 0,
+    "attention": 0,
+    "model_before_seconds": 33.972314,
+    "model_after_seconds": 33.658481,
+    "model_verified_bytes": 1179783168,
+    "execution_passed": true
+  },
+  "reference": {
+    "passed": true,
+    "layer": 17,
+    "position": 0,
+    "token": 128000,
+    "full_model_reference_sha256": "f506208fd64062a1c688db4994f92814081124ed45ebb2d6362a21f504041b3e",
+    "checkpoint_sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b",
+    "vectors_sha256": "6e46556272e4d46b21e5422c3e9b371fe3639a8ba47493811d1029ea2233d06d",
+    "input_sha256": "9260c3a0fba20b3fd5d96af80c51aa7d5003f7ea2941c3ede3cdbd121ea1db9d",
+    "generator_sha256": "cb90ef3cf4718553d3ac693d1c2c35dace3e2c1acb6060d1b976fe97c75bc10f",
+    "scope": "CPU intermediate probe using exact full-model input; not physical verification"
+  },
+  "capture_sha256": "25b979aaf47c96975b30d51cdff4e476aa772dc47dd3b3e0f86abd0473a85359",
+  "sources": {
+    "tools/layer_probe_analyze.py": "80bcd25d11db0c7bd17d0385a930c9468527f60d5f34b4ed47940a0b54e0ea5d",
+    "tools/attention_reference.py": "2d8d419a477adcab6e12ce7b8ab5bd09fcde896000d861409128d41f8407cd7a",
+    "tools/layer_board_fixtures.py": "428ffc6c71a535b8d8d52e58bd3c56ad410868672eeec6639c11c5049f2300eb",
+    "ps/layer_probe.c": "294a5d2a768c3b608825c682bba1b30e72185bdab41c18a9ff8f14d41d8a2210"
+  },
+  "scope": "Physical position-zero layer probe using verified full-model input; retained stages only"
+}

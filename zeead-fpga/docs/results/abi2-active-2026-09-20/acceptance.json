@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "source_commit": "19dd991",
+  "model_abi": 2,
+  "control_regression": true,
+  "layer_commands": 20,
+  "verified_stages": 126,
+  "verified_bf16_elements": 434560,
+  "projection_fixtures": 128,
+  "projection_rows": 364616,
+  "host_tests": 77,
+  "board_native_compilation": true,
+  "evidence": {
+    "layer-results.json": "b77b5560d260096473b2df55d8e801bf1426c2fcc9ea049c778d84dd0344b139",
+    "layer-fixtures.json": "fd9c9ee914239efafafe32ed88c76becb723ec0b3aef183673499cfe6bb76acd",
+    "control.log": "53096a8da6c2233957889111ccd79a304d58ecc1062d35cbdbc11fc4fb1ed870",
+    "matvec-fixtures.json": "ee4ab69988e972fa1f37f609c27488975894e018f093fd4afc0e697124ad23f8",
+    "control-results.json": "5931b241789f4e0ab3625a13197e53aec11ce6cfc91a12230e805697715a733c",
+    "board-native-build.log": "50e497f1e02b368b2d606963e6fef198a0d5183f047d60e66aedc5b67c393d07",
+    "model-verification.json": "b57ce4d346355a8a19a3c7762c8243a86d70092d538e30de5f7262f1bb59d0bd",
+    "layer.log": "3cb482f2168d6308387f5b6a33a933fe08430f8f83ece6df94d549bf1386743a",
+    "host-tests.log": "627955934b6702205d6d7f0f47a94142950ddc8e919eabe8e09b09793b1c4c6e",
+    "board-model-sha256.log": "606ea15020c632d2c5cad42ca7f09e624bc414208176ee4ff70770f19a1ca835"
+  },
+  "scope": "Pre-deployment acceptance: complete layer/control simulation, model packing and native compilation; full FPGA route and physical inference still pending",
+  "board_model_file_sha256": "757310a0169c55a4c42ab3ba96cb7a098cb6be8e4afc6df25d92c39057a6008e",
+  "board_candidate_directory": "/home/ubuntu/bitnet-performance-abi2"
+}

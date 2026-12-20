@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "scope": "Out-of-context synthesis and internal timing estimate only. No external IO delays or clock placement; not integrated routed timing.",
+  "part": "xck26-sfvc784-2LV-c",
+  "clock_hz": 100000000,
+  "luts": 38473,
+  "registers": 23720,
+  "bram_tiles": 4,
+  "dsps": 0,
+  "estimated_internal_wns_ns": 4.201,
+  "estimated_internal_whs_ns": 0.021,
+  "sources": {
+    "rtl/bitnet_board_pkg.sv": "7c03997992ef48278679d87d1db3b52f2c1d9c4fc8c076e18b3e89b4a8db6ccd",
+    "rtl/bitnet_model_pkg.sv": "1b494d8d8572d37e4b6645af4c5ebe57b03e280f573b9e98b7c3adcad9dac5a9",
+    "rtl/bitnet_layer_pkg.sv": "1573291cee8d26dd20bffe9ce08c57916776c0fb362f8c8652fc748d6e751562",
+    "rtl/axi_read_stream.sv": "e493bea58255a0e041446922452634283aee2205c2a322abbd940a29c1f2df7f",
+    "rtl/axi_write_stream.sv": "b6ede746e621aeacb76384a9a270bff160ee1e25d2a2e3d873dd43fc6e9305e3",
+    "rtl/lm_head_round.sv": "257a5454e28d99f518118ba658a81e721dfc20a498700c71252fea76575b0c11",
+    "rtl/lm_head_dot.sv": "5d423ad913173cad79430372aa0904bd43fc6702f2e29ac8621a053ea3fb41d9",
+    "rtl/lm_head_engine.sv": "4b2aa27348a3d816309d4c6663616f61a26a85227d0a6ecac61941b05fbdd1e1",
+    "rtl/lm_head_dma.sv": "abd3354ed76da0ac624f77ff6f190e45195ecd485217b6ddd96eccec431491f7",
+    "rtl/lm_head_partition_controller.sv": "d7c82ab997b90734b580b97dc626c019ab18f158df6b4b97246e738389e7cb91",
+    "rtl/lm_head_parallel_dma.sv": "25e8e42df595254594c3796882da6d6db70d2487380b2a9c4ed3b54d8d3e56fa",
+    "scripts/synth_parallel_head.tcl": "defe12588bff88d9bd6f4a1c3ba7baa62598c62a5bfdcdd42931e50d4e5f658d"
+  },
+  "reports": {
+    "utilization.rpt": "4d96abed1bb4eeb2963dac80261e124f72861309a52206d4d02a4f5cfd2fbb1d",
+    "timing.rpt": "4c825f51c952112952cda992099048c90728379eb258d922e821c02b6417b1a7"
+  },
+  "warnings": [
+    "Unused low AXI RRESP/BRESP bits: existing reader/writer checks the error bit; EXOKAY is not treated as an error.",
+    "HD.CLK_SRC unset in standalone synthesis; no placed clock skew estimate."
+  ]
+}

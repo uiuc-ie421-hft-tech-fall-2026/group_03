@@ -1,0 +1,3217 @@
+{
+  "passed": true,
+  "scope": "Synthetic token prompts; PL inference; no CPU equivalence claim",
+  "timing": "Host command wall time; prefill subtracts one hardware head duration, retaining overhead",
+  "power_scope": "INA260 VCC_SOM: combined SOM PS/PL/DDR, not isolated PL or wall power",
+  "sample_interval_seconds": 0.1,
+  "sensor": "/sys/devices/platform/axi/axi:ina260-u14/hwmon/hwmon2",
+  "boot_id": "12d06d1b-7659-4f1c-8344-b146a7b932d2",
+  "source_sha256": "360f297e20cd5a92ec74a8512bb29808961f837e0071310ceb1935745385d4d2",
+  "transport_sha256": "f885d7a95fd45fddaec8ff36ced3f2122637504a17e1ad630281a5878467df8b",
+  "cases": [
+    {
+      "context": 8,
+      "repeat": 0,
+      "prompt_ids": [
+        1502,
+        25,
+        22691,
+        0,
+        128009,
+        72803,
+        25,
+        220
+      ],
+      "prefill": {
+        "output_ids": [
+          9906
+        ],
+        "completion": {
+          "event": "done",
+          "status": 258,
+          "reason": 2,
+          "tokens": 1,
+          "generated_count": 1,
+          "append_position": 9,
+          "processing_position": 8,
+          "kv_prefix": 8,
+          "cycles_mod_2_32": 160298025,
+          "clock_hz": 100000000,
+          "last_head_cycles": 15476720,
+          "seconds": 1.603071977,
+          "first_token_seconds": 1.60302794,
+          "stop_requested": false
+        }
+      },
+      "decode": {
+        "output_ids": [
+          0,
+          2650,
+          649,
+          358,
+          7945,
+          499,
+          3432,
+          30
+        ],
+        "completion": {
+          "event": "done",
+          "status": 258,
+          "reason": 2,
+          "tokens": 8,
+          "generated_count": 8,
+          "append_position": 17,
+          "processing_position": 16,
+          "kv_prefix": 16,
+          "cycles_mod_2_32": 275759137,
+          "clock_hz": 100000000,
+          "last_head_cycles": 15476644,
+          "seconds": 2.757554843,
+          "first_token_seconds": 0.341047469,
+          "stop_requested": false
+        }
+      },
+      "metrics": {
+        "time_to_first_token_seconds": 1.60302794,
+        "prefill_plus_overhead_seconds": 1.448304777,
+        "prefill_plus_overhead_tokens_per_second": 5.523699242759593,
+        "head_seconds": 0.1547672,
+        "decode_tokens_per_second": 2.901120904379417
+      },
+      "repeat_matches": true
+    },
+    {
+      "context": 128,
+      "repeat": 0,
+      "prompt_ids": [
+        1502,
+        25,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        22691,
+        0,
+        128009,
+        72803,
+        25,
+        220
+      ],
+      "prefill": {
+        "output_ids": [
+          791
+        ],
+        "completion": {
+          "event": "done",
+          "status": 258,
+          "reason": 2,
+          "tokens": 1,
+          "generated_count": 1,
+          "append_position": 129,
+          "processing_position": 128,
+          "kv_prefix": 128,
+          "cycles_mod_2_32": 3185799107,
+          "clock_hz": 100000000,
+          "last_head_cycles": 15476658,
+          "seconds": 31.856733854,
+          "first_token_seconds": 31.856704685,
+          "stop_requested": false
+        }
+      },
+      "decode": {
+        "output_ids": [
+          4320,
+          374,
+          220,
+          15,
+          13,
+          578,
+          4320,
+          374
+        ],
+        "completion": {
+          "event": "done",
+          "status": 258,
+          "reason": 2,
+          "tokens": 8,
+          "generated_count": 8,
+          "append_position": 137,
+          "processing_position": 136,
+          "kv_prefix": 136,
+          "cycles_mod_2_32": 382539400,
+          "clock_hz": 100000000,
+          "last_head_cycles": 15476662,
+          "seconds": 3.825340568,
+          "first_token_seconds": 0.474487806,
+          "stop_requested": false
+        }
+      },
+      "metrics": {
+        "time_to_first_token_seconds": 31.856704685,
+        "prefill_plus_overhead_seconds": 31.701967274,
+        "prefill_plus_overhead_tokens_per_second": 4.037604319432179,
+        "head_seconds": 0.15476658,
+        "decode_tokens_per_second": 2.0913170625701003
+      },
+      "repeat_matches": true
+    }
+  ],
+  "power": {
+    "128/0/decode": {
+      "samples": 38,
+      "mean_watts": 3.7510526315789474,
+      "min_watts": 3.37,
+      "max_watts": 4.22
+    },
+    "128/0/prefill": {
+      "samples": 316,
+      "mean_watts": 3.6795569620253166,
+      "min_watts": 3.42,
+      "max_watts": 4.35
+    },
+    "8/0/decode": {
+      "samples": 28,
+      "mean_watts": 4.003571428571428,
+      "min_watts": 3.71,
+      "max_watts": 4.23
+    },
+    "8/0/prefill": {
+      "samples": 16,
+      "mean_watts": 3.83875,
+      "min_watts": 3.4,
+      "max_watts": 4.22
+    },
+    "between_cases": {
+      "samples": 1,
+      "mean_watts": 3.37,
+      "min_watts": 3.37,
+      "max_watts": 3.37
+    },
+    "idle": {
+      "samples": 20,
+      "mean_watts": 3.139,
+      "min_watts": 3.1,
+      "max_watts": 3.41
+    }
+  },
+  "power_samples": [
+    {
+      "monotonic_seconds": 1248.824325898,
+      "phase": "idle",
+      "watts": 3.3
+    },
+    {
+      "monotonic_seconds": 1248.925519392,
+      "phase": "idle",
+      "watts": 3.13
+    },
+    {
+      "monotonic_seconds": 1249.02644389,
+      "phase": "idle",
+      "watts": 3.11
+    },
+    {
+      "monotonic_seconds": 1249.127038676,
+      "phase": "idle",
+      "watts": 3.12
+    },
+    {
+      "monotonic_seconds": 1249.22784402,
+      "phase": "idle",
+      "watts": 3.41
+    },
+    {
+      "monotonic_seconds": 1249.328777398,
+      "phase": "idle",
+      "watts": 3.12
+    },
+    {
+      "monotonic_seconds": 1249.429599221,
+      "phase": "idle",
+      "watts": 3.11
+    },
+    {
+      "monotonic_seconds": 1249.530240034,
+      "phase": "idle",
+      "watts": 3.11
+    },
+    {
+      "monotonic_seconds": 1249.630890627,
+      "phase": "idle",
+      "watts": 3.11
+    },
+    {
+      "monotonic_seconds": 1249.731439789,
+      "phase": "idle",
+      "watts": 3.11
+    },
+    {
+      "monotonic_seconds": 1249.831943333,
+      "phase": "idle",
+      "watts": 3.1
+    },
+    {
+      "monotonic_seconds": 1249.932640227,
+      "phase": "idle",
+      "watts": 3.1
+    },
+    {
+      "monotonic_seconds": 1250.033249926,
+      "phase": "idle",
+      "watts": 3.13
+    },
+    {
+      "monotonic_seconds": 1250.133851025,
+      "phase": "idle",
+      "watts": 3.13
+    },
+    {
+      "monotonic_seconds": 1250.23452911,
+      "phase": "idle",
+      "watts": 3.12
+    },
+    {
+      "monotonic_seconds": 1250.335121329,
+      "phase": "idle",
+      "watts": 3.11
+    },
+    {
+      "monotonic_seconds": 1250.435662241,
+      "phase": "idle",
+      "watts": 3.11
+    },
+    {
+      "monotonic_seconds": 1250.536222143,
+      "phase": "idle",
+      "watts": 3.12
+    },
+    {
+      "monotonic_seconds": 1250.636841391,
+      "phase": "idle",
+      "watts": 3.11
+    },
+    {
+      "monotonic_seconds": 1250.737440614,
+      "phase": "idle",
+      "watts": 3.12
+    },
+    {
+      "monotonic_seconds": 1250.838124612,
+      "phase": "8/0/prefill",
+      "watts": 3.4
+    },
+    {
+      "monotonic_seconds": 1250.939096215,
+      "phase": "8/0/prefill",
+      "watts": 3.86
+    },
+    {
+      "monotonic_seconds": 1251.039754934,
+      "phase": "8/0/prefill",
+      "watts": 3.83
+    },
+    {
+      "monotonic_seconds": 1251.140544887,
+      "phase": "8/0/prefill",
+      "watts": 3.84
+    },
+    {
+      "monotonic_seconds": 1251.241178818,
+      "phase": "8/0/prefill",
+      "watts": 3.82
+    },
+    {
+      "monotonic_seconds": 1251.341811949,
+      "phase": "8/0/prefill",
+      "watts": 3.83
+    },
+    {
+      "monotonic_seconds": 1251.442728934,
+      "phase": "8/0/prefill",
+      "watts": 3.82
+    },
+    {
+      "monotonic_seconds": 1251.543503148,
+      "phase": "8/0/prefill",
+      "watts": 3.91
+    },
+    {
+      "monotonic_seconds": 1251.644271375,
+      "phase": "8/0/prefill",
+      "watts": 3.91
+    },
+    {
+      "monotonic_seconds": 1251.744797635,
+      "phase": "8/0/prefill",
+      "watts": 3.8
+    },
+    {
+      "monotonic_seconds": 1251.845386261,
+      "phase": "8/0/prefill",
+      "watts": 3.88
+    },
+    {
+      "monotonic_seconds": 1251.94593279,
+      "phase": "8/0/prefill",
+      "watts": 3.77
+    },
+    {
+      "monotonic_seconds": 1252.046468909,
+      "phase": "8/0/prefill",
+      "watts": 3.89
+    },
+    {
+      "monotonic_seconds": 1252.147102923,
+      "phase": "8/0/prefill",
+      "watts": 3.85
+    },
+    {
+      "monotonic_seconds": 1252.247752236,
+      "phase": "8/0/prefill",
+      "watts": 3.79
+    },
+    {
+      "monotonic_seconds": 1252.348495675,
+      "phase": "8/0/prefill",
+      "watts": 4.22
+    },
+    {
+      "monotonic_seconds": 1252.449547227,
+      "phase": "8/0/decode",
+      "watts": 3.82
+    },
+    {
+      "monotonic_seconds": 1252.550268996,
+      "phase": "8/0/decode",
+      "watts": 3.84
+    },
+    {
+      "monotonic_seconds": 1252.651036791,
+      "phase": "8/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1252.751616671,
+      "phase": "8/0/decode",
+      "watts": 4.22
+    },
+    {
+      "monotonic_seconds": 1252.852152624,
+      "phase": "8/0/decode",
+      "watts": 3.81
+    },
+    {
+      "monotonic_seconds": 1252.952720034,
+      "phase": "8/0/decode",
+      "watts": 3.88
+    },
+    {
+      "monotonic_seconds": 1253.053255977,
+      "phase": "8/0/decode",
+      "watts": 4.23
+    },
+    {
+      "monotonic_seconds": 1253.153977069,
+      "phase": "8/0/decode",
+      "watts": 3.71
+    },
+    {
+      "monotonic_seconds": 1253.254656624,
+      "phase": "8/0/decode",
+      "watts": 3.82
+    },
+    {
+      "monotonic_seconds": 1253.355241924,
+      "phase": "8/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1253.456095709,
+      "phase": "8/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1253.556710528,
+      "phase": "8/0/decode",
+      "watts": 3.75
+    },
+    {
+      "monotonic_seconds": 1253.657301487,
+      "phase": "8/0/decode",
+      "watts": 4.02
+    },
+    {
+      "monotonic_seconds": 1253.758126567,
+      "phase": "8/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1253.858866371,
+      "phase": "8/0/decode",
+      "watts": 4.18
+    },
+    {
+      "monotonic_seconds": 1253.959895631,
+      "phase": "8/0/decode",
+      "watts": 3.71
+    },
+    {
+      "monotonic_seconds": 1254.060882923,
+      "phase": "8/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1254.161530203,
+      "phase": "8/0/decode",
+      "watts": 3.91
+    },
+    {
+      "monotonic_seconds": 1254.262183822,
+      "phase": "8/0/decode",
+      "watts": 3.73
+    },
+    {
+      "monotonic_seconds": 1254.36285779,
+      "phase": "8/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1254.463544097,
+      "phase": "8/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1254.564080592,
+      "phase": "8/0/decode",
+      "watts": 3.81
+    },
+    {
+      "monotonic_seconds": 1254.664815831,
+      "phase": "8/0/decode",
+      "watts": 3.92
+    },
+    {
+      "monotonic_seconds": 1254.765342299,
+      "phase": "8/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1254.865918095,
+      "phase": "8/0/decode",
+      "watts": 3.76
+    },
+    {
+      "monotonic_seconds": 1254.966564258,
+      "phase": "8/0/decode",
+      "watts": 3.88
+    },
+    {
+      "monotonic_seconds": 1255.067138173,
+      "phase": "8/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1255.167751177,
+      "phase": "8/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1255.268349862,
+      "phase": "128/0/prefill",
+      "watts": 3.88
+    },
+    {
+      "monotonic_seconds": 1255.369212643,
+      "phase": "128/0/prefill",
+      "watts": 4.0
+    },
+    {
+      "monotonic_seconds": 1255.469996659,
+      "phase": "128/0/prefill",
+      "watts": 3.95
+    },
+    {
+      "monotonic_seconds": 1255.570883169,
+      "phase": "128/0/prefill",
+      "watts": 3.84
+    },
+    {
+      "monotonic_seconds": 1255.671575506,
+      "phase": "128/0/prefill",
+      "watts": 3.81
+    },
+    {
+      "monotonic_seconds": 1255.772248809,
+      "phase": "128/0/prefill",
+      "watts": 3.93
+    },
+    {
+      "monotonic_seconds": 1255.873007978,
+      "phase": "128/0/prefill",
+      "watts": 3.78
+    },
+    {
+      "monotonic_seconds": 1255.973536929,
+      "phase": "128/0/prefill",
+      "watts": 3.77
+    },
+    {
+      "monotonic_seconds": 1256.074111677,
+      "phase": "128/0/prefill",
+      "watts": 3.85
+    },
+    {
+      "monotonic_seconds": 1256.174779671,
+      "phase": "128/0/prefill",
+      "watts": 3.82
+    },
+    {
+      "monotonic_seconds": 1256.275306562,
+      "phase": "128/0/prefill",
+      "watts": 3.83
+    },
+    {
+      "monotonic_seconds": 1256.375861322,
+      "phase": "128/0/prefill",
+      "watts": 3.91
+    },
+    {
+      "monotonic_seconds": 1256.476495047,
+      "phase": "128/0/prefill",
+      "watts": 3.83
+    },
+    {
+      "monotonic_seconds": 1256.577355771,
+      "phase": "128/0/prefill",
+      "watts": 3.79
+    },
+    {
+      "monotonic_seconds": 1256.678291221,
+      "phase": "128/0/prefill",
+      "watts": 3.75
+    },
+    {
+      "monotonic_seconds": 1256.778888801,
+      "phase": "128/0/prefill",
+      "watts": 3.76
+    },
+    {
+      "monotonic_seconds": 1256.879614714,
+      "phase": "128/0/prefill",
+      "watts": 3.87
+    },
+    {
+      "monotonic_seconds": 1256.980255602,
+      "phase": "128/0/prefill",
+      "watts": 3.79
+    },
+    {
+      "monotonic_seconds": 1257.081166096,
+      "phase": "128/0/prefill",
+      "watts": 3.77
+    },
+    {
+      "monotonic_seconds": 1257.182224602,
+      "phase": "128/0/prefill",
+      "watts": 3.75
+    },
+    {
+      "monotonic_seconds": 1257.283046011,
+      "phase": "128/0/prefill",
+      "watts": 3.81
+    },
+    {
+      "monotonic_seconds": 1257.383681369,
+      "phase": "128/0/prefill",
+      "watts": 3.72
+    },
+    {
+      "monotonic_seconds": 1257.484297538,
+      "phase": "128/0/prefill",
+      "watts": 3.81
+    },
+    {
+      "monotonic_seconds": 1257.584999583,
+      "phase": "128/0/prefill",
+      "watts": 3.87
+    },
+    {
+      "monotonic_seconds": 1257.685800065,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1257.786571088,
+      "phase": "128/0/prefill",
+      "watts": 3.93
+    },
+    {
+      "monotonic_seconds": 1257.88737523,
+      "phase": "128/0/prefill",
+      "watts": 3.85
+    },
+    {
+      "monotonic_seconds": 1257.988128114,
+      "phase": "128/0/prefill",
+      "watts": 3.7
+    },
+    {
+      "monotonic_seconds": 1258.088782573,
+      "phase": "128/0/prefill",
+      "watts": 3.78
+    },
+    {
+      "monotonic_seconds": 1258.189582835,
+      "phase": "128/0/prefill",
+      "watts": 3.84
+    },
+    {
+      "monotonic_seconds": 1258.290196567,
+      "phase": "128/0/prefill",
+      "watts": 3.85
+    },
+    {
+      "monotonic_seconds": 1258.390822997,
+      "phase": "128/0/prefill",
+      "watts": 3.74
+    },
+    {
+      "monotonic_seconds": 1258.491450568,
+      "phase": "128/0/prefill",
+      "watts": 4.12
+    },
+    {
+      "monotonic_seconds": 1258.592340029,
+      "phase": "128/0/prefill",
+      "watts": 3.85
+    },
+    {
+      "monotonic_seconds": 1258.693145963,
+      "phase": "128/0/prefill",
+      "watts": 3.89
+    },
+    {
+      "monotonic_seconds": 1258.793725138,
+      "phase": "128/0/prefill",
+      "watts": 3.87
+    },
+    {
+      "monotonic_seconds": 1258.894435296,
+      "phase": "128/0/prefill",
+      "watts": 4.16
+    },
+    {
+      "monotonic_seconds": 1258.995228171,
+      "phase": "128/0/prefill",
+      "watts": 3.88
+    },
+    {
+      "monotonic_seconds": 1259.096030785,
+      "phase": "128/0/prefill",
+      "watts": 3.83
+    },
+    {
+      "monotonic_seconds": 1259.196713665,
+      "phase": "128/0/prefill",
+      "watts": 3.74
+    },
+    {
+      "monotonic_seconds": 1259.297399894,
+      "phase": "128/0/prefill",
+      "watts": 3.73
+    },
+    {
+      "monotonic_seconds": 1259.398001538,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1259.49864156,
+      "phase": "128/0/prefill",
+      "watts": 3.73
+    },
+    {
+      "monotonic_seconds": 1259.599247491,
+      "phase": "128/0/prefill",
+      "watts": 3.78
+    },
+    {
+      "monotonic_seconds": 1259.700030078,
+      "phase": "128/0/prefill",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1259.800673281,
+      "phase": "128/0/prefill",
+      "watts": 3.72
+    },
+    {
+      "monotonic_seconds": 1259.901333065,
+      "phase": "128/0/prefill",
+      "watts": 3.88
+    },
+    {
+      "monotonic_seconds": 1260.00193903,
+      "phase": "128/0/prefill",
+      "watts": 3.97
+    },
+    {
+      "monotonic_seconds": 1260.102800123,
+      "phase": "128/0/prefill",
+      "watts": 3.85
+    },
+    {
+      "monotonic_seconds": 1260.20378942,
+      "phase": "128/0/prefill",
+      "watts": 3.84
+    },
+    {
+      "monotonic_seconds": 1260.304671082,
+      "phase": "128/0/prefill",
+      "watts": 3.81
+    },
+    {
+      "monotonic_seconds": 1260.405415801,
+      "phase": "128/0/prefill",
+      "watts": 3.82
+    },
+    {
+      "monotonic_seconds": 1260.506009478,
+      "phase": "128/0/prefill",
+      "watts": 3.84
+    },
+    {
+      "monotonic_seconds": 1260.606532826,
+      "phase": "128/0/prefill",
+      "watts": 3.82
+    },
+    {
+      "monotonic_seconds": 1260.707170582,
+      "phase": "128/0/prefill",
+      "watts": 3.8
+    },
+    {
+      "monotonic_seconds": 1260.807697064,
+      "phase": "128/0/prefill",
+      "watts": 3.75
+    },
+    {
+      "monotonic_seconds": 1260.908355438,
+      "phase": "128/0/prefill",
+      "watts": 3.82
+    },
+    {
+      "monotonic_seconds": 1261.00887787,
+      "phase": "128/0/prefill",
+      "watts": 3.76
+    },
+    {
+      "monotonic_seconds": 1261.109407401,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1261.210106054,
+      "phase": "128/0/prefill",
+      "watts": 3.73
+    },
+    {
+      "monotonic_seconds": 1261.310631126,
+      "phase": "128/0/prefill",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1261.41130132,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1261.51184782,
+      "phase": "128/0/prefill",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1261.6124454,
+      "phase": "128/0/prefill",
+      "watts": 3.83
+    },
+    {
+      "monotonic_seconds": 1261.713300967,
+      "phase": "128/0/prefill",
+      "watts": 3.78
+    },
+    {
+      "monotonic_seconds": 1261.813895567,
+      "phase": "128/0/prefill",
+      "watts": 3.81
+    },
+    {
+      "monotonic_seconds": 1261.91463006,
+      "phase": "128/0/prefill",
+      "watts": 3.71
+    },
+    {
+      "monotonic_seconds": 1262.015160672,
+      "phase": "128/0/prefill",
+      "watts": 3.91
+    },
+    {
+      "monotonic_seconds": 1262.115708234,
+      "phase": "128/0/prefill",
+      "watts": 3.75
+    },
+    {
+      "monotonic_seconds": 1262.216341452,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1262.316953381,
+      "phase": "128/0/prefill",
+      "watts": 3.74
+    },
+    {
+      "monotonic_seconds": 1262.417503472,
+      "phase": "128/0/prefill",
+      "watts": 3.76
+    },
+    {
+      "monotonic_seconds": 1262.518019356,
+      "phase": "128/0/prefill",
+      "watts": 3.77
+    },
+    {
+      "monotonic_seconds": 1262.618762243,
+      "phase": "128/0/prefill",
+      "watts": 3.81
+    },
+    {
+      "monotonic_seconds": 1262.719421451,
+      "phase": "128/0/prefill",
+      "watts": 3.82
+    },
+    {
+      "monotonic_seconds": 1262.820082259,
+      "phase": "128/0/prefill",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1262.920764195,
+      "phase": "128/0/prefill",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1263.021390095,
+      "phase": "128/0/prefill",
+      "watts": 3.69
+    },
+    {
+      "monotonic_seconds": 1263.122030454,
+      "phase": "128/0/prefill",
+      "watts": 4.03
+    },
+    {
+      "monotonic_seconds": 1263.223043885,
+      "phase": "128/0/prefill",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1263.323896184,
+      "phase": "128/0/prefill",
+      "watts": 3.81
+    },
+    {
+      "monotonic_seconds": 1263.424567261,
+      "phase": "128/0/prefill",
+      "watts": 3.78
+    },
+    {
+      "monotonic_seconds": 1263.525105275,
+      "phase": "128/0/prefill",
+      "watts": 3.8
+    },
+    {
+      "monotonic_seconds": 1263.625809838,
+      "phase": "128/0/prefill",
+      "watts": 3.74
+    },
+    {
+      "monotonic_seconds": 1263.726461557,
+      "phase": "128/0/prefill",
+      "watts": 3.75
+    },
+    {
+      "monotonic_seconds": 1263.826997022,
+      "phase": "128/0/prefill",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1263.927674871,
+      "phase": "128/0/prefill",
+      "watts": 3.75
+    },
+    {
+      "monotonic_seconds": 1264.028494653,
+      "phase": "128/0/prefill",
+      "watts": 3.76
+    },
+    {
+      "monotonic_seconds": 1264.12918538,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1264.229928426,
+      "phase": "128/0/prefill",
+      "watts": 3.62
+    },
+    {
+      "monotonic_seconds": 1264.33048353,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1264.431056523,
+      "phase": "128/0/prefill",
+      "watts": 3.64
+    },
+    {
+      "monotonic_seconds": 1264.531585579,
+      "phase": "128/0/prefill",
+      "watts": 3.64
+    },
+    {
+      "monotonic_seconds": 1264.632234598,
+      "phase": "128/0/prefill",
+      "watts": 3.72
+    },
+    {
+      "monotonic_seconds": 1264.733173246,
+      "phase": "128/0/prefill",
+      "watts": 3.7
+    },
+    {
+      "monotonic_seconds": 1264.834058395,
+      "phase": "128/0/prefill",
+      "watts": 3.72
+    },
+    {
+      "monotonic_seconds": 1264.934900257,
+      "phase": "128/0/prefill",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1265.035543649,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1265.136120713,
+      "phase": "128/0/prefill",
+      "watts": 3.55
+    },
+    {
+      "monotonic_seconds": 1265.23664674,
+      "phase": "128/0/prefill",
+      "watts": 3.79
+    },
+    {
+      "monotonic_seconds": 1265.337163437,
+      "phase": "128/0/prefill",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1265.437749431,
+      "phase": "128/0/prefill",
+      "watts": 3.76
+    },
+    {
+      "monotonic_seconds": 1265.538476608,
+      "phase": "128/0/prefill",
+      "watts": 3.72
+    },
+    {
+      "monotonic_seconds": 1265.639022746,
+      "phase": "128/0/prefill",
+      "watts": 3.62
+    },
+    {
+      "monotonic_seconds": 1265.739790662,
+      "phase": "128/0/prefill",
+      "watts": 3.71
+    },
+    {
+      "monotonic_seconds": 1265.840365868,
+      "phase": "128/0/prefill",
+      "watts": 3.81
+    },
+    {
+      "monotonic_seconds": 1265.941141554,
+      "phase": "128/0/prefill",
+      "watts": 3.64
+    },
+    {
+      "monotonic_seconds": 1266.041987477,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1266.14282521,
+      "phase": "128/0/prefill",
+      "watts": 3.72
+    },
+    {
+      "monotonic_seconds": 1266.24350698,
+      "phase": "128/0/prefill",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1266.3444176,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1266.445151228,
+      "phase": "128/0/prefill",
+      "watts": 3.63
+    },
+    {
+      "monotonic_seconds": 1266.545733733,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1266.646300164,
+      "phase": "128/0/prefill",
+      "watts": 3.73
+    },
+    {
+      "monotonic_seconds": 1266.747210755,
+      "phase": "128/0/prefill",
+      "watts": 3.72
+    },
+    {
+      "monotonic_seconds": 1266.847906915,
+      "phase": "128/0/prefill",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1266.948564847,
+      "phase": "128/0/prefill",
+      "watts": 3.79
+    },
+    {
+      "monotonic_seconds": 1267.049123454,
+      "phase": "128/0/prefill",
+      "watts": 3.63
+    },
+    {
+      "monotonic_seconds": 1267.149899951,
+      "phase": "128/0/prefill",
+      "watts": 3.71
+    },
+    {
+      "monotonic_seconds": 1267.250559624,
+      "phase": "128/0/prefill",
+      "watts": 3.73
+    },
+    {
+      "monotonic_seconds": 1267.351081132,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1267.451670738,
+      "phase": "128/0/prefill",
+      "watts": 3.7
+    },
+    {
+      "monotonic_seconds": 1267.552251174,
+      "phase": "128/0/prefill",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1267.652840197,
+      "phase": "128/0/prefill",
+      "watts": 3.71
+    },
+    {
+      "monotonic_seconds": 1267.753382205,
+      "phase": "128/0/prefill",
+      "watts": 3.9
+    },
+    {
+      "monotonic_seconds": 1267.854353224,
+      "phase": "128/0/prefill",
+      "watts": 3.7
+    },
+    {
+      "monotonic_seconds": 1267.955122502,
+      "phase": "128/0/prefill",
+      "watts": 3.77
+    },
+    {
+      "monotonic_seconds": 1268.055918279,
+      "phase": "128/0/prefill",
+      "watts": 3.64
+    },
+    {
+      "monotonic_seconds": 1268.156560552,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1268.257099701,
+      "phase": "128/0/prefill",
+      "watts": 3.74
+    },
+    {
+      "monotonic_seconds": 1268.35761954,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1268.458388858,
+      "phase": "128/0/prefill",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1268.558953815,
+      "phase": "128/0/prefill",
+      "watts": 3.54
+    },
+    {
+      "monotonic_seconds": 1268.659659376,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1268.760335699,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1268.86103729,
+      "phase": "128/0/prefill",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1268.961591039,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1269.062620295,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1269.163328787,
+      "phase": "128/0/prefill",
+      "watts": 3.72
+    },
+    {
+      "monotonic_seconds": 1269.26398131,
+      "phase": "128/0/prefill",
+      "watts": 3.88
+    },
+    {
+      "monotonic_seconds": 1269.364782457,
+      "phase": "128/0/prefill",
+      "watts": 3.74
+    },
+    {
+      "monotonic_seconds": 1269.465721098,
+      "phase": "128/0/prefill",
+      "watts": 3.73
+    },
+    {
+      "monotonic_seconds": 1269.56641616,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1269.667322255,
+      "phase": "128/0/prefill",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1269.76795296,
+      "phase": "128/0/prefill",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1269.868502319,
+      "phase": "128/0/prefill",
+      "watts": 3.71
+    },
+    {
+      "monotonic_seconds": 1269.969460329,
+      "phase": "128/0/prefill",
+      "watts": 3.72
+    },
+    {
+      "monotonic_seconds": 1270.070167921,
+      "phase": "128/0/prefill",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1270.17093619,
+      "phase": "128/0/prefill",
+      "watts": 3.64
+    },
+    {
+      "monotonic_seconds": 1270.271559555,
+      "phase": "128/0/prefill",
+      "watts": 3.71
+    },
+    {
+      "monotonic_seconds": 1270.37219365,
+      "phase": "128/0/prefill",
+      "watts": 3.64
+    },
+    {
+      "monotonic_seconds": 1270.472764078,
+      "phase": "128/0/prefill",
+      "watts": 3.63
+    },
+    {
+      "monotonic_seconds": 1270.573332356,
+      "phase": "128/0/prefill",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1270.673932579,
+      "phase": "128/0/prefill",
+      "watts": 3.62
+    },
+    {
+      "monotonic_seconds": 1270.774515376,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1270.875202299,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1270.97614478,
+      "phase": "128/0/prefill",
+      "watts": 3.7
+    },
+    {
+      "monotonic_seconds": 1271.076864681,
+      "phase": "128/0/prefill",
+      "watts": 3.63
+    },
+    {
+      "monotonic_seconds": 1271.177626341,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1271.27816695,
+      "phase": "128/0/prefill",
+      "watts": 3.7
+    },
+    {
+      "monotonic_seconds": 1271.378757967,
+      "phase": "128/0/prefill",
+      "watts": 3.7
+    },
+    {
+      "monotonic_seconds": 1271.479369363,
+      "phase": "128/0/prefill",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1271.57997363,
+      "phase": "128/0/prefill",
+      "watts": 3.63
+    },
+    {
+      "monotonic_seconds": 1271.680592594,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1271.781307096,
+      "phase": "128/0/prefill",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1271.882110983,
+      "phase": "128/0/prefill",
+      "watts": 3.7
+    },
+    {
+      "monotonic_seconds": 1271.98293984,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1272.083643252,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1272.184336005,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1272.284874294,
+      "phase": "128/0/prefill",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1272.385650593,
+      "phase": "128/0/prefill",
+      "watts": 3.83
+    },
+    {
+      "monotonic_seconds": 1272.48669437,
+      "phase": "128/0/prefill",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1272.58748224,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1272.688146723,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1272.78875427,
+      "phase": "128/0/prefill",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1272.889542098,
+      "phase": "128/0/prefill",
+      "watts": 3.6
+    },
+    {
+      "monotonic_seconds": 1272.990368165,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1273.091082586,
+      "phase": "128/0/prefill",
+      "watts": 3.64
+    },
+    {
+      "monotonic_seconds": 1273.191856095,
+      "phase": "128/0/prefill",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1273.292527408,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1273.393221141,
+      "phase": "128/0/prefill",
+      "watts": 3.63
+    },
+    {
+      "monotonic_seconds": 1273.493887285,
+      "phase": "128/0/prefill",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1273.594592571,
+      "phase": "128/0/prefill",
+      "watts": 3.69
+    },
+    {
+      "monotonic_seconds": 1273.695187667,
+      "phase": "128/0/prefill",
+      "watts": 3.6
+    },
+    {
+      "monotonic_seconds": 1273.795757205,
+      "phase": "128/0/prefill",
+      "watts": 3.6
+    },
+    {
+      "monotonic_seconds": 1273.896316353,
+      "phase": "128/0/prefill",
+      "watts": 3.87
+    },
+    {
+      "monotonic_seconds": 1273.99712199,
+      "phase": "128/0/prefill",
+      "watts": 3.64
+    },
+    {
+      "monotonic_seconds": 1274.098026143,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1274.198747834,
+      "phase": "128/0/prefill",
+      "watts": 3.69
+    },
+    {
+      "monotonic_seconds": 1274.299371339,
+      "phase": "128/0/prefill",
+      "watts": 3.55
+    },
+    {
+      "monotonic_seconds": 1274.399956036,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1274.500803572,
+      "phase": "128/0/prefill",
+      "watts": 3.7
+    },
+    {
+      "monotonic_seconds": 1274.601369996,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1274.701910324,
+      "phase": "128/0/prefill",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1274.802430983,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1274.90301085,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1275.003615676,
+      "phase": "128/0/prefill",
+      "watts": 3.7
+    },
+    {
+      "monotonic_seconds": 1275.104368445,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1275.20497592,
+      "phase": "128/0/prefill",
+      "watts": 3.62
+    },
+    {
+      "monotonic_seconds": 1275.305589546,
+      "phase": "128/0/prefill",
+      "watts": 3.6
+    },
+    {
+      "monotonic_seconds": 1275.406253519,
+      "phase": "128/0/prefill",
+      "watts": 3.6
+    },
+    {
+      "monotonic_seconds": 1275.506888213,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1275.60787365,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1275.70859745,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1275.809210164,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1275.909979022,
+      "phase": "128/0/prefill",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1276.010575867,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1276.111114775,
+      "phase": "128/0/prefill",
+      "watts": 3.54
+    },
+    {
+      "monotonic_seconds": 1276.211789297,
+      "phase": "128/0/prefill",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1276.312429561,
+      "phase": "128/0/prefill",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1276.413073044,
+      "phase": "128/0/prefill",
+      "watts": 3.63
+    },
+    {
+      "monotonic_seconds": 1276.513726797,
+      "phase": "128/0/prefill",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1276.614304793,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1276.714887538,
+      "phase": "128/0/prefill",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1276.815591358,
+      "phase": "128/0/prefill",
+      "watts": 3.54
+    },
+    {
+      "monotonic_seconds": 1276.916187613,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1277.01672622,
+      "phase": "128/0/prefill",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1277.117617252,
+      "phase": "128/0/prefill",
+      "watts": 3.55
+    },
+    {
+      "monotonic_seconds": 1277.218193737,
+      "phase": "128/0/prefill",
+      "watts": 3.51
+    },
+    {
+      "monotonic_seconds": 1277.318774582,
+      "phase": "128/0/prefill",
+      "watts": 3.63
+    },
+    {
+      "monotonic_seconds": 1277.419584378,
+      "phase": "128/0/prefill",
+      "watts": 3.64
+    },
+    {
+      "monotonic_seconds": 1277.520161763,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1277.62077385,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1277.721502688,
+      "phase": "128/0/prefill",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1277.822074642,
+      "phase": "128/0/prefill",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1277.922621508,
+      "phase": "128/0/prefill",
+      "watts": 3.64
+    },
+    {
+      "monotonic_seconds": 1278.023327367,
+      "phase": "128/0/prefill",
+      "watts": 3.62
+    },
+    {
+      "monotonic_seconds": 1278.12394624,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1278.224613681,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1278.325277122,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1278.425979901,
+      "phase": "128/0/prefill",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1278.526629662,
+      "phase": "128/0/prefill",
+      "watts": 3.81
+    },
+    {
+      "monotonic_seconds": 1278.62749882,
+      "phase": "128/0/prefill",
+      "watts": 3.51
+    },
+    {
+      "monotonic_seconds": 1278.728504225,
+      "phase": "128/0/prefill",
+      "watts": 3.52
+    },
+    {
+      "monotonic_seconds": 1278.829145836,
+      "phase": "128/0/prefill",
+      "watts": 3.6
+    },
+    {
+      "monotonic_seconds": 1278.92970171,
+      "phase": "128/0/prefill",
+      "watts": 3.53
+    },
+    {
+      "monotonic_seconds": 1279.030279774,
+      "phase": "128/0/prefill",
+      "watts": 3.54
+    },
+    {
+      "monotonic_seconds": 1279.131123256,
+      "phase": "128/0/prefill",
+      "watts": 3.7
+    },
+    {
+      "monotonic_seconds": 1279.231794655,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1279.332396738,
+      "phase": "128/0/prefill",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1279.433082887,
+      "phase": "128/0/prefill",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1279.533703788,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1279.634430853,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1279.734981946,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1279.835550329,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1279.936229207,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1280.03678241,
+      "phase": "128/0/prefill",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1280.137398941,
+      "phase": "128/0/prefill",
+      "watts": 3.69
+    },
+    {
+      "monotonic_seconds": 1280.23828923,
+      "phase": "128/0/prefill",
+      "watts": 3.6
+    },
+    {
+      "monotonic_seconds": 1280.338969608,
+      "phase": "128/0/prefill",
+      "watts": 3.64
+    },
+    {
+      "monotonic_seconds": 1280.43954362,
+      "phase": "128/0/prefill",
+      "watts": 3.62
+    },
+    {
+      "monotonic_seconds": 1280.54018062,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1280.640872597,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1280.741528205,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1280.842056398,
+      "phase": "128/0/prefill",
+      "watts": 3.69
+    },
+    {
+      "monotonic_seconds": 1280.942771483,
+      "phase": "128/0/prefill",
+      "watts": 3.69
+    },
+    {
+      "monotonic_seconds": 1281.043321225,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1281.143879626,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1281.24462675,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1281.345303707,
+      "phase": "128/0/prefill",
+      "watts": 3.63
+    },
+    {
+      "monotonic_seconds": 1281.44607151,
+      "phase": "128/0/prefill",
+      "watts": 3.49
+    },
+    {
+      "monotonic_seconds": 1281.546725848,
+      "phase": "128/0/prefill",
+      "watts": 3.6
+    },
+    {
+      "monotonic_seconds": 1281.647381968,
+      "phase": "128/0/prefill",
+      "watts": 3.84
+    },
+    {
+      "monotonic_seconds": 1281.748276094,
+      "phase": "128/0/prefill",
+      "watts": 3.51
+    },
+    {
+      "monotonic_seconds": 1281.84894641,
+      "phase": "128/0/prefill",
+      "watts": 3.69
+    },
+    {
+      "monotonic_seconds": 1281.94950807,
+      "phase": "128/0/prefill",
+      "watts": 3.6
+    },
+    {
+      "monotonic_seconds": 1282.050045391,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1282.15085911,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1282.251442879,
+      "phase": "128/0/prefill",
+      "watts": 3.46
+    },
+    {
+      "monotonic_seconds": 1282.352063477,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1282.452704563,
+      "phase": "128/0/prefill",
+      "watts": 3.6
+    },
+    {
+      "monotonic_seconds": 1282.553215325,
+      "phase": "128/0/prefill",
+      "watts": 3.5
+    },
+    {
+      "monotonic_seconds": 1282.653757871,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1282.754322359,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1282.854835669,
+      "phase": "128/0/prefill",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1282.955369598,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1283.055895398,
+      "phase": "128/0/prefill",
+      "watts": 3.54
+    },
+    {
+      "monotonic_seconds": 1283.156797813,
+      "phase": "128/0/prefill",
+      "watts": 3.93
+    },
+    {
+      "monotonic_seconds": 1283.257793203,
+      "phase": "128/0/prefill",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1283.358757826,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1283.45942356,
+      "phase": "128/0/prefill",
+      "watts": 3.55
+    },
+    {
+      "monotonic_seconds": 1283.560044055,
+      "phase": "128/0/prefill",
+      "watts": 3.55
+    },
+    {
+      "monotonic_seconds": 1283.660684438,
+      "phase": "128/0/prefill",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1283.761304422,
+      "phase": "128/0/prefill",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1283.861962365,
+      "phase": "128/0/prefill",
+      "watts": 3.46
+    },
+    {
+      "monotonic_seconds": 1283.962516811,
+      "phase": "128/0/prefill",
+      "watts": 3.93
+    },
+    {
+      "monotonic_seconds": 1284.063329878,
+      "phase": "128/0/prefill",
+      "watts": 3.53
+    },
+    {
+      "monotonic_seconds": 1284.16425182,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1284.264931751,
+      "phase": "128/0/prefill",
+      "watts": 3.55
+    },
+    {
+      "monotonic_seconds": 1284.365539906,
+      "phase": "128/0/prefill",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1284.466280105,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1284.566957477,
+      "phase": "128/0/prefill",
+      "watts": 3.44
+    },
+    {
+      "monotonic_seconds": 1284.667661808,
+      "phase": "128/0/prefill",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1284.768204673,
+      "phase": "128/0/prefill",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1284.869155402,
+      "phase": "128/0/prefill",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1284.969763105,
+      "phase": "128/0/prefill",
+      "watts": 3.42
+    },
+    {
+      "monotonic_seconds": 1285.07029015,
+      "phase": "128/0/prefill",
+      "watts": 3.66
+    },
+    {
+      "monotonic_seconds": 1285.17098185,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1285.271604362,
+      "phase": "128/0/prefill",
+      "watts": 3.54
+    },
+    {
+      "monotonic_seconds": 1285.372195175,
+      "phase": "128/0/prefill",
+      "watts": 3.69
+    },
+    {
+      "monotonic_seconds": 1285.472819487,
+      "phase": "128/0/prefill",
+      "watts": 3.54
+    },
+    {
+      "monotonic_seconds": 1285.573338883,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1285.674046434,
+      "phase": "128/0/prefill",
+      "watts": 3.54
+    },
+    {
+      "monotonic_seconds": 1285.774586527,
+      "phase": "128/0/prefill",
+      "watts": 3.51
+    },
+    {
+      "monotonic_seconds": 1285.875168338,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1285.975701992,
+      "phase": "128/0/prefill",
+      "watts": 3.52
+    },
+    {
+      "monotonic_seconds": 1286.076269274,
+      "phase": "128/0/prefill",
+      "watts": 3.7
+    },
+    {
+      "monotonic_seconds": 1286.177019689,
+      "phase": "128/0/prefill",
+      "watts": 3.68
+    },
+    {
+      "monotonic_seconds": 1286.277717866,
+      "phase": "128/0/prefill",
+      "watts": 3.69
+    },
+    {
+      "monotonic_seconds": 1286.378656823,
+      "phase": "128/0/prefill",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1286.479476316,
+      "phase": "128/0/prefill",
+      "watts": 3.6
+    },
+    {
+      "monotonic_seconds": 1286.580111565,
+      "phase": "128/0/prefill",
+      "watts": 3.43
+    },
+    {
+      "monotonic_seconds": 1286.680891594,
+      "phase": "128/0/prefill",
+      "watts": 3.5
+    },
+    {
+      "monotonic_seconds": 1286.781463403,
+      "phase": "128/0/prefill",
+      "watts": 3.55
+    },
+    {
+      "monotonic_seconds": 1286.882119979,
+      "phase": "128/0/prefill",
+      "watts": 3.58
+    },
+    {
+      "monotonic_seconds": 1286.982681209,
+      "phase": "128/0/prefill",
+      "watts": 4.35
+    },
+    {
+      "monotonic_seconds": 1287.083603965,
+      "phase": "128/0/decode",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1287.184446135,
+      "phase": "128/0/decode",
+      "watts": 3.4
+    },
+    {
+      "monotonic_seconds": 1287.285159309,
+      "phase": "128/0/decode",
+      "watts": 3.49
+    },
+    {
+      "monotonic_seconds": 1287.385709279,
+      "phase": "128/0/decode",
+      "watts": 3.72
+    },
+    {
+      "monotonic_seconds": 1287.486264489,
+      "phase": "128/0/decode",
+      "watts": 4.2
+    },
+    {
+      "monotonic_seconds": 1287.586986073,
+      "phase": "128/0/decode",
+      "watts": 3.5
+    },
+    {
+      "monotonic_seconds": 1287.68755401,
+      "phase": "128/0/decode",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1287.788120188,
+      "phase": "128/0/decode",
+      "watts": 3.85
+    },
+    {
+      "monotonic_seconds": 1287.888986683,
+      "phase": "128/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1287.989912137,
+      "phase": "128/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1288.090652498,
+      "phase": "128/0/decode",
+      "watts": 3.5
+    },
+    {
+      "monotonic_seconds": 1288.191268523,
+      "phase": "128/0/decode",
+      "watts": 3.53
+    },
+    {
+      "monotonic_seconds": 1288.291920667,
+      "phase": "128/0/decode",
+      "watts": 3.5
+    },
+    {
+      "monotonic_seconds": 1288.392637199,
+      "phase": "128/0/decode",
+      "watts": 4.2
+    },
+    {
+      "monotonic_seconds": 1288.493252825,
+      "phase": "128/0/decode",
+      "watts": 3.55
+    },
+    {
+      "monotonic_seconds": 1288.593944539,
+      "phase": "128/0/decode",
+      "watts": 3.51
+    },
+    {
+      "monotonic_seconds": 1288.694485365,
+      "phase": "128/0/decode",
+      "watts": 3.6
+    },
+    {
+      "monotonic_seconds": 1288.795180265,
+      "phase": "128/0/decode",
+      "watts": 3.65
+    },
+    {
+      "monotonic_seconds": 1288.895711141,
+      "phase": "128/0/decode",
+      "watts": 4.22
+    },
+    {
+      "monotonic_seconds": 1288.996328764,
+      "phase": "128/0/decode",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1289.097115241,
+      "phase": "128/0/decode",
+      "watts": 3.67
+    },
+    {
+      "monotonic_seconds": 1289.197982634,
+      "phase": "128/0/decode",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1289.298648665,
+      "phase": "128/0/decode",
+      "watts": 4.06
+    },
+    {
+      "monotonic_seconds": 1289.399383033,
+      "phase": "128/0/decode",
+      "watts": 4.2
+    },
+    {
+      "monotonic_seconds": 1289.50043297,
+      "phase": "128/0/decode",
+      "watts": 3.64
+    },
+    {
+      "monotonic_seconds": 1289.601179693,
+      "phase": "128/0/decode",
+      "watts": 3.59
+    },
+    {
+      "monotonic_seconds": 1289.701754725,
+      "phase": "128/0/decode",
+      "watts": 3.39
+    },
+    {
+      "monotonic_seconds": 1289.802305787,
+      "phase": "128/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1289.90286472,
+      "phase": "128/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1290.003388003,
+      "phase": "128/0/decode",
+      "watts": 3.61
+    },
+    {
+      "monotonic_seconds": 1290.103947716,
+      "phase": "128/0/decode",
+      "watts": 3.49
+    },
+    {
+      "monotonic_seconds": 1290.204553676,
+      "phase": "128/0/decode",
+      "watts": 3.37
+    },
+    {
+      "monotonic_seconds": 1290.305284022,
+      "phase": "128/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1290.405925261,
+      "phase": "128/0/decode",
+      "watts": 3.82
+    },
+    {
+      "monotonic_seconds": 1290.506696266,
+      "phase": "128/0/decode",
+      "watts": 3.56
+    },
+    {
+      "monotonic_seconds": 1290.607226766,
+      "phase": "128/0/decode",
+      "watts": 3.57
+    },
+    {
+      "monotonic_seconds": 1290.707920281,
+      "phase": "128/0/decode",
+      "watts": 3.41
+    },
+    {
+      "monotonic_seconds": 1290.808459921,
+      "phase": "128/0/decode",
+      "watts": 4.21
+    },
+    {
+      "monotonic_seconds": 1290.913443187,
+      "phase": "between_cases",
+      "watts": 3.37
+    }
+  ],
+  "power_errors": [],
+  "stage_sampling": {
+    "enabled": true,
+    "poll_interval_seconds": 0.001,
+    "passed": true,
+    "total_read_errors": 0,
+    "source_sha256": "f10efb124aa3253c8bf84ec780a5e63cd561086e70d951f56bd4e6c0d87a7f4a",
+    "timing": "Approximate occupancy from read-only UIO MMIO samples; monotonic intervals are capped at five poll periods and weighted to the preceding sample. Not hardware stall or DDR counters.",
+    "register_offsets": {
+      "head_busy": "0x704 bit 0",
+      "layer_busy": "0x504 bit 0",
+      "active_stage": "0x52c low 5 bits"
+    },
+    "stage_names": {
+      "0": "input_norm",
+      "1": "q_projection",
+      "2": "k_projection",
+      "3": "v_projection",
+      "4": "q_rope",
+      "5": "k_rope",
+      "6": "attention",
+      "7": "attention_norm",
+      "8": "output_projection",
+      "9": "attention_residual",
+      "10": "ffn_norm",
+      "11": "gate_projection",
+      "12": "up_projection",
+      "13": "ffn_relu",
+      "14": "ffn_product",
+      "15": "ffn_norm_projection",
+      "16": "down_projection",
+      "17": "ffn_residual"
+    },
+    "device": {
+      "device": "/dev/uio4",
+      "address": "0xa4000000",
+      "size_bytes": 65536,
+      "firmware_magic": "0x424e5431"
+    },
+    "phases": {
+      "128/0/decode": {
+        "samples": 3319,
+        "estimated_sampled_seconds": 3.829451036499795,
+        "categories": {
+          "head": {
+            "samples": 1079,
+            "estimated_seconds": 1.2419968319997041,
+            "fraction_of_sampled_phase": 0.3243276438742294
+          },
+          "attention": {
+            "samples": 1039,
+            "estimated_seconds": 1.1997589034963312,
+            "fraction_of_sampled_phase": 0.3132978831850891
+          },
+          "projection": {
+            "samples": 1003,
+            "estimated_seconds": 1.1587817110021206,
+            "fraction_of_sampled_phase": 0.30259734357676327
+          },
+          "other": {
+            "samples": 188,
+            "estimated_seconds": 0.21738993700182618,
+            "fraction_of_sampled_phase": 0.056767911361134814
+          },
+          "idle": {
+            "samples": 1,
+            "estimated_seconds": 0.0011526604998834955,
+            "fraction_of_sampled_phase": 0.0003009988870198621
+          },
+          "unknown": {
+            "samples": 9,
+            "estimated_seconds": 0.010370992499929343,
+            "fraction_of_sampled_phase": 0.0027082191157635654
+          }
+        },
+        "states": {
+          "idle": {
+            "category": "idle",
+            "samples": 1,
+            "estimated_seconds": 0.0011526604998834955,
+            "stage_name": null,
+            "fraction_of_sampled_phase": 0.0003009988870198621
+          },
+          "stage_6": {
+            "category": "attention",
+            "samples": 1039,
+            "estimated_seconds": 1.1997589034963312,
+            "stage_name": "attention",
+            "fraction_of_sampled_phase": 0.3132978831850891
+          },
+          "stage_11": {
+            "category": "projection",
+            "samples": 252,
+            "estimated_seconds": 0.29107669699828875,
+            "stage_name": "gate_projection",
+            "fraction_of_sampled_phase": 0.07601003230592013
+          },
+          "stage_12": {
+            "category": "projection",
+            "samples": 246,
+            "estimated_seconds": 0.28427273000261266,
+            "stage_name": "up_projection",
+            "fraction_of_sampled_phase": 0.07423328495210227
+          },
+          "stage_15": {
+            "category": "other",
+            "samples": 60,
+            "estimated_seconds": 0.06931804900000316,
+            "stage_name": "ffn_norm_projection",
+            "fraction_of_sampled_phase": 0.018101301815667402
+          },
+          "stage_16": {
+            "category": "projection",
+            "samples": 262,
+            "estimated_seconds": 0.3027768739975727,
+            "stage_name": "down_projection",
+            "fraction_of_sampled_phase": 0.07906534673291388
+          },
+          "stage_3": {
+            "category": "projection",
+            "samples": 28,
+            "estimated_seconds": 0.032358336500919904,
+            "stage_name": "v_projection",
+            "fraction_of_sampled_phase": 0.008449862967955886
+          },
+          "stage_13": {
+            "category": "other",
+            "samples": 19,
+            "estimated_seconds": 0.02194486149937802,
+            "stage_name": "ffn_relu",
+            "fraction_of_sampled_phase": 0.005730550225140396
+          },
+          "stage_2": {
+            "category": "projection",
+            "samples": 30,
+            "estimated_seconds": 0.03464147250110727,
+            "stage_name": "k_projection",
+            "fraction_of_sampled_phase": 0.009046067483544681
+          },
+          "stage_10": {
+            "category": "other",
+            "samples": 18,
+            "estimated_seconds": 0.020794460500610512,
+            "stage_name": "ffn_norm",
+            "fraction_of_sampled_phase": 0.005430141370763451
+          },
+          "stage_1": {
+            "category": "projection",
+            "samples": 94,
+            "estimated_seconds": 0.10856654500071272,
+            "stage_name": "q_projection",
+            "fraction_of_sampled_phase": 0.028350419933804664
+          },
+          "stage_8": {
+            "category": "projection",
+            "samples": 91,
+            "estimated_seconds": 0.10508905600090657,
+            "stage_name": "output_projection",
+            "fraction_of_sampled_phase": 0.02744232920052174
+          },
+          "stage_0": {
+            "category": "other",
+            "samples": 23,
+            "estimated_seconds": 0.02664065700082574,
+            "stage_name": "input_norm",
+            "fraction_of_sampled_phase": 0.006956782250746808
+          },
+          "stage_7": {
+            "category": "other",
+            "samples": 26,
+            "estimated_seconds": 0.03007599299985486,
+            "stage_name": "attention_norm",
+            "fraction_of_sampled_phase": 0.007853865400860433
+          },
+          "stage_14": {
+            "category": "other",
+            "samples": 22,
+            "estimated_seconds": 0.02545360449994405,
+            "stage_name": "ffn_product",
+            "fraction_of_sampled_phase": 0.006646802441743509
+          },
+          "stage_9": {
+            "category": "other",
+            "samples": 9,
+            "estimated_seconds": 0.010392676500714515,
+            "stage_name": "attention_residual",
+            "fraction_of_sampled_phase": 0.0027138815463779
+          },
+          "unknown": {
+            "category": "unknown",
+            "samples": 9,
+            "estimated_seconds": 0.010370992499929343,
+            "stage_name": null,
+            "fraction_of_sampled_phase": 0.0027082191157635654
+          },
+          "head": {
+            "category": "head",
+            "samples": 1079,
+            "estimated_seconds": 1.2419968319997041,
+            "stage_name": null,
+            "fraction_of_sampled_phase": 0.3243276438742294
+          },
+          "stage_17": {
+            "category": "other",
+            "samples": 10,
+            "estimated_seconds": 0.011615203000474139,
+            "stage_name": "ffn_residual",
+            "fraction_of_sampled_phase": 0.0030331248238365514
+          },
+          "stage_4": {
+            "category": "other",
+            "samples": 1,
+            "estimated_seconds": 0.0011544320000211883,
+            "stage_name": "q_rope",
+            "fraction_of_sampled_phase": 0.00030146148599836004
+          }
+        }
+      },
+      "128/0/prefill": {
+        "samples": 27570,
+        "estimated_sampled_seconds": 31.857188186500025,
+        "categories": {
+          "head": {
+            "samples": 135,
+            "estimated_seconds": 0.15509929700010616,
+            "fraction_of_sampled_phase": 0.0048685808707320845
+          },
+          "attention": {
+            "samples": 8154,
+            "estimated_seconds": 9.420309227006555,
+            "fraction_of_sampled_phase": 0.29570435318577665
+          },
+          "projection": {
+            "samples": 16080,
+            "estimated_seconds": 18.58296236248748,
+            "fraction_of_sampled_phase": 0.5833208585044645
+          },
+          "other": {
+            "samples": 3031,
+            "estimated_seconds": 3.502801457507303,
+            "fraction_of_sampled_phase": 0.10995325252815843
+          },
+          "idle": {
+            "samples": 1,
+            "estimated_seconds": 0.0011769349998758116,
+            "fraction_of_sampled_phase": 3.6944095410609905e-05
+          },
+          "unknown": {
+            "samples": 169,
+            "estimated_seconds": 0.19483890749870625,
+            "fraction_of_sampled_phase": 0.0061160108154577255
+          }
+        },
+        "states": {
+          "idle": {
+            "category": "idle",
+            "samples": 1,
+            "estimated_seconds": 0.0011769349998758116,
+            "stage_name": null,
+            "fraction_of_sampled_phase": 3.6944095410609905e-05
+          },
+          "stage_7": {
+            "category": "other",
+            "samples": 397,
+            "estimated_seconds": 0.4587938059989938,
+            "stage_name": "attention_norm",
+            "fraction_of_sampled_phase": 0.014401578799519248
+          },
+          "stage_11": {
+            "category": "projection",
+            "samples": 3990,
+            "estimated_seconds": 4.610582194001381,
+            "stage_name": "gate_projection",
+            "fraction_of_sampled_phase": 0.14472658939671224
+          },
+          "stage_12": {
+            "category": "projection",
+            "samples": 3984,
+            "estimated_seconds": 4.6040896139897995,
+            "stage_name": "up_projection",
+            "fraction_of_sampled_phase": 0.14452278672669716
+          },
+          "stage_15": {
+            "category": "other",
+            "samples": 1020,
+            "estimated_seconds": 1.1786579535048531,
+            "stage_name": "ffn_norm_projection",
+            "fraction_of_sampled_phase": 0.03699817907985764
+          },
+          "stage_16": {
+            "category": "projection",
+            "samples": 4160,
+            "estimated_seconds": 4.808456804988737,
+            "stage_name": "down_projection",
+            "fraction_of_sampled_phase": 0.15093789121748022
+          },
+          "stage_6": {
+            "category": "attention",
+            "samples": 8154,
+            "estimated_seconds": 9.420309227006555,
+            "stage_name": "attention",
+            "fraction_of_sampled_phase": 0.29570435318577665
+          },
+          "stage_3": {
+            "category": "projection",
+            "samples": 473,
+            "estimated_seconds": 0.5466242700038038,
+            "stage_name": "v_projection",
+            "fraction_of_sampled_phase": 0.017158584957458492
+          },
+          "unknown": {
+            "category": "unknown",
+            "samples": 169,
+            "estimated_seconds": 0.19483890749870625,
+            "stage_name": null,
+            "fraction_of_sampled_phase": 0.0061160108154577255
+          },
+          "stage_13": {
+            "category": "other",
+            "samples": 271,
+            "estimated_seconds": 0.31331497050746293,
+            "stage_name": "ffn_relu",
+            "fraction_of_sampled_phase": 0.00983498508007794
+          },
+          "stage_2": {
+            "category": "projection",
+            "samples": 457,
+            "estimated_seconds": 0.5282003174991132,
+            "stage_name": "k_projection",
+            "fraction_of_sampled_phase": 0.016580255432679596
+          },
+          "stage_1": {
+            "category": "projection",
+            "samples": 1527,
+            "estimated_seconds": 1.7642715610054438,
+            "stage_name": "q_projection",
+            "fraction_of_sampled_phase": 0.05538064284509206
+          },
+          "stage_9": {
+            "category": "other",
+            "samples": 120,
+            "estimated_seconds": 0.13866226249729152,
+            "stage_name": "attention_residual",
+            "fraction_of_sampled_phase": 0.00435262088058518
+          },
+          "stage_8": {
+            "category": "projection",
+            "samples": 1489,
+            "estimated_seconds": 1.7207376009992004,
+            "stage_name": "output_projection",
+            "fraction_of_sampled_phase": 0.054014107928344705
+          },
+          "stage_0": {
+            "category": "other",
+            "samples": 354,
+            "estimated_seconds": 0.40888859100004993,
+            "stage_name": "input_norm",
+            "fraction_of_sampled_phase": 0.012835049616002294
+          },
+          "stage_14": {
+            "category": "other",
+            "samples": 288,
+            "estimated_seconds": 0.3329971790021773,
+            "stage_name": "ffn_product",
+            "fraction_of_sampled_phase": 0.010452811373456054
+          },
+          "stage_10": {
+            "category": "other",
+            "samples": 377,
+            "estimated_seconds": 0.43577778049689186,
+            "stage_name": "ffn_norm",
+            "fraction_of_sampled_phase": 0.013679103690687913
+          },
+          "stage_17": {
+            "category": "other",
+            "samples": 134,
+            "estimated_seconds": 0.15478904849965147,
+            "stage_name": "ffn_residual",
+            "fraction_of_sampled_phase": 0.004858842142422529
+          },
+          "stage_4": {
+            "category": "other",
+            "samples": 61,
+            "estimated_seconds": 0.07052189249930052,
+            "stage_name": "q_rope",
+            "fraction_of_sampled_phase": 0.002213688542957638
+          },
+          "stage_5": {
+            "category": "other",
+            "samples": 9,
+            "estimated_seconds": 0.010397973500630542,
+            "stage_name": "k_rope",
+            "fraction_of_sampled_phase": 0.0003263933225920059
+          },
+          "head": {
+            "category": "head",
+            "samples": 135,
+            "estimated_seconds": 0.15509929700010616,
+            "stage_name": null,
+            "fraction_of_sampled_phase": 0.0048685808707320845
+          }
+        }
+      },
+      "8/0/decode": {
+        "samples": 2393,
+        "estimated_sampled_seconds": 2.759465466000165,
+        "categories": {
+          "head": {
+            "samples": 1078,
+            "estimated_seconds": 1.2383950485004789,
+            "fraction_of_sampled_phase": 0.4487807743053686
+          },
+          "attention": {
+            "samples": 112,
+            "estimated_seconds": 0.12959664300205986,
+            "fraction_of_sampled_phase": 0.046964401112766854
+          },
+          "projection": {
+            "samples": 994,
+            "estimated_seconds": 1.1498403269977189,
+            "fraction_of_sampled_phase": 0.4166895151126526
+          },
+          "other": {
+            "samples": 202,
+            "estimated_seconds": 0.2335679100001471,
+            "fraction_of_sampled_phase": 0.08464244719782738
+          },
+          "idle": {
+            "samples": 1,
+            "estimated_seconds": 0.001150639999877967,
+            "fraction_of_sampled_phase": 0.0004169793077881186
+          },
+          "unknown": {
+            "samples": 6,
+            "estimated_seconds": 0.0069148974998825,
+            "fraction_of_sampled_phase": 0.0025058829635964306
+          }
+        },
+        "states": {
+          "idle": {
+            "category": "idle",
+            "samples": 1,
+            "estimated_seconds": 0.001150639999877967,
+            "stage_name": null,
+            "fraction_of_sampled_phase": 0.0004169793077881186
+          },
+          "stage_6": {
+            "category": "attention",
+            "samples": 112,
+            "estimated_seconds": 0.12959664300205986,
+            "stage_name": "attention",
+            "fraction_of_sampled_phase": 0.046964401112766854
+          },
+          "stage_11": {
+            "category": "projection",
+            "samples": 249,
+            "estimated_seconds": 0.2889952030004679,
+            "stage_name": "gate_projection",
+            "fraction_of_sampled_phase": 0.10472868987172554
+          },
+          "stage_12": {
+            "category": "projection",
+            "samples": 244,
+            "estimated_seconds": 0.2819616709973616,
+            "stage_name": "up_projection",
+            "fraction_of_sampled_phase": 0.10217981506616351
+          },
+          "stage_14": {
+            "category": "other",
+            "samples": 21,
+            "estimated_seconds": 0.024291165000022374,
+            "stage_name": "ffn_product",
+            "fraction_of_sampled_phase": 0.00880285160271722
+          },
+          "stage_16": {
+            "category": "projection",
+            "samples": 258,
+            "estimated_seconds": 0.2982591709994722,
+            "stage_name": "down_projection",
+            "fraction_of_sampled_phase": 0.10808585020337208
+          },
+          "stage_2": {
+            "category": "projection",
+            "samples": 30,
+            "estimated_seconds": 0.0346509329995115,
+            "stage_name": "k_projection",
+            "fraction_of_sampled_phase": 0.012557117828235731
+          },
+          "stage_8": {
+            "category": "projection",
+            "samples": 92,
+            "estimated_seconds": 0.10624078750083754,
+            "stage_name": "output_projection",
+            "fraction_of_sampled_phase": 0.03850049540747946
+          },
+          "stage_1": {
+            "category": "projection",
+            "samples": 93,
+            "estimated_seconds": 0.10738290349877389,
+            "stage_name": "q_projection",
+            "fraction_of_sampled_phase": 0.038914385710514074
+          },
+          "stage_7": {
+            "category": "other",
+            "samples": 30,
+            "estimated_seconds": 0.03468481550021352,
+            "stage_name": "attention_norm",
+            "fraction_of_sampled_phase": 0.012569396474632831
+          },
+          "stage_15": {
+            "category": "other",
+            "samples": 64,
+            "estimated_seconds": 0.07403614250029023,
+            "stage_name": "ffn_norm_projection",
+            "fraction_of_sampled_phase": 0.02682988550228365
+          },
+          "stage_0": {
+            "category": "other",
+            "samples": 23,
+            "estimated_seconds": 0.02658525150013702,
+            "stage_name": "input_norm",
+            "fraction_of_sampled_phase": 0.009634203372971448
+          },
+          "stage_3": {
+            "category": "projection",
+            "samples": 28,
+            "estimated_seconds": 0.0323496580012943,
+            "stage_name": "v_projection",
+            "fraction_of_sampled_phase": 0.011723161025162243
+          },
+          "stage_10": {
+            "category": "other",
+            "samples": 32,
+            "estimated_seconds": 0.03698426600021776,
+            "stage_name": "ffn_norm",
+            "fraction_of_sampled_phase": 0.013402692099577646
+          },
+          "unknown": {
+            "category": "unknown",
+            "samples": 6,
+            "estimated_seconds": 0.0069148974998825,
+            "stage_name": null,
+            "fraction_of_sampled_phase": 0.0025058829635964306
+          },
+          "stage_13": {
+            "category": "other",
+            "samples": 17,
+            "estimated_seconds": 0.0196300570000858,
+            "stage_name": "ffn_relu",
+            "fraction_of_sampled_phase": 0.007113717218769725
+          },
+          "head": {
+            "category": "head",
+            "samples": 1078,
+            "estimated_seconds": 1.2383950485004789,
+            "stage_name": null,
+            "fraction_of_sampled_phase": 0.4487807743053686
+          },
+          "stage_4": {
+            "category": "other",
+            "samples": 2,
+            "estimated_seconds": 0.002316535499858219,
+            "stage_name": "q_rope",
+            "fraction_of_sampled_phase": 0.0008394870413856015
+          },
+          "stage_17": {
+            "category": "other",
+            "samples": 10,
+            "estimated_seconds": 0.011577941499353983,
+            "stage_name": "ffn_residual",
+            "fraction_of_sampled_phase": 0.00419571893252796
+          },
+          "stage_9": {
+            "category": "other",
+            "samples": 1,
+            "estimated_seconds": 0.0011544149997462227,
+            "stage_name": "attention_residual",
+            "fraction_of_sampled_phase": 0.00041834732631009983
+          },
+          "stage_5": {
+            "category": "other",
+            "samples": 2,
+            "estimated_seconds": 0.0023073205002219765,
+            "stage_name": "k_rope",
+            "fraction_of_sampled_phase": 0.0008361476266511966
+          }
+        }
+      },
+      "8/0/prefill": {
+        "samples": 1388,
+        "estimated_sampled_seconds": 1.603023359999952,
+        "categories": {
+          "head": {
+            "samples": 134,
+            "estimated_seconds": 0.15433525849994112,
+            "fraction_of_sampled_phase": 0.09627761038987338
+          },
+          "attention": {
+            "samples": 51,
+            "estimated_seconds": 0.058872560999134294,
+            "fraction_of_sampled_phase": 0.03672595326317395
+          },
+          "projection": {
+            "samples": 1013,
+            "estimated_seconds": 1.1702525930029424,
+            "fraction_of_sampled_phase": 0.7300284089453178
+          },
+          "other": {
+            "samples": 179,
+            "estimated_seconds": 0.20685897799762643,
+            "fraction_of_sampled_phase": 0.1290430215549901
+          },
+          "idle": {
+            "samples": 0,
+            "estimated_seconds": 0.0,
+            "fraction_of_sampled_phase": 0.0
+          },
+          "unknown": {
+            "samples": 11,
+            "estimated_seconds": 0.012703969500307721,
+            "fraction_of_sampled_phase": 0.007925005846644744
+          }
+        },
+        "states": {
+          "stage_1": {
+            "category": "projection",
+            "samples": 99,
+            "estimated_seconds": 0.11445107350118633,
+            "stage_name": "q_projection",
+            "fraction_of_sampled_phase": 0.07139700914975422
+          },
+          "stage_8": {
+            "category": "projection",
+            "samples": 98,
+            "estimated_seconds": 0.11318100100083939,
+            "stage_name": "output_projection",
+            "fraction_of_sampled_phase": 0.07060471096368975
+          },
+          "stage_11": {
+            "category": "projection",
+            "samples": 250,
+            "estimated_seconds": 0.28871782699934556,
+            "stage_name": "gate_projection",
+            "fraction_of_sampled_phase": 0.18010830921350654
+          },
+          "stage_12": {
+            "category": "projection",
+            "samples": 246,
+            "estimated_seconds": 0.2841307435030558,
+            "stage_name": "up_projection",
+            "fraction_of_sampled_phase": 0.17724678915662484
+          },
+          "stage_16": {
+            "category": "projection",
+            "samples": 264,
+            "estimated_seconds": 0.3050628844980565,
+            "stage_name": "down_projection",
+            "fraction_of_sampled_phase": 0.19030470304441832
+          },
+          "stage_0": {
+            "category": "other",
+            "samples": 20,
+            "estimated_seconds": 0.02318015800028661,
+            "stage_name": "input_norm",
+            "fraction_of_sampled_phase": 0.014460274615266559
+          },
+          "stage_7": {
+            "category": "other",
+            "samples": 23,
+            "estimated_seconds": 0.026570671000172297,
+            "stage_name": "attention_norm",
+            "fraction_of_sampled_phase": 0.016575348596400426
+          },
+          "stage_15": {
+            "category": "other",
+            "samples": 57,
+            "estimated_seconds": 0.06588292799824558,
+            "stage_name": "ffn_norm_projection",
+            "fraction_of_sampled_phase": 0.04109916900914504
+          },
+          "stage_6": {
+            "category": "attention",
+            "samples": 51,
+            "estimated_seconds": 0.058872560999134294,
+            "stage_name": "attention",
+            "fraction_of_sampled_phase": 0.03672595326317395
+          },
+          "stage_3": {
+            "category": "projection",
+            "samples": 22,
+            "estimated_seconds": 0.025436539499878563,
+            "stage_name": "v_projection",
+            "fraction_of_sampled_phase": 0.01586785329184431
+          },
+          "stage_13": {
+            "category": "other",
+            "samples": 17,
+            "estimated_seconds": 0.01963075049957297,
+            "stage_name": "ffn_relu",
+            "fraction_of_sampled_phase": 0.012246078871597703
+          },
+          "stage_2": {
+            "category": "projection",
+            "samples": 34,
+            "estimated_seconds": 0.03927252400058023,
+            "stage_name": "k_projection",
+            "fraction_of_sampled_phase": 0.024499034125479876
+          },
+          "unknown": {
+            "category": "unknown",
+            "samples": 11,
+            "estimated_seconds": 0.012703969500307721,
+            "stage_name": null,
+            "fraction_of_sampled_phase": 0.007925005846644744
+          },
+          "stage_9": {
+            "category": "other",
+            "samples": 6,
+            "estimated_seconds": 0.006936349000625341,
+            "stage_name": "attention_residual",
+            "fraction_of_sampled_phase": 0.00432704174730526
+          },
+          "stage_14": {
+            "category": "other",
+            "samples": 25,
+            "estimated_seconds": 0.028865686499329968,
+            "stage_name": "ffn_product",
+            "fraction_of_sampled_phase": 0.01800702798200697
+          },
+          "stage_10": {
+            "category": "other",
+            "samples": 20,
+            "estimated_seconds": 0.023087889999715117,
+            "stage_name": "ffn_norm",
+            "fraction_of_sampled_phase": 0.014402715877899501
+          },
+          "stage_17": {
+            "category": "other",
+            "samples": 5,
+            "estimated_seconds": 0.005773025000053167,
+            "stage_name": "ffn_residual",
+            "fraction_of_sampled_phase": 0.003601335541394319
+          },
+          "stage_4": {
+            "category": "other",
+            "samples": 6,
+            "estimated_seconds": 0.00693151999962538,
+            "stage_name": "q_rope",
+            "fraction_of_sampled_phase": 0.004324029313974307
+          },
+          "head": {
+            "category": "head",
+            "samples": 134,
+            "estimated_seconds": 0.15433525849994112,
+            "stage_name": null,
+            "fraction_of_sampled_phase": 0.09627761038987338
+          }
+        }
+      },
+      "between_cases": {
+        "samples": 11,
+        "estimated_sampled_seconds": 0.037944380000253665,
+        "categories": {
+          "head": {
+            "samples": 0,
+            "estimated_seconds": 0.0,
+            "fraction_of_sampled_phase": 0.0
+          },
+          "attention": {
+            "samples": 0,
+            "estimated_seconds": 0.0,
+            "fraction_of_sampled_phase": 0.0
+          },
+          "projection": {
+            "samples": 0,
+            "estimated_seconds": 0.0,
+            "fraction_of_sampled_phase": 0.0
+          },
+          "other": {
+            "samples": 0,
+            "estimated_seconds": 0.0,
+            "fraction_of_sampled_phase": 0.0
+          },
+          "idle": {
+            "samples": 11,
+            "estimated_seconds": 0.037944380000253665,
+            "fraction_of_sampled_phase": 1.0
+          },
+          "unknown": {
+            "samples": 0,
+            "estimated_seconds": 0.0,
+            "fraction_of_sampled_phase": 0.0
+          }
+        },
+        "states": {
+          "idle": {
+            "category": "idle",
+            "samples": 11,
+            "estimated_seconds": 0.037944380000253665,
+            "stage_name": null,
+            "fraction_of_sampled_phase": 1.0
+          }
+        }
+      }
+    },
+    "read_error_messages": []
+  }
+}

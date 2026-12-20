@@ -1,0 +1,244 @@
+{
+  "passed": true,
+  "rows": 27,
+  "probabilities": 317,
+  "max_input_tokens": 32,
+  "baseline_ref": "52e7748",
+  "baseline_source_sha256": "5d3f89862e18bc8f9c7e771fb0352d5171ab200f15390a445371455afb132b65",
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "e1a93ce74f401810009ea17a252ced3b4ae84e67027562d4127d2519e188557d",
+    "rtl/fp32_fma.sv": "6b8ca64be58bb16a1f1f3f2360cefae083d6980d354e056dbf1a740998b82f82",
+    "rtl/fp32_exp_negative.sv": "dc7d26cad521ade222b7368cb8640db198d0088dd9f0bf4ba1204d2ae9d3ea16",
+    "rtl/fp32_divide.sv": "7dfa2142aee233413ff64787f6efa65f1d41cdef03a63b8041160e3822839a16",
+    "rtl/softmax_row_engine.sv": "b5bb40c1398defc0e8564ee94f2b11c96c1c20bb590edbd27bce95ad0ec8ea00",
+    "tests/softmax_stage_tb.sv": "bb47e59818172c2df197179466c0a746237b5955a4930748e43536c3ee3deeb9",
+    "tools/sim_softmax_stage.py": "3d76357922d8eae19174c08b8cef7e3995ff8bd6a5b3d29baaf406c08885e130"
+  },
+  "latency": [
+    {
+      "row": 0,
+      "tokens": 1,
+      "baseline_cycles": 182,
+      "candidate_cycles": 183,
+      "added_cycles": 1,
+      "errors": 0
+    },
+    {
+      "row": 1,
+      "tokens": 2,
+      "baseline_cycles": 210,
+      "candidate_cycles": 212,
+      "added_cycles": 2,
+      "errors": 0
+    },
+    {
+      "row": 2,
+      "tokens": 3,
+      "baseline_cycles": 238,
+      "candidate_cycles": 241,
+      "added_cycles": 3,
+      "errors": 0
+    },
+    {
+      "row": 3,
+      "tokens": 4,
+      "baseline_cycles": 266,
+      "candidate_cycles": 270,
+      "added_cycles": 4,
+      "errors": 0
+    },
+    {
+      "row": 4,
+      "tokens": 5,
+      "baseline_cycles": 294,
+      "candidate_cycles": 299,
+      "added_cycles": 5,
+      "errors": 0
+    },
+    {
+      "row": 5,
+      "tokens": 7,
+      "baseline_cycles": 350,
+      "candidate_cycles": 357,
+      "added_cycles": 7,
+      "errors": 0
+    },
+    {
+      "row": 6,
+      "tokens": 8,
+      "baseline_cycles": 378,
+      "candidate_cycles": 386,
+      "added_cycles": 8,
+      "errors": 0
+    },
+    {
+      "row": 7,
+      "tokens": 15,
+      "baseline_cycles": 574,
+      "candidate_cycles": 589,
+      "added_cycles": 15,
+      "errors": 0
+    },
+    {
+      "row": 8,
+      "tokens": 16,
+      "baseline_cycles": 602,
+      "candidate_cycles": 618,
+      "added_cycles": 16,
+      "errors": 0
+    },
+    {
+      "row": 9,
+      "tokens": 17,
+      "baseline_cycles": 630,
+      "candidate_cycles": 647,
+      "added_cycles": 17,
+      "errors": 0
+    },
+    {
+      "row": 10,
+      "tokens": 31,
+      "baseline_cycles": 1022,
+      "candidate_cycles": 1053,
+      "added_cycles": 31,
+      "errors": 0
+    },
+    {
+      "row": 11,
+      "tokens": 32,
+      "baseline_cycles": 1050,
+      "candidate_cycles": 1082,
+      "added_cycles": 32,
+      "errors": 0
+    },
+    {
+      "row": 12,
+      "tokens": 3,
+      "baseline_cycles": 552,
+      "candidate_cycles": 546,
+      "added_cycles": -6,
+      "errors": 0
+    },
+    {
+      "row": 13,
+      "tokens": 16,
+      "baseline_cycles": 2957,
+      "candidate_cycles": 1802,
+      "added_cycles": -1155,
+      "errors": 0
+    },
+    {
+      "row": 14,
+      "tokens": 17,
+      "baseline_cycles": 3142,
+      "candidate_cycles": 1988,
+      "added_cycles": -1154,
+      "errors": 0
+    },
+    {
+      "row": 15,
+      "tokens": 32,
+      "baseline_cycles": 5917,
+      "candidate_cycles": 3450,
+      "added_cycles": -2467,
+      "errors": 0
+    },
+    {
+      "row": 16,
+      "tokens": 8,
+      "baseline_cycles": 1006,
+      "candidate_cycles": 976,
+      "added_cycles": -30,
+      "errors": 0
+    },
+    {
+      "row": 17,
+      "tokens": 3,
+      "baseline_cycles": 238,
+      "candidate_cycles": 241,
+      "added_cycles": 3,
+      "errors": 0
+    },
+    {
+      "row": 18,
+      "tokens": 17,
+      "baseline_cycles": 630,
+      "candidate_cycles": 647,
+      "added_cycles": 17,
+      "errors": 0
+    },
+    {
+      "row": 19,
+      "tokens": 17,
+      "baseline_cycles": 630,
+      "candidate_cycles": 647,
+      "added_cycles": 17,
+      "errors": 0
+    },
+    {
+      "row": 20,
+      "tokens": 17,
+      "baseline_cycles": 3142,
+      "candidate_cycles": 1831,
+      "added_cycles": -1311,
+      "errors": 0
+    },
+    {
+      "row": 21,
+      "tokens": 17,
+      "baseline_cycles": 3142,
+      "candidate_cycles": 1831,
+      "added_cycles": -1311,
+      "errors": 2
+    },
+    {
+      "row": 22,
+      "tokens": 17,
+      "baseline_cycles": 3142,
+      "candidate_cycles": 1831,
+      "added_cycles": -1311,
+      "errors": 2
+    },
+    {
+      "row": 23,
+      "tokens": 3,
+      "baseline_cycles": 4,
+      "candidate_cycles": 4,
+      "added_cycles": 0,
+      "errors": 4
+    },
+    {
+      "row": 24,
+      "tokens": 3,
+      "baseline_cycles": 4,
+      "candidate_cycles": 4,
+      "added_cycles": 0,
+      "errors": 4
+    },
+    {
+      "row": 25,
+      "tokens": 3,
+      "baseline_cycles": 4,
+      "candidate_cycles": 4,
+      "added_cycles": 0,
+      "errors": 4
+    },
+    {
+      "row": 26,
+      "tokens": 3,
+      "baseline_cycles": 4,
+      "candidate_cycles": 4,
+      "added_cycles": 0,
+      "errors": 4
+    }
+  ],
+  "latency_sha256": "80c609031b32f0d1e752bcd8cf7bae44ce3b637456d324d019ce303f2b034341",
+  "log_sha256": "bb2189141863eba91a7e0cd45dae53305fe5a8cb4b3312a8f0f991a839254718",
+  "fixture_sha256": {
+    "commands.hex": "35b4d1b60ef71826ff2fb35768b9240e4333520654ced03113b72825bd59cd1f",
+    "inputs.hex": "0ea10e0dedcfe73449a0128a054b3de0a822905a9bbae2ddf64e5fd5887d580e",
+    "outputs.hex": "ef8b43c947dab042f102d0434b1d72434d855afba0192cb5371cf4d16654a111"
+  },
+  "scope": "Exact baseline/candidate BF16 output and host SLEEF/normalization equality for rows <=32 tokens; no-stall row latency measured after final input beat. Separate short regression covers faults, stalls and reset. No long context or physical closure."
+}

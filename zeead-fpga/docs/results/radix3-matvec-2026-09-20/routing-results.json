@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "clock_hz": 100000000,
+  "setup_slack_ns": 1.289,
+  "hold_slack_ns": 0.013,
+  "luts": 4081,
+  "registers_including_fixture": 1850,
+  "fixture_registers": 339,
+  "ramb36": 18,
+  "ramb18": 8,
+  "dsp": 0,
+  "sources": {
+    "rtl/ternary_dot.sv": "ab8f27bae52f7ea4653099b5c6b6e6a7295c8b22251a2dfbbc523a3ae3021979",
+    "rtl/radix3_decode.sv": "59c82639e76a327f213de5d93e24876e4ec4093c5e76c0c028c2dc03db8e4742",
+    "rtl/radix3_matvec.sv": "abb3ba79a5957e23b9c5713ef4341e31c2823365a802d870fc3b5b1375ab4de3",
+    "tests/radix3_matvec_timing.sv": "6f41cd70dcd27845f7b00d0406065a529aaedccffa012c2381d2637654a83b12",
+    "scripts/synth_radix3_matvec.tcl": "a5d59388a7211cf8dfe6001d8737a06701347c4967ed2462e2624c6c34d9a831"
+  },
+  "files": {
+    "radix3-matvec-synthesis-console.log": "b683a869f5a592bc6ccdbf0d772512199721b6218c9e05a2f2446a95b68c2793",
+    "utilization_route.rpt": "c14acffa6bfb6a27b0727725fbf64a2168c3259ffaa84b6bbd2d1a7a7ab47dc3",
+    "timing_route.rpt": "fd62b5a48b1fbe41be7854d36b80890a61a367cc6a7050d4623fef737dde334b"
+  },
+  "checkpoint_sha256": "817506bfecb4fbf2f4efa77239b2aabed1a48097b73eecceace237c2843aa3f9",
+  "scope": "Standalone 80-term core routing with external launch/capture fixture; excludes DMA/scaling/whole accelerator and board performance"
+}

@@ -1,0 +1,676 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Wed Oct  7 16:51:36 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing -from [get_cells -quiet -filter {NAME =~ saved_rows_full_reg* || NAME =~ saved_first_row_full_reg*}] -to [get_cells -quiet -filter {NAME =~ row_end_reg* || NAME =~ hidden_end_reg* || NAME =~ logits_end_reg*}] -max_paths 10 -file /home/kyle/fpga_transformer/.cache/rc6-head-partition-validate-worktree/build/head_partition_validate_probe/candidate/full-rows-to-endpoints.rpt
+| Design            : lm_head_partition_controller
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Synthesized
+| Temperature Grade : C
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             2.320ns  (required time - arrival time)
+  Source:                 saved_rows_full_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            logits_end_reg[40]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        1.679ns  (logic 1.188ns (70.756%)  route 0.491ns (29.244%))
+  Logic Levels:           8  (CARRY8=6 LUT1=1 LUT2=1)
+  Clock Path Skew:        -0.011ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1218, unset)         0.041     0.041    clk
+                         FDRE                                         r  saved_rows_full_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  saved_rows_full_reg[1]/Q
+                         net (fo=6, unplaced)         0.176     0.331    saved_rows_full[1]
+                         LUT1 (Prop_LUT1_I0_O)        0.058     0.389 r  logits_end[10]_i_11/O
+                         net (fo=1, unplaced)         0.025     0.414    logits_end[10]_i_11_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     0.703 r  logits_end_reg[10]_i_9/CO[7]
+                         net (fo=1, unplaced)         0.006     0.709    logits_end_reg[10]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.782 r  logits_end_reg[18]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.788    logits_end_reg[18]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.861 r  logits_end_reg[26]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.867    logits_end_reg[26]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     0.973 r  logits_end_reg[34]_i_9/O[1]
+                         net (fo=1, unplaced)         0.209     1.182    capture_bytes1[26]
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.240 r  logits_end[34]_i_8/O
+                         net (fo=1, unplaced)         0.025     1.265    logits_end[34]_i_8_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     1.554 r  logits_end_reg[34]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.560    logits_end_reg[34]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[4])
+                                                      0.128     1.688 r  logits_end_reg[40]_i_1/CO[4]
+                         net (fo=1, unplaced)         0.032     1.720    logits_end_reg[40]_i_1_n_3
+                         FDRE                                         r  logits_end_reg[40]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1218, unset)         0.030     4.030    clk
+                         FDRE                                         r  logits_end_reg[40]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.045     4.040    logits_end_reg[40]
+  -------------------------------------------------------------------
+                         required time                          4.040    
+                         arrival time                          -1.720    
+  -------------------------------------------------------------------
+                         slack                                  2.320    
+
+Slack (MET) :             2.328ns  (required time - arrival time)
+  Source:                 saved_rows_full_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            logits_end_reg[39]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        1.670ns  (logic 1.179ns (70.599%)  route 0.491ns (29.401%))
+  Logic Levels:           8  (CARRY8=6 LUT1=1 LUT2=1)
+  Clock Path Skew:        -0.011ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1218, unset)         0.041     0.041    clk
+                         FDRE                                         r  saved_rows_full_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  saved_rows_full_reg[1]/Q
+                         net (fo=6, unplaced)         0.176     0.331    saved_rows_full[1]
+                         LUT1 (Prop_LUT1_I0_O)        0.058     0.389 r  logits_end[10]_i_11/O
+                         net (fo=1, unplaced)         0.025     0.414    logits_end[10]_i_11_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     0.703 r  logits_end_reg[10]_i_9/CO[7]
+                         net (fo=1, unplaced)         0.006     0.709    logits_end_reg[10]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.782 r  logits_end_reg[18]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.788    logits_end_reg[18]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.861 r  logits_end_reg[26]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.867    logits_end_reg[26]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     0.973 r  logits_end_reg[34]_i_9/O[1]
+                         net (fo=1, unplaced)         0.209     1.182    capture_bytes1[26]
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.240 r  logits_end[34]_i_8/O
+                         net (fo=1, unplaced)         0.025     1.265    logits_end[34]_i_8_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     1.554 r  logits_end_reg[34]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.560    logits_end_reg[34]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[4])
+                                                      0.119     1.679 r  logits_end_reg[40]_i_1/O[4]
+                         net (fo=1, unplaced)         0.032     1.711    logits_end_reg[40]_i_1_n_11
+                         FDRE                                         r  logits_end_reg[39]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1218, unset)         0.030     4.030    clk
+                         FDRE                                         r  logits_end_reg[39]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.039    logits_end_reg[39]
+  -------------------------------------------------------------------
+                         required time                          4.039    
+                         arrival time                          -1.711    
+  -------------------------------------------------------------------
+                         slack                                  2.328    
+
+Slack (MET) :             2.330ns  (required time - arrival time)
+  Source:                 saved_rows_full_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            logits_end_reg[38]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        1.667ns  (logic 1.174ns (70.426%)  route 0.493ns (29.574%))
+  Logic Levels:           8  (CARRY8=6 LUT1=1 LUT2=1)
+  Clock Path Skew:        -0.011ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1218, unset)         0.041     0.041    clk
+                         FDRE                                         r  saved_rows_full_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  saved_rows_full_reg[1]/Q
+                         net (fo=6, unplaced)         0.176     0.331    saved_rows_full[1]
+                         LUT1 (Prop_LUT1_I0_O)        0.058     0.389 r  logits_end[10]_i_11/O
+                         net (fo=1, unplaced)         0.025     0.414    logits_end[10]_i_11_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     0.703 r  logits_end_reg[10]_i_9/CO[7]
+                         net (fo=1, unplaced)         0.006     0.709    logits_end_reg[10]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.782 r  logits_end_reg[18]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.788    logits_end_reg[18]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.861 r  logits_end_reg[26]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.867    logits_end_reg[26]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     0.973 r  logits_end_reg[34]_i_9/O[1]
+                         net (fo=1, unplaced)         0.209     1.182    capture_bytes1[26]
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.240 r  logits_end[34]_i_8/O
+                         net (fo=1, unplaced)         0.025     1.265    logits_end[34]_i_8_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     1.554 r  logits_end_reg[34]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.560    logits_end_reg[34]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[3])
+                                                      0.114     1.674 r  logits_end_reg[40]_i_1/O[3]
+                         net (fo=1, unplaced)         0.034     1.708    logits_end_reg[40]_i_1_n_12
+                         FDRE                                         r  logits_end_reg[38]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1218, unset)         0.030     4.030    clk
+                         FDRE                                         r  logits_end_reg[38]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    logits_end_reg[38]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -1.708    
+  -------------------------------------------------------------------
+                         slack                                  2.330    
+
+Slack (MET) :             2.339ns  (required time - arrival time)
+  Source:                 saved_rows_full_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            logits_end_reg[36]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        1.658ns  (logic 1.166ns (70.326%)  route 0.492ns (29.674%))
+  Logic Levels:           8  (CARRY8=6 LUT1=1 LUT2=1)
+  Clock Path Skew:        -0.011ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1218, unset)         0.041     0.041    clk
+                         FDRE                                         r  saved_rows_full_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  saved_rows_full_reg[1]/Q
+                         net (fo=6, unplaced)         0.176     0.331    saved_rows_full[1]
+                         LUT1 (Prop_LUT1_I0_O)        0.058     0.389 r  logits_end[10]_i_11/O
+                         net (fo=1, unplaced)         0.025     0.414    logits_end[10]_i_11_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     0.703 r  logits_end_reg[10]_i_9/CO[7]
+                         net (fo=1, unplaced)         0.006     0.709    logits_end_reg[10]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.782 r  logits_end_reg[18]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.788    logits_end_reg[18]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.861 r  logits_end_reg[26]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.867    logits_end_reg[26]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     0.973 r  logits_end_reg[34]_i_9/O[1]
+                         net (fo=1, unplaced)         0.209     1.182    capture_bytes1[26]
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.240 r  logits_end[34]_i_8/O
+                         net (fo=1, unplaced)         0.025     1.265    logits_end[34]_i_8_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     1.554 r  logits_end_reg[34]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.560    logits_end_reg[34]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     1.666 r  logits_end_reg[40]_i_1/O[1]
+                         net (fo=1, unplaced)         0.033     1.699    logits_end_reg[40]_i_1_n_14
+                         FDRE                                         r  logits_end_reg[36]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1218, unset)         0.030     4.030    clk
+                         FDRE                                         r  logits_end_reg[36]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    logits_end_reg[36]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -1.699    
+  -------------------------------------------------------------------
+                         slack                                  2.339    
+
+Slack (MET) :             2.351ns  (required time - arrival time)
+  Source:                 saved_rows_full_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            logits_end_reg[37]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        1.646ns  (logic 1.153ns (70.049%)  route 0.493ns (29.951%))
+  Logic Levels:           8  (CARRY8=6 LUT1=1 LUT2=1)
+  Clock Path Skew:        -0.011ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1218, unset)         0.041     0.041    clk
+                         FDRE                                         r  saved_rows_full_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  saved_rows_full_reg[1]/Q
+                         net (fo=6, unplaced)         0.176     0.331    saved_rows_full[1]
+                         LUT1 (Prop_LUT1_I0_O)        0.058     0.389 r  logits_end[10]_i_11/O
+                         net (fo=1, unplaced)         0.025     0.414    logits_end[10]_i_11_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     0.703 r  logits_end_reg[10]_i_9/CO[7]
+                         net (fo=1, unplaced)         0.006     0.709    logits_end_reg[10]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.782 r  logits_end_reg[18]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.788    logits_end_reg[18]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.861 r  logits_end_reg[26]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.867    logits_end_reg[26]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     0.973 r  logits_end_reg[34]_i_9/O[1]
+                         net (fo=1, unplaced)         0.209     1.182    capture_bytes1[26]
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.240 r  logits_end[34]_i_8/O
+                         net (fo=1, unplaced)         0.025     1.265    logits_end[34]_i_8_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     1.554 r  logits_end_reg[34]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.560    logits_end_reg[34]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.093     1.653 r  logits_end_reg[40]_i_1/O[2]
+                         net (fo=1, unplaced)         0.034     1.687    logits_end_reg[40]_i_1_n_13
+                         FDRE                                         r  logits_end_reg[37]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1218, unset)         0.030     4.030    clk
+                         FDRE                                         r  logits_end_reg[37]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    logits_end_reg[37]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -1.687    
+  -------------------------------------------------------------------
+                         slack                                  2.351    
+
+Slack (MET) :             2.353ns  (required time - arrival time)
+  Source:                 saved_rows_full_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            logits_end_reg[34]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        1.645ns  (logic 1.158ns (70.395%)  route 0.487ns (29.605%))
+  Logic Levels:           7  (CARRY8=5 LUT1=1 LUT2=1)
+  Clock Path Skew:        -0.011ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1218, unset)         0.041     0.041    clk
+                         FDRE                                         r  saved_rows_full_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  saved_rows_full_reg[1]/Q
+                         net (fo=6, unplaced)         0.176     0.331    saved_rows_full[1]
+                         LUT1 (Prop_LUT1_I0_O)        0.058     0.389 r  logits_end[10]_i_11/O
+                         net (fo=1, unplaced)         0.025     0.414    logits_end[10]_i_11_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     0.703 r  logits_end_reg[10]_i_9/CO[7]
+                         net (fo=1, unplaced)         0.006     0.709    logits_end_reg[10]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.782 r  logits_end_reg[18]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.788    logits_end_reg[18]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     0.894 r  logits_end_reg[26]_i_10/O[1]
+                         net (fo=1, unplaced)         0.209     1.103    capture_bytes1[18]
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.161 r  logits_end[26]_i_9/O
+                         net (fo=1, unplaced)         0.025     1.186    logits_end[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     1.475 r  logits_end_reg[26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.481    logits_end_reg[26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[7])
+                                                      0.171     1.652 r  logits_end_reg[34]_i_1/O[7]
+                         net (fo=1, unplaced)         0.034     1.686    logits_end_reg[34]_i_1_n_8
+                         FDRE                                         r  logits_end_reg[34]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1218, unset)         0.030     4.030    clk
+                         FDRE                                         r  logits_end_reg[34]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.039    logits_end_reg[34]
+  -------------------------------------------------------------------
+                         required time                          4.039    
+                         arrival time                          -1.686    
+  -------------------------------------------------------------------
+                         slack                                  2.353    
+
+Slack (MET) :             2.363ns  (required time - arrival time)
+  Source:                 saved_rows_full_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            logits_end_reg[32]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        1.634ns  (logic 1.148ns (70.257%)  route 0.486ns (29.743%))
+  Logic Levels:           7  (CARRY8=5 LUT1=1 LUT2=1)
+  Clock Path Skew:        -0.011ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1218, unset)         0.041     0.041    clk
+                         FDRE                                         r  saved_rows_full_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  saved_rows_full_reg[1]/Q
+                         net (fo=6, unplaced)         0.176     0.331    saved_rows_full[1]
+                         LUT1 (Prop_LUT1_I0_O)        0.058     0.389 r  logits_end[10]_i_11/O
+                         net (fo=1, unplaced)         0.025     0.414    logits_end[10]_i_11_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     0.703 r  logits_end_reg[10]_i_9/CO[7]
+                         net (fo=1, unplaced)         0.006     0.709    logits_end_reg[10]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.782 r  logits_end_reg[18]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.788    logits_end_reg[18]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     0.894 r  logits_end_reg[26]_i_10/O[1]
+                         net (fo=1, unplaced)         0.209     1.103    capture_bytes1[18]
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.161 r  logits_end[26]_i_9/O
+                         net (fo=1, unplaced)         0.025     1.186    logits_end[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     1.475 r  logits_end_reg[26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.481    logits_end_reg[26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[5])
+                                                      0.161     1.642 r  logits_end_reg[34]_i_1/O[5]
+                         net (fo=1, unplaced)         0.033     1.675    logits_end_reg[34]_i_1_n_10
+                         FDRE                                         r  logits_end_reg[32]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1218, unset)         0.030     4.030    clk
+                         FDRE                                         r  logits_end_reg[32]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    logits_end_reg[32]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -1.675    
+  -------------------------------------------------------------------
+                         slack                                  2.363    
+
+Slack (MET) :             2.366ns  (required time - arrival time)
+  Source:                 saved_rows_full_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            logits_end_reg[33]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        1.631ns  (logic 1.144ns (70.141%)  route 0.487ns (29.859%))
+  Logic Levels:           7  (CARRY8=5 LUT1=1 LUT2=1)
+  Clock Path Skew:        -0.011ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1218, unset)         0.041     0.041    clk
+                         FDRE                                         r  saved_rows_full_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  saved_rows_full_reg[1]/Q
+                         net (fo=6, unplaced)         0.176     0.331    saved_rows_full[1]
+                         LUT1 (Prop_LUT1_I0_O)        0.058     0.389 r  logits_end[10]_i_11/O
+                         net (fo=1, unplaced)         0.025     0.414    logits_end[10]_i_11_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     0.703 r  logits_end_reg[10]_i_9/CO[7]
+                         net (fo=1, unplaced)         0.006     0.709    logits_end_reg[10]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.782 r  logits_end_reg[18]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.788    logits_end_reg[18]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     0.894 r  logits_end_reg[26]_i_10/O[1]
+                         net (fo=1, unplaced)         0.209     1.103    capture_bytes1[18]
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.161 r  logits_end[26]_i_9/O
+                         net (fo=1, unplaced)         0.025     1.186    logits_end[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     1.475 r  logits_end_reg[26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.481    logits_end_reg[26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[6])
+                                                      0.157     1.638 r  logits_end_reg[34]_i_1/O[6]
+                         net (fo=1, unplaced)         0.034     1.672    logits_end_reg[34]_i_1_n_9
+                         FDRE                                         r  logits_end_reg[33]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1218, unset)         0.030     4.030    clk
+                         FDRE                                         r  logits_end_reg[33]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.043     4.038    logits_end_reg[33]
+  -------------------------------------------------------------------
+                         required time                          4.038    
+                         arrival time                          -1.672    
+  -------------------------------------------------------------------
+                         slack                                  2.366    
+
+Slack (MET) :             2.369ns  (required time - arrival time)
+  Source:                 saved_rows_full_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            logits_end_reg[35]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        1.629ns  (logic 1.138ns (69.859%)  route 0.491ns (30.141%))
+  Logic Levels:           8  (CARRY8=6 LUT1=1 LUT2=1)
+  Clock Path Skew:        -0.011ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1218, unset)         0.041     0.041    clk
+                         FDRE                                         r  saved_rows_full_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  saved_rows_full_reg[1]/Q
+                         net (fo=6, unplaced)         0.176     0.331    saved_rows_full[1]
+                         LUT1 (Prop_LUT1_I0_O)        0.058     0.389 r  logits_end[10]_i_11/O
+                         net (fo=1, unplaced)         0.025     0.414    logits_end[10]_i_11_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     0.703 r  logits_end_reg[10]_i_9/CO[7]
+                         net (fo=1, unplaced)         0.006     0.709    logits_end_reg[10]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.782 r  logits_end_reg[18]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.788    logits_end_reg[18]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.861 r  logits_end_reg[26]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.867    logits_end_reg[26]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     0.973 r  logits_end_reg[34]_i_9/O[1]
+                         net (fo=1, unplaced)         0.209     1.182    capture_bytes1[26]
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.240 r  logits_end[34]_i_8/O
+                         net (fo=1, unplaced)         0.025     1.265    logits_end[34]_i_8_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     1.554 r  logits_end_reg[34]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.560    logits_end_reg[34]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[0])
+                                                      0.078     1.638 r  logits_end_reg[40]_i_1/O[0]
+                         net (fo=1, unplaced)         0.032     1.670    logits_end_reg[40]_i_1_n_15
+                         FDRE                                         r  logits_end_reg[35]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1218, unset)         0.030     4.030    clk
+                         FDRE                                         r  logits_end_reg[35]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.039    logits_end_reg[35]
+  -------------------------------------------------------------------
+                         required time                          4.039    
+                         arrival time                          -1.670    
+  -------------------------------------------------------------------
+                         slack                                  2.369    
+
+Slack (MET) :             2.407ns  (required time - arrival time)
+  Source:                 saved_rows_full_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            logits_end_reg[31]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        1.591ns  (logic 1.106ns (69.516%)  route 0.485ns (30.484%))
+  Logic Levels:           7  (CARRY8=5 LUT1=1 LUT2=1)
+  Clock Path Skew:        -0.011ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.030ns = ( 4.030 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1218, unset)         0.041     0.041    clk
+                         FDRE                                         r  saved_rows_full_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 f  saved_rows_full_reg[1]/Q
+                         net (fo=6, unplaced)         0.176     0.331    saved_rows_full[1]
+                         LUT1 (Prop_LUT1_I0_O)        0.058     0.389 r  logits_end[10]_i_11/O
+                         net (fo=1, unplaced)         0.025     0.414    logits_end[10]_i_11_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     0.703 r  logits_end_reg[10]_i_9/CO[7]
+                         net (fo=1, unplaced)         0.006     0.709    logits_end_reg[10]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     0.782 r  logits_end_reg[18]_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     0.788    logits_end_reg[18]_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     0.894 r  logits_end_reg[26]_i_10/O[1]
+                         net (fo=1, unplaced)         0.209     1.103    capture_bytes1[18]
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.161 r  logits_end[26]_i_9/O
+                         net (fo=1, unplaced)         0.025     1.186    logits_end[26]_i_9_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     1.475 r  logits_end_reg[26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.006     1.481    logits_end_reg[26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[4])
+                                                      0.119     1.600 r  logits_end_reg[34]_i_1/O[4]
+                         net (fo=1, unplaced)         0.032     1.632    logits_end_reg[34]_i_1_n_11
+                         FDRE                                         r  logits_end_reg[31]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=1218, unset)         0.030     4.030    clk
+                         FDRE                                         r  logits_end_reg[31]/C
+                         clock pessimism              0.000     4.030    
+                         clock uncertainty           -0.035     3.995    
+                         FDRE (Setup_FDRE_C_D)        0.044     4.039    logits_end_reg[31]
+  -------------------------------------------------------------------
+                         required time                          4.039    
+                         arrival time                          -1.632    
+  -------------------------------------------------------------------
+                         slack                                  2.407    
+
+
+
+

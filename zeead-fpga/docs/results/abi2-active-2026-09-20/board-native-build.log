@@ -1,0 +1,14 @@
+make: Entering directory '/home/ubuntu/bitnet-performance-abi2/ps'
+cc -O2 -std=c11 -Wall -Wextra -Werror -o control_smoke control_smoke.c uio_control.c
+cc -O2 -std=c11 -Wall -Wextra -Werror -o ddr_bench ddr_bench.c uio_control.c reserved_memory.c
+cc -O2 -std=c11 -Wall -Wextra -Werror -o port_bandwidth_bench port_bandwidth_bench.c uio_control.c reserved_memory.c
+cc -O2 -std=c11 -Wall -Wextra -Werror -o matvec_bench matvec_bench.c model_memory.c uio_control.c reserved_memory.c
+cc -O2 -std=c11 -Wall -Wextra -Werror -o vector_bench vector_bench.c model_memory.c uio_control.c reserved_memory.c
+cc -O2 -std=c11 -Wall -Wextra -Werror -o attention_bench attention_bench.c uio_control.c reserved_memory.c
+cc -O2 -std=c11 -Wall -Wextra -Werror -o layer_bench layer_bench.c model_memory.c uio_control.c reserved_memory.c
+cc -O2 -std=c11 -Wall -Wextra -Werror -o decoder_bench decoder_bench.c model_memory.c uio_control.c reserved_memory.c
+cc -O2 -std=c11 -Wall -Wextra -Werror -o head_bench head_bench.c model_memory.c uio_control.c reserved_memory.c
+cc -O2 -std=c11 -Wall -Wextra -Werror -o generation_bench generation_bench.c model_memory.c uio_control.c reserved_memory.c
+cc -O2 -std=c11 -Wall -Wextra -Werror -o token_transport token_transport.c uio_control.c
+cc -O2 -std=c11 -Wall -Wextra -Werror -o model_load model_load.c model_memory.c uio_control.c reserved_memory.c
+make: Leaving directory '/home/ubuntu/bitnet-performance-abi2/ps'

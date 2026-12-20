@@ -1,0 +1,73 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Oct  7 09:30:53 2026
+# Process ID         : 688349
+# Current directory  : /home/kyle/fpga_transformer/.cache/rc6-matvec-result-worktree/build/matvec_dma_sim
+# Command line       : xsim -mode tcl -source {xsim.dir/matvec_sim/xsim_script.tcl}
+# Log file           : /home/kyle/fpga_transformer/.cache/rc6-matvec-result-worktree/build/matvec_dma_sim/xsim.log
+# Journal file       : /home/kyle/fpga_transformer/.cache/rc6-matvec-result-worktree/build/matvec_dma_sim/xsim.jou
+# Running On         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen AI 9 365 w/ Radeon 880M
+# CPU Frequency      : 3398.242 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 16349 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 33529 MB
+# Available Virtual  : 24735 MB
+#-----------------------------------------------------------
+source xsim.dir/matvec_sim/xsim_script.tcl
+# xsim {matvec_sim} -testplusarg CASES=7 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PROFILE command=0 rows=1 cols=64 cycles=35 reads=5 writes=1 errors=0
+PROFILE command=1 rows=9 cols=64 cycles=50 reads=13 writes=3 errors=0
+PROFILE command=2 rows=9 cols=64 cycles=64 reads=17 writes=3 errors=0
+PROFILE command=3 rows=5 cols=64 cycles=66 reads=13 writes=1 errors=80
+PROFILE command=4 rows=5 cols=64 cycles=60 reads=14 writes=1 errors=80
+PROFILE command=5 rows=5 cols=64 cycles=74 reads=13 writes=1 errors=c0
+PROFILE command=6 rows=5 cols=64 cycles=73 reads=14 writes=1 errors=c0
+PROFILE command=7 rows=5 cols=64 cycles=153 reads=13 writes=1 errors=0
+PROFILE command=8 rows=5 cols=64 cycles=145 reads=14 writes=1 errors=0
+PROFILE command=9 rows=25 cols=2560 cycles=4482 reads=1320 writes=4 errors=0
+PROFILE command=10 rows=25 cols=2560 cycles=4538 reads=1321 writes=4 errors=0
+PROFILE command=12 rows=25 cols=2560 cycles=4523 reads=1321 writes=4 errors=0
+PROFILE command=14 rows=25 cols=2560 cycles=4509 reads=1321 writes=4 errors=0
+PROFILE command=15 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=16 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=17 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=18 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=19 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=20 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=21 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=22 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=23 rows=25 cols=2560 cycles=4560 reads=1321 writes=4 errors=0
+PROFILE command=24 rows=25 cols=2560 cycles=4553 reads=1321 writes=4 errors=0
+PROFILE command=25 rows=25 cols=2560 cycles=4531 reads=1321 writes=4 errors=0
+PROFILE command=26 rows=25 cols=2560 cycles=4559 reads=1320 writes=4 errors=0
+PROFILE command=27 rows=25 cols=2560 cycles=4572 reads=1320 writes=4 errors=2
+PROFILE command=28 rows=25 cols=2560 cycles=4524 reads=1320 writes=4 errors=4
+PROFILE command=29 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=30 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=31 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=32 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=33 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=34 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=35 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=36 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=37 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=38 rows=25 cols=2560 cycles=4 reads=0 writes=0 errors=1
+PROFILE command=39 rows=25 cols=2560 cycles=4565 reads=1320 writes=4 errors=0
+PROFILE command=40 rows=25 cols=2560 cycles=4526 reads=1320 writes=4 errors=0
+PROFILE command=41 rows=64 cols=64 cycles=130 reads=68 writes=16 errors=0
+PROFILE command=42 rows=64 cols=64 cycles=156 reads=68 writes=8 errors=0
+PASS: 43 DMA commands, CPU-reference row sums, padding, canaries, bounds, errors and reset
+$finish called at time : 563521 ns : File "/home/kyle/fpga_transformer/.cache/rc6-matvec-result-worktree/tests/matvec_dma_tb.sv" Line 325
+exit
+INFO: xsimkernel Simulation Memory Usage: 277068 KB (Peak: 338244 KB), Simulation CPU Usage: 1600 ms
+INFO: [Common 17-206] Exiting xsim at Wed Oct  7 09:30:56 2026...

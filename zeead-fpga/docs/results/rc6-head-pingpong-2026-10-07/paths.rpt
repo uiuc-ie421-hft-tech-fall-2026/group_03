@@ -1,0 +1,1578 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Wed Oct  7 07:12:16 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing -max_paths 20 -file build/pingpong_dot_probe/paths.rpt
+| Design            : lm_head_stream_dot
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Synthesized
+| Temperature Grade : C
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             1.638ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[1][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[1].even_mem0_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[1][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[1][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[1][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[1].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[1][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[1].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[1].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[1].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[1].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[1].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[1].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[1].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[1].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[1].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[1].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[1].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[1].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[1].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[1].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[1].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[1].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[1].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[1].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[1].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[1].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[1].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[1].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT3 (Prop_LUT3_I0_O)        0.058     2.995 r  operands[1].even_mem0_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[1].even_mem0_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[1].even_mem0_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[1].even_mem0_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[1].even_mem0_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[1].even_mem0_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.638    
+
+Slack (MET) :             1.638ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[1][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[1].even_mem1_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[1][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[1][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[1][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[1].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[1][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[1].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[1].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[1].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[1].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[1].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[1].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[1].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[1].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[1].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[1].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[1].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[1].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[1].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[1].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[1].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[1].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[1].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[1].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[1].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[1].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[1].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[1].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT3 (Prop_LUT3_I2_O)        0.058     2.995 r  operands[1].even_mem1_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[1].even_mem1_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[1].even_mem1_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[1].even_mem1_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[1].even_mem1_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[1].even_mem1_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.638    
+
+Slack (MET) :             1.638ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[2][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[2].even_mem0_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[2][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[2][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[2][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[2].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[2][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[2].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[2].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[2].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[2].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[2].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[2].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[2].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[2].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[2].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[2].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[2].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[2].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[2].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[2].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[2].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[2].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[2].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[2].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[2].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[2].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[2].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[2].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT3 (Prop_LUT3_I0_O)        0.058     2.995 r  operands[2].even_mem0_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[2].even_mem0_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[2].even_mem0_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[2].even_mem0_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[2].even_mem0_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[2].even_mem0_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.638    
+
+Slack (MET) :             1.638ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[2][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[2].even_mem1_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[2][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[2][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[2][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[2].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[2][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[2].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[2].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[2].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[2].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[2].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[2].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[2].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[2].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[2].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[2].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[2].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[2].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[2].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[2].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[2].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[2].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[2].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[2].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[2].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[2].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[2].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[2].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT3 (Prop_LUT3_I2_O)        0.058     2.995 r  operands[2].even_mem1_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[2].even_mem1_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[2].even_mem1_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[2].even_mem1_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[2].even_mem1_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[2].even_mem1_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.638    
+
+Slack (MET) :             1.638ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[3][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[3].even_mem0_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[3][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[3][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[3][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[3].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[3][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[3].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[3].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[3].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[3].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[3].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[3].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[3].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[3].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[3].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[3].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[3].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[3].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[3].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[3].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[3].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[3].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[3].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[3].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[3].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[3].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[3].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[3].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT3 (Prop_LUT3_I0_O)        0.058     2.995 r  operands[3].even_mem0_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[3].even_mem0_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[3].even_mem0_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[3].even_mem0_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[3].even_mem0_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[3].even_mem0_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.638    
+
+Slack (MET) :             1.638ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[3][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[3].even_mem1_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[3][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[3][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[3][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[3].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[3][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[3].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[3].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[3].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[3].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[3].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[3].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[3].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[3].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[3].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[3].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[3].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[3].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[3].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[3].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[3].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[3].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[3].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[3].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[3].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[3].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[3].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[3].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT3 (Prop_LUT3_I2_O)        0.058     2.995 r  operands[3].even_mem1_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[3].even_mem1_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[3].even_mem1_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[3].even_mem1_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[3].even_mem1_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[3].even_mem1_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.638    
+
+Slack (MET) :             1.638ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[4][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[4].even_mem0_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=1 LUT4=2 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[4][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[4][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[4][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[4].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[4][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[4].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[4].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[4].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[4].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[4].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[4].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[4].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[4].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[4].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[4].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[4].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[4].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[4].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[4].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[4].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[4].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[4].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[4].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[4].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[4].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[4].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[4].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT4 (Prop_LUT4_I2_O)        0.058     2.995 r  operands[4].even_mem0_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[4].even_mem0_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[4].even_mem0_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[4].even_mem0_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[4].even_mem0_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[4].even_mem0_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.638    
+
+Slack (MET) :             1.638ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[4][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[4].even_mem1_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=1 LUT4=2 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[4][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[4][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[4][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[4].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[4][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[4].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[4].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[4].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[4].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[4].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[4].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[4].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[4].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[4].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[4].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[4].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[4].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[4].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[4].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[4].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[4].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[4].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[4].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[4].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[4].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[4].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[4].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT4 (Prop_LUT4_I2_O)        0.058     2.995 r  operands[4].even_mem1_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[4].even_mem1_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[4].even_mem1_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[4].even_mem1_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[4].even_mem1_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[4].even_mem1_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.638    
+
+Slack (MET) :             1.638ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[5][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[5].even_mem0_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=1 LUT4=2 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[5][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[5][2]/Q
+                         net (fo=278, unplaced)       0.215     0.370    odd_index[5][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[5].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=255, unplaced)       0.255     0.762    even_index[5][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[5].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[5].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[5].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[5].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[5].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[5].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[5].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[5].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[5].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[5].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[5].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[5].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[5].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[5].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[5].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[5].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[5].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[5].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[5].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[5].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[5].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[5].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT4 (Prop_LUT4_I2_O)        0.058     2.995 r  operands[5].even_mem0_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[5].even_mem0_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[5].even_mem0_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[5].even_mem0_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[5].even_mem0_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[5].even_mem0_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.638    
+
+Slack (MET) :             1.638ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[5][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[5].even_mem1_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=1 LUT4=2 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[5][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[5][2]/Q
+                         net (fo=278, unplaced)       0.215     0.370    odd_index[5][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[5].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=255, unplaced)       0.255     0.762    even_index[5][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[5].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[5].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[5].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[5].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[5].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[5].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[5].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[5].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[5].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[5].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[5].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[5].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[5].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[5].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[5].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[5].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[5].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[5].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[5].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[5].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[5].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[5].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT4 (Prop_LUT4_I3_O)        0.058     2.995 r  operands[5].even_mem1_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[5].even_mem1_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[5].even_mem1_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[5].even_mem1_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[5].even_mem1_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[5].even_mem1_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.638    
+
+Slack (MET) :             1.638ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[7][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[7].even_mem0_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=1 LUT4=2 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[7][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[7][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[7][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[7].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=255, unplaced)       0.255     0.762    even_index[7][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[7].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[7].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[7].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[7].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[7].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[7].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[7].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[7].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[7].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[7].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[7].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[7].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[7].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[7].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[7].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[7].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[7].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[7].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[7].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[7].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[7].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[7].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT4 (Prop_LUT4_I2_O)        0.058     2.995 r  operands[7].even_mem0_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[7].even_mem0_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[7].even_mem0_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[7].even_mem0_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[7].even_mem0_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[7].even_mem0_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.638    
+
+Slack (MET) :             1.638ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[7][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[7].even_mem1_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=1 LUT4=2 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[7][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[7][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[7][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[7].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=255, unplaced)       0.255     0.762    even_index[7][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[7].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[7].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[7].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[7].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[7].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[7].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[7].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[7].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[7].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[7].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[7].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[7].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[7].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[7].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[7].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[7].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[7].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[7].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[7].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[7].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[7].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[7].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT4 (Prop_LUT4_I3_O)        0.058     2.995 r  operands[7].even_mem1_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[7].even_mem1_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[7].even_mem1_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[7].even_mem1_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[7].even_mem1_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[7].even_mem1_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.638    
+
+Slack (MET) :             1.639ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[6][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[6].even_mem0_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.210ns  (logic 1.310ns (40.810%)  route 1.900ns (59.190%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=1 LUT4=2 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[6][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[6][2]/Q
+                         net (fo=276, unplaced)       0.214     0.369    odd_index[6][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.506 r  operands[6].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=255, unplaced)       0.255     0.761    even_index[6][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.843 f  operands[6].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.054    operands[6].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.112 f  operands[6].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.323    operands[6].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.381 f  operands[6].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.661    operands[6].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.719 r  operands[6].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.930    operands[6].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.988 r  operands[6].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.010    operands[6].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.299 r  operands[6].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.305    operands[6].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.378 r  operands[6].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.384    operands[6].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.457 r  operands[6].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.463    operands[6].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.536 r  operands[6].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.542    operands[6].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.615 r  operands[6].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.621    operands[6].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.727 r  operands[6].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.936    operands[6].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT4 (Prop_LUT4_I2_O)        0.058     2.994 r  operands[6].even_mem0_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.251    operands[6].even_mem0_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[6].even_mem0_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[6].even_mem0_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[6].even_mem0_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[6].even_mem0_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.251    
+  -------------------------------------------------------------------
+                         slack                                  1.639    
+
+Slack (MET) :             1.639ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[6][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[6].even_mem1_reg_0_7_41_41/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.210ns  (logic 1.310ns (40.810%)  route 1.900ns (59.190%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=1 LUT4=2 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[6][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[6][2]/Q
+                         net (fo=276, unplaced)       0.214     0.369    odd_index[6][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.506 r  operands[6].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=255, unplaced)       0.255     0.761    even_index[6][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.843 f  operands[6].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.054    operands[6].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.112 f  operands[6].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.323    operands[6].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.381 f  operands[6].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.661    operands[6].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.719 r  operands[6].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.930    operands[6].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.988 r  operands[6].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.010    operands[6].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.299 r  operands[6].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.305    operands[6].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.378 r  operands[6].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.384    operands[6].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.457 r  operands[6].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.463    operands[6].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.536 r  operands[6].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.542    operands[6].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.615 r  operands[6].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.621    operands[6].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.727 r  operands[6].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.936    operands[6].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT4 (Prop_LUT4_I3_O)        0.058     2.994 r  operands[6].even_mem1_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.251    operands[6].even_mem1_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[6].even_mem1_reg_0_7_41_41/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[6].even_mem1_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[6].even_mem1_reg_0_7_41_41/DP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.134     4.890    operands[6].even_mem1_reg_0_7_41_41/DP
+  -------------------------------------------------------------------
+                         required time                          4.890    
+                         arrival time                          -3.251    
+  -------------------------------------------------------------------
+                         slack                                  1.639    
+
+Slack (MET) :             1.648ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[1][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[1].even_mem0_reg_0_7_41_41/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[1][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[1][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[1][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[1].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[1][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[1].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[1].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[1].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[1].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[1].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[1].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[1].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[1].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[1].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[1].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[1].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[1].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[1].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[1].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[1].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[1].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[1].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[1].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[1].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[1].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[1].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[1].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT3 (Prop_LUT3_I0_O)        0.058     2.995 r  operands[1].even_mem0_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[1].even_mem0_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[1].even_mem0_reg_0_7_41_41/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[1].even_mem0_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[1].even_mem0_reg_0_7_41_41/SP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.124     4.900    operands[1].even_mem0_reg_0_7_41_41/SP
+  -------------------------------------------------------------------
+                         required time                          4.900    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.648    
+
+Slack (MET) :             1.648ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[1][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[1].even_mem1_reg_0_7_41_41/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[1][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[1][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[1][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[1].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[1][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[1].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[1].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[1].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[1].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[1].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[1].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[1].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[1].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[1].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[1].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[1].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[1].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[1].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[1].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[1].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[1].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[1].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[1].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[1].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[1].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[1].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[1].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT3 (Prop_LUT3_I2_O)        0.058     2.995 r  operands[1].even_mem1_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[1].even_mem1_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[1].even_mem1_reg_0_7_41_41/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[1].even_mem1_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[1].even_mem1_reg_0_7_41_41/SP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.124     4.900    operands[1].even_mem1_reg_0_7_41_41/SP
+  -------------------------------------------------------------------
+                         required time                          4.900    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.648    
+
+Slack (MET) :             1.648ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[2][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[2].even_mem0_reg_0_7_41_41/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[2][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[2][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[2][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[2].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[2][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[2].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[2].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[2].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[2].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[2].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[2].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[2].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[2].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[2].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[2].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[2].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[2].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[2].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[2].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[2].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[2].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[2].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[2].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[2].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[2].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[2].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[2].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT3 (Prop_LUT3_I0_O)        0.058     2.995 r  operands[2].even_mem0_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[2].even_mem0_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[2].even_mem0_reg_0_7_41_41/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[2].even_mem0_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[2].even_mem0_reg_0_7_41_41/SP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.124     4.900    operands[2].even_mem0_reg_0_7_41_41/SP
+  -------------------------------------------------------------------
+                         required time                          4.900    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.648    
+
+Slack (MET) :             1.648ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[2][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[2].even_mem1_reg_0_7_41_41/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[2][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[2][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[2][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[2].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[2][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[2].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[2].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[2].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[2].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[2].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[2].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[2].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[2].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[2].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[2].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[2].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[2].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[2].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[2].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[2].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[2].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[2].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[2].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[2].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[2].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[2].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[2].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT3 (Prop_LUT3_I2_O)        0.058     2.995 r  operands[2].even_mem1_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[2].even_mem1_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[2].even_mem1_reg_0_7_41_41/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[2].even_mem1_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[2].even_mem1_reg_0_7_41_41/SP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.124     4.900    operands[2].even_mem1_reg_0_7_41_41/SP
+  -------------------------------------------------------------------
+                         required time                          4.900    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.648    
+
+Slack (MET) :             1.648ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[3][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[3].even_mem0_reg_0_7_41_41/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[3][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[3][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[3][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[3].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[3][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[3].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[3].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[3].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[3].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[3].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[3].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[3].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[3].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[3].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[3].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[3].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[3].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[3].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[3].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[3].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[3].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[3].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[3].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[3].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[3].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[3].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[3].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT3 (Prop_LUT3_I0_O)        0.058     2.995 r  operands[3].even_mem0_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[3].even_mem0_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[3].even_mem0_reg_0_7_41_41/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[3].even_mem0_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[3].even_mem0_reg_0_7_41_41/SP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.124     4.900    operands[3].even_mem0_reg_0_7_41_41/SP
+  -------------------------------------------------------------------
+                         required time                          4.900    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.648    
+
+Slack (MET) :             1.648ns  (required time - arrival time)
+  Source:                 shifted_bin_reg[3][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            operands[3].even_mem1_reg_0_7_41_41/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk rise@5.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.211ns  (logic 1.310ns (40.797%)  route 1.901ns (59.203%))
+  Logic Levels:           13  (CARRY8=6 LUT2=1 LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.018ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.059ns = ( 5.059 - 5.000 ) 
+    Source Clock Delay      (SCD):    0.041ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5812, unset)         0.041     0.041    clk
+                         FDRE                                         r  shifted_bin_reg[3][2]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.114     0.155 r  shifted_bin_reg[3][2]/Q
+                         net (fo=277, unplaced)       0.215     0.370    odd_index[3][1]
+                         LUT3 (Prop_LUT3_I0_O)        0.137     0.507 r  operands[3].even_mem1_reg_0_7_0_0_i_4/O
+                         net (fo=254, unplaced)       0.255     0.762    even_index[3][1]
+                         LUT6 (Prop_LUT6_I2_O)        0.082     0.844 f  operands[3].even_mem1_reg_0_7_0_0_i_30/O
+                         net (fo=1, unplaced)         0.211     1.055    operands[3].even_mem1_reg_0_7_0_0_i_30_n_0
+                         LUT6 (Prop_LUT6_I3_O)        0.058     1.113 f  operands[3].even_mem1_reg_0_7_0_0_i_28/O
+                         net (fo=1, unplaced)         0.211     1.324    operands[3].even_mem1_reg_0_7_0_0_i_28_n_0
+                         LUT2 (Prop_LUT2_I1_O)        0.058     1.382 f  operands[3].even_mem1_reg_0_7_0_0_i_27/O
+                         net (fo=49, unplaced)        0.280     1.662    operands[3].even_mem1_reg_0_7_0_0_i_27_n_0
+                         LUT4 (Prop_LUT4_I3_O)        0.058     1.720 r  operands[3].even_mem1_reg_0_7_0_0_i_18/O
+                         net (fo=2, unplaced)         0.211     1.931    operands[3].even_mem1_reg_0_7_0_0_i_18_n_0
+                         LUT5 (Prop_LUT5_I0_O)        0.058     1.989 r  operands[3].even_mem1_reg_0_7_0_0_i_26/O
+                         net (fo=1, unplaced)         0.022     2.011    operands[3].even_mem1_reg_0_7_0_0_i_26_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.289     2.300 r  operands[3].even_mem1_reg_0_7_0_0_i_10/CO[7]
+                         net (fo=1, unplaced)         0.006     2.306    operands[3].even_mem1_reg_0_7_0_0_i_10_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.379 r  operands[3].even_mem1_reg_0_7_8_8_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.385    operands[3].even_mem1_reg_0_7_8_8_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.458 r  operands[3].even_mem1_reg_0_7_16_16_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.464    operands[3].even_mem1_reg_0_7_16_16_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.537 r  operands[3].even_mem1_reg_0_7_24_24_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.543    operands[3].even_mem1_reg_0_7_24_24_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_CO[7])
+                                                      0.073     2.616 r  operands[3].even_mem1_reg_0_7_32_32_i_2/CO[7]
+                         net (fo=1, unplaced)         0.006     2.622    operands[3].even_mem1_reg_0_7_32_32_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.106     2.728 r  operands[3].even_mem1_reg_0_7_40_40_i_2/O[1]
+                         net (fo=2, unplaced)         0.209     2.937    operands[3].even_mem1_reg_0_7_40_40_i_2_n_14
+                         LUT3 (Prop_LUT3_I2_O)        0.058     2.995 r  operands[3].even_mem1_reg_0_7_41_41_i_1/O
+                         net (fo=2, unplaced)         0.257     3.252    operands[3].even_mem1_reg_0_7_41_41/D
+                         RAMD32                                       r  operands[3].even_mem1_reg_0_7_41_41/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        5.000     5.000 r  
+                                                      0.000     5.000 r  clk (IN)
+                         net (fo=5812, unset)         0.059     5.059    operands[3].even_mem1_reg_0_7_41_41/WCLK
+                         RAMD32                                       r  operands[3].even_mem1_reg_0_7_41_41/SP/CLK
+                         clock pessimism              0.000     5.059    
+                         clock uncertainty           -0.035     5.024    
+                         RAMD32 (Setup_RAMD32_CLK_I)
+                                                     -0.124     4.900    operands[3].even_mem1_reg_0_7_41_41/SP
+  -------------------------------------------------------------------
+                         required time                          4.900    
+                         arrival time                          -3.252    
+  -------------------------------------------------------------------
+                         slack                                  1.648    
+
+
+
+

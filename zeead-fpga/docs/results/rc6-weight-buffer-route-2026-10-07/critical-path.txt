@@ -1,0 +1,9 @@
+Final post-route, post-physopt worst setup path (from `timing.rpt`):
+
+- Slack: −0.593 ns; required 4.000 ns.
+- Start: `system_i/control/inst/u_core/layer/sequence_control/FSM_sequential_state_reg[0]/C`.
+- End: `system_i/control/inst/u_core/generation/tokens_reg_bram_1/WEA[0]`.
+- Data delay 4.109 ns: 1.350 ns logic (32.851%), 2.759 ns routed net delay (67.149%).
+- Eight logic levels: LUT3=1, LUT4=1, LUT6=6.
+
+The single bounded post-placement/post-physopt DCP probe, recorded separately in the branch history, identified a pre-route path through softmax reciprocal to normalization multiply (4.317 ns, 79.5% logic) at WNS −0.446 ns. Final routing moved the worst path to the layer-sequencer/token-BRAM write-enable path above. The DCP probe is not a routed result.

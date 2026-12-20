@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "simulation_passed": true,
+  "cases": 169359,
+  "valid_cases": 169154,
+  "max_observed_fp32_ulp": 0,
+  "fp32_reference_differences": 0,
+  "checkpoint_probabilities": 500,
+  "checkpoint_probability_mismatches": 0,
+  "decode_probabilities": [
+    {
+      "context": 128,
+      "probabilities": 2560,
+      "mismatches": 0
+    },
+    {
+      "context": 512,
+      "probabilities": 10240,
+      "mismatches": 0
+    },
+    {
+      "context": 4096,
+      "probabilities": 81920,
+      "mismatches": 0
+    }
+  ],
+  "reference_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+  "attention_vectors_sha256": "4fa1ad9e843ee78199db726a0930b546478d1a9c787fa477ca39e0a8f0277120",
+  "torch": "2.8.0+cpu",
+  "cpu_capability": "AVX512",
+  "sources": {
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "rtl/bitnet_exp_pkg.sv": "44136884ee153b15fdfa3e243ca980fb80a605791820e1982566353286a876d7",
+    "rtl/fp32_exp_negative.sv": "0a828134c4f8c166eb7f2220f5a853c1223bb68448a961aab754f2dace93f26e",
+    "tests/fp32_exp_negative_tb.sv": "3ecdd6528863b11d022337bb4a276684388e0c38713c7b5373a77c60d12c8327",
+    "tools/exp_constants.py": "29de235134403bc0b94717f2957dafb3cd2695ce229ff0bd43ead704a2474e3a",
+    "tools/sim_exp_negative.py": "42aac048f7e273d7d7d5d9d391466e874b17feccdccd34c85884c9daa1357550",
+    "tools/numerical.py": "3edcd45f9ae5ce4afe995f9854ce38185ce406bc26de0dc02de83dfb53e3434a"
+  },
+  "date": "2026-09-11",
+  "scope": "Standalone exponential RTL and host probability audit; no hardware softmax or deployment claim",
+  "synthesis": {
+    "clock_hz": 100000000,
+    "estimated_wns_ns": 5.251,
+    "luts": 1125,
+    "flip_flops": 204,
+    "dsps": 21,
+    "timing_report_sha256": "c2826220b53c291228813e9e5045da7dd8115ecb2f61dd4dbc69440570ffc75a",
+    "log_sha256": "63b4bbafa6bf35b29b991ea862ab07f06d8d2112f8b55729b60e9b53c32106da"
+  },
+  "simulation_log_sha256": "1650a993bac0c84afc4cf7b662b42589ce7f6b83e3d80cf38fc7afe2aff7d952"
+}

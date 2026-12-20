@@ -1,0 +1,24 @@
+{
+  "head": {
+    "mean_seconds": 0.4514651315384615,
+    "read_bytes": 656675840,
+    "read_bytes_per_second": 1454543870.8904057,
+    "accepted_read_beats_per_cycle": 0.9090899193065035,
+    "interface_peak_bytes_per_second": 1600000000,
+    "single_interface_min_seconds": 0.4104224,
+    "max_single_interface_speedup": 1.1000011976404347
+  },
+  "autonomous": {
+    "prompt_output_count": 8,
+    "prompt_total_seconds": 8.385980659,
+    "prompt_first_token_seconds": 2.391798841,
+    "continuation_seconds": 3.442156774,
+    "continuation_tokens_per_second": 1.162062120532573
+  },
+  "sources": {
+    "docs/results/lm-head-2026-09-12/head-results.json": "86d6ac6c7c4e26d2ff70541d539e2cc8e4caf5f20aa480bba3f41d6e5a65f133",
+    "docs/results/autonomous-2026-09-12/autonomous-results.json": "865fb52c98f32dd7f268c22e720272659693ca5c738b702d3d795c32ce8b018b",
+    "tools/performance_report.py": "fdec86527cc2f23ca92e0adca427d3bab17c4c3b9cb3dac503367ab9751aa31b"
+  },
+  "scope": "Measured short-context runs; AXI lower bound assumes at most one accepted 16-byte beat per 100 MHz cycle. No long-context performance or unmeasured multi-port speedup implied."
+}

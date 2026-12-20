@@ -1,0 +1,24 @@
+{
+  "rtl_commit": "7832c94",
+  "status": "short functional checks passed; synthesis, routed timing, and board acceptance pending",
+  "maximum_context_tokens": 32,
+  "sources": {
+    "rtl/attention_weighted_v.sv": "92cadbaf5cb06cc3578bb8fd02e2549c4041e904f53d3d7a9925cf1d5550a689",
+    "rtl/bf16_quantizer.sv": "8b50cd67fbd780262d2ffe37a4d754043989099aa7344f7954394d14b2f2fadb",
+    "rtl/bitnet_fp32_pkg.sv": "02a841db99acab3a3adc184a4cc254838428fdfcbf4e303b37121060aa5d09fe",
+    "rtl/lm_head_dot.sv": "cc304bf740e370a5ffdcb3f2e97a38c945559e77e28a7a5afe7f0269a4d1db3c",
+    "rtl/vector_dma.sv": "0124979b9d9611dacd4c59e352ed38d0275edc9b7717c056e59daa4448399f84",
+    "tools/sim_vector_dma.py": "ba5b60afc27dd09a2ee31fcdbb86dbd4270ad662b4aaacc397d93b8c28a89e6b"
+  },
+  "checks": {
+    "lm_head_dot": "150 exact dots, full row 345 cycles",
+    "lm_head_engine": "18 commands, 53 logit rows",
+    "vector_dma": "--quick: 27 generated cases, 47 commands including bounds/fault/reset",
+    "qk_softmax": "--softmax --max-tokens 32: 20 commands, 125 probabilities",
+    "fp32": "--scale 4: 3920 generated arithmetic cases; testbench reported 3921 checks",
+    "weighted_v": "13 commands, 82 tokens total, each context <=32; 1664 outputs",
+    "quantizer": "14 short 64-element cases, final-beat-only maximum",
+    "shared_quantizer": "14 cases including 16 cancellation masks, stalls/reset",
+    "radix3_dma": "39 quick commands"
+  }
+}

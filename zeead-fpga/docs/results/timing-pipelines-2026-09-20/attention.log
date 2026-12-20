@@ -1,0 +1,33 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Sep 20 02:40:53 2026
+# Process ID         : 291484
+# Current directory  : /home/kyle/fpga_transformer/build/attention_head_sim
+# Command line       : xsim -mode tcl -source {xsim.dir/attention_head_sim/xsim_script.tcl}
+# Log file           : /home/kyle/fpga_transformer/build/attention_head_sim/xsim.log
+# Journal file       : /home/kyle/fpga_transformer/build/attention_head_sim/xsim.jou
+# Running On         : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen AI 9 365 w/ Radeon 880M
+# CPU Frequency      : 3276.810 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 20
+# Host memory        : 16349 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20644 MB
+# Available Virtual  : 16825 MB
+#-----------------------------------------------------------
+source xsim.dir/attention_head_sim/xsim_script.tcl
+# xsim {attention_head_sim} -testplusarg CASES=380 -testplusarg TOKENS=22658 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS: 380 complete attention heads, 22658 probabilities, 48640 output elements, descriptors, stalls and reset
+$finish called at time : 61864541 ns : File "/home/kyle/fpga_transformer/tests/attention_head_tb.sv" Line 145
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:27 . Memory (MB): peak = 1428.703 ; gain = 0.000 ; free physical = 9258 ; free virtual = 15813
+exit
+INFO: xsimkernel Simulation Memory Usage: 333948 KB (Peak: 337236 KB), Simulation CPU Usage: 27430 ms
+INFO: [Common 17-206] Exiting xsim at Sun Sep 20 02:41:22 2026...

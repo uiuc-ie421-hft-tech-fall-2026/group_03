@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "positions": 4096,
+  "dimensions": 64,
+  "coefficients": 524288,
+  "torch": "2.8.0+cpu",
+  "deployed": false,
+  "synthesis": {
+    "kind": "out-of-context synthesis, not routed",
+    "wns_ns": 3.597,
+    "clock_ns": 10,
+    "luts": 2500,
+    "flip_flops": 270,
+    "ramb18": 1,
+    "dsps": 2
+  },
+  "sources": {
+    "rtl/rope_coefficients.sv": "9621c755b479ac1dc489aab4dee1ca8a76e8004dab1db7ed7b1cd926b09259a2",
+    "rtl/bitnet_rope_pkg.sv": "430c22efa698f1f9df04516e1eb991e930d6f66f39ec4005612b4b194b421159",
+    "rtl/rope_frequency.mem": "53f5fbcaf913d92d8c94c81458e4804eb1eab549099a4869aa133724e208597a",
+    "rtl/rope_atan.mem": "1408428f06daf2035fc09af32eabe289050e42ffe029e7e65a1f3bd179f8cb4a",
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "888e91a139b5453d8918a17a6be21d002d3386bfde4719753cdcde84f3bd8327",
+    "tools/rope_constants.py": "70dbdffc1dd9100c6de1c5b91a89bf40eb33cc53b3d7afb02a90e5997d2b77a3",
+    "tools/sim_rope_coefficients.py": "bba793e3c49744c223c486488849503274619154d90cefd74c25c87c49663832",
+    "tests/rope_coefficients_tb.sv": "bb5c73512a4237c60014e29197097f4d099b95cf0d1e76c9c4e8204f62d52386"
+  }
+}

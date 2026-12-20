@@ -1,0 +1,600 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Fri Sep 25 15:32:17 2026
+| Host              : kyle-ASUS-Zenbook-S-16-UM5606WA-UM5606WA running 64-bit Ubuntu 24.04.2 LTS
+| Command           : report_timing_summary -delay_type max -report_unconstrained -file /home/kyle/fpga_transformer/.cache/rc4-worktree/build/rc4-placed-v6-200mhz-timing.rpt
+| Design            : system_wrapper
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Fully Placed
+| Temperature Grade : C
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (0)
+6. checking no_output_delay (0)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (0)
+------------------------------
+ There are 0 input ports with no input delay specified.
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (0)
+-------------------------------
+ There are 0 ports with no output delay specified.
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+     -0.085       -0.335                      4               327973        1.000        0.000                       0                 83771  
+
+
+Timing constraints are not met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock                       Waveform(ns)         Period(ns)      Frequency(MHz)
+-----                       ------------         ----------      --------------
+clk_pl_0                    {0.000 5.000}        10.000          100.000         
+  clk_out1_system_clkgen_0  {0.000 2.500}        5.000           200.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock                           WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----                           -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk_pl_0                                                                                                2.000        0.000                       0                     1  
+  clk_out1_system_clkgen_0       -0.085       -0.335                      4               327973        1.000        0.000                       0                 83770  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group                From Clock                To Clock                
+----------                ----------                --------                
+(none)                                              clk_out1_system_clkgen_0  
+(none)                    clk_out1_system_clkgen_0  clk_out1_system_clkgen_0  
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group                From Clock                To Clock                
+----------                ----------                --------                
+(none)                                              clk_out1_system_clkgen_0  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_pl_0
+  To Clock:  clk_pl_0
+
+Setup :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+Hold  :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+PW    :            0  Failing Endpoints,  Worst Slack        2.000ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk_pl_0
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { system_i/ps/inst/PS8_i/PLCLK[0] }
+
+Check Type        Corner  Lib Pin            Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location   Pin
+Min Period        n/a     MMCME4_ADV/CLKIN1  n/a            1.071         10.000      8.929      MMCM_X0Y0  system_i/clkgen/inst/mmcme4_adv_inst/CLKIN1
+Max Period        n/a     MMCME4_ADV/CLKIN1  n/a            100.000       10.000      90.000     MMCM_X0Y0  system_i/clkgen/inst/mmcme4_adv_inst/CLKIN1
+Low Pulse Width   Slow    MMCME4_ADV/CLKIN1  n/a            3.000         5.000       2.000      MMCM_X0Y0  system_i/clkgen/inst/mmcme4_adv_inst/CLKIN1
+High Pulse Width  Slow    MMCME4_ADV/CLKIN1  n/a            3.000         5.000       2.000      MMCM_X0Y0  system_i/clkgen/inst/mmcme4_adv_inst/CLKIN1
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_out1_system_clkgen_0
+  To Clock:  clk_out1_system_clkgen_0
+
+Setup :            4  Failing Endpoints,  Worst Slack       -0.085ns,  Total Violation       -0.335ns
+Hold  :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+PW    :            0  Failing Endpoints,  Worst Slack        1.000ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (VIOLATED) :        -0.085ns  (required time - arrival time)
+  Source:                 system_i/control/inst/u_core/layer/sequence_control/FSM_sequential_state_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_system_clkgen_0  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            system_i/control/inst/u_core/grouped_attention.attention/FSM_sequential_state_reg[1]/CE
+                            (rising edge-triggered cell FDSE clocked by clk_out1_system_clkgen_0  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk_out1_system_clkgen_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (clk_out1_system_clkgen_0 rise@5.000ns - clk_out1_system_clkgen_0 rise@0.000ns)
+  Data Path Delay:        4.833ns  (logic 1.412ns (29.216%)  route 3.421ns (70.784%))
+  Logic Levels:           14  (CARRY8=5 LUT2=1 LUT3=2 LUT4=2 LUT6=4)
+  Clock Path Skew:        -0.112ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.875ns = ( 10.875 - 5.000 ) 
+    Source Clock Delay      (SCD):    5.633ns
+    Clock Pessimism Removal (CPR):    -0.354ns
+  Clock Uncertainty:      0.062ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.102ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      2.323ns (routing 0.873ns, distribution 1.450ns)
+  Clock Net Delay (Destination): 2.072ns (routing 0.805ns, distribution 1.267ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_out1_system_clkgen_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  system_i/ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, estimated)        0.229     0.229    system_i/ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y86        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  system_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                         net (fo=1, estimated)        2.764     3.031    system_i/clkgen/inst/clk_in1
+    MMCM_X0Y0            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -0.103     2.928 r  system_i/clkgen/inst/mmcme4_adv_inst/CLKOUT0
+                         net (fo=1, estimated)        0.338     3.266    system_i/clkgen/inst/clk_out1_system_clkgen_0
+    BUFGCE_X0Y13         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.044     3.310 r  system_i/clkgen/inst/clkout1_buf/O
+    X1Y1 (CLOCK_ROOT)    net (fo=89714, estimated)    2.323     5.633    system_i/control/inst/u_core/layer/sequence_control/clk
+    SLICE_X47Y155        FDRE                                         r  system_i/control/inst/u_core/layer/sequence_control/FSM_sequential_state_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y155        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.114     5.747 r  system_i/control/inst/u_core/layer/sequence_control/FSM_sequential_state_reg[2]/Q
+                         net (fo=66, estimated)       0.180     5.927    system_i/control/inst/u_core/layer/sequence_control/state[2]
+    SLICE_X47Y154        LUT3 (Prop_C6LUT_SLICEL_I0_O)
+                                                      0.136     6.063 f  system_i/control/inst/u_core/layer/sequence_control/command[scale_from_ddr]_i_2/O
+                         net (fo=537, estimated)      0.221     6.284    system_i/control/inst/u_core/layer/layer/clearing_reg_0
+    SLICE_X47Y153        LUT4 (Prop_D6LUT_SLICEL_I3_O)
+                                                      0.057     6.341 r  system_i/control/inst/u_core/layer/layer/position[10]_i_2/O
+                         net (fo=122, estimated)      0.556     6.897    system_i/control/inst/u_core/layer/layer/attention/y_addr_reg[10]
+    SLICE_X49Y153        LUT3 (Prop_B6LUT_SLICEL_I1_O)
+                                                      0.058     6.955 r  system_i/control/inst/u_core/layer/layer/attention/y_addr[9]_i_1__0/O
+                         net (fo=9, estimated)        0.307     7.262    system_i/control/inst/u_core/layer/layer/attention/attn_y_addr_reg[9]_0
+    SLICE_X51Y147        LUT2 (Prop_C6LUT_SLICEL_I1_O)
+                                                      0.081     7.343 r  system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state[3]_i_430/O
+                         net (fo=1, routed)           0.015     7.358    system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state[3]_i_430_n_0
+    SLICE_X51Y147        CARRY8 (Prop_CARRY8_SLICEL_S[2]_CO[7])
+                                                      0.219     7.577 r  system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state_reg[3]_i_253/CO[7]
+                         net (fo=1, estimated)        0.030     7.607    system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state_reg[3]_i_253_n_0
+    SLICE_X51Y148        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     7.672 r  system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state_reg[3]_i_318/CO[7]
+                         net (fo=1, estimated)        0.030     7.702    system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state_reg[3]_i_318_n_0
+    SLICE_X51Y149        CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.161     7.863 f  system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state_reg[3]_i_261/O[5]
+                         net (fo=7, estimated)        0.318     8.181    system_i/control/inst/u_core/layer/layer/attention/grouped_attention.attention/y_end[28]
+    SLICE_X50Y149        LUT6 (Prop_G6LUT_SLICEL_I5_O)
+                                                      0.057     8.238 r  system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state[3]_i_408/O
+                         net (fo=1, estimated)        0.218     8.456    system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state[3]_i_408_n_0
+    SLICE_X52Y149        CARRY8 (Prop_CARRY8_SLICEL_DI[6]_CO[7])
+                                                      0.084     8.540 r  system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state_reg[3]_i_241/CO[7]
+                         net (fo=1, estimated)        0.062     8.602    system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state_reg[3]_i_241_n_0
+    SLICE_X52Y150        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[4])
+                                                      0.128     8.730 r  system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state_reg[3]_i_99/CO[4]
+                         net (fo=1, estimated)        0.393     9.123    system_i/control/inst/u_core/layer/layer/attention/grouped_attention.attention/valid_command34_in
+    SLICE_X49Y145        LUT6 (Prop_C6LUT_SLICEL_I1_O)
+                                                      0.056     9.179 f  system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state[3]_i_28/O
+                         net (fo=1, estimated)        0.512     9.691    system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state[3]_i_28_n_0
+    SLICE_X46Y145        LUT6 (Prop_B6LUT_SLICEL_I1_O)
+                                                      0.083     9.774 f  system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state[3]_i_12/O
+                         net (fo=2, estimated)        0.094     9.868    system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state[3]_i_12_n_0
+    SLICE_X45Y145        LUT4 (Prop_D6LUT_SLICEM_I3_O)
+                                                      0.056     9.924 f  system_i/control/inst/u_core/layer/layer/attention/FSM_sequential_state[3]_i_5__1/O
+                         net (fo=4, estimated)        0.305    10.229    system_i/control/inst/u_core/grouped_attention.attention/core/values/head[0].values/valid_command
+    SLICE_X45Y131        LUT6 (Prop_E6LUT_SLICEM_I2_O)
+                                                      0.057    10.286 r  system_i/control/inst/u_core/grouped_attention.attention/core/values/head[0].values/FSM_sequential_state[3]_i_1__1/O
+                         net (fo=4, estimated)        0.180    10.466    system_i/control/inst/u_core/grouped_attention.attention/core_n_139
+    SLICE_X46Y131        FDSE                                         r  system_i/control/inst/u_core/grouped_attention.attention/FSM_sequential_state_reg[1]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_out1_system_clkgen_0 rise edge)
+                                                      5.000     5.000 r  
+    PS8_X0Y0             PS8                          0.000     5.000 r  system_i/ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, estimated)        0.181     5.181    system_i/ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y86        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     5.216 r  system_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                         net (fo=1, estimated)        2.510     7.726    system_i/clkgen/inst/clk_in1
+    MMCM_X0Y0            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                      0.739     8.465 r  system_i/clkgen/inst/mmcme4_adv_inst/CLKOUT0
+                         net (fo=1, estimated)        0.299     8.764    system_i/clkgen/inst/clk_out1_system_clkgen_0
+    BUFGCE_X0Y13         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.039     8.803 r  system_i/clkgen/inst/clkout1_buf/O
+    X1Y1 (CLOCK_ROOT)    net (fo=89714, estimated)    2.072    10.875    system_i/control/inst/u_core/grouped_attention.attention/clk
+    SLICE_X46Y131        FDSE                                         r  system_i/control/inst/u_core/grouped_attention.attention/FSM_sequential_state_reg[1]/C
+                         clock pessimism             -0.354    10.521    
+                         clock uncertainty           -0.062    10.458    
+    SLICE_X46Y131        FDSE (Setup_AFF2_SLICEL_C_CE)
+                                                     -0.078    10.380    system_i/control/inst/u_core/grouped_attention.attention/FSM_sequential_state_reg[1]
+  -------------------------------------------------------------------
+                         required time                         10.380    
+                         arrival time                         -10.466    
+  -------------------------------------------------------------------
+                         slack                                 -0.085    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk_out1_system_clkgen_0
+Waveform(ns):       { 0.000 2.500 }
+Period(ns):         5.000
+Sources:            { system_i/clkgen/inst/mmcme4_adv_inst/CLKOUT0 }
+
+Check Type        Corner  Lib Pin          Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location  Pin
+Min Period        n/a     PS8/MAXIGP0ACLK  n/a            3.000         5.000       2.000      PS8_X0Y0  system_i/ps/inst/PS8_i/MAXIGP0ACLK
+Low Pulse Width   Slow    PS8/MAXIGP0ACLK  n/a            1.500         2.500       1.000      PS8_X0Y0  system_i/ps/inst/PS8_i/MAXIGP0ACLK
+High Pulse Width  Slow    PS8/MAXIGP0ACLK  n/a            1.500         2.500       1.000      PS8_X0Y0  system_i/ps/inst/PS8_i/MAXIGP0ACLK
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  clk_out1_system_clkgen_0
+
+Max Delay             1 Endpoint
+Min Delay             0 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 system_i/ps/inst/PS8_i/EMIOGPIOO[95]
+                            (internal pin)
+  Destination:            system_i/reset/U0/EXT_LPF/ACTIVE_LOW_EXT.ACT_LO_EXT/syncstages_ff_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_system_clkgen_0  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        3.083ns  (logic 0.057ns (1.849%)  route 3.026ns (98.151%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Uncertainty:      0.143ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Discrete Jitter          (DJ):    0.100ns
+    Phase Error              (PE):    0.087ns
+  Clock Net Delay (Destination): 1.938ns (routing 0.805ns, distribution 1.133ns)
+  Timing Exception:       False Path
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    PS8_X0Y0             PS8                          0.000     0.000 f  system_i/ps/inst/PS8_i/EMIOGPIOO[95]
+                         net (fo=2, estimated)        2.779     2.779    system_i/reset/U0/EXT_LPF/ext_reset_in
+    SLICE_X28Y58         LUT1 (Prop_E6LUT_SLICEM_I0_O)
+                                                      0.057     2.836 r  system_i/reset/U0/EXT_LPF/ACTIVE_LOW_EXT.ACT_LO_EXT_i_1/O
+                         net (fo=1, estimated)        0.247     3.083    system_i/reset/U0/EXT_LPF/ACTIVE_LOW_EXT.ACT_LO_EXT/src_in
+    SLICE_X28Y58         FDRE                                         r  system_i/reset/U0/EXT_LPF/ACTIVE_LOW_EXT.ACT_LO_EXT/syncstages_ff_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_out1_system_clkgen_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  system_i/ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, estimated)        0.181     0.181    system_i/ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y86        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  system_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                         net (fo=1, estimated)        2.510     2.726    system_i/clkgen/inst/clk_in1
+    MMCM_X0Y0            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                      0.739     3.465 r  system_i/clkgen/inst/mmcme4_adv_inst/CLKOUT0
+                         net (fo=1, estimated)        0.299     3.764    system_i/clkgen/inst/clk_out1_system_clkgen_0
+    BUFGCE_X0Y13         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.039     3.803 r  system_i/clkgen/inst/clkout1_buf/O
+    X1Y1 (CLOCK_ROOT)    net (fo=89714, estimated)    1.938     5.741    system_i/reset/U0/EXT_LPF/ACTIVE_LOW_EXT.ACT_LO_EXT/dest_clk
+    SLICE_X28Y58         FDRE                                         r  system_i/reset/U0/EXT_LPF/ACTIVE_LOW_EXT.ACT_LO_EXT/syncstages_ff_reg[0]/C
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  clk_out1_system_clkgen_0
+  To Clock:  clk_out1_system_clkgen_0
+
+Max Delay           140 Endpoints
+Min Delay             0 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 system_i/reset/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N_lopt_replica_1/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_system_clkgen_0  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            system_i/memory_fabric/inst/clk_map/psr_aclk/U0/EXT_LPF/ACTIVE_LOW_AUX.ACT_LO_AUX/syncstages_ff_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_system_clkgen_0  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        3.010ns  (logic 0.213ns (7.075%)  route 2.797ns (92.925%))
+  Logic Levels:           2  (BUFGCE=1 LUT1=1)
+  Clock Path Skew:        0.480ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.945ns
+    Source Clock Delay      (SCD):    5.465ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.062ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.102ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      2.155ns (routing 0.873ns, distribution 1.282ns)
+  Clock Net Delay (Destination): 2.142ns (routing 0.805ns, distribution 1.337ns)
+  Timing Exception:       False Path
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_out1_system_clkgen_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  system_i/ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, estimated)        0.229     0.229    system_i/ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y86        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  system_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                         net (fo=1, estimated)        2.764     3.031    system_i/clkgen/inst/clk_in1
+    MMCM_X0Y0            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -0.103     2.928 r  system_i/clkgen/inst/mmcme4_adv_inst/CLKOUT0
+                         net (fo=1, estimated)        0.338     3.266    system_i/clkgen/inst/clk_out1_system_clkgen_0
+    BUFGCE_X0Y13         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.044     3.310 r  system_i/clkgen/inst/clkout1_buf/O
+    X1Y1 (CLOCK_ROOT)    net (fo=89714, estimated)    2.155     5.465    system_i/reset/U0/slowest_sync_clk
+    SLICE_X27Y91         FDRE                                         r  system_i/reset/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N_lopt_replica_1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X27Y91         FDRE (Prop_HFF_SLICEL_C_Q)
+                                                      0.113     5.578 f  system_i/reset/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N_lopt_replica_1/Q
+                         net (fo=1, estimated)        0.708     6.286    system_i/reset/U0/Q_replN_1
+    BUFGCE_X0Y25         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.044     6.330 f  system_i/reset/U0/peripheral_aresetn[0]_BUFG_inst/O
+                         net (fo=27644, estimated)    1.847     8.177    system_i/memory_fabric/inst/clk_map/psr_aclk/U0/EXT_LPF/aresetn
+    SLICE_X1Y48          LUT1 (Prop_F6LUT_SLICEM_I0_O)
+                                                      0.056     8.233 r  system_i/memory_fabric/inst/clk_map/psr_aclk/U0/EXT_LPF/ACTIVE_LOW_AUX.ACT_LO_AUX_i_1/O
+                         net (fo=1, estimated)        0.242     8.475    system_i/memory_fabric/inst/clk_map/psr_aclk/U0/EXT_LPF/ACTIVE_LOW_AUX.ACT_LO_AUX/src_in
+    SLICE_X1Y48          FDRE                                         r  system_i/memory_fabric/inst/clk_map/psr_aclk/U0/EXT_LPF/ACTIVE_LOW_AUX.ACT_LO_AUX/syncstages_ff_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_out1_system_clkgen_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  system_i/ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, estimated)        0.181     0.181    system_i/ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y86        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  system_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                         net (fo=1, estimated)        2.510     2.726    system_i/clkgen/inst/clk_in1
+    MMCM_X0Y0            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                      0.739     3.465 r  system_i/clkgen/inst/mmcme4_adv_inst/CLKOUT0
+                         net (fo=1, estimated)        0.299     3.764    system_i/clkgen/inst/clk_out1_system_clkgen_0
+    BUFGCE_X0Y13         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.039     3.803 r  system_i/clkgen/inst/clkout1_buf/O
+    X1Y1 (CLOCK_ROOT)    net (fo=89714, estimated)    2.142     5.945    system_i/memory_fabric/inst/clk_map/psr_aclk/U0/EXT_LPF/ACTIVE_LOW_AUX.ACT_LO_AUX/dest_clk
+    SLICE_X1Y48          FDRE                                         r  system_i/memory_fabric/inst/clk_map/psr_aclk/U0/EXT_LPF/ACTIVE_LOW_AUX.ACT_LO_AUX/syncstages_ff_reg[0]/C
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  clk_out1_system_clkgen_0
+
+Max Delay           436 Endpoints
+Min Delay             0 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0/DSP_A_B_DATA_INST/A2_DATA[19]
+                            (internal pin)
+  Destination:            system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr_reg[32]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_system_clkgen_0  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        4.010ns  (logic 2.821ns (70.349%)  route 1.189ns (29.651%))
+  Logic Levels:           10  (CARRY8=4 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT2=1)
+  Clock Uncertainty:      0.143ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Discrete Jitter          (DJ):    0.100ns
+    Phase Error              (PE):    0.087ns
+  Clock Net Delay (Destination): 2.127ns (routing 0.805ns, distribution 1.322ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    DSP48E2_X12Y52       DSP_A_B_DATA                 0.000     0.000 r  system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0/DSP_A_B_DATA_INST/A2_DATA[19]
+                         net (fo=1, routed)           0.000     0.000    system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0/DSP_A_B_DATA.A2_DATA<19>
+    DSP48E2_X12Y52       DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_A2_DATA[19]_A2A1[19])
+                                                      0.114     0.114 r  system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0/DSP_PREADD_DATA_INST/A2A1[19]
+                         net (fo=1, routed)           0.000     0.114    system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0/DSP_PREADD_DATA.A2A1<19>
+    DSP48E2_X12Y52       DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_A2A1[19]_U[20])
+                                                      0.700     0.814 f  system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0/DSP_MULTIPLIER_INST/U[20]
+                         net (fo=1, routed)           0.000     0.814    system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0/DSP_MULTIPLIER.U<20>
+    DSP48E2_X12Y52       DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[20]_U_DATA[20])
+                                                      0.067     0.881 r  system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0/DSP_M_DATA_INST/U_DATA[20]
+                         net (fo=1, routed)           0.000     0.881    system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0/DSP_M_DATA.U_DATA<20>
+    DSP48E2_X12Y52       DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[20]_ALU_OUT[20])
+                                                      0.727     1.608 f  system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0/DSP_ALU_INST/ALU_OUT[20]
+                         net (fo=1, routed)           0.000     1.608    system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0/DSP_ALU.ALU_OUT<20>
+    DSP48E2_X12Y52       DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[20]_P[20])
+                                                      0.146     1.754 r  system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0/DSP_OUTPUT_INST/P[20]
+                         net (fo=1, estimated)        0.330     2.084    system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0_n_85
+    SLICE_X53Y129        LUT2 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.057     2.141 r  system_i/control/inst/u_core/layer/layer/attention/cache/i__carry__0_i_8/O
+                         net (fo=1, routed)           0.022     2.163    system_i/control/inst/u_core/layer/layer/attention/cache/i__carry__0_i_8_n_0
+    SLICE_X53Y129        CARRY8 (Prop_CARRY8_SLICEM_S[1]_O[5])
+                                                      0.333     2.496 r  system_i/control/inst/u_core/layer/layer/attention/cache/i__carry__0_i_3/O[5]
+                         net (fo=1, estimated)        0.324     2.820    system_i/control/inst/u_core/layer/layer/attention/cache/C[24]
+    SLICE_X53Y131        CARRY8 (Prop_CARRY8_SLICEM_S[5]_CO[7])
+                                                      0.238     3.058 r  system_i/control/inst/u_core/layer/layer/attention/cache/i__carry__0_i_1/CO[7]
+                         net (fo=1, estimated)        0.030     3.088    system_i/control/inst/u_core/layer/layer/attention/cache/i__carry__0_i_1_n_0
+    SLICE_X53Y132        CARRY8 (Prop_CARRY8_SLICEM_CI_O[1])
+                                                      0.106     3.194 r  system_i/control/inst/u_core/layer/layer/attention/cache/i__carry__1_i_1/O[1]
+                         net (fo=1, estimated)        0.450     3.644    system_i/control/inst/u_core/layer/layer/attention/cache/PCOUT[28]
+    SLICE_X53Y141        CARRY8 (Prop_CARRY8_SLICEM_S[1]_O[5])
+                                                      0.333     3.977 r  system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0_inferred__0/i__carry__1/O[5]
+                         net (fo=1, routed)           0.033     4.010    system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr0__0[32]
+    SLICE_X53Y141        FDRE                                         r  system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr_reg[32]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_out1_system_clkgen_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  system_i/ps/inst/PS8_i/PLCLK[0]
+                         net (fo=1, estimated)        0.181     0.181    system_i/ps/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y86        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  system_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                         net (fo=1, estimated)        2.510     2.726    system_i/clkgen/inst/clk_in1
+    MMCM_X0Y0            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                      0.739     3.465 r  system_i/clkgen/inst/mmcme4_adv_inst/CLKOUT0
+                         net (fo=1, estimated)        0.299     3.764    system_i/clkgen/inst/clk_out1_system_clkgen_0
+    BUFGCE_X0Y13         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.039     3.803 r  system_i/clkgen/inst/clkout1_buf/O
+    X1Y1 (CLOCK_ROOT)    net (fo=89714, estimated)    2.127     5.930    system_i/control/inst/u_core/layer/layer/attention/cache/clk
+    SLICE_X53Y141        FDRE                                         r  system_i/control/inst/u_core/layer/layer/attention/cache/copy_dst_addr_reg[32]/C
+
+
+
+
+

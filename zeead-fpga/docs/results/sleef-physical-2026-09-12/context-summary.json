@@ -1,0 +1,35 @@
+{
+  "profile_sha256": "079a1eb8cef3ff6a96c22618c79d832c78b2e7b13381ffc1d4185847a1eb2010",
+  "boot_id": "060ac51f-b4a9-4268-afc5-7ca966ff99e8",
+  "cases": [
+    {
+      "context": 8,
+      "repeats": 2,
+      "time_to_first_token_seconds": 3.386974714,
+      "prefill_plus_overhead_seconds": 3.1612680085000004,
+      "prefill_plus_overhead_tokens_per_second": 2.5306301075117137,
+      "head_seconds": 0.22573461,
+      "decode_tokens_per_second": 1.5512447217162202
+    },
+    {
+      "context": 32,
+      "repeats": 2,
+      "time_to_first_token_seconds": 14.0107874935,
+      "prefill_plus_overhead_seconds": 13.785080268,
+      "prefill_plus_overhead_tokens_per_second": 2.3213502843589904,
+      "head_seconds": 0.22573461,
+      "decode_tokens_per_second": 1.3967648844127627
+    },
+    {
+      "context": 128,
+      "repeats": 2,
+      "time_to_first_token_seconds": 73.601122628,
+      "prefill_plus_overhead_seconds": 73.375422297,
+      "prefill_plus_overhead_tokens_per_second": 1.7444533332160113,
+      "head_seconds": 0.22573461,
+      "decode_tokens_per_second": 0.9990222785519618
+    }
+  ],
+  "scope": "Physical profile repeat means; all 27 distinct choices independently CPU/exact-head audited",
+  "cpu_audit_sha256": "3b352b8dd90c55c6406dc67639a3f64a6752c863526abb50f3675e6ab150614f"
+}

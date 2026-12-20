@@ -1,0 +1,34 @@
+{
+  "date": "2026-09-11",
+  "deployed": false,
+  "dma_commands": 83,
+  "dma_fixtures": {
+    "cases": 63,
+    "elements": 140856,
+    "in_place": 25
+  },
+  "control": {
+    "passed": true,
+    "dot_packets": 67,
+    "dot_beats": 9425,
+    "rope_position": 1,
+    "rope_elements": 128,
+    "position_latching": true,
+    "position_strobes": true,
+    "irq": true
+  },
+  "sources": {
+    "rtl/vector_dma.sv": "dbdae33e5d564418c2133c4bcc78f2c8f2fb51336a85ee00ae08b5371829ee3e",
+    "rtl/bitnet_control.sv": "7ea47d2f066d0affa1f3946a3346a25543ae9c0acdc2fe06da9d064e313e8011",
+    "rtl/rope_head_engine.sv": "f1e1893210d0e29bc6633bdce7c636d9aa211a24fd01f1d989d49fd08bdf9e5c",
+    "rtl/rope_coefficients.sv": "9621c755b479ac1dc489aab4dee1ca8a76e8004dab1db7ed7b1cd926b09259a2",
+    "rtl/bf16_rope_pair.sv": "0a6962e749b99923900d38ac5561c15476dfb4c45cc23e93cf941174a309e432",
+    "rtl/bitnet_rope_pkg.sv": "430c22efa698f1f9df04516e1eb991e930d6f66f39ec4005612b4b194b421159",
+    "rtl/rope_frequency.mem": "53f5fbcaf913d92d8c94c81458e4804eb1eab549099a4869aa133724e208597a",
+    "rtl/rope_atan.mem": "1408428f06daf2035fc09af32eabe289050e42ffe029e7e65a1f3bd179f8cb4a",
+    "tests/vector_dma_tb.sv": "212916770e831a3258b253bdf04b57c82f6c9e7419d45d85af78a1aa3f2483f2",
+    "tests/bitnet_control_tb.sv": "5827caefb09ae3d46e46bf8e3a6f96832de534cd42e532fd29a9f426ef975da5",
+    "tools/sim_vector_dma.py": "46a15fdb08ad8978fbc4af6d2fb863e43079a6ea0432604e8141530d10709a6c",
+    "tools/sim_dot.py": "aa231b3270ff2867b86aff029f783cc240b745b4486665f43060302f6b83ed4e"
+  }
+}

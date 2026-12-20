@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "commands": 21,
+  "beats": 2880,
+  "elements": 23040,
+  "reference_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+  "deployed": false,
+  "sources": {
+    "rtl/bitnet_float_pkg.sv": "77060f1aefb899571245cb9b833c5641cec9dabf7894e3a1b12c172cc1db9279",
+    "rtl/bitnet_fp32_pkg.sv": "1dbe58f032d55a1ae1ba2913f47221864cf941d3212edbcd9b90e8e894c6e26d",
+    "rtl/bitnet_rope_pkg.sv": "430c22efa698f1f9df04516e1eb991e930d6f66f39ec4005612b4b194b421159",
+    "rtl/rope_coefficients.sv": "22ef125d0b8d9d197b05582b58e2d5cfc6da2c8f3c839a9bdaf71809502066ea",
+    "rtl/bf16_rope_pair.sv": "4e0f8afa05466d7cf8e95fe7f49f02b39765328c227d4d39fa2928a9cc90e54f",
+    "rtl/rope_head_engine.sv": "f1e1893210d0e29bc6633bdce7c636d9aa211a24fd01f1d989d49fd08bdf9e5c",
+    "tests/rope_head_tb.sv": "cae4a761bf98e258d68883bff964828bd74db109c7dd367fa4bfbb1ef50ab971",
+    "tools/sim_rope_head.py": "695694e08f66c3c0f1a7825763f9750b230ab47fe4169ef09cb5698a97cf6d18",
+    "rtl/rope_frequency.mem": "53f5fbcaf913d92d8c94c81458e4804eb1eab549099a4869aa133724e208597a",
+    "rtl/rope_atan.mem": "1408428f06daf2035fc09af32eabe289050e42ffe029e7e65a1f3bd179f8cb4a",
+    "model/config.json": "2b43e80788972e6d53967b01ac3609d7df23cf0aabb0c866e51be694a59c1149",
+    "model/source.lock.json": "47c63a75b527d57e0439a8746039f09292de450410d065d08e6898f6d2e6e3b5",
+    "tools/reference_oracle.py": "0307e32c6e5415ecc34d8a490e9e66778b6de26d6de710bca9dac7487702f30b"
+  },
+  "scope": "Exact full-width upstream Q/K and synthetic BF16 head references, cache hits/misses, stalls, descriptor/marker errors and reset. At most5 captured input tokens plus independent sampled positions, no long-context or board run."
+}

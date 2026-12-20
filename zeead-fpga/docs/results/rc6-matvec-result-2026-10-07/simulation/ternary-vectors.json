@@ -1,0 +1,91 @@
+{
+  "cases": 7,
+  "rows": 59,
+  "checkpoint_rows": 0,
+  "matrices": [
+    {
+      "name": "random_1x64",
+      "rows": 1,
+      "cols": 64,
+      "errors": 0,
+      "int16": false,
+      "bf16_output": false,
+      "shift": -14,
+      "scale": 15395,
+      "output_error": 0,
+      "bf16_input": false
+    },
+    {
+      "name": "random_9x64",
+      "rows": 9,
+      "cols": 64,
+      "errors": 0,
+      "int16": false,
+      "bf16_output": false,
+      "shift": -14,
+      "scale": 15395,
+      "output_error": 0,
+      "bf16_input": false
+    },
+    {
+      "name": "int16_random_9x64",
+      "rows": 9,
+      "cols": 64,
+      "errors": 0,
+      "int16": true,
+      "bf16_output": false,
+      "shift": -14,
+      "scale": 15395,
+      "output_error": 0,
+      "bf16_input": false
+    },
+    {
+      "name": "bf16_output_overflow",
+      "rows": 5,
+      "cols": 64,
+      "errors": 0,
+      "int16": true,
+      "bf16_output": true,
+      "shift": 113,
+      "scale": 32639,
+      "output_error": 128,
+      "bf16_input": false
+    },
+    {
+      "name": "bf16_output_invalid_trit",
+      "rows": 5,
+      "cols": 64,
+      "errors": 8,
+      "int16": true,
+      "bf16_output": true,
+      "shift": -14,
+      "scale": 32640,
+      "output_error": 128,
+      "bf16_input": false
+    },
+    {
+      "name": "bf16_input_tiny",
+      "rows": 5,
+      "cols": 64,
+      "errors": 0,
+      "int16": false,
+      "bf16_output": true,
+      "shift": -31,
+      "scale": 15395,
+      "output_error": 0,
+      "bf16_input": true
+    },
+    {
+      "name": "bf16_input_final",
+      "rows": 25,
+      "cols": 2560,
+      "errors": 0,
+      "int16": false,
+      "bf16_output": true,
+      "shift": -13,
+      "scale": 15395,
+      "output_error": 0,
+      "bf16_input": true
+    }
+  ]
+}

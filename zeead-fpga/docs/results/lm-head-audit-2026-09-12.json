@@ -1,0 +1,318 @@
+{
+  "completed": true,
+  "scope": "Sampled host LM-head arithmetic audit; no hardware contract selected or PL verification",
+  "model_weight_significand_exponents": [
+    -37,
+    -4
+  ],
+  "records": [
+    {
+      "position": 0,
+      "sampled_rows": 321,
+      "exact_mismatches": 4,
+      "sequential_fp32_mismatches": 4,
+      "max_observed_sum_bits": 45,
+      "conservative_fixed_accumulator_bits": 75,
+      "product_base_exponent": -59,
+      "reference_winner": 11,
+      "sampled_exact_winner": 11
+    },
+    {
+      "position": 1,
+      "sampled_rows": 320,
+      "exact_mismatches": 6,
+      "sequential_fp32_mismatches": 6,
+      "max_observed_sum_bits": 43,
+      "conservative_fixed_accumulator_bits": 78,
+      "product_base_exponent": -61,
+      "reference_winner": 11,
+      "sampled_exact_winner": 11
+    },
+    {
+      "position": 2,
+      "sampled_rows": 321,
+      "exact_mismatches": 8,
+      "sequential_fp32_mismatches": 7,
+      "max_observed_sum_bits": 44,
+      "conservative_fixed_accumulator_bits": 76,
+      "product_base_exponent": -59,
+      "reference_winner": 358,
+      "sampled_exact_winner": 358
+    },
+    {
+      "position": 3,
+      "sampled_rows": 320,
+      "exact_mismatches": 4,
+      "sequential_fp32_mismatches": 0,
+      "max_observed_sum_bits": 44,
+      "conservative_fixed_accumulator_bits": 74,
+      "product_base_exponent": -58,
+      "reference_winner": 2268,
+      "sampled_exact_winner": 2268
+    },
+    {
+      "position": 4,
+      "sampled_rows": 321,
+      "exact_mismatches": 8,
+      "sequential_fp32_mismatches": 5,
+      "max_observed_sum_bits": 46,
+      "conservative_fixed_accumulator_bits": 76,
+      "product_base_exponent": -59,
+      "reference_winner": 1115,
+      "sampled_exact_winner": 1115
+    }
+  ],
+  "mismatches": [
+    {
+      "position": 0,
+      "row": 5305,
+      "reference": 14736,
+      "exact": 14736,
+      "sequential_fp32": 14737
+    },
+    {
+      "position": 0,
+      "row": 14583,
+      "reference": 14573,
+      "exact": 14574,
+      "sequential_fp32": 14574
+    },
+    {
+      "position": 0,
+      "row": 29492,
+      "reference": 47181,
+      "exact": 47182,
+      "sequential_fp32": 47181
+    },
+    {
+      "position": 0,
+      "row": 40246,
+      "reference": 14913,
+      "exact": 14912,
+      "sequential_fp32": 14912
+    },
+    {
+      "position": 0,
+      "row": 99970,
+      "reference": 14757,
+      "exact": 14758,
+      "sequential_fp32": 14758
+    },
+    {
+      "position": 1,
+      "row": 759,
+      "reference": 14471,
+      "exact": 14471,
+      "sequential_fp32": 14470
+    },
+    {
+      "position": 1,
+      "row": 6748,
+      "reference": 14921,
+      "exact": 14922,
+      "sequential_fp32": 14922
+    },
+    {
+      "position": 1,
+      "row": 10549,
+      "reference": 14515,
+      "exact": 14516,
+      "sequential_fp32": 14516
+    },
+    {
+      "position": 1,
+      "row": 11834,
+      "reference": 47504,
+      "exact": 47505,
+      "sequential_fp32": 47504
+    },
+    {
+      "position": 1,
+      "row": 24907,
+      "reference": 14904,
+      "exact": 14903,
+      "sequential_fp32": 14903
+    },
+    {
+      "position": 1,
+      "row": 50199,
+      "reference": 47633,
+      "exact": 47633,
+      "sequential_fp32": 47634
+    },
+    {
+      "position": 1,
+      "row": 86997,
+      "reference": 14806,
+      "exact": 14805,
+      "sequential_fp32": 14806
+    },
+    {
+      "position": 1,
+      "row": 94124,
+      "reference": 47442,
+      "exact": 47443,
+      "sequential_fp32": 47443
+    },
+    {
+      "position": 2,
+      "row": 9218,
+      "reference": 14973,
+      "exact": 14972,
+      "sequential_fp32": 14973
+    },
+    {
+      "position": 2,
+      "row": 18782,
+      "reference": 14643,
+      "exact": 14644,
+      "sequential_fp32": 14643
+    },
+    {
+      "position": 2,
+      "row": 26107,
+      "reference": 14189,
+      "exact": 14210,
+      "sequential_fp32": 14214
+    },
+    {
+      "position": 2,
+      "row": 54215,
+      "reference": 47707,
+      "exact": 47706,
+      "sequential_fp32": 47707
+    },
+    {
+      "position": 2,
+      "row": 59806,
+      "reference": 47116,
+      "exact": 47126,
+      "sequential_fp32": 47125
+    },
+    {
+      "position": 2,
+      "row": 78360,
+      "reference": 47595,
+      "exact": 47594,
+      "sequential_fp32": 47594
+    },
+    {
+      "position": 2,
+      "row": 87811,
+      "reference": 14707,
+      "exact": 14708,
+      "sequential_fp32": 14708
+    },
+    {
+      "position": 2,
+      "row": 102247,
+      "reference": 14927,
+      "exact": 14927,
+      "sequential_fp32": 14926
+    },
+    {
+      "position": 2,
+      "row": 107131,
+      "reference": 47731,
+      "exact": 47732,
+      "sequential_fp32": 47732
+    },
+    {
+      "position": 2,
+      "row": 111094,
+      "reference": 47445,
+      "exact": 47445,
+      "sequential_fp32": 47444
+    },
+    {
+      "position": 3,
+      "row": 18412,
+      "reference": 47628,
+      "exact": 47627,
+      "sequential_fp32": 47628
+    },
+    {
+      "position": 3,
+      "row": 21946,
+      "reference": 47553,
+      "exact": 47552,
+      "sequential_fp32": 47553
+    },
+    {
+      "position": 3,
+      "row": 28137,
+      "reference": 14768,
+      "exact": 14767,
+      "sequential_fp32": 14768
+    },
+    {
+      "position": 3,
+      "row": 29344,
+      "reference": 14898,
+      "exact": 14899,
+      "sequential_fp32": 14898
+    },
+    {
+      "position": 4,
+      "row": 4640,
+      "reference": 47303,
+      "exact": 47304,
+      "sequential_fp32": 47304
+    },
+    {
+      "position": 4,
+      "row": 6112,
+      "reference": 14176,
+      "exact": 14171,
+      "sequential_fp32": 14174
+    },
+    {
+      "position": 4,
+      "row": 23391,
+      "reference": 14553,
+      "exact": 14552,
+      "sequential_fp32": 14553
+    },
+    {
+      "position": 4,
+      "row": 28512,
+      "reference": 47589,
+      "exact": 47588,
+      "sequential_fp32": 47589
+    },
+    {
+      "position": 4,
+      "row": 42536,
+      "reference": 47443,
+      "exact": 47445,
+      "sequential_fp32": 47444
+    },
+    {
+      "position": 4,
+      "row": 55515,
+      "reference": 14674,
+      "exact": 14673,
+      "sequential_fp32": 14673
+    },
+    {
+      "position": 4,
+      "row": 57901,
+      "reference": 13896,
+      "exact": 13911,
+      "sequential_fp32": 13862
+    },
+    {
+      "position": 4,
+      "row": 70066,
+      "reference": 15105,
+      "exact": 15106,
+      "sequential_fp32": 15105
+    }
+  ],
+  "sources": {
+    "tools/lm_head_audit.py": "fb4a2f153904543bac366776adb31e6a851a9bda721bec84aa5138e8fb7c7c68",
+    "tools/numerical.py": "3edcd45f9ae5ce4afe995f9854ce38185ce406bc26de0dc02de83dfb53e3434a"
+  },
+  "reference_sha256": "f506208fd64062a1c688db4994f92814081124ed45ebb2d6362a21f504041b3e",
+  "checkpoint_sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b"
+}

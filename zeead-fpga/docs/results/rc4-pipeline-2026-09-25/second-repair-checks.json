@@ -1,0 +1,58 @@
+{
+  "scope": "Short component regressions only; no board or routed timing acceptance",
+  "commit": "c1c1ad8",
+  "checks": {
+    "partition4": {
+      "pass_lines": [
+        "PASS: 302 matvec partition cases, beat-safe splits, staggered peers, counters, global rejection and faults"
+      ],
+      "log_sha256": "990c31db275dcea03602bb0a96bcbcca8ace40722ec2635c3b03c580ac795403",
+      "source_log": "../rc4-next-worktree/build/matvec-partition-sim-4/xsim.log"
+    },
+    "partition2": {
+      "pass_lines": [
+        "PASS: 302 matvec partition cases, beat-safe splits, staggered peers, counters, global rejection and faults"
+      ],
+      "log_sha256": "1e1d878ba2a17dd12727f135e665cc8da6d45301e272259c2a645362247af83d",
+      "source_log": "../rc4-next-worktree/build/matvec-partition-sim-2/xsim.log"
+    },
+    "dma": {
+      "pass_lines": [
+        "PASS: 39 DMA commands, CPU-reference row sums, padding, canaries, bounds, errors and reset"
+      ],
+      "log_sha256": "77a7622cf60720cc7e35a45f460cd1e4c49cba2e670e132434186051ae5186f4",
+      "source_log": "../rc4-next-worktree/build/matvec_dma_sim/xsim.log"
+    },
+    "radix3_dma": {
+      "pass_lines": [
+        "PASS: 39 DMA commands, CPU-reference row sums, padding, canaries, bounds, errors and reset"
+      ],
+      "log_sha256": "77868a95b056573a574d5934947e23ccd35027f44c858b8a5950d242dba03a53",
+      "source_log": "../rc4-next-worktree/build/radix3-dma-sim-quick/xsim.log"
+    },
+    "rope": {
+      "pass_lines": [
+        "PASS: all 2048 position/dimension coefficients, backpressure and reset"
+      ],
+      "log_sha256": "8a170a1c30880180bc3b573c29da0ac47e60938343d1ba25f1008d9fd5e26a64",
+      "source_log": "../rc4-next-worktree/build/rope_coefficients_sim_32/xsim.log"
+    },
+    "fp32": {
+      "pass_lines": [
+        "PASS: 3921 FP32 cases"
+      ],
+      "log_sha256": "30ffa7c6ef52b020515511a22fc753885fc38fcda1ef0d59c27ddec517dda665",
+      "source_log": "../rc4-next-worktree/build/fp32_sim/xsim.log"
+    }
+  },
+  "sources": {
+    "rtl/fp32_divide.sv": "baf635855372cc4f12935bc34abe106bc72404eabba97d9f974fca685f294b47",
+    "rtl/fp32_sqrt.sv": "8b50db4ffd9e578bc1dad2332c1e89a3bcf3503268ee98dbd24f20f4b292e791",
+    "rtl/rope_coefficients.sv": "a8afc6a27371651f2afc293c85c33d14973640d15c038c659d4b8a63e367a72e",
+    "rtl/matvec_dma.sv": "80a8235bb9d9a0f330b10f7b168ba14a07717030a33a1696eef53513a7f32fa9",
+    "rtl/matvec_partition_controller.sv": "d48526ef613b4ff1e8aa15344b0d6f3bf636a867a9d00acf17ba2f763db7769c",
+    "rtl/bitnet_fp32_pkg.sv": "58ef52ec7e8f5e73dcc66b37695f3eece003af719df33864dde89a5a099826f5",
+    "tests/matvec_dma_tb.sv": "d89f754eb062ff974cd2b897ce812c0475b6c7f56712eb78e82f6a2ffc202935",
+    "tests/matvec_partition_controller_tb.sv": "40be392d52c0b785e7e08f47f3eb1d931fe27c836775466b686c694bdbf6e7e1"
+  }
+}

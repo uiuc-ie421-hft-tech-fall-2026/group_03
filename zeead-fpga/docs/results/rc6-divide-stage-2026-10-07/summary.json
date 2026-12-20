@@ -1,0 +1,167 @@
+{
+  "base_commit": "f6e401c",
+  "rtl_files_changed": [
+    "rtl/fp32_divide.sv"
+  ],
+  "changes": [
+    "Capture finite input operands at existing IDLE handshake, then normalize in NORMALIZE.",
+    "Register fp32_classify_round before fp32_finish_prepare_round."
+  ],
+  "exactness_proof": {
+    "normalization": "The same fp32_normal_significand and fp32_normal_exponent helpers consume the accepted operands one cycle later.",
+    "rounding": "bitnet_fp32_pkg.sv defines fp32_prepare_round(p) as fp32_finish_prepare_round(fp32_classify_round(p)); the register only separates these existing exact helpers.",
+    "recurrence": "STEPS=26, 27-bit quotient, 24-bit remainder/divisor, 12-bit exponent, pre-subtraction, restoring recurrence and sticky bit expression unchanged.",
+    "state_width": "Eight declared states fit the unchanged 3-bit enum.",
+    "special_cases": "IDLE live-input NaN/inf/zero branches and their signed outputs remain immediate; no out_ready added."
+  },
+  "measured_latency_cycles_after_acceptance": {
+    "baseline_finite": 30,
+    "candidate_finite": 32,
+    "special": 0,
+    "ordinary_rmsnorm_added_cycles": 4,
+    "ordinary_softmax_added_cycles": 2,
+    "condition": "Each finite nonzero division adds two cycles; immediate special cases add zero."
+  },
+  "simulation": {
+    "divider_cases": 1605,
+    "finite_cases": 1280,
+    "special_cases": 325,
+    "vector_commands": 33,
+    "vector_result_beats": 7248,
+    "vector_widths": [
+      2048,
+      2560,
+      6912
+    ],
+    "softmax_rows": 23,
+    "softmax_probabilities": 297,
+    "max_softmax_input_tokens": 32,
+    "commands": [
+      ".venv/bin/python -m tools.sim_fp32_divide_stage",
+      ".venv/bin/python -m tools.sim_vector --quick --no-reference",
+      ".venv/bin/python -m tools.sim_softmax_short"
+    ]
+  },
+  "ooc": {
+    "clock_period_ns": 4,
+    "threads": 2,
+    "part": "xck26-sfvc784-2LV-c",
+    "state": "Synthesized, unplaced",
+    "input_output_delay_ns": 0,
+    "runs_serial": true,
+    "metrics": {
+      "baseline": {
+        "critical": {
+          "slack_ns": 1.032,
+          "source": "quotient_reg[18]/C",
+          "destination": "round_input_reg[shift][0]/D",
+          "data_delay_ns": 2.965,
+          "logic_levels": 10
+        },
+        "normalize-target": {
+          "slack_ns": 2.092,
+          "source": "in_a[8]",
+          "destination": "exponent_reg[11]/D",
+          "data_delay_ns": 1.946,
+          "logic_levels": 7
+        },
+        "round-target": {
+          "slack_ns": 1.032,
+          "source": "quotient_reg[18]/C",
+          "destination": "round_input_reg[shift][0]/D",
+          "data_delay_ns": 2.965,
+          "logic_levels": 10
+        },
+        "wns_ns": 1.032,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0,
+        "whs_ns": -0.06,
+        "resources": {
+          "lut": 656,
+          "ff": 254,
+          "dsp": 0,
+          "bram_tiles": 0
+        }
+      },
+      "candidate": {
+        "classify-target": {
+          "slack_ns": 1.965,
+          "source": "quotient_reg[18]/C",
+          "destination": "round_leading_reg[leading][0]/D",
+          "data_delay_ns": 2.032,
+          "logic_levels": 6
+        },
+        "critical": {
+          "slack_ns": 1.449,
+          "source": "round_shifted_reg[increment]/C",
+          "destination": "out_value_reg[0]/D",
+          "data_delay_ns": 2.548,
+          "logic_levels": 11
+        },
+        "normalize-target": {
+          "slack_ns": 1.656,
+          "source": "operand_b_reg[9]/C",
+          "destination": "exponent_reg[11]/D",
+          "data_delay_ns": 2.341,
+          "logic_levels": 7
+        },
+        "round-target": {
+          "slack_ns": 2.237,
+          "source": "round_leading_reg[partial][exponent][5]/C",
+          "destination": "round_input_reg[shift][12]/D",
+          "data_delay_ns": 1.76,
+          "logic_levels": 6
+        },
+        "wns_ns": 1.449,
+        "tns_ns": 0.0,
+        "setup_failing_endpoints": 0,
+        "whs_ns": -0.124,
+        "resources": {
+          "lut": 645,
+          "ff": 363,
+          "dsp": 0,
+          "bram_tiles": 0
+        }
+      }
+    },
+    "limitation": "Standalone setup estimates only; negative hold estimates with zero I/O delays and missing HD.CLK_SRC. No placement/routing timing closure claim.",
+    "normalization_scope": "Port-to-normalization baseline versus operand-register-to-normalization candidate does not measure the upstream int32_to_fp32(length) chain. The capture register removes that chain from the normalization cycle.",
+    "resource_delta": {
+      "lut": -11,
+      "ff": 109,
+      "dsp": 0,
+      "bram_tiles": 0
+    }
+  },
+  "excluded": [
+    "Full build",
+    "Long-context simulation",
+    "Board or deployment",
+    "Arithmetic or approximate rounding changes"
+  ],
+  "artifact_sha256": {
+    "divider-results.json": "9ee927704164ad4b033c2c72493fe95ce53de9a94ed7088c598f167155eb75e1",
+    "divider-simulation.log": "3004a97415f76019e77e520c59e194b36fc07130cea4a01e4c15c575f80eb887",
+    "divider-vectors.hex": "6e7c5adc18dcea8257b48e9e4517f6de98f35dc37c611a0a52226130d9e0f802",
+    "ooc/baseline-critical.rpt": "0db5c1b690d4270334a57da56df97a994f36ae3883106143c7b2802c43f51a39",
+    "ooc/baseline-normalize-target.rpt": "9e4beaa95eebe02d48eae3b6c5fd7f71aa59083e7c59738f6f3c9d4a80e4105b",
+    "ooc/baseline-round-target.rpt": "64cb6bbd415f0e53fe12fc7c7296412869494c36acb3ed632b7f4042a7c10f78",
+    "ooc/baseline-synthesis.log": "71f1a223337c1df8f48458d0feaa7b1174d194d13108ca2bac43fb3a3300d520",
+    "ooc/baseline-timing.rpt": "efebc581599dbe7bee3e7d5f160e8ef48faa27f25c650b34d84e0ab00379d77e",
+    "ooc/baseline-utilization.rpt": "eceb21747acdc10ec340f5847f7d54965544f19bdc64ce060e0539100d3a4f7b",
+    "ooc/candidate-classify-target.rpt": "4799982c5664cfaa69071364a9f61f3927970c08e3fc8afc4fbb59c188d4af38",
+    "ooc/candidate-critical.rpt": "bfddd3e56f137a3569a0198d0f0009cbf63e6b7720038a00b09ccdaf1573cc7a",
+    "ooc/candidate-normalize-target.rpt": "21a6fdcd08be573c20210b6fa96c3a77ebcdc17ce8e61a76e9c79f0664149ec7",
+    "ooc/candidate-round-target.rpt": "2223685ffa887a80be6146b579acb88c2fef705f3cd786b7f352a8962f4e172d",
+    "ooc/candidate-synthesis.log": "c1107da1dc67fd3028b2d206cd402db02cd04715920bf6733c28e84574378ee3",
+    "ooc/candidate-timing.rpt": "3090b7be338bee6e8e82a14467a232b5d060db85324b4f85723e6ed97f31f1d5",
+    "ooc/candidate-utilization.rpt": "83a1c9016b1038b18a169936a30f48fd6a03a9121c166c621b50edca711dc4d6",
+    "softmax-commands.hex": "d7c106409510af1ac62fb71aa7e1e1863d96106f38fea0d10a4115473486d7f8",
+    "softmax-inputs.hex": "d191efc2b5482e78a443f70f6b4bbe402054c684165200cef4f09a0522e0e7c8",
+    "softmax-outputs.hex": "e7ecd3d67e8904d51a02002b36f85acca8992056e1f0b61e4858e0cd3350b2ec",
+    "softmax-results.json": "d8562a319b25daf41a6783d25bea3f12a4e5a4277f3b4b04755f84955a22d1dc",
+    "softmax-simulation.log": "a33978d2de139e5b9bee59d4b98cb4da81ccf2c5c023aaab6b93378d79f33d91",
+    "vector-results.json": "74f1896a52a9750880c86141866f3884b28e1ee55f0c626d85043e27f7a938a5",
+    "vector-simulation.log": "284ce7a9126f5d55f559281fcbf759a35831dc6362dd3adb85627774dbf17935"
+  }
+}
